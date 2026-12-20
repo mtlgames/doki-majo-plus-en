@@ -1,0 +1,518 @@
+"""gfx.py: redraw graphics text (NCBR/NCGR textures) from `gfx/<group>.tsv` into English PNGs.
+
+Usage:
+  python -X utf8 tools/gfx.py build [GROUP ...]   regenerate gfx/out/<group>/ (PNG + manifest.tsv)
+  python -X utf8 tools/gfx.py check [GROUP ...]   validate tsv, outputs, boxes and re-encode roundtrip
+  python -X utf8 tools/gfx.py sources             list groups and source files
+
+Each group has a translation table `gfx/<group>.tsv` with header `id<TAB>jp<TAB>en`.
+The generator in this file knows each group's layout (source NitroFS path, palette, word boxes, style).
+Output PNGs are indexed images using the source palette; `tools/insert.py` re-encodes any PNG listed in
+`gfx/out/*/manifest.tsv` back into its NitroFS file during the build.
+"""
+import argparse
+import struct
+import sys
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import ndspy.rom  # noqa: E402
+
+ROM_PATH = ROOT / "rom" / "Doki Majo Plus (Japan).nds"
+GFX_DIR = ROOT / "gfx"
+OUT_DIR = GFX_DIR / "out"
+FONT_PNG = ROOT / "fonts" / "en_vwf.png"
+FONT_WIDTHS = ROOT / "fonts" / "en_vwf_widths.tsv"
+
+# Pixel font cell size in fonts/en_vwf.png (16 columns x 6 rows of 12x11 cells, ASCII 0x20..0x7E).
+CELL_W, CELL_H, COLS = 12, 11, 16
+
+
+# ---------------------------------------------------------------- Nitro 2D formats
+
+def _u16(data, off):
+    return struct.unpack_from("<H", data, off)[0]
+
+
+def _u32(data, off):
+    return struct.unpack_from("<I", data, off)[0]
+
+
+def parse_nclr(data: bytes):
+    """Return list of (r, g, b) 8-bit palette colors from an NCLR (RLCN/TTLP) file."""
+    assert data[:4] == b"RLCN", "not an NCLR"
+    pos = _u16(data, 12)
+    nblocks = _u16(data, 14)
+    for _ in range(nblocks):
+        magic = data[pos:pos + 4]
+        bsz = _u32(data, pos + 4)
+        if magic == b"TTLP":
+            pal_sz = _u32(data, pos + 16)
+            pal_off = _u32(data, pos + 20)
+            raw = data[pos + 8 + pal_off:pos + 8 + pal_off + pal_sz]
+            cols = []
+            for i in range(0, len(raw) - 1, 2):
+                c = _u16(raw, i)
+                cols.append(tuple(round(((c >> sh) & 31) * 255 / 31) for sh in (0, 5, 10)))
+            return cols
+        pos += bsz
+    raise ValueError("NCLR: no TTLP block")
+
+
+def parse_ncgr(data: bytes):
+    """Return dict(w, h, bpp, linear, data_off, data_size, pixels) for an NCGR/NCBR (RGCN/RAHC)."""
+    assert data[:4] == b"RGCN", "not an NCGR/NCBR"
+    pos = _u16(data, 12)
+    nblocks = _u16(data, 14)
+    for _ in range(nblocks):
+        magic = data[pos:pos + 4]
+        bsz = _u32(data, pos + 4)
+        if magic == b"RAHC":
+            tw, th, fmt, mapping, flags = struct.unpack_from("<HHIII", data, pos + 8)
+            char_sz = _u32(data, pos + 24)
+            char_off = _u32(data, pos + 28)
+            bpp = 4 if fmt == 3 else 8
+            # Linear flag is bit 0 of flags (NCBR variants); 0 = 2D 8x8 tiled.
+            linear = (flags & 1) != 0
+            if tw == 0 or tw == 0xFFFF:
+                tw = 1
+            if th == 0 or th == 0xFFFF:
+                th = 1
+            w, h = tw * 8, th * 8
+            if linear and (w * h * bpp // 8) != char_sz:
+                # Fallback for textures with collapsed dimensions.
+                h = max(8, (char_sz * 8 // bpp + w - 1) // w)
+            data_off = pos + 8 + char_off
+            return {
+                "w": w, "h": h, "bpp": bpp, "linear": linear,
+                "data_off": data_off, "data_size": char_sz,
+                "pixels": data[data_off:data_off + char_sz],
+            }
+        pos += bsz
+    raise ValueError("NCGR: no RAHC block")
+
+
+def indices_to_image(w, h, bpp, linear, pixels, palette):
+    """Decode NCGR pixel data into an indexed (P mode) PIL image using `palette` (RGB list)."""
+    idx = Image.new("P", (w, h))
+    put = idx.load()
+    ntiles_x = w // 8
+    tile_bytes = 32 if bpp == 4 else 64
+    for y in range(h):
+        for x in range(w):
+            if linear:
+                if bpp == 4:
+                    bi = (y * w + x) >> 1
+                    if bi >= len(pixels):
+                        ci = 0
+                    else:
+                        b = pixels[bi]
+                        ci = (b & 0xF) if ((y * w + x) & 1) == 0 else (b >> 4)
+                else:
+                    bi = y * w + x
+                    ci = pixels[bi] if bi < len(pixels) else 0
+            else:
+                ti = (y // 8) * ntiles_x + (x // 8)
+                tb = ti * tile_bytes
+                ty, tx = y % 8, x % 8
+                if bpp == 4:
+                    bi = tb + ty * 4 + (tx >> 1)
+                    if bi >= len(pixels):
+                        ci = 0
+                    else:
+                        b = pixels[bi]
+                        ci = (b & 0xF) if (tx & 1) == 0 else (b >> 4)
+                else:
+                    bi = tb + ty * 8 + tx
+                    ci = pixels[bi] if bi < len(pixels) else 0
+            put[x, y] = ci & 0xFF
+    flat = []
+    for c in palette:
+        flat.extend(c)
+    flat.extend([0, 0, 0] * (256 - len(palette)))
+    idx.putpalette(flat[:768])
+    return idx
+
+
+def image_to_pixels(img: Image.Image, w: int, h: int, bpp: int, linear: bool) -> bytes:
+    """Encode an indexed PNG back into NCGR/NCBR pixel data (nibble/byte layout)."""
+    img = img.convert("P")
+    if img.size != (w, h):
+        raise ValueError(f"image size {img.size} != source {(w, h)}")
+    px = img.load()
+    maxv = 15 if bpp == 4 else 255
+    if bpp == 4:
+        out = bytearray((w * h) // 2)
+        if linear:
+            for y in range(h):
+                for x in range(w):
+                    v = px[x, y]
+                    if v > maxv:
+                        raise ValueError(f"palette index {v} > 15 at {(x, y)}")
+                    bi = (y * w + x) >> 1
+                    if ((y * w + x) & 1) == 0:
+                        out[bi] = (out[bi] & 0xF0) | v
+                    else:
+                        out[bi] = (out[bi] & 0x0F) | (v << 4)
+        else:
+            ntiles_x = w // 8
+            for ti in range((w // 8) * (h // 8)):
+                tx0, ty0 = (ti % ntiles_x) * 8, (ti // ntiles_x) * 8
+                tb = ti * 32
+                for ty in range(8):
+                    for tx in range(8):
+                        v = px[tx0 + tx, ty0 + ty]
+                        if v > maxv:
+                            raise ValueError(f"palette index {v} > 15 at {(tx0 + tx, ty0 + ty)}")
+                        bi = tb + ty * 4 + (tx >> 1)
+                        if (tx & 1) == 0:
+                            out[bi] = (out[bi] & 0xF0) | v
+                        else:
+                            out[bi] = (out[bi] & 0x0F) | (v << 4)
+        return bytes(out)
+    out = bytearray(w * h)
+    if linear:
+        for y in range(h):
+            for x in range(w):
+                out[y * w + x] = px[x, y]
+    else:
+        ntiles_x = w // 8
+        for ti in range((w // 8) * (h // 8)):
+            tx0, ty0 = (ti % ntiles_x) * 8, (ti // ntiles_x) * 8
+            tb = ti * 64
+            for ty in range(8):
+                for tx in range(8):
+                    out[tb + ty * 8 + tx] = px[tx0 + tx, ty0 + ty]
+    return bytes(out)
+
+
+def reencode_ncgr(orig: bytes, img: Image.Image) -> bytes:
+    """Return `orig` with its pixel data replaced by `img` (same dimensions/format)."""
+    info = parse_ncgr(orig)
+    new_px = image_to_pixels(img, info["w"], info["h"], info["bpp"], info["linear"])
+    assert len(new_px) == info["data_size"], (len(new_px), info["data_size"])
+    off = info["data_off"]
+    out = bytearray(orig)
+    out[off:off + info["data_size"]] = new_px
+    return bytes(out)
+
+
+class RomFiles:
+    """Tiny NitroFS path -> file id mapper on an ndspy ROM."""
+
+    def __init__(self, rom):
+        self.rom = rom
+        self.fmap = {}
+        self._walk(rom.filenames)
+
+    def _walk(self, folder, prefix=""):
+        for i, name in enumerate(folder.files):
+            self.fmap[prefix + name] = folder.firstID + i
+        for subname, subfolder in folder.folders:
+            self._walk(subfolder, prefix + subname + "/")
+
+    def read(self, path: str) -> bytes:
+        return bytes(self.rom.files[self.fmap[path]])
+
+
+# ---------------------------------------------------------------- pixel font
+
+def load_font():
+    img = Image.open(FONT_PNG).convert("1")
+    px = img.load()
+    widths = {}
+    for line in FONT_WIDTHS.read_text(encoding="utf-8").splitlines()[1:]:
+        if not line.strip():
+            continue
+        ch, w = line.split("\t")
+        widths[ch] = int(w)
+    glyphs = {}
+    for code in range(0x20, 0x7F):
+        ch = chr(code)
+        idx = code - 0x20
+        cx, cy = (idx % COLS) * CELL_W, (idx // COLS) * CELL_H
+        pts = []
+        for y in range(CELL_H):
+            for x in range(CELL_W):
+                if px[cx + x, cy + y]:
+                    pts.append((x, y))
+        glyphs[ch] = (pts, widths.get(ch, CELL_W))
+    return glyphs
+
+
+def text_mask(text: str, font: dict, tracking: int = 1, scale_x: float = 1.0, scale_y: float = 1.0, bold: bool = False):
+    """Return set of (x,y) pixels for `text`, cropped to its ink bounding box."""
+    pts = []
+    cursor = 0
+    for ch in text:
+        if ch not in font:
+            raise ValueError(f"unsupported character {ch!r}")
+        gpts, adv = font[ch]
+        for gx, gy in gpts:
+            pts.append((cursor + gx, gy))
+        cursor += adv + tracking
+    if not pts:
+        return set(), 0, 0
+    pset = set(pts)
+    minx = min(p[0] for p in pts)
+    miny = min(p[1] for p in pts)
+    maxx = max(p[0] for p in pts)
+    maxy = max(p[1] for p in pts)
+    src_w, src_h = maxx - minx + 1, maxy - miny + 1
+    out_w = max(1, round(src_w * scale_x))
+    out_h = max(1, round(src_h * scale_y))
+    mask = set()
+    for oy in range(out_h):
+        sy = miny + min(src_h - 1, int(oy / scale_y))
+        for ox in range(out_w):
+            sx = minx + min(src_w - 1, int(ox / scale_x))
+            if (sx, sy) in pset:
+                mask.add((ox, oy))
+    if bold:
+        mask |= {(x + 1, y) for x, y in mask}
+    xs = [p[0] for p in mask]
+    ys = [p[1] for p in mask]
+    minx, miny = min(xs), min(ys)
+    mask = {(x - minx, y - miny) for x, y in mask}
+    out_w = max(xs) - minx + 1
+    out_h = max(ys) - miny + 1
+    return mask, out_w, out_h
+
+
+def dilate(mask: set, radius: int = 1) -> set:
+    out = set()
+    for x, y in mask:
+        for dy in range(-radius, radius + 1):
+            for dx in range(-radius, radius + 1):
+                if dx * dx + dy * dy <= radius * radius + 1:
+                    out.add((x + dx, y + dy))
+    return out
+
+
+def draw_word(im: Image.Image, text: str, box: tuple, style: dict, font: dict):
+    """Draw `text` centered in box=(x,y,w,h) with outline + gradient fill from `style`."""
+    x0, y0, bw, bh = box
+    sx = style.get("scale_x", 1.0)
+    sy = style.get("scale_y", 1.0)
+    tracking = style.get("tracking", 1)
+    mask, mw, mh = text_mask(text, font, tracking=tracking, scale_x=sx, scale_y=sy, bold=style.get("bold", False))
+    ol = style.get("outline", 1)
+    total_w = mw + 2 * ol
+    total_h = mh + 2 * ol
+    if total_w > bw or total_h > bh:
+        raise ValueError(f"text {text!r} ({total_w}x{total_h}) does not fit box {bw}x{bh}")
+    ox = x0 + (bw - total_w) // 2 + ol
+    oy = y0 + (bh - total_h) // 2 + ol
+    # Map mask to image coordinates.
+    body = {(ox + x, oy + y) for x, y in mask}
+    outline = dilate(body, radius=ol) if ol else set()
+    px = im.load()
+    # Clear the box first, then paint outline, then body with optional bevel.
+    for y in range(y0, y0 + bh):
+        for x in range(x0, x0 + bw):
+            px[x, y] = 0
+    for x, y in outline:
+        px[x, y] = style["outline_idx"]
+    fill = style["fill_idx"]
+    hi = style.get("highlight_idx", fill)
+    lo = style.get("shade_idx", fill)
+    grad = style.get("gradient_idx")
+    for x, y in body:
+        if grad is not None:
+            t = (y - oy) / max(1, mh - 1)
+            v = int(round(t * (len(grad) - 1)))
+            px[x, y] = grad[v]
+        else:
+            # Simple bevel: top/left edge pixels lighter, bottom/right edge darker.
+            up = (x, y - 1) in body
+            left = (x - 1, y) in body
+            down = (x, y + 1) in body
+            right = (x + 1, y) in body
+            if hi != fill and (not up or not left):
+                px[x, y] = hi
+            elif lo != fill and (not down or not right):
+                px[x, y] = lo
+            else:
+                px[x, y] = fill
+
+
+# ---------------------------------------------------------------- group definitions
+
+def build_g3(tsv: dict, files: RomFiles):
+    """G3: Game Over buttons (`Interface_05_01_m.NCBR`, linear 4bpp 256x256).
+
+    Atlas rows 43..60 and 67..84 hold [cursor] + two words at x 17..61 (retry) and 68..131 (title);
+    row 1 uses palette 1's white outline/blue fill indices, row 2 its dark outline/cyan fill indices.
+    """
+    src = "_Data/GameOver/OBJ/Interface_05_01_m.NCBR"
+    pal_path = "_Data/GameOver/OBJ/Interface_05_01_m.NCLR"
+    orig = files.read(src)
+    palette = parse_nclr(files.read(pal_path))
+    info = parse_ncgr(orig)
+    im = indices_to_image(info["w"], info["h"], info["bpp"], info["linear"], info["pixels"], palette)
+    font = load_font()
+    words = {
+        "retry": tsv["retry"],
+        "title": tsv["title"],
+    }
+    boxes = [
+        # (id, box x,y,w,h, style)
+        ("retry", (3, 43, 59, 18), {"outline": 1, "outline_idx": 15, "fill_idx": 2, "highlight_idx": 6, "shade_idx": 2, "scale_x": 1.0, "scale_y": 1.0, "bold": True}),
+        ("title", (68, 43, 64, 18), {"outline": 1, "outline_idx": 15, "fill_idx": 2, "highlight_idx": 6, "shade_idx": 2, "scale_x": 1.0, "scale_y": 1.0, "bold": True}),
+        ("retry", (3, 67, 59, 18), {"outline": 1, "outline_idx": 1, "fill_idx": 11, "highlight_idx": 11, "shade_idx": 9, "scale_x": 1.0, "scale_y": 1.0, "bold": True}),
+        ("title", (68, 67, 64, 18), {"outline": 1, "outline_idx": 1, "fill_idx": 11, "highlight_idx": 11, "shade_idx": 9, "scale_x": 1.0, "scale_y": 1.0, "bold": True}),
+    ]
+    for wid, box, style in boxes:
+        draw_word(im, words[wid], box, style, font)
+    return [(src, "Interface_05_01_m.png", im)]
+
+
+GROUPS = {
+    "g3": {"title": "G3 Game Over buttons", "build": build_g3},
+}
+
+
+# ---------------------------------------------------------------- driver
+
+def read_tsv(group: str) -> dict:
+    path = GFX_DIR / f"{group}.tsv"
+    rows = {}
+    lines = path.read_text(encoding="utf-8").splitlines()
+    if not lines or lines[0].split("\t")[:3] != ["id", "jp", "en"]:
+        raise ValueError(f"{path}: header must be id<TAB>jp<TAB>en")
+    for ln, line in enumerate(lines[1:], 2):
+        if not line.strip():
+            continue
+        cols = line.split("\t")
+        if len(cols) < 3:
+            raise ValueError(f"{path}:{ln}: expected 3 columns, got {len(cols)}")
+        gid, jp, en = cols[0], cols[1], cols[2]
+        if gid in rows:
+            raise ValueError(f"{path}:{ln}: duplicate id {gid}")
+        if not en.strip():
+            raise ValueError(f"{path}:{ln}: empty English for {gid}")
+        if not all(32 <= ord(c) < 127 for c in en):
+            raise ValueError(f"{path}:{ln}: non-ASCII English for {gid}")
+        rows[gid] = en
+    return rows
+
+
+def apply_outputs(rom, fmap) -> int:
+    """Write every `gfx/out/<group>/manifest.tsv` PNG back into its NitroFS source file."""
+    written = 0
+    out_root = OUT_DIR
+    if not out_root.is_dir():
+        return 0
+    for man in sorted(out_root.glob("*/manifest.tsv")):
+        for ln, line in enumerate(man.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip():
+                continue
+            parts = line.split("\t")
+            if len(parts) != 2:
+                raise ValueError(f"{man}:{ln}: expected target<TAB>png")
+            src, name = parts
+            if src not in fmap:
+                raise ValueError(f"{man}:{ln}: unknown NitroFS path {src}")
+            png = man.parent / name
+            if not png.is_file():
+                raise FileNotFoundError(f"{man}:{ln}: missing {png}")
+            orig = bytes(rom.files[fmap[src]])
+            new = reencode_ncgr(orig, Image.open(png))
+            rom.files[fmap[src]] = new
+            written += 1
+    return written
+
+
+def cmd_build(groups):
+    rom = ndspy.rom.NintendoDSRom(ROM_PATH.read_bytes())
+    files = RomFiles(rom)
+    for g in groups:
+        spec = GROUPS[g]
+        tsv = read_tsv(g)
+        outputs = spec["build"](tsv, files)
+        outdir = OUT_DIR / g
+        outdir.mkdir(parents=True, exist_ok=True)
+        manifest = []
+        for src, name, im in outputs:
+            p = outdir / name
+            im.save(p)
+            manifest.append(f"{src}\t{name}")
+        (outdir / "manifest.tsv").write_text("\n".join(manifest) + "\n", encoding="utf-8")
+        print(f"{g}: wrote {len(outputs)} image(s) to {outdir.relative_to(ROOT)}")
+
+
+def cmd_check(groups):
+    rom = ndspy.rom.NintendoDSRom(ROM_PATH.read_bytes())
+    files = RomFiles(rom)
+    errors = 0
+    for g in groups:
+        spec = GROUPS[g]
+        try:
+            tsv = read_tsv(g)
+            outputs = spec["build"](tsv, files)
+        except Exception as e:  # noqa: BLE001
+            print(f"{g}: FAIL {e}")
+            errors += 1
+            continue
+        outdir = OUT_DIR / g
+        man = outdir / "manifest.tsv"
+        if not man.is_file():
+            print(f"{g}: FAIL missing {man.relative_to(ROOT)}")
+            errors += 1
+            continue
+        listed = {}
+        for line in man.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                src, name = line.split("\t")
+                listed[src] = name
+        for src, name, im in outputs:
+            p = outdir / name
+            if listed.get(src) != name:
+                print(f"{g}: FAIL manifest missing {src} -> {name}")
+                errors += 1
+                continue
+            if not p.is_file():
+                print(f"{g}: FAIL missing output {p.relative_to(ROOT)}")
+                errors += 1
+                continue
+            gen = Image.open(p).convert("P")
+            if bytes(gen.tobytes()) != bytes(im.tobytes()):
+                print(f"{g}: FAIL {p.relative_to(ROOT)} is stale (re-run gfx.py build {g})")
+                errors += 1
+                continue
+            new_rom_bytes = reencode_ncgr(files.read(src), gen)
+            if len(new_rom_bytes) != len(files.read(src)):
+                print(f"{g}: FAIL re-encode size mismatch for {src}")
+                errors += 1
+        print(f"{g}: {'OK' if errors == 0 else 'problems'}")
+    sys.exit(1 if errors else 0)
+
+
+def cmd_sources():
+    for g in sorted(GROUPS):
+        print(f"{g}\t{GROUPS[g]['title']}")
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["build", "check", "sources"])
+    ap.add_argument("groups", nargs="*")
+    args = ap.parse_args(argv)
+    groups = args.groups or sorted(GROUPS)
+    for g in groups:
+        if g not in GROUPS:
+            raise SystemExit(f"unknown group {g} (known: {', '.join(sorted(GROUPS))})")
+    if args.cmd == "sources":
+        cmd_sources()
+    elif args.cmd == "build":
+        cmd_build(groups)
+    else:
+        cmd_check(groups)
+
+
+if __name__ == "__main__":
+    main()

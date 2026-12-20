@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import arm9_patch  # noqa: E402
 import extract  # noqa: E402
 import font_nftr  # noqa: E402
+import gfx  # noqa: E402
 import scriptfmt  # noqa: E402
 from tbl import Table  # noqa: E402
 
@@ -376,6 +377,9 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
     new_arm9, arm9_meta = arm9_patch.patch_arm9(bytes(rom.arm9), reloc)
     rom.arm9 = new_arm9
 
+    # 5. Patch redrawn graphics (gfx/out/*/manifest.tsv)
+    gfx_written = gfx.apply_outputs(rom, fmap)
+
     return {
         "tables_written": tables_written,
         "table_entries": table_entries_written,
@@ -383,4 +387,5 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
         "script_entries": script_entries_written,
         "arm9_relocated": len(reloc),
         "arm9_meta": arm9_meta,
+        "gfx_written": gfx_written,
     }

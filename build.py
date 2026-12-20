@@ -51,7 +51,7 @@ def main(argv=None):
             f"patched: tables={stats['tables_written']} ({stats['table_entries']} entries), "
             f"scripts={stats['scripts_written']} ({stats['script_entries']} entries), "
             f"arm9={stats['arm9_relocated']} relocated (block3={am['block3_len']:#x}B @ {am['block3_ram']:#x}, "
-            f"arena_lo={am['new_arena_lo']:#x})"
+            f"arena_lo={am['new_arena_lo']:#x}), gfx={stats['gfx_written']} image(s)"
         )
     data = ndsrom.save(rom, orig)
     out_path = Path(args.out)
