@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom_map.md](rom_map.md) | Prior work, ROM header, NitroFS layout, compression, identity-diff root cause, ARM9 memory map & free space, 35 `CProc*` classes | verified |
+| [text.md](text.md) | Shift-JIS encoding, all 3,104 script files & 210 opcodes, all 11 non-script `.dat` tables, ARM9 `.rodata` strings, `0x1B` control codes, buffer limits | verified |
+| [font.md](font.md) | `_Data/font/font.NFTR` (12×11 1bpp, native ASCII CMAP/CWDH), live `DrawText`/`NNS_G2dTextCanvas` pipeline, Phase 5 typewriter hook plan | verified |
+| [graphics.md](graphics.md) | Complete NitroFS 2D graphics-text survey (34 translatable groups + confirmed English/keep-JP assets, split NCGR note) | verified (Event/Normal BG CGs sampled) |

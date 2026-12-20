@@ -1,0 +1,66 @@
+# Graphics-Text Survey
+
+Static + boot-tour survey of all `2,588` `.NCGR`/`.NCBR` graphics assets across NitroFS (`rom/Doki Majo Plus (Japan).nds`).
+
+## 2D Graphics Format Notes (Verified)
+- **Tiled BG (`NCGR` + `NSCR` + `NCLR`):** Standard Nitro `RGCN` (8×8 tiled 4bpp/8bpp) + `RCSN` tilemap + `RLCN` palette.
+- **Linear 2D Texture (`NCBR` + `NCLR` + optional `.dat` UV rect table):** Standard Nitro `RGCN` with linear flag (`flags & 1 != 0`), row-major pixels. Paired `.dat` files hold UV/sprite rectangle tables.
+- **1D OAM Sprite Sheet (`NCGR`/`NCBR` + `NCER` + `NANR` + `NCLR`):** Tiles arranged in 1D OAM sprite order; `.NCER` defines OAM cell layouts. Must be decoded/edited through `.NCER` cell reconstruction so words assemble properly.
+- **Split NCGR (`BossSubBg/Interface_04_03_00..08_s0.NCGR` + `_s1.NCGR`):** Verified — each 49,216-byte 256×192 8bpp NCGR is split raw down the middle into two 24,608-byte files (`_s0` has `RGCN` header + top half; `_s1` has bottom half + `CPOS` trailer). Concatenate `s0 + s1` to edit, then split back at 24,608 bytes.
+- **Per-decision D5 (`docs/decisions.md`):** Translate all UI/menus/banners/cards/tutorials; keep the main title logo (`どき魔女ぷらす`) in Japanese because no official English logo exists.
+
+## Survey Table — Japanese Graphics Elements to Translate
+
+| # | Screen / Subsystem | NitroFS Path(s) | Count | Format | Visible Japanese Text | Scope | State |
+|---|---|---|---:|---|---|---|---|
+| G1 | Title Menu Buttons | `_Data/MainTitle/OBJData/MainTitle01_01.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `ニューゲーム`, `コンティニュー`, `エクストラ`, `ギャラリー`, `エクストラエピソード`, `フリースイーツ`, `サバイバル`, `フリー魔女チェック`, `オプション`, `どき魔女図鑑`, `スターラディッシュ` | **translate** | **verified** (static render + boot shot) |
+| G2 | Chapter Title Cards (Ch. 1–9) | `_Data/ChapterTitle/ChapterTitleObject_01_00..08.NCBR` (+ `.NCER`, `.NCLR`) | 9 | NCBR + NCER (1D OAM) | Chapter 1–9 Japanese title cards (each chapter's animated title lettering) | **translate** | **verified** (static render) |
+| G3 | Game Over Buttons | `_Data/GameOver/OBJ/Interface_05_01_m.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `リトライ`, `タイトル` (`GAME OVER` already EN) | **translate** | **verified** (static render) |
+| G4 | AdvMove Day/Time HUD | `_Data/AdvMove/DayInfo/Interface_00_04_m.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `午前`, `放課後`, `日目` (+ digits `0–9`) | **translate** | **verified** (static render) |
+| G5 | AdvMove Menu & Status Bar | `_Data/AdvMove/MenuIcon/Interface_00_00_m.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `メニュー`, `アイテム`, `データ`, `オプション`, `午前`, `午後`, `放課後`, `探索中`, `もどる` | **translate** | **verified** (static render) |
+| G6 | AdvMove / Option / Menu Labels | `_Data/AdvMove/MenuIcon/Interface_00_02_m.NCGR` (+ `.NCER`, `.NANR`, `.NCLR`) | 1 | NCGR + NCER | Option & menu text labels (`タッチ`, `ダブル`, `モード`, `魔法`, `メッセージ音`, `BGM`, `SE`, `VOICE`, etc.) | **translate** | **verified** (static render) |
+| G7 | AdvMove Reverse-Panda Counter | `_Data/AdvMove/MenuIcon/Interface_00_03_m.NCGR` (+ `.NCER`, `.NANR`, `.NCLR`) | 1 | NCGR + NCER | `逆パンダ` counter/popup graphics | **translate** | **verified** (static render) |
+| G8 | AdvMove Area Name Banners (Top Screen) | `_Data/AdvMove/MainBack/AreaBg00_00..05_00_s.NCGR`, `AreaBg01_00..01_00_s.NCGR` (+ `.NSCR`, `.NCLR`) | 8 (+1 dev placeholder `00_06_00_s`) | NCGR + NSCR | `住宅街`, `グラウンド`, `校門周辺`, `校舎`, `商店街`, `オフィス街`, `ロッジ周辺`, `ビーチ周辺` (`00_06_00_s` = `～拠点名表示～` placeholder) | **translate** | **verified** (static render) |
+| G9 | Save/Load Buttons | `_Data/BackUp/OBJData/Interface_06_01_m.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `セーブ`, `ロード` (`EMPTY`, `PLAY TIME`, `SLOT 1..3`, `BACK` already EN) | **translate** | **verified** (static render) |
+| G10 | Save/Load Chapter Icons (Top Screen) | `_Data/BackUp/BGData/Interface_06_00_00..13_s.NCGR` (+ `.NSCR`, `.NCLR`) | 14 | NCGR + NSCR | Chapter badge labels (`第１話`, `第２話`, ... on save-slot preview) | **translate** | **verified** (static render) |
+| G11 | Search Mode Controls & Labels | `_Data/Search/Interface_02_00_s.NCGR`, `Interface_02_03_s.NCGR` (+ `.NCER`, `.NCLR`) | 2 | NCGR + NCER | Investigation/search UI prompts & action labels | **translate** | **verified** (static render) |
+| G12 | Talk Mode Panda/Data HUD | `_Data/Talk/Interface_00_00_00_m.NCBR` (+ `.NCLR`) | 1 | NCBR (linear) | `逆パンダ捕獲数`, `データ` | **translate** | **verified** (static render) |
+| G13 | Talk / Sweet Book Tabs & Battle Select | `_Data/Talk/Interface_11_01_s.NCGR`, `Interface_13_02_00_s.NCGR` (+ `.NCER`, `.NCLR`) | 2 | NCGR + NCER | Sweet-book tab headers; `フリーバトル` mode header | **translate** | **verified** (static render) |
+| G14 | Sweet Select Confirm Buttons | `_Data/Talk/SweetSelect/Interface_10_00_m.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `はい`, `いいえ`, `もどる` | **translate** | **verified** (static render) |
+| G15 | Sweet Select Room Cards (Top Screen) | `_Data/Talk/SweetSelect/Interface_10_00..09_s.NCGR` (+ `.NSCR`, `.NCLR`) | 10 | NCGR + NSCR | `赤井まほの部屋`, `安倍マリアの家`, `小田れんげの家`, `御堂あやめの家`, `望月ゆーまの家`, `聖夜イブの家`, `綿引メリーの家`, `司書さんの家`, `夏南きあらの家`, `ルルさまのお部屋？` | **translate** | **verified** (static render) |
+| G16 | Free Sweet Select Header | `_Data/FreeSweetSelect/Interface_17_00_s.NCGR` (+ `.NCER`, `.NCLR`) | 1 | NCGR + NCER | `フリースイーツ` mode header | **translate** | **verified** (static render) |
+| G17 | Sweet Mode ECG & Dictionary UI | `_Data/Sweet/ECGImg/Interface_11_01_01_s.NCGR`, `_Data/Sweet/DicImg/Interface_11_02_01_s.NCGR` (+ `.NCER`, `.NCLR`) | 2 | NCGR + NCER | Voice-call prompt ribbons & dictionary screen UI labels | **translate** | **verified** (static render) |
+| G18 | Trial / Witch-Check Item Header | `_Data/Trial/TrialItem/Interface_01_00_m.NCBR` (+ `.NCLR`, `.dat`) | 1 | NCBR (linear) | `アイテム` (note: `_Data/ItemData/Img/Interface_01_00_m.NCBR` is icon-only, no JP) | **translate** | **verified** (static render) |
+| G19 | Free Trial Header & Score Labels | `_Data/FreeTrial/OBJData/Interface_14_01_s.NCGR` (+ `.NCER`, `.NCLR`) | 1 | NCGR + NCER | `フリー魔女チェック` header & score/chain UI labels | **translate** | **verified** (static render) |
+| G20 | Extra Episode Mode Header | `_Data/ExtraMode/OBJData/Interface_09_02_00_s.NCGR` (+ `.NCER`, `.NCLR`) | 1 | NCGR + NCER | `エクストラエピソード` header | **translate** | **verified** (static render) |
+| G21 | Encyclopedia (Book) Main UI & Headers | `_Data/Book/Sub/Interface_16_00_s.NCGR`, `Interface_16_01_s.NCGR` (+ `.NSCR`/`.NCER`, `.NCLR`) | 2 | NCGR + NSCR/NCER | `やさしくタッチしてね`, `どき魔女図鑑` header & mode labels | **translate** | **verified** (static render) |
+| G22 | Encyclopedia Character Name Strips | `_Data/Book/Main/Interface_16_01_00..21_m.NCBR` (+ `.NCER`, `.NCLR`) | 22 | NCBR + NCER | Character name strip at top of each encyclopedia portrait card | **translate** | **verified** (static render) |
+| G23 | Encyclopedia Character Profile Cards | `_Data/Book/Main/Interface_16_02_00..21_m.NCBR` (+ `.NCER`, `.NCLR`) | 22 | NCBR + NCER | Full Japanese character profile/bio pages (`プロフィール`, stats, bio text) | **translate** | **verified** (static render) |
+| G24 | Survival Mode Start & Title List Header | `_Data/SurvivalRank/Main/Interface_07_03_00_m.NCBR`, `Sub/Interface_07_00_01_s.NCGR`, `Interface_07_01_00_s.NCGR`, `Interface_07_01_01_s.NCGR` | 4 | NCBR / NCGR | `サバイバル`, `称号一覧`, `人抜き`, and all 30+ Survival rank title badges | **translate** | **verified** (static render) |
+| G25 | Boss Battle VS Intro Banners | `_Data/Boss/BattleDirectMsg/BossVs_01_00..17_00..02_m.NCBR` (+ `.NCLR`, `.dat`) | 54 (18 bosses × 3) | NCBR (linear) | `VS 赤井まほ`, `VS 安倍マリア`, etc. (18 boss intro cards) | **translate** | **verified** (static render) |
+| G26 | Boss Battle Result & Rank Titles | `_Data/Boss/BossDirect/Interface_04_01_00..02_m.NCBR` (+ `.NCLR`, `.dat`) | 3 | NCBR (linear) | `人抜き` (`00_m`) and all 30+ rank titles (`01_m`, `02_m`: `ミクロ悪`..`ひめき親衛隊`) | **translate** | **verified** (static render) |
+| G27 | Boss Battle Pause Confirm & Partner Nameplates | `_Data/Boss/BossEffect/BossCommonEffect00_00.NCBR`, `BossCommonEffect00_01_00..08.NCBR` (+ `.NCLR`, `.dat`) | 10 | NCBR (linear) | `はい`, `いいえ`, `終了してもよろしいですか？` (`00_00`); 9 partner nameplates (`安倍マリア`, `望月ゆーま`, `聖夜ノエル`, etc.) | **translate** | **verified** (static render) |
+| G28 | Boss Battle Top-Screen Skill Guides | `_Data/Boss/BossSubBg/Interface_04_03_00..08_s0.NCGR` + `_s1.NCGR` (+ `.NSCR`) | 18 (9 split pairs) | Split 8bpp NCGR + NSCR | Partner skill names & Japanese descriptions (`天使剣`, `マジックミサイル`, `マリアボム`, `サイコ リフレクター`, etc.) | **translate** | **verified** (static render) |
+| G29 | Boss Battle Top-Screen Hint Banners | `_Data/Boss/SubHint/Interface_04_01_00..15_s.NCGR` (+ `.NSCR`, `.NCLR`) | 16 | NCGR + NSCR | Boss combat strategy hint strips | **translate** | **verified** (static render) |
+| G30 | Boss Battle Partner Name Tabs | `_Data/Boss/SubTag/Interface_04_05_00..08_s.NCGR` (+ `.NSCR`) | 9 | NCGR + NSCR | `アクジ＆ルル`, `赤井まほ`, `安倍マリア`, `小田れんげ`, etc. | **translate** | **verified** (static render) |
+| G31 | Tutorial Diagrams (Sweet & Boss Battle) | `_Data/Bg/Talk/Event/Sub/TalkBg_10_01..02_s.NCGR`, `TalkBg_10_07..10_s.NCGR` (+ `.NSCR`, `.NCLR`) | 6 | NCGR + NSCR | Sweet book/voice tutorial (`まほに言いたいこと`, `単語選択`, `辞書選択`, etc.) and Boss HUD tutorial (`キャラクター切り替え`, `ターゲットHPゲージ`, `スライド！`, `チャージ!!`, `ルルアターック！`) | **translate** | **verified** (static render) |
+| G32 | Location Title Overlay (`星嶺蘭守学園`) | `_Data/CharaBustUp/TalkChara_98_05.NCBR` (+ `.NCER`, `.NCLR`) | 1 | NCBR + NCER | `星嶺蘭守学園` school location plate (shown on Prologue frame 1200) | **translate** | **verified** (boot shot + static render) |
+| G33 | Scene Object Signs / Banners | `_Data/Scene/Object/ItemObj_01_05.NCBR`, `ItemObj_02_07.NCBR`, `ItemObj_02_11.NCBR` (+ `.NCLR`, `.dat`) | 3 | NCBR (linear) | `パンダ型番号` sign (`01_05`), vertical banners (`02_07`, `02_11` `星嶺蘭守学園へようこそ！`) | **translate** | **verified** (static render) |
+| G34 | Evidence / Item Close-up Cards (Selective) | `_Data/CharaBustUp/TalkChara_99_00..21.NCBR` (+ `.NCER`, `.NCLR`) | 22 (subset has readable text) | NCBR + NCER | Close-up cards of evidence items (e.g. `99_10` magazine cover, `99_14` UMA newspaper, `99_15` student handbook); inspect individually in Phase 6 | **review / selective translate** | **verified** (static render) |
+
+## Confirmed Already English or Keep-Japanese Elements
+
+| Category | NitroFS Path(s) | Count | Status | Notes |
+|---|---|---:|---|---|
+| Credits (Staff Roll) | `_Data/StaffRoll/StaffImage_00_00..16.NCBR`, `StaffImage_01_00..09.NCBR` | 27 | **already English** | Verified in static sheet: all 27 credit screens are in English (`PRODUCER`, `DIRECTION & GAME DESIGN`, `VOICE CAST`, `...and You!`, etc.). |
+| *Star Radish* Minigame | `_Data/Shooting/Main/BG/Interface_15_00_00_m.NCGR`, `Main/Interface_15_03_m.NCBR` | 2+ | **already English** | `STAR RADISH`, `PAUSE`, `GAME OVER`, `STAGE 1..3`, `WARNING`, `ALERT`, `RANKING` already English. Check `Sub/Interface_15_02_s.NCGR` in Phase 6/8. |
+| Boss Super-Move Cut-Ins | `_Data/Boss/BossExtra/BossExtra_00_02_00..08_m.NCBR` | 9 | **already English** | `AWAKE MAGIC OF MARIA`, `AWAKE MAGIC OF YUMA`, `AWAKE MAGIC OF NOEL`, etc. |
+| Boss Perfect / Revived & Trial Ratings | `_Data/Boss/BossDirect/Interface_04_00_m.NCBR`, `_Data/Trial/TrialEffect/TrialInterFace_00.NCBR` | 2 | **already English** | `PERFECT!!`, `BARELY REVIVED!!`, `GOOD`, `EXCELLENT`, `HEAVENLY`. |
+| Main Title Logo (`どき魔女ぷらす`) | `_Data/MainTitle/OBJData/MainTitle01_00.NCBR`, `_Data/Bg/Option/OptionBG_sub.NCGR`, `_Data/Bg/Talk/Normal/Sub/TalkBg_00_00_s.NCGR` | 3 | **keep Japanese (D5)** | No official English logo exists; per D5 keep the Japanese logo. |
+| Company Logos | `_Data/Logo/SnkLogoBg.NCGR`, `criware256x192sw.NCGR` | 2 | **already English** | SNK Playmore & CRIWARE logos. |
+| Unused Dev Placeholders | `_Data/Bg/Field/Field00.NCGR` (`3-A`), `Field01.NCGR` (`保健室`), `_Data/AdvMove/MainBack/AreaBg00_06_00_s.NCGR` (`～拠点名表示～`) | 3 | **guess: unused** | Verify unreferenced in Phase 6/8 before skipping. |
+| Decorative Environmental Art | `_Data/Scene/Object/EventObj_04_01a.NCBR`, `04_02.NCBR` (ofuda talismans); school gate plaque in `TalkBg_02_07_m0.NCBR` | 3 | **keep Japanese** | Background/prop atmosphere art (ofuda charms, carved gate plaque). |
+
+## Remaining Survey Notes for Phase 5/8
+- `_Data/Bg/Talk/Event/Main/` (247 CGs) and `_Data/Bg/Talk/Normal/Main/` (77 backgrounds) were sampled rather than all 324 read by eye; run `ocr_jp.py` (with `rapidocr_onnxruntime` if installed) or inspect any CG/BG encountered during the Phase 5/8 marker & full scene tours and add any missed banner/sign here.
+- Similarly, `_Data/Gallery/OBJData/Interface_12_02_s.NCGR`, `_Data/Shooting/Sub/Interface_15_02_s.NCGR`, and `_Data/WitchCheck/Select/Interface_13_02_m.NCBR` are `.NCER`-packed sheets — reconstruct their `.NCER` cells in Phase 6 to confirm whether they hold Japanese labels.
