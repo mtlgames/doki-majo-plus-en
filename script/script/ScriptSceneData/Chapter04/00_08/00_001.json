@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/00_08/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_001:001A",
+   "offset": 26,
+   "length": 44,
+   "jp": "保健室の床は若干だが鏡のように{br}なっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_001:0051",
+   "offset": 81,
+   "length": 64,
+   "jp": "この床って鏡ほどじゃないけど、{br}色々と見えそうになるんだよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_001:0098",
+   "offset": 152,
+   "length": 68,
+   "jp": "でも見えそうになるだけで、{br}ちゃんと見えないように{br}出来てるんだぜ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_001:00E7",
+   "offset": 231,
+   "length": 58,
+   "jp": "保健室の床はのぞきが出来そうで{br}出来ないようになっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_001:0128",
+   "offset": 296,
+   "length": 42,
+   "jp": "そもそも、オレは{br}そんなことしないけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

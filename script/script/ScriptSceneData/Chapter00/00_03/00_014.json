@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/00_03/00_014.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/00_03/00_014:003B",
+   "offset": 59,
+   "length": 16,
+   "jp": "カギ置き場だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/00_03/00_014:0056",
+   "offset": 86,
+   "length": 16,
+   "jp": "カギ置き場だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/00_03/00_014:0071",
+   "offset": 113,
+   "length": 16,
+   "jp": "カギ置き場だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/00_03/00_014:008C",
+   "offset": 140,
+   "length": 16,
+   "jp": "カギ置き場だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

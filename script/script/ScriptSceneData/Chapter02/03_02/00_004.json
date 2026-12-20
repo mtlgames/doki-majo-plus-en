@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_02/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:001A",
+   "offset": 26,
+   "length": 40,
+   "jp": "ワルイ薬局のマスコットが{br}置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:004D",
+   "offset": 77,
+   "length": 10,
+   "jp": "マスコット",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:0058",
+   "offset": 88,
+   "length": 30,
+   "jp": "余がワルイ薬局のマスコットだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "マスコット",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=47 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:007D",
+   "offset": 125,
+   "length": 24,
+   "jp": "なっ！？　しゃべった！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:00A0",
+   "offset": 160,
+   "length": 10,
+   "jp": "マスコット",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:00AB",
+   "offset": 171,
+   "length": 8,
+   "jp": "………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "マスコット",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=47 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_004:00BA",
+   "offset": 186,
+   "length": 40,
+   "jp": "しゃべったと思ったけど、{br}気のせいか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_999.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_999:001B",
+   "offset": 27,
+   "length": 28,
+   "jp": "（お？　もうこんな時間か…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_999:0043",
+   "offset": 67,
+   "length": 38,
+   "jp": "れんげ。{br}オレはそろそろ帰るとするわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_999:008F",
+   "offset": 143,
+   "length": 46,
+   "jp": "うにに！{br}あーたん、また一緒に遊ぶのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_512.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_512:0031",
+   "offset": 49,
+   "length": 40,
+   "jp": "好き…。{br}あ、ううん、なんでもないの…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_512:0068",
+   "offset": 104,
+   "length": 52,
+   "jp": "私も……。{br}ううん、気にしないで！{br}そのうち…ね…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_512:00AB",
+   "offset": 171,
+   "length": 66,
+   "jp": "言われるこっちの{br}身にもなりなさいよ…。{br}恥ずかしいんだからね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_512:0118",
+   "offset": 280,
+   "length": 42,
+   "jp": "な、なによいきなり…。{br}なにか企んでるの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_512:0156",
+   "offset": 342,
+   "length": 38,
+   "jp": "ま、まさか本気…？{br}ど…どうしよう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_512:0190",
+   "offset": 400,
+   "length": 52,
+   "jp": "あ、あんまり何度も言わないでよ…。{br}困るじゃない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

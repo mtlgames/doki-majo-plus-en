@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/35/01_2_667.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/35/01_2_667:0013",
+   "offset": 19,
+   "length": 26,
+   "jp": "魂って掴めるもんなんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

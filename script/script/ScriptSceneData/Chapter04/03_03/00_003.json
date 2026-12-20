@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_03/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_003:001A",
+   "offset": 26,
+   "length": 26,
+   "jp": "路地裏にマンションがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_003:003F",
+   "offset": 63,
+   "length": 84,
+   "jp": "ここの駐車場って{br}もしかしてあのマンション用なのか？{br}でもその割には車がないよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_003:009A",
+   "offset": 154,
+   "length": 40,
+   "jp": "まさか、入居者が{br}ほとんどいないとか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_003:00C9",
+   "offset": 201,
+   "length": 44,
+   "jp": "いや、きっと車を使う入居者が{br}いないんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_003:0100",
+   "offset": 256,
+   "length": 50,
+   "jp": "このマンションには車を使う入居者が{br}いないようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

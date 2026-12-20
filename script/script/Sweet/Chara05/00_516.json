@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_516:0022",
+   "offset": 34,
+   "length": 46,
+   "jp": "おねえちゃん…ですかぁ…？{br}なんでですかぁ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_516:005F",
+   "offset": 95,
+   "length": 62,
+   "jp": "そこまで言うならぁ…。{br}おねえちゃん！{br}これでいいですかぁ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_516:00B1",
+   "offset": 177,
+   "length": 74,
+   "jp": "メリィたんはぁ、おねえちゃん{br}よりもぉ、ねーねのほうが{br}いいやすいですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

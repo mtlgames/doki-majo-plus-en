@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter09/14/00_0_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:001E",
+   "offset": 30,
+   "length": 82,
+   "jp": "お邪魔します。西村さん。{br}カギが開けっ放しでしたよ？{br}気をつけたほうが{icon1}{icon2}えっ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:0077",
+   "offset": 119,
+   "length": 34,
+   "jp": "ゆ、ゆーまっ！？{br}（しまった！！）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:00AA",
+   "offset": 170,
+   "length": 90,
+   "jp": "あ…。西村さん、そのＤＶＤ、{br}見てくれてたんですね。どうですか？{br}少し元気になりましたか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:010B",
+   "offset": 267,
+   "length": 36,
+   "jp": "元気？{br}あ、ああ…！　もちろんだ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:013B",
+   "offset": 315,
+   "length": 86,
+   "jp": "よかった…！　ルルさんから{br}話を聞いて、心配してたんです。{br}元気になってよかったです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:01A2",
+   "offset": 418,
+   "length": 68,
+   "jp": "でも、悩みがあるなら{br}ひとりで抱えていないで、{br}相談してくださいね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:01ED",
+   "offset": 493,
+   "length": 40,
+   "jp": "お…おう！{br}今度からそうさせてもらうよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_010:0226",
+   "offset": 550,
+   "length": 14,
+   "jp": "えへへへっ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

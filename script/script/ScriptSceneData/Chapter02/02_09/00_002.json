@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/02_09/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_002:001A",
+   "offset": 26,
+   "length": 52,
+   "jp": "食堂には天井がなく、{br}青空が見えるようになっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_002:0055",
+   "offset": 85,
+   "length": 46,
+   "jp": "雨のことはあまり考えてなかった{br}みたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_002:008E",
+   "offset": 142,
+   "length": 46,
+   "jp": "こういう青空の下で食べるメシって{br}うまいよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_002:00C7",
+   "offset": 199,
+   "length": 26,
+   "jp": "上には青空が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

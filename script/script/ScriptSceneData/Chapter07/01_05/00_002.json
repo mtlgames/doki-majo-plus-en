@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_05/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:0007",
+   "offset": 7,
+   "length": 32,
+   "jp": "　{br}　　　{icon2}今日のツンデレ占い{icon1}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:0041",
+   "offset": 65,
+   "length": 58,
+   "jp": "ちょっと！{br}私に話しかけてこないでって{br}いったでしょう！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:0082",
+   "offset": 130,
+   "length": 40,
+   "jp": "な、なんで{br}オレいきなり怒られてんだ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:00B5",
+   "offset": 181,
+   "length": 64,
+   "jp": "べ、別にアンタのために{br}貸してあげるわけじゃ{br}ないんだからね！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:00FC",
+   "offset": 252,
+   "length": 66,
+   "jp": "なにを貸してくれるのかも謎だけど、{br}なんでそんなに怒ってんだよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:0149",
+   "offset": 329,
+   "length": 26,
+   "jp": "そ、その…悪かったわよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_002:016A",
+   "offset": 362,
+   "length": 26,
+   "jp": "なにを謝られたんだオレ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

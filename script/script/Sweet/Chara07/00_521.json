@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_521:0027",
+   "offset": 39,
+   "length": 62,
+   "jp": "なっ！？　なにを…。{br}くっ…！　嫌がらせね。{br}本当、最低ね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_521:0074",
+   "offset": 116,
+   "length": 64,
+   "jp": "まだ言ってるの？{br}い、いい加減にしなさい！{br}これ以上はないわよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_521:00C8",
+   "offset": 200,
+   "length": 16,
+   "jp": "出ていきなさい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

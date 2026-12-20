@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/30/01_3_587.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:001E",
+   "offset": 30,
+   "length": 44,
+   "jp": "メカ逆パンダと{br}空手家パンダが決闘している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:0051",
+   "offset": 81,
+   "length": 40,
+   "jp": "捕まえるとか{br}そういう雰囲気じゃないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:0088",
+   "offset": 136,
+   "length": 12,
+   "jp": "メカ逆パンダ",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:0095",
+   "offset": 149,
+   "length": 22,
+   "jp": "ボウリョク、イクナイ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "メカ逆パンダ",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=36 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:00B2",
+   "offset": 178,
+   "length": 46,
+   "jp": "どうやらメカ逆パンダが{br}喧嘩両成敗したようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:00E7",
+   "offset": 231,
+   "length": 24,
+   "jp": "にしてもやりすぎだろ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:010A",
+   "offset": 266,
+   "length": 12,
+   "jp": "メカ逆パンダ",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/01_3_587:0117",
+   "offset": 279,
+   "length": 24,
+   "jp": "マスター、ゴメイレイヲ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "メカ逆パンダ",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=36 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

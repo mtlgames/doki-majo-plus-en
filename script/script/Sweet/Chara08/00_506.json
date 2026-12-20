@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_506.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_506:0027",
+   "offset": 39,
+   "length": 8,
+   "jp": "一緒…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_506:003E",
+   "offset": 62,
+   "length": 60,
+   "jp": "ずっとって言われても…。{br}そんなに一緒にいたら、邪魔なだけ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_506:008E",
+   "offset": 142,
+   "length": 36,
+   "jp": "うるさい。{br}少しは黙ったらどうなの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

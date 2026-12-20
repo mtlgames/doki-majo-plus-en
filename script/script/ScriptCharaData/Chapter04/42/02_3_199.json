@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/42/02_3_199.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:0007",
+   "offset": 7,
+   "length": 22,
+   "jp": "おいおい、またかよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:0024",
+   "offset": 36,
+   "length": 6,
+   "jp": "助ける",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:002B",
+   "offset": 43,
+   "length": 8,
+   "jp": "助けない",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:003A",
+   "offset": 58,
+   "length": 24,
+   "jp": "よし！　今助けてやるぞ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:0069",
+   "offset": 105,
+   "length": 28,
+   "jp": "　{br}{xoff:13}キモをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:0095",
+   "offset": 149,
+   "length": 12,
+   "jp": "……………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/42/02_3_199:00AC",
+   "offset": 172,
+   "length": 38,
+   "jp": "そんなに暇じゃねぇし、{br}ほっとくか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/02_03/00_012.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_03/00_012:001A",
+   "offset": 26,
+   "length": 42,
+   "jp": "跳び箱で使われる{br}ジャンプ台が置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_03/00_012:004F",
+   "offset": 79,
+   "length": 72,
+   "jp": "よく跳び箱で使われてたな。{br}というか跳び箱以外に{br}使われてないような…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_03/00_012:00A2",
+   "offset": 162,
+   "length": 40,
+   "jp": "跳び箱専用のジャンプ台が{br}置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

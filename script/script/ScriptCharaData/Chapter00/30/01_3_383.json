@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/30/01_3_383.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/30/01_3_383:0007",
+   "offset": 7,
+   "length": 30,
+   "jp": "ん？　ティッシュをくれるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

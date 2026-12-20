@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_00/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/00_008:001E",
+   "offset": 30,
+   "length": 34,
+   "jp": "螺旋の形をしたカギが置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/00_008:004B",
+   "offset": 75,
+   "length": 32,
+   "jp": "ある意味芸術だな…どこのカギだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/00_008:0072",
+   "offset": 114,
+   "length": 36,
+   "jp": "理科室…ってことはこれはＤＮＡか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/00_008:00A1",
+   "offset": 161,
+   "length": 24,
+   "jp": "今は理科室に用はないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/00_008:00C4",
+   "offset": 196,
+   "length": 24,
+   "jp": "今は理科室に用はないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

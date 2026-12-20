@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/02_04/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_008:001A",
+   "offset": 26,
+   "length": 32,
+   "jp": "８つ並べられたジャンプ台がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_008:0041",
+   "offset": 65,
+   "length": 72,
+   "jp": "そういえばこの前、{br}やたらとアクロバティックに{br}飛び込んだヤツがいたな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_008:0090",
+   "offset": 144,
+   "length": 52,
+   "jp": "頭から垂直に落ちてったけど{br}あれ、大丈夫だったのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_008:00CF",
+   "offset": 207,
+   "length": 82,
+   "jp": "このジャンプ台が跳び箱の{br}踏み台みたいに反動がついたら{br}もっと飛距離が伸びるのに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_008:0128",
+   "offset": 296,
+   "length": 48,
+   "jp": "でもま、それだとなんか{br}違う競技になっちまうか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_008:0163",
+   "offset": 355,
+   "length": 92,
+   "jp": "踏み台を触ってみると{br}プールサイドと同じく放熱性の高い{br}素材でできているのか、全く熱くない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

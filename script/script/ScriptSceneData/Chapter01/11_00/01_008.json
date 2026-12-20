@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/01_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/01_008:0031",
+   "offset": 49,
+   "length": 18,
+   "jp": "天井は異常ないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/01_008:005C",
+   "offset": 92,
+   "length": 74,
+   "jp": "なにしてるですか！{br}天井よりもっと調べるべきところが{br}あるではないですか！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/01_008:00AD",
+   "offset": 173,
+   "length": 72,
+   "jp": "うるせぇな。{br}一応だよ！　確認だよ！{br}お札が貼ってあるかもしれないだろ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/01_008:010A",
+   "offset": 266,
+   "length": 26,
+   "jp": "もう調べなくてもいいだろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/01_008:012F",
+   "offset": 303,
+   "length": 26,
+   "jp": "もう調べなくてもいいだろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/01_008:016A",
+   "offset": 362,
+   "length": 50,
+   "jp": "魅惑の女子更衣室で{br}天井なんて見る価値ないのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

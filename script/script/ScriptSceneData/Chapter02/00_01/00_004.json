@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_01/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_004:001A",
+   "offset": 26,
+   "length": 44,
+   "jp": "窓に透明なシートの{br}ようなものが貼ってある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_004:004D",
+   "offset": 77,
+   "length": 12,
+   "jp": "何だこれ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_004:0064",
+   "offset": 100,
+   "length": 28,
+   "jp": "何でこんなもの貼ってるんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_004:0087",
+   "offset": 135,
+   "length": 58,
+   "jp": "よく見るとシートの端に小さく{br}『ＵＶカット』と書いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_004:00C8",
+   "offset": 200,
+   "length": 12,
+   "jp": "なるほど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_004:00DF",
+   "offset": 223,
+   "length": 32,
+   "jp": "窓には紫外線対策が施されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

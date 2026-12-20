@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/00_04/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_006:001A",
+   "offset": 26,
+   "length": 14,
+   "jp": "図書室の机だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_006:002F",
+   "offset": 47,
+   "length": 44,
+   "jp": "よくテスト勉強とかしてるヤツが{br}いるよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_006:0066",
+   "offset": 102,
+   "length": 54,
+   "jp": "図書室の机は読書の他に{br}よくテスト勉強に使われている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_006:00A3",
+   "offset": 163,
+   "length": 36,
+   "jp": "今は誰も机を使ってないみたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_006:00D2",
+   "offset": 210,
+   "length": 26,
+   "jp": "机は誰にも使われていない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

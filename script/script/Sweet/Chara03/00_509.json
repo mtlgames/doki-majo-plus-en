@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_509:0036",
+   "offset": 54,
+   "length": 46,
+   "jp": "そ、その……{br}いきなり言われると困るのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_509:0073",
+   "offset": 115,
+   "length": 66,
+   "jp": "……あ、ありがとう…。{br}その…キミに言われると{br}う、嬉しいんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_509:00C4",
+   "offset": 196,
+   "length": 58,
+   "jp": "あまり何度も言わないでくれ…。{br}これでも恥ずかしいんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_509:0124",
+   "offset": 292,
+   "length": 22,
+   "jp": "な、なにをいきなり…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_509:0149",
+   "offset": 329,
+   "length": 58,
+   "jp": "そんなこと言われても困るのだが…。{br}それに恥ずかしいし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_509:0192",
+   "offset": 402,
+   "length": 26,
+   "jp": "ど、どうしたらいいんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

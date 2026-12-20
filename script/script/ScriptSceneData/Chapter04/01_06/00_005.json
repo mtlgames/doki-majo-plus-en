@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/01_06/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_005:0031",
+   "offset": 49,
+   "length": 26,
+   "jp": "非常ベルが設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_005:0052",
+   "offset": 82,
+   "length": 32,
+   "jp": "非常事態のときは頼りにしてるぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_005:007D",
+   "offset": 125,
+   "length": 48,
+   "jp": "頼りにされた非常ベルがある。{br}若干うれしそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_005:00B4",
+   "offset": 180,
+   "length": 40,
+   "jp": "うれしそうって…、{br}全然わからねぇな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_005:00E7",
+   "offset": 231,
+   "length": 32,
+   "jp": "非常ベルはうれしそうにしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

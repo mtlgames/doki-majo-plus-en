@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter08/04_05/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_05/00_007:001E",
+   "offset": 30,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_05/00_007:0041",
+   "offset": 65,
+   "length": 30,
+   "jp": "窓の外には常夏が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_05/00_007:0066",
+   "offset": 102,
+   "length": 30,
+   "jp": "…オレはなんで屋内にいるんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_05/00_007:008F",
+   "offset": 143,
+   "length": 30,
+   "jp": "窓の外には常夏が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_05/00_007:00B4",
+   "offset": 180,
+   "length": 30,
+   "jp": "…オレはなんで屋内にいるんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_05/00_007:00DD",
+   "offset": 221,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

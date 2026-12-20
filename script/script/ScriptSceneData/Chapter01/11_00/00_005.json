@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_005:003A",
+   "offset": 58,
+   "length": 36,
+   "jp": "イブ先生にまほの様子を聞いてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_005:0069",
+   "offset": 105,
+   "length": 32,
+   "jp": "まほはまだ眠っているみたいだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_005:00B2",
+   "offset": 178,
+   "length": 12,
+   "jp": "後で考えよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_005:00C9",
+   "offset": 201,
+   "length": 12,
+   "jp": "後で考えよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_005:00E0",
+   "offset": 224,
+   "length": 12,
+   "jp": "後で考えよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

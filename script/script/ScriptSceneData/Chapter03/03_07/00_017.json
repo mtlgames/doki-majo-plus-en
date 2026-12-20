@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_07/00_017.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:002E",
+   "offset": 46,
+   "length": 22,
+   "jp": "これは両替機なのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:004B",
+   "offset": 75,
+   "length": 52,
+   "jp": "１０００円を１００円や５０円に{br}変えてくれるのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:008B",
+   "offset": 139,
+   "length": 86,
+   "jp": "ですが、ゲーム戦士は{br}小銭を十分な数だけ持ってきているので{br}ほとんど利用しないのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:00E8",
+   "offset": 232,
+   "length": 20,
+   "jp": "へぇ、そうなのか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:0108",
+   "offset": 264,
+   "length": 78,
+   "jp": "そうなのです！{br}ゲーム戦士の戦いはゲーセンに{br}来る前から始まっているのです！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:015D",
+   "offset": 349,
+   "length": 24,
+   "jp": "ゲーム戦士…恐るべし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:019E",
+   "offset": 414,
+   "length": 60,
+   "jp": "両替機を利用しているうちは{br}ゲーム戦士とは言えないのです！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:01E1",
+   "offset": 481,
+   "length": 50,
+   "jp": "いや…そもそも{br}オレはゲーム戦士じゃないからな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_017:022A",
+   "offset": 554,
+   "length": 24,
+   "jp": "両替機が設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=51 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

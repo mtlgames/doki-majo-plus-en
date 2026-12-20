@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/15_00/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:003A",
+   "offset": 58,
+   "length": 30,
+   "jp": "ふふっ、髪には気を使ってるの。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:0068",
+   "offset": 104,
+   "length": 28,
+   "jp": "長いとお手入れも大変なのよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:0094",
+   "offset": 148,
+   "length": 38,
+   "jp": "先生の髪…{br}気に入ってくれたのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:00CA",
+   "offset": 202,
+   "length": 34,
+   "jp": "ソコを触られるのは嫌いじゃないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:0113",
+   "offset": 275,
+   "length": 18,
+   "jp": "やさしく触ってね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:0135",
+   "offset": 309,
+   "length": 26,
+   "jp": "ふふっ、もっと触ってみて。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_004:015F",
+   "offset": 351,
+   "length": 20,
+   "jp": "どう？　気持ちいい？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

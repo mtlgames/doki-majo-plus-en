@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/05_00/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_001:002A",
+   "offset": 42,
+   "length": 26,
+   "jp": "キレイな床が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_001:004F",
+   "offset": 79,
+   "length": 40,
+   "jp": "実は最近、{br}大掃除をしたばかりだからな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_001:007E",
+   "offset": 126,
+   "length": 42,
+   "jp": "今ならきっと{br}カーリングもできるはずだぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_001:00AF",
+   "offset": 175,
+   "length": 36,
+   "jp": "………やるにはちょっと狭すぎるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_001:00DE",
+   "offset": 222,
+   "length": 28,
+   "jp": "ツルツルな床が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_001:0101",
+   "offset": 257,
+   "length": 50,
+   "jp": "滑って転んで失神したり{br}しないようにしないとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

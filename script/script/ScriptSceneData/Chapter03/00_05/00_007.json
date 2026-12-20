@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/00_05/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:001E",
+   "offset": 30,
+   "length": 54,
+   "jp": "黒板にはセーラー服を着た少女や{br}船の絵が描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:005B",
+   "offset": 91,
+   "length": 60,
+   "jp": "どう見ても授業の板書には{br}見えないんだけど…一体なんなんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:00A2",
+   "offset": 162,
+   "length": 30,
+   "jp": "黒板には落書きが描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:00CB",
+   "offset": 203,
+   "length": 50,
+   "jp": "セーラー服姿の少女が{br}船に乗って牛乳を飲んで……。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:0104",
+   "offset": 260,
+   "length": 70,
+   "jp": "…一体これはなんなんだ？{br}しかもテストに出るから{br}覚えておくように{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:0155",
+   "offset": 341,
+   "length": 30,
+   "jp": "って、これが授業の内容かよ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:017E",
+   "offset": 382,
+   "length": 54,
+   "jp": "黒板にはセーラー服を着た少女や{br}船の絵が描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_007:01BB",
+   "offset": 443,
+   "length": 60,
+   "jp": "どう見ても授業の板書には{br}見えないんだけど…一体なんなんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

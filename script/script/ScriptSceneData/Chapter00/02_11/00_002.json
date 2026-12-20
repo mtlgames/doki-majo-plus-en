@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/02_11/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:001E",
+   "offset": 30,
+   "length": 30,
+   "jp": "学園の校舎がそびえ立っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:0047",
+   "offset": 71,
+   "length": 54,
+   "jp": "いつの日か…このそびえ立った校舎を{br}乗り越えてみせる！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:0084",
+   "offset": 132,
+   "length": 28,
+   "jp": "…乗り越える意味がねぇよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:00A7",
+   "offset": 167,
+   "length": 32,
+   "jp": "そもそも乗り越えられないけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:00D2",
+   "offset": 210,
+   "length": 50,
+   "jp": "乗り越えるのは無理そうな校舎が{br}そびえ立っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:010B",
+   "offset": 267,
+   "length": 30,
+   "jp": "少なくとも生身では無理だよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:0134",
+   "offset": 308,
+   "length": 50,
+   "jp": "乗り越えるのは無理そうな校舎が{br}そびえ立っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_002:016D",
+   "offset": 365,
+   "length": 30,
+   "jp": "少なくとも生身では無理だよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

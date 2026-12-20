@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_502.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_502:0027",
+   "offset": 39,
+   "length": 20,
+   "jp": "誰が本屋さんですか！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_502:004F",
+   "offset": 79,
+   "length": 56,
+   "jp": "本屋じゃないって言ってるでしょう？{br}ちゃんと聞いてるの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_502:0096",
+   "offset": 150,
+   "length": 60,
+   "jp": "もう！　何度同じこと言わせるの？{br}嫌がらせとしか思えないわ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

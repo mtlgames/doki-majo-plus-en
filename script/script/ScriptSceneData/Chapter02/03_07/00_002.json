@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_07/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:0029",
+   "offset": 41,
+   "length": 46,
+   "jp": "天井には、オレンジ色の照明が{br}設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:0070",
+   "offset": 112,
+   "length": 58,
+   "jp": "ゲーム戦士にとっては、{br}聖なる光とも呼べるものなのです！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:00C1",
+   "offset": 193,
+   "length": 86,
+   "jp": "ここの照明って暗い気がするんだけど、{br}これでゲームなんかしたら{br}目に悪いんじゃないか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:0130",
+   "offset": 304,
+   "length": 88,
+   "jp": "ちっちっち！　甘いのです！{br}一流のゲーム戦士ともなれば{br}この程度の光でも十分なのですよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:019F",
+   "offset": 415,
+   "length": 52,
+   "jp": "ゲームセンターはオレンジ色の照明で{br}照らされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:01F1",
+   "offset": 497,
+   "length": 68,
+   "jp": "天井に設置されたオレンジ色の照明が{br}ゲームセンター内を照らしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:0240",
+   "offset": 576,
+   "length": 94,
+   "jp": "ここってあまり明るくないよな…。{br}ゲームって部屋が明るくないと{br}目が悪くなるんじゃなかったか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=50 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_002:02A9",
+   "offset": 681,
+   "length": 52,
+   "jp": "ゲームセンターはオレンジ色の照明で{br}照らされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=55 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

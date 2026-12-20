@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_507:0031",
+   "offset": 49,
+   "length": 42,
+   "jp": "先生も西村クンと{br}ずっと一緒にいたいわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_507:006A",
+   "offset": 106,
+   "length": 46,
+   "jp": "せめて日が暮れるまでは…{br}一緒にいてくれる…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_507:00A7",
+   "offset": 167,
+   "length": 28,
+   "jp": "先生をさみしくさせないでね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_507:00E9",
+   "offset": 233,
+   "length": 30,
+   "jp": "ずっとって…どれくらいかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_507:011B",
+   "offset": 283,
+   "length": 52,
+   "jp": "いいわ。それじゃあ、{br}先生と今日は一緒にいましょう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_507:0163",
+   "offset": 355,
+   "length": 44,
+   "jp": "そうね…。先生も一緒にいたいわ。{br}ふふっ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

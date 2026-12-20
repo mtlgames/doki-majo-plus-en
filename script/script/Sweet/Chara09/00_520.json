@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_520:0022",
+   "offset": 34,
+   "length": 40,
+   "jp": "ご、ご主人様…。{br}恥ずかしいのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_520:0059",
+   "offset": 89,
+   "length": 26,
+   "jp": "も、もう言わないのですっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_520:0082",
+   "offset": 130,
+   "length": 78,
+   "jp": "シモベはルル様のシモベなのですよ？{br}ご主人様だなんて…{br}い、言わないのですっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

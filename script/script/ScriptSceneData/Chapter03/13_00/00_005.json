@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/13_00/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:000C",
+   "offset": 12,
+   "length": 20,
+   "jp": "キミ、準備はいいか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:0027",
+   "offset": 39,
+   "length": 10,
+   "jp": "まだ準備が",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:0032",
+   "offset": 50,
+   "length": 12,
+   "jp": "準備オーケー",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:004A",
+   "offset": 74,
+   "length": 24,
+   "jp": "あぁ！　準備オーケーだ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:006E",
+   "offset": 110,
+   "length": 10,
+   "jp": "そうか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:0086",
+   "offset": 134,
+   "length": 24,
+   "jp": "もうちょっと待ってくれ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:00AA",
+   "offset": 170,
+   "length": 66,
+   "jp": "まったく…。{br}あたしは早急に済ませたいのだ。{br}早くしてくれないか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_005:00F8",
+   "offset": 248,
+   "length": 10,
+   "jp": "お、おう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

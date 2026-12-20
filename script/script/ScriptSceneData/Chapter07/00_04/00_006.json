@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_04/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_006:001A",
+   "offset": 26,
+   "length": 78,
+   "jp": "図書室の机はイスや蛍光灯が{br}反射して映りこんでしまうほど{br}キレイにされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_006:006F",
+   "offset": 111,
+   "length": 42,
+   "jp": "この輝き…{br}なかなかできるものじゃないぞ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_006:00A4",
+   "offset": 164,
+   "length": 62,
+   "jp": "この輝きはちょっと雑巾で机を{br}拭いた程度じゃ出ない気がするな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_006:00E9",
+   "offset": 233,
+   "length": 68,
+   "jp": "きっと机を拭いてるヤツが{br}色んな思いを込めて拭いてるに{br}違いないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_006:0138",
+   "offset": 312,
+   "length": 94,
+   "jp": "すごくキレイにされている机を見ると、{br}自然と気持ちがいいと思えるのは{br}なんとも不思議な感覚だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

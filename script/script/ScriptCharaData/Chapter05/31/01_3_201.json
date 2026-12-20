@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/31/01_3_201.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/31/01_3_201:000A",
+   "offset": 10,
+   "length": 32,
+   "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/31/01_3_201:003D",
+   "offset": 61,
+   "length": 32,
+   "jp": "スピーカーのカバーかと思ったぜ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

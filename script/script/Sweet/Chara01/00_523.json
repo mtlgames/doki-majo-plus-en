@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_523.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_523:0027",
+   "offset": 39,
+   "length": 14,
+   "jp": "え？　いいの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_523:0049",
+   "offset": 73,
+   "length": 72,
+   "jp": "ふふふ…。{br}どんな実験をしようか悩むわ…！{br}こんな機会、滅多にないしね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_523:00A0",
+   "offset": 160,
+   "length": 72,
+   "jp": "新薬の実験にしようか、{br}ＵＦＯとの交信にしようか…{br}うーん…悩むわね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

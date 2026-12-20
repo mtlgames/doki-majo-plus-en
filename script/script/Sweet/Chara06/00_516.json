@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_516:0027",
+   "offset": 39,
+   "length": 40,
+   "jp": "もう…先生に{br}そんなこと言っちゃダメよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_516:005E",
+   "offset": 94,
+   "length": 66,
+   "jp": "先生が西村クンを踏むわけには{br}いかないの。{br}わかってくれるわよね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_516:00B4",
+   "offset": 180,
+   "length": 40,
+   "jp": "ダメよ？{br}いくら西村クンの頼みでも…ね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

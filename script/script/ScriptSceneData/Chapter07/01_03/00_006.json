@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_03/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:001A",
+   "offset": 26,
+   "length": 60,
+   "jp": "天井には照明がついている…{br}これは照明以外の何物でもない！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:005D",
+   "offset": 93,
+   "length": 44,
+   "jp": "決して豆腐ではないぞ！{br}間違えるなよみんな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:00A2",
+   "offset": 162,
+   "length": 44,
+   "jp": "そう思うのはあんただけだから{br}安心しなさい？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:00D5",
+   "offset": 213,
+   "length": 12,
+   "jp": "やっぱり…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:00F6",
+   "offset": 246,
+   "length": 58,
+   "jp": "なんでオレは前に蛍光灯が{br}豆腐と思っちまったんだろうか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:0137",
+   "offset": 311,
+   "length": 32,
+   "jp": "これも魔力の影響だというのか…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:015E",
+   "offset": 350,
+   "length": 80,
+   "jp": "あっ…、けどあの時はなんも{br}なかった時だった…。{br}ってことはあれは素で間違えた？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:01B5",
+   "offset": 437,
+   "length": 26,
+   "jp": "ショックだ…もうダメだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_006:01DA",
+   "offset": 474,
+   "length": 78,
+   "jp": "蛍光灯は蛍光灯以外の何物でもない。{br}そんなことは誰でも知っている{br}常識なのだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

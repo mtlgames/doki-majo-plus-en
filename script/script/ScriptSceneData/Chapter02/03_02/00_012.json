@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_02/00_012.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_012:001E",
+   "offset": 30,
+   "length": 50,
+   "jp": "ビスカスだ。{br}箱に入った玩具が大量に{br}入っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_012:0066",
+   "offset": 102,
+   "length": 36,
+   "jp": "　{br}{xoff:11}{c_p6}アタリ{c_def}はもうありません！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_012:0091",
+   "offset": 145,
+   "length": 68,
+   "jp": "ラディッシュがアタリだったのか。{br}じゃあ、もうこれに用はないけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_012:00E0",
+   "offset": 224,
+   "length": 30,
+   "jp": "　{br}{xoff:14}{c_p6}アタリ{c_def}入ってます！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_012:0110",
+   "offset": 272,
+   "length": 70,
+   "jp": "ちょっとやりすぎたな…。{br}荷物も多くなったし{br}今日はこの辺にしとくか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_012:0161",
+   "offset": 353,
+   "length": 26,
+   "jp": "ビスカスが設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

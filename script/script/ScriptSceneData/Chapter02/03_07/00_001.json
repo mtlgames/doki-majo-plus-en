@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_07/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:003B",
+   "offset": 59,
+   "length": 30,
+   "jp": "む、床に興味があるのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:0082",
+   "offset": 130,
+   "length": 54,
+   "jp": "そんなにくまなく探しても{br}コインは落ちてないのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:00BF",
+   "offset": 191,
+   "length": 30,
+   "jp": "別にコインなんか探してねーよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:00F4",
+   "offset": 244,
+   "length": 30,
+   "jp": "床には特になにも落ちていない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:0130",
+   "offset": 304,
+   "length": 28,
+   "jp": "床がピカピカに磨かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:0153",
+   "offset": 339,
+   "length": 44,
+   "jp": "なんか鏡みたいに{br}なってるところがあるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:018A",
+   "offset": 394,
+   "length": 66,
+   "jp": "ここまで写りやすいと{br}スカートとかはいてたら{br}見えちまうんじゃ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=50 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_001:01D7",
+   "offset": 471,
+   "length": 56,
+   "jp": "ゲームセンターの床だ。{br}女子には気をつけていただきたい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=55 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

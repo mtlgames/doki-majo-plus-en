@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/15_00/00_014.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_014:0023",
+   "offset": 35,
+   "length": 28,
+   "jp": "こんなところに興味があるの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_014:004F",
+   "offset": 79,
+   "length": 32,
+   "jp": "ふふっ、女は鎖骨って言うものね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_014:007F",
+   "offset": 127,
+   "length": 34,
+   "jp": "あン…そんなところつつかないで…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

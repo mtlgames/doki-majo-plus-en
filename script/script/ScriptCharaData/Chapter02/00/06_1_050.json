@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter02/00/06_1_050.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:000C",
+   "offset": 12,
+   "length": 84,
+   "jp": "それにしても、いつの間に{br}このようなものをこさえられるように{br}なったのですかねぇー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:0067",
+   "offset": 103,
+   "length": 72,
+   "jp": "もしかすると、例の特訓の成果かもな。{br}なにをしてるのかは知らねーけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:00BB",
+   "offset": 187,
+   "length": 94,
+   "jp": "なるほどー。それが本当だとすれば、{br}れんげさんは魔女として{br}目覚め始めているのかもしれません。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:012A",
+   "offset": 298,
+   "length": 76,
+   "jp": "でも、まほには{br}れんげさんが意識して魔法を使った{br}ようには見えませんでした。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:0187",
+   "offset": 391,
+   "length": 92,
+   "jp": "そのときはそのときですよー。{br}特訓と称して、タイヤ引きでも{br}ウサギ跳びでもやらせるまでです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:01EF",
+   "offset": 495,
+   "length": 34,
+   "jp": "それはちょっと賛成できないわね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:021D",
+   "offset": 541,
+   "length": 92,
+   "jp": "知らないんでしょうけど、{br}ウサギ跳びはヒザに悪いのよ！{br}非科学的すぎるトレーニング方法だわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:0285",
+   "offset": 645,
+   "length": 94,
+   "jp": "突っ込むところがちがうだろ！{br}そんなことしてるから、またれんげを{br}見失っちまったじゃねーか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_050:02EA",
+   "offset": 746,
+   "length": 60,
+   "jp": "校舎からは出てないみたいだけど{br}一体、どこに行ってるんだ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

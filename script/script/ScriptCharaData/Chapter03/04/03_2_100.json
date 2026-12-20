@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/04/03_2_100.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/04/03_2_100:0021",
+   "offset": 33,
+   "length": 28,
+   "jp": "さぁ、ザックリといくがいい！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/04/03_2_100:0044",
+   "offset": 68,
+   "length": 32,
+   "jp": "（…ザックリいっていいのかよ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

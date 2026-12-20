@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/36/01_3_629.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_629:0007",
+   "offset": 7,
+   "length": 54,
+   "jp": "逆パンダがワインを片手に{br}水色のガウンを羽織っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_629:0044",
+   "offset": 68,
+   "length": 74,
+   "jp": "こんなところに住んでるくせに{br}なんでこんなに裕福な生活を{br}送ってるんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

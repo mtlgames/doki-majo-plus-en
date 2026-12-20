@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/37/01_3_251.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/37/01_3_251:0018",
+   "offset": 24,
+   "length": 34,
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/37/01_3_251:0045",
+   "offset": 69,
+   "length": 64,
+   "jp": "なんでこんなところに潜んでたんだ？{br}かくれんぼの途中だったのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

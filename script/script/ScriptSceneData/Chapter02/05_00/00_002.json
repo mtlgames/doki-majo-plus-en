@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/05_00/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_002:002A",
+   "offset": 42,
+   "length": 26,
+   "jp": "キレイな壁が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_002:004F",
+   "offset": 79,
+   "length": 40,
+   "jp": "実は最近、{br}大掃除をしたばかりだからな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_002:007E",
+   "offset": 126,
+   "length": 60,
+   "jp": "今なら猫が爪を研ごうとしても{br}ツルツル滑ってとげっこないぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_002:00C1",
+   "offset": 193,
+   "length": 34,
+   "jp": "いや…猫なんて飼ってないけどさ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_002:00EE",
+   "offset": 238,
+   "length": 28,
+   "jp": "猫の爪にも負けない壁がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/05_00/00_002:0111",
+   "offset": 273,
+   "length": 46,
+   "jp": "それでもオレの爪ならば！{br}……無理があるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

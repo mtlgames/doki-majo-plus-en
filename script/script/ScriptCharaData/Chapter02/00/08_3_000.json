@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter02/00/08_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/08_3_000:001F",
+   "offset": 31,
+   "length": 60,
+   "jp": "さてと。{br}れんげ、れんげ…{br}あれ、れんげの机ってどこだっけ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/08_3_000:0074",
+   "offset": 116,
+   "length": 58,
+   "jp": "ええと、ここは永沢くんの席で…{br}となりは藤木くんだから{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/08_3_000:00D1",
+   "offset": 209,
+   "length": 82,
+   "jp": "あっ、わかりました！{br}そこです。その一番後ろに誰の机か{br}思い出せない席があります。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/08_3_000:012A",
+   "offset": 298,
+   "length": 50,
+   "jp": "（消去法なのか…。{br}　本当に存在感がないんだな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/08_3_000:0163",
+   "offset": 355,
+   "length": 34,
+   "jp": "それじゃ、とりあえず調べてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

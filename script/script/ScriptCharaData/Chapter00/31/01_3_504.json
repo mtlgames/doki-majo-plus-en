@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/31/01_3_504.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/31/01_3_504:0007",
+   "offset": 7,
+   "length": 44,
+   "jp": "逆パンダの解説が書かれた{br}紙が貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

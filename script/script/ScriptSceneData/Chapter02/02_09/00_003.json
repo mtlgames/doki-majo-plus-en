@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/02_09/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_003:001A",
+   "offset": 26,
+   "length": 32,
+   "jp": "壁にはピクルスが貼り付けてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_003:0041",
+   "offset": 65,
+   "length": 46,
+   "jp": "これは、ハンバーガーに付いてる{br}ピクルス…か？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_003:007A",
+   "offset": 122,
+   "length": 56,
+   "jp": "よく見ると張り付いているピクルスで{br}文字が書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_003:00B9",
+   "offset": 185,
+   "length": 16,
+   "jp": "ＰＩＣＫＬＥＳ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_003:00D0",
+   "offset": 208,
+   "length": 42,
+   "jp": "ぴく…れす？{br}ダメだ、全然わからないな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_09/00_003:0105",
+   "offset": 261,
+   "length": 36,
+   "jp": "壁にはピクルスで文字が書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

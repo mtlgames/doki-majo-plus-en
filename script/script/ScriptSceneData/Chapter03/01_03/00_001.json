@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/01_03/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:001E",
+   "offset": 30,
+   "length": 30,
+   "jp": "適度に掃除されている床がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:0047",
+   "offset": 71,
+   "length": 74,
+   "jp": "人通りの激しいところだからな。{br}いくら掃除をしても{br}すぐに汚れるんだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:0098",
+   "offset": 152,
+   "length": 40,
+   "jp": "まったく…{br}掃除のかいがないヤツらだぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:00C7",
+   "offset": 199,
+   "length": 28,
+   "jp": "やりがいはあるだろうけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:00EE",
+   "offset": 238,
+   "length": 46,
+   "jp": "掃除のやりがいがありそうな{br}床が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:0123",
+   "offset": 291,
+   "length": 58,
+   "jp": "掃除をする側はカンベンして欲しい{br}と思ってるだろうけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:0168",
+   "offset": 360,
+   "length": 46,
+   "jp": "掃除のやりがいがありそうな{br}床が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_001:019D",
+   "offset": 413,
+   "length": 58,
+   "jp": "掃除をする側はカンベンして欲しい{br}と思ってるだろうけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

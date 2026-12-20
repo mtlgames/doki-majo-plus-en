@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_06/00_012.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:001A",
+   "offset": 26,
+   "length": 86,
+   "jp": "ショーケースの中には{br}ショートケーキやチーズケーキなど{br}様々なケーキが並べられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:0077",
+   "offset": 119,
+   "length": 102,
+   "jp": "ショーケースに入れられているんだから{br}匂いはしないはずなんだけど、{br}いい匂いがしてるような気がする…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:00E4",
+   "offset": 228,
+   "length": 26,
+   "jp": "…ああ、腹減ってきたなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:0109",
+   "offset": 265,
+   "length": 86,
+   "jp": "この店特製のケーキなのか、{br}ピラミッド型をした黄色いケーキが{br}ショーケースの中にある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:0166",
+   "offset": 358,
+   "length": 60,
+   "jp": "黄色のケーキって…。{br}多分チーズケーキだと{br}思うんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:01A9",
+   "offset": 425,
+   "length": 50,
+   "jp": "あんまり食欲をそそられないのは{br}なんでだろうか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:01E6",
+   "offset": 486,
+   "length": 92,
+   "jp": "まともなケーキから奇抜なケーキまで{br}色とりどりのケーキがショーケースの{br}中に並べられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_012:0249",
+   "offset": 585,
+   "length": 50,
+   "jp": "こういう特製品がある店が{br}流行っていくのだろうか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter07/38/01_3_637.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_637:0007",
+   "offset": 7,
+   "length": 50,
+   "jp": "逆パンダがボールを{br}奪われまいと必死に抱えている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_637:0040",
+   "offset": 64,
+   "length": 84,
+   "jp": "ふっ…、パンダのくせに{br}ちょい悪のオレを抜くつもりか？{br}残念だけどそいつは無理だぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_637:009B",
+   "offset": 155,
+   "length": 28,
+   "jp": "オレのディフェンスは鉄壁さ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

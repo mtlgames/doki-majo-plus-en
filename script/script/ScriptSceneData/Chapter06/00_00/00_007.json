@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/00_00/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:001E",
+   "offset": 30,
+   "length": 34,
+   "jp": "穴の開いた箱が備え付けられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:004B",
+   "offset": 75,
+   "length": 66,
+   "jp": "目隠しをして箱の中に手を入れて、{br}中身を言い当てればいいんだよな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:0094",
+   "offset": 148,
+   "length": 14,
+   "jp": "………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:00A9",
+   "offset": 169,
+   "length": 46,
+   "jp": "…届かねぇし…{br}そもそも中に手が入らねぇよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:00E2",
+   "offset": 226,
+   "length": 44,
+   "jp": "スピーカーの入った箱が{br}備え付けられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:0115",
+   "offset": 277,
+   "length": 34,
+   "jp": "いや、箱も含めてスピーカーだろ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:0142",
+   "offset": 322,
+   "length": 44,
+   "jp": "スピーカーの入った箱が{br}備え付けられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/00_00/00_007:0175",
+   "offset": 373,
+   "length": 34,
+   "jp": "いや、箱も含めてスピーカーだろ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

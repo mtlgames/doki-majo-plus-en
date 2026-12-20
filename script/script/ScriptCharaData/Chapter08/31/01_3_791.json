@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/31/01_3_791.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/31/01_3_791:0007",
+   "offset": 7,
+   "length": 34,
+   "jp": "立ち入り禁止のテープが貼ってある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/31/01_3_791:0030",
+   "offset": 48,
+   "length": 20,
+   "jp": "これじゃ入れないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

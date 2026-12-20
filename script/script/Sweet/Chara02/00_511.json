@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_511:0031",
+   "offset": 49,
+   "length": 46,
+   "jp": "う…うに…。{br}れんげどんも…好き…なのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_511:0073",
+   "offset": 115,
+   "length": 70,
+   "jp": "にに…。{br}そんなに堂々と言われると{br}れんげどんは照れてしまうのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_511:00C8",
+   "offset": 200,
+   "length": 44,
+   "jp": "うにー…。{br}あーたんに魅了されるのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_511:011F",
+   "offset": 287,
+   "length": 34,
+   "jp": "うにー？{br}なにが好きなのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_511:0155",
+   "offset": 341,
+   "length": 50,
+   "jp": "なにがすきなのか{br}れんげどんにはさっぱりなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_511:019B",
+   "offset": 411,
+   "length": 30,
+   "jp": "にー…。しつこいのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

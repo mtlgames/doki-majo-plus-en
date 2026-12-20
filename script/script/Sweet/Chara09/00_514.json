@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_514:0022",
+   "offset": 34,
+   "length": 74,
+   "jp": "シ、シモベよ…本気なのですか…？{br}ル…ルル様は{br}期待してしまうのですよ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_514:00AC",
+   "offset": 172,
+   "length": 72,
+   "jp": "わ、わかったのです…。{br}ルル様を…大事にしないと{br}承知しないのですよ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_514:0106",
+   "offset": 262,
+   "length": 36,
+   "jp": "ルル様のこと…{br}大事にするのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

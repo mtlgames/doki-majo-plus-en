@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_07/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:001E",
+   "offset": 30,
+   "length": 22,
+   "jp": "譜面台が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:003B",
+   "offset": 59,
+   "length": 40,
+   "jp": "これって指揮者が{br}使ったりするんだよな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:006E",
+   "offset": 110,
+   "length": 22,
+   "jp": "譜面台が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:008B",
+   "offset": 139,
+   "length": 20,
+   "jp": "……誰もいないよな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:00A6",
+   "offset": 166,
+   "length": 34,
+   "jp": "いいから聴け、オレ様の音楽をっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg_ex"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:00D0",
+   "offset": 208,
+   "length": 32,
+   "jp": "指揮者っていい気分になれるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:00FB",
+   "offset": 251,
+   "length": 22,
+   "jp": "譜面台が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_008:011C",
+   "offset": 284,
+   "length": 22,
+   "jp": "譜面台が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

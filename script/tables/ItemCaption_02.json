@@ -1,0 +1,42 @@
+{
+ "source": "_Data/ItemData/Data/ItemCaption_02.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:ItemCaption_02:000C",
+   "offset": 12,
+   "length": 84,
+   "jp": "{c_def}スターラディッシュのカセット{br}{nl}レアなスターラディッシュの{nl}ゴールデンカセットだ！！",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0 item_id=5"
+  },
+  {
+   "id": "t:ItemCaption_02:0068",
+   "offset": 104,
+   "length": 49,
+   "jp": "{c_def}ＦＣ版『サイコソルジャー』{br}{nl}歌うビデオゲーム。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1 item_id=0"
+  },
+  {
+   "id": "t:ItemCaption_02:00A1",
+   "offset": 161,
+   "length": 74,
+   "jp": "{c_def}『ボク、ねおぽけくんだニョ』{br}{nl}…謎の生物のぬいぐるみだ。{nl}妙に生暖かい。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2 item_id=0"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/00_04/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:0051",
+   "offset": 81,
+   "length": 32,
+   "jp": "本棚の横には貼り紙が貼ってある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:007C",
+   "offset": 124,
+   "length": 50,
+   "jp": "貼り紙には{br}『借りたら返す！』{br}と、書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:00B5",
+   "offset": 181,
+   "length": 36,
+   "jp": "これは…{br}もっと別の文章にしろよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:00E4",
+   "offset": 228,
+   "length": 46,
+   "jp": "図書室から本を借りたら{br}ちゃんと返さないとな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:011D",
+   "offset": 285,
+   "length": 32,
+   "jp": "本棚の横には貼り紙が貼ってある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:0148",
+   "offset": 328,
+   "length": 50,
+   "jp": "貼り紙には{br}『立ち読み禁止！』{br}と、書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:0181",
+   "offset": 385,
+   "length": 32,
+   "jp": "なんか本屋みたいな貼り紙だな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_04/00_005:01AC",
+   "offset": 428,
+   "length": 44,
+   "jp": "図書室では立ち読みが{br}禁止されているようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

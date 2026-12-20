@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_03/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_003:001A",
+   "offset": 26,
+   "length": 24,
+   "jp": "汚れようのない壁がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_003:0039",
+   "offset": 57,
+   "length": 72,
+   "jp": "イタズラで壁にラクガキをする{br}生徒なんてうちの学園には{br}いないと思うな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_003:0088",
+   "offset": 136,
+   "length": 100,
+   "jp": "もしラクガキがあったら犯人は{br}心無いヤツの仕業か、心当たりのある{br}生徒以外のヤツの仕業に違いないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_003:00F7",
+   "offset": 247,
+   "length": 54,
+   "jp": "そういやこの前、この壁に人型の{br}砂の汚れがついてたな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_003:0134",
+   "offset": 308,
+   "length": 34,
+   "jp": "結局あれはなんだったんだろうな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_003:0161",
+   "offset": 353,
+   "length": 50,
+   "jp": "代わり映えのしないキレイな壁が{br}今日もそこにある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/00_08/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:0051",
+   "offset": 81,
+   "length": 22,
+   "jp": "保健室のベッドがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:0072",
+   "offset": 114,
+   "length": 76,
+   "jp": "ん？　このベッド、少し暖かいな…。{br}もしかして、さっきまで{br}誰か寝てたのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:00C5",
+   "offset": 197,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:00D6",
+   "offset": 214,
+   "length": 28,
+   "jp": "なんかドキドキしてきたな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:00FD",
+   "offset": 253,
+   "length": 42,
+   "jp": "あまりベッドを{br}意識しないようにしよう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:0132",
+   "offset": 306,
+   "length": 22,
+   "jp": "保健室のベッドがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:0153",
+   "offset": 339,
+   "length": 48,
+   "jp": "ベッドとか見てると{br}ちょっと眠くなってくるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:018E",
+   "offset": 398,
+   "length": 36,
+   "jp": "ベッドはちょい悪の眠りを誘っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/00_08/00_005:01B9",
+   "offset": 441,
+   "length": 34,
+   "jp": "ふっ、そう簡単に眠ったりしないぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

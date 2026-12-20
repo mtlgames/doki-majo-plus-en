@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract in progress (phase 3 identity build passed). Last build: identity rebuild via build.py (2026-12-20).
+- **Phase:** 5. Engine spike and marker build next (phase 4 extract passed). Last build: identity rebuild via build.py (2026-12-20).
 - **Done:**
   - Phase 0: template wired (`setup_repo.py`), DeSmuME QA fork qa-5 + armips v0.11.0 in `tools/`, selfcheck ok, guard hook loaded, doctor & smoke pass (`python -X utf8 tools/setup_check.py`). Game: `DOKIMAJOPLUS` / `CN8J`, 256 MiB, 12,756 NitroFS files.
   - Phase 1: complete RE documented in `docs/re/` (`rom_map.md`, `text.md`, `font.md`, `graphics.md`). Full `CScript` opcode factory (210 active opcodes), 3,104 scripts, 11 `.dat` tables, ARM9 `.rodata`, `font.NFTR` (12×11 1bpp Shift-JIS with native ASCII CMAP/CWDH), `0x02053FA0` 2-byte typewriter caveat, and 34 graphics-text groups mapped.
@@ -12,6 +12,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/viewer.lua` + `tools/debug/view_strings.py`: hooks `CScriptMsg::Exec` (`0x0205FA48`), loops `CScriptMsg -> CScriptWaitMsgEnd -> CScriptKeyWait`, renders arbitrary strings/speakers/custom names/control codes in the real dialogue box, logs `TEXT <id>` for `textcover.py`, and builds zoomed contact sheets.
     - RE documented in `docs/re/debug_engine.md`.
   - Phase 3: identity build byte-identical (`python -X utf8 -m pytest -q tests/test_identity.py`): `tools/ndsrom.py` keeps the retail FAT entries (start == end) for zero-length files so ndspy no longer appends them at the image end; used size and header CRC recomputed and match `0x0EE99628` / `0xCF17`. `build/dokimajo_en.nds` == `rom/Doki Majo Plus (Japan).nds` (SHA-1 identical).
-- **Next:** Phase 4 extract: implement text extraction to the repo format with full text-range coverage and an encode(decode()) roundtrip test (`docs/re/text.md`).
+  - Phase 4: extract passed (`python -X utf8 -m pytest -q tests/test_extract.py`). `tools/extract.py dump` generated `tbl/jp.tbl` (full CP932 + control tokens), `tbl/en.tbl` (ASCII + control tokens), and `script/` JSON: 3,104 script files / 69,218 entries (msg 62,956, custom_name 2,239, choice 3,253, novel 588, msg_ex 182) via `tools/scriptfmt.py`; 40 table files / 2,104 strings (11 formats, 722 WordData ASR readings kept JP); 99 referenced ARM9 `.rodata` strings with literal-pool refs. Roundtrip `encode(decode(bytes)) == bytes` for every string; all scripts/tables parse to exact EOF; kana blind-spot scan clean; all 1,714 non-script `.dat`/`.txt` files scanned (only extracted tables + documented unused ASRData/readme_font hit). `tools/extract.py check` reports all counts ok.
+- **Next:** Phase 5 engine spike and marker build: implement font/typewriter hook (1-byte ASCII fix at `0x02053FA0`, Phase 5 plan in `docs/re/font.md`), marker build replacing every line with `[id] marker text`, boot/tour, and width gate `boxes.py` (docs/re/font.md, docs/re/text.md).
 - **Open bugs:** none.
 - **Waiting on the user:** GUI keyboard input in `tools/desmume/desmume-qa/DeSmuME.exe` was not hand-checked (unattended run); headless selfcheck proved input reaches the game.

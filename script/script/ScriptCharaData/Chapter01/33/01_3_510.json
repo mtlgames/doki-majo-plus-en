@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/33/01_3_510.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/33/01_3_510:000A",
+   "offset": 10,
+   "length": 36,
+   "jp": "って、理科の先生じゃなかったのかよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

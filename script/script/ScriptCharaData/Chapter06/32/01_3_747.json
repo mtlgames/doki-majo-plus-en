@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/32/01_3_747.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/32/01_3_747:000D",
+   "offset": 13,
+   "length": 24,
+   "jp": "邪魔だからよけておくか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/34/02_3_199.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/34/02_3_199:000A",
+   "offset": 10,
+   "length": 32,
+   "jp": "　{br}　　　　キモをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/34/02_3_199:003A",
+   "offset": 58,
+   "length": 42,
+   "jp": "こいつ……{br}水辺だと生き生きしてやがるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

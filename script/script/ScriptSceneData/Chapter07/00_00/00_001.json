@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_00/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_001:001A",
+   "offset": 26,
+   "length": 48,
+   "jp": "ここの床は思っていたよりも{br}キレイにされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_001:0051",
+   "offset": 81,
+   "length": 90,
+   "jp": "まぁ、この教室でポイ捨てどころか{br}ゴミを出すものならどこかの{br}クラス委員長が黙ってないか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_001:00B6",
+   "offset": 182,
+   "length": 92,
+   "jp": "そういや、この前なにかの罰ゲームを{br}やってたヤツがマリアの目の前で{br}ゴミをポイ捨てしてたな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_001:0119",
+   "offset": 281,
+   "length": 68,
+   "jp": "捨てたあとどこかに連れていかれた{br}みたいだけど、あいつ生きてるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_001:0168",
+   "offset": 360,
+   "length": 84,
+   "jp": "命が惜しければゴミのポイ捨ては{br}やめよう、という教訓が{br}この教室には染みついている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

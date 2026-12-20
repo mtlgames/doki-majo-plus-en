@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_501.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_501:0027",
+   "offset": 39,
+   "length": 58,
+   "jp": "そんなふうに呼ぶなんて珍しいですね。{br}どうかしたんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_501:0075",
+   "offset": 117,
+   "length": 28,
+   "jp": "なんだかくすぐったいです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_501:00A0",
+   "offset": 160,
+   "length": 76,
+   "jp": "西村さん、{br}いつも通りに呼んでください。{br}そっちのほうがしっくりきますから。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

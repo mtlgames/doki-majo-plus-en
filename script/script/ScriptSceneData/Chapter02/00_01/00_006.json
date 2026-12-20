@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_01/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_006:001A",
+   "offset": 26,
+   "length": 30,
+   "jp": "キレイに掃除された黒板がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_006:0043",
+   "offset": 67,
+   "length": 50,
+   "jp": "おお、さすが２－Ｄの黒板。{br}指で触っても大丈{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_006:007C",
+   "offset": 124,
+   "length": 22,
+   "jp": "………指が白くなった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_006:009D",
+   "offset": 157,
+   "length": 26,
+   "jp": "キレイに見える黒板がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

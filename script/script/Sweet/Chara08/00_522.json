@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_522:0036",
+   "offset": 54,
+   "length": 62,
+   "jp": "お前はまほ様のことを愛して…。{br}……そう。{br}なんでもないわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_522:0088",
+   "offset": 136,
+   "length": 40,
+   "jp": "私は…お前を…。{br}…いや、なんでもない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_522:00BF",
+   "offset": 191,
+   "length": 36,
+   "jp": "まほ様相手じゃ…{br}勝てない…かも…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_522:010E",
+   "offset": 270,
+   "length": 84,
+   "jp": "なに？　私と張り合うの？{br}ふふ…。私のほうが上に決まってる…。{br}張り合うだけ無駄…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_522:0176",
+   "offset": 374,
+   "length": 70,
+   "jp": "ふーん…。{br}まほ様のことを好きなのはわかった。{br}でも、私のほうが上…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_522:01CB",
+   "offset": 459,
+   "length": 44,
+   "jp": "私のほうが上…。{br}お前がなんと言おうとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

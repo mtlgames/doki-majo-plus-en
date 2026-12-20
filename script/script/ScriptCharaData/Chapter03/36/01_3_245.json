@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/36/01_3_245.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_245:0007",
+   "offset": 7,
+   "length": 56,
+   "jp": "…なんか一つだけ不気味な{br}タイルが埋め込まれているな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_245:004C",
+   "offset": 76,
+   "length": 34,
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_245:0079",
+   "offset": 121,
+   "length": 86,
+   "jp": "どうやってこの中に入ったのか{br}興味あるけど、深く関わったら{br}いけないような気がする…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

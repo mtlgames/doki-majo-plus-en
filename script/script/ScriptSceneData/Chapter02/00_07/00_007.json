@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_07/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:001E",
+   "offset": 30,
+   "length": 34,
+   "jp": "音楽室の窓からグラウンドが見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:005A",
+   "offset": 90,
+   "length": 48,
+   "jp": "グラウンドには{br}部活の練習をしている生徒がいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:0091",
+   "offset": 145,
+   "length": 74,
+   "jp": "あれは剣道部か？{br}なんで体育館じゃなくてグラウンドで{br}素振りをやってんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:00E6",
+   "offset": 230,
+   "length": 42,
+   "jp": "グラウンドには{br}黒い制服を着た生徒がいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:0117",
+   "offset": 279,
+   "length": 36,
+   "jp": "なっ！？{br}まさかあいつもちょい悪！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:0155",
+   "offset": 341,
+   "length": 54,
+   "jp": "場所にとらわれないで{br}部活の練習をしている生徒がいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:0196",
+   "offset": 406,
+   "length": 46,
+   "jp": "ちょい悪かもしれない生徒が{br}グラウンドにいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:01DE",
+   "offset": 478,
+   "length": 54,
+   "jp": "場所にとらわれないで{br}部活の練習をしている生徒がいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_007:021F",
+   "offset": 543,
+   "length": 46,
+   "jp": "ちょい悪かもしれない生徒が{br}グラウンドにいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

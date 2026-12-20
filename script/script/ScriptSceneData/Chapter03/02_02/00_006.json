@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/02_02/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:001E",
+   "offset": 30,
+   "length": 28,
+   "jp": "体育倉庫の扉が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:0045",
+   "offset": 69,
+   "length": 28,
+   "jp": "扉は堅く閉ざされている、か。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:0068",
+   "offset": 104,
+   "length": 56,
+   "jp": "今はカギを持っていないな。{br}残念だけど諦めるとするか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:00AB",
+   "offset": 171,
+   "length": 34,
+   "jp": "体育倉庫の扉は堅く閉ざされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:00D4",
+   "offset": 212,
+   "length": 44,
+   "jp": "まぁ、開いていても{br}特に用はないんだけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:010B",
+   "offset": 267,
+   "length": 34,
+   "jp": "体育倉庫の扉は堅く閉ざされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_006:0134",
+   "offset": 308,
+   "length": 44,
+   "jp": "まぁ、開いていても{br}特に用はないんだけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

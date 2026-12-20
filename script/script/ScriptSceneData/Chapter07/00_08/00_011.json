@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_08/00_011.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_011:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "包帯とか色々と入れられている{br}小物入れが机の上にある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_011:005B",
+   "offset": 91,
+   "length": 68,
+   "jp": "この中って確か包帯とかペンとか{br}普通の物が入っていた気がするけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_011:00AD",
+   "offset": 173,
+   "length": 62,
+   "jp": "あ、あれ？{br}この前は開いてたと思ったのに…{br}鍵がかけられてる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_011:00F2",
+   "offset": 242,
+   "length": 18,
+   "jp": "まぁ、別にいっか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_011:010F",
+   "offset": 271,
+   "length": 58,
+   "jp": "今はなにが入っているかわからない{br}小物入れが置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

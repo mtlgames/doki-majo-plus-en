@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_519.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_519:0036",
+   "offset": 54,
+   "length": 74,
+   "jp": "バカ！　ヘンタイ！！{br}って、これじゃいつも言ってる{br}ことと同じじゃない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_519:008F",
+   "offset": 143,
+   "length": 64,
+   "jp": "うーん…。{br}バカとか、ヘンタイとかでいいの？{br}変わってるわね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_519:00E3",
+   "offset": 227,
+   "length": 72,
+   "jp": "ヘンタイ！{br}これで満足…？　はぁ…。{br}あんたのこと、よくわかんないわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_519:0156",
+   "offset": 342,
+   "length": 50,
+   "jp": "バカ！　このヘンタイ！{br}なに言ってるのよ、もう！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_519:0197",
+   "offset": 407,
+   "length": 36,
+   "jp": "ち、近寄らないでよね、このヘンタイ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_519:01CF",
+   "offset": 463,
+   "length": 54,
+   "jp": "もう！{br}何度言わせれば気が済むのよ！{br}近寄らないで！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

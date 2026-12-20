@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_509:0036",
+   "offset": 54,
+   "length": 32,
+   "jp": "それなら、そういう努力をしたら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_509:0065",
+   "offset": 101,
+   "length": 48,
+   "jp": "そんなに言うなら{br}少しは考えてあげなくもない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_509:00A4",
+   "offset": 164,
+   "length": 32,
+   "jp": "…がんばる。{br}だから、見てて…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_509:00EA",
+   "offset": 234,
+   "length": 6,
+   "jp": "イヤ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_509:0104",
+   "offset": 260,
+   "length": 64,
+   "jp": "イヤだって言ってるんだけど…。{br}聞こえなかったの…？　はぁ……。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_509:0158",
+   "offset": 344,
+   "length": 44,
+   "jp": "…優しくしてほしいなら、{br}もっとがんばれば？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

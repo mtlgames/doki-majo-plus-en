@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/13_00/00_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:0045",
+   "offset": 69,
+   "length": 40,
+   "jp": "キミ…？{br}いきなり黙って…どうしたんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:007D",
+   "offset": 125,
+   "length": 40,
+   "jp": "そ、そんなに{br}見つめないでくれないか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:00B5",
+   "offset": 181,
+   "length": 52,
+   "jp": "んっ…そ、そんな目で見られると…{br}や、やめてくれ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:00F4",
+   "offset": 244,
+   "length": 36,
+   "jp": "キ、キミ！{br}は、早くゲームをするぞ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:0128",
+   "offset": 296,
+   "length": 42,
+   "jp": "そ、そんなに見ないでくれ…{br}恥ずかしい…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:0162",
+   "offset": 354,
+   "length": 52,
+   "jp": "そんなふうに見つめられると…{br}あたしはどうしたら…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_010:01A6",
+   "offset": 422,
+   "length": 40,
+   "jp": "キ、キミ！{br}もう、いい加減にしてくれ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

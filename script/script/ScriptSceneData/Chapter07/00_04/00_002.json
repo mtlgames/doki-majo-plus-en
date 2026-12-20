@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_04/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:001A",
+   "offset": 26,
+   "length": 60,
+   "jp": "天井には目立った汚れもなく{br}すごくキレイにされているようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:005D",
+   "offset": 93,
+   "length": 74,
+   "jp": "そのおかげか、蛍光灯の光が{br}奥のほうまで照らされ明るく{br}部屋を包んでいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:00B2",
+   "offset": 178,
+   "length": 92,
+   "jp": "しっかし、よく天井まで掃除できるな。{br}やっぱり脚立とか使って天井を{br}拭いたりしてんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:0115",
+   "offset": 277,
+   "length": 86,
+   "jp": "ふっ、ちょい悪のオレなら{br}脚立など使わずジャンプのみで{br}天井を掃除することができる…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:0172",
+   "offset": 370,
+   "length": 84,
+   "jp": "だが！　今はそんなことを{br}してる場合じゃないから{br}お見せすることはできないけどな！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:01D1",
+   "offset": 465,
+   "length": 52,
+   "jp": "天井までキレイにするって{br}結構な労力使いそうだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_002:020C",
+   "offset": 524,
+   "length": 36,
+   "jp": "ここの掃除当番のヤツも大変だろうに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

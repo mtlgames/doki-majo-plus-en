@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter02/00/09_2_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/09_2_001:001A",
+   "offset": 26,
+   "length": 46,
+   "jp": "ここでは{br}{c_p6}スターラディッシュ{c_def}が{br}入ります。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

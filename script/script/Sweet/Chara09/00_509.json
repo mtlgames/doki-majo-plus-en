@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_509:0031",
+   "offset": 49,
+   "length": 34,
+   "jp": "い、言わなきゃいけないのですか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_509:0062",
+   "offset": 98,
+   "length": 40,
+   "jp": "わ…わかってるクセに{br}聞くな、なのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_509:0099",
+   "offset": 153,
+   "length": 42,
+   "jp": "なんだか今日のシモベは{br}意地悪なのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_509:00E9",
+   "offset": 233,
+   "length": 26,
+   "jp": "も…もちろんなのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_509:0112",
+   "offset": 274,
+   "length": 66,
+   "jp": "ル、ルル様はシモベのことが…。{br}い…いえ、なんでもないのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_509:0163",
+   "offset": 355,
+   "length": 24,
+   "jp": "き、聞くな、なのですっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

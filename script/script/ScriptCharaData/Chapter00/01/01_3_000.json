@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/01/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_000:0050",
+   "offset": 80,
+   "length": 78,
+   "jp": "おやおや。{br}早朝の誰もいない職員室にシモベは{br}一体なんの用があるのですかねー？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_000:00AE",
+   "offset": 174,
+   "length": 84,
+   "jp": "おやおや。お昼休みで人気の少ない{br}職員室にシモベは一体なんの用が{br}あるのですかねー？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_000:0112",
+   "offset": 274,
+   "length": 82,
+   "jp": "おやおや。放課後で人気の少ない{br}職員室にシモベは一体なんの用が{br}あるのですかねー？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_000:0174",
+   "offset": 372,
+   "length": 60,
+   "jp": "（うぜぇ…。こいつは無視して、{br}　さっさと用事を済ませるか）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_000:01B7",
+   "offset": 439,
+   "length": 34,
+   "jp": "…カギ置き場は奥の左側だったよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

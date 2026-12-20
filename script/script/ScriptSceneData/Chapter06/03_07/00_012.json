@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_07/00_012.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_012:002E",
+   "offset": 46,
+   "length": 48,
+   "jp": "ここにゲーセンでのルールが{br}書かれているのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_012:006A",
+   "offset": 106,
+   "length": 56,
+   "jp": "ゲーム戦士なら暗記して当然！{br}さぁ、暗記するのですよ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_012:00A9",
+   "offset": 169,
+   "length": 60,
+   "jp": "しねぇよ！！{br}そもそも、オレは{br}ゲーム戦士なんかじゃねぇ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_012:010E",
+   "offset": 270,
+   "length": 18,
+   "jp": "さぁ！　暗記を{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_012:0127",
+   "offset": 295,
+   "length": 12,
+   "jp": "しねぇよ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_012:014A",
+   "offset": 330,
+   "length": 50,
+   "jp": "ゲームセンターでの{br}最低限のマナーが書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

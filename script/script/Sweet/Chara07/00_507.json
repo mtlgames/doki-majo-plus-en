@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_507:0031",
+   "offset": 49,
+   "length": 22,
+   "jp": "なにをバカなことを…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_507:005B",
+   "offset": 91,
+   "length": 40,
+   "jp": "くすっ。{br}もしかして期待してるのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_507:0092",
+   "offset": 146,
+   "length": 70,
+   "jp": "言わなくてもわかるでしょう？{br}それとも言わなきゃ{br}わからないのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_507:0103",
+   "offset": 259,
+   "length": 28,
+   "jp": "くすっ。さぁ、どうかしらね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_507:0133",
+   "offset": 307,
+   "length": 66,
+   "jp": "わざわざ聞くほどのことでもないわ？{br}それとも…自信がないのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_507:0189",
+   "offset": 393,
+   "length": 50,
+   "jp": "わからない？{br}くすっ。{br}永遠にわからなくていいわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

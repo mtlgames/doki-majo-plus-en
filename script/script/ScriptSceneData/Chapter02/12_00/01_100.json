@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/12_00/01_100.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/01_100:000E",
+   "offset": 14,
+   "length": 40,
+   "jp": "　{br}ＮＥＯＧＥＯ起動音の演奏に成功した！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

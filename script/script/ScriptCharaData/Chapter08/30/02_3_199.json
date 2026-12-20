@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/30/02_3_199.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/02_3_199:001E",
+   "offset": 30,
+   "length": 34,
+   "jp": "キモが干からびてピクピクしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/02_3_199:0047",
+   "offset": 71,
+   "length": 74,
+   "jp": "ちょっと待ってろ。{br}部屋にミネラルウォーターがあったから{br}持ってきてやる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/02_3_199:00A0",
+   "offset": 160,
+   "length": 34,
+   "jp": "キモが干からびてピクピクしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/02_3_199:00C9",
+   "offset": 201,
+   "length": 74,
+   "jp": "ちょっと待ってろ。{br}部屋にミネラルウォーターがあったから{br}持ってきてやる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/02_3_199:0132",
+   "offset": 306,
+   "length": 28,
+   "jp": "　{br}{xoff:13}キモをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/30/02_3_199:015E",
+   "offset": 350,
+   "length": 56,
+   "jp": "ったく…塩水が苦手なのに{br}こんなところまで来やがって…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

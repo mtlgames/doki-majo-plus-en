@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_520:0022",
+   "offset": 34,
+   "length": 60,
+   "jp": "うにに。ゲームなら、アーケードから{br}ＴＲＰＧまでやるのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_520:0072",
+   "offset": 114,
+   "length": 44,
+   "jp": "あーたんはどんなゲームが{br}好きなのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_520:00AD",
+   "offset": 173,
+   "length": 32,
+   "jp": "ゲームなら全般的に好きなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

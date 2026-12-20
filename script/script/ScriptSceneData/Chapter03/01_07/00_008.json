@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/01_07/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:001A",
+   "offset": 26,
+   "length": 82,
+   "jp": "雨にも負けず、風にも負けず…{br}どんな時も生徒たちを守り続けた{br}校舎が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:0073",
+   "offset": 115,
+   "length": 72,
+   "jp": "そう思うとこいつは何年も{br}偉業をなし続けてきたんだな…。{br}感慨深いぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:00C6",
+   "offset": 198,
+   "length": 82,
+   "jp": "真新しい建物じゃないはずなんだけど{br}塗装とか全くはがれたりしてないのは{br}すごいな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:011F",
+   "offset": 287,
+   "length": 32,
+   "jp": "みんなが大切に扱っている証拠だ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:0146",
+   "offset": 326,
+   "length": 46,
+   "jp": "…って、今のはちょい悪の{br}セリフっぽくないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:017F",
+   "offset": 383,
+   "length": 32,
+   "jp": "真新しく汚れがない校舎が見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_008:01A6",
+   "offset": 422,
+   "length": 36,
+   "jp": "それだけ大切に扱われている証拠だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

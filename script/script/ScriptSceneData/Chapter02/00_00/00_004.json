@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_00/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_004:001E",
+   "offset": 30,
+   "length": 24,
+   "jp": "窓の外に金色の豚がいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_004:003D",
+   "offset": 61,
+   "length": 94,
+   "jp": "なんだアレ？　豚…なのか？{br}それにしても金色なんて珍しいな…。{br}マリアが見たら興奮しそうだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_004:00A6",
+   "offset": 166,
+   "length": 58,
+   "jp": "あっ！　豚が追いかけられてる！{br}…まぁ、珍しい豚だからな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_004:00E7",
+   "offset": 231,
+   "length": 52,
+   "jp": "それにしても追いかけてる女の人、{br}すごい形相だな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_004:0126",
+   "offset": 294,
+   "length": 28,
+   "jp": "豚はもういないみたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_004:014D",
+   "offset": 333,
+   "length": 28,
+   "jp": "豚はもういないみたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

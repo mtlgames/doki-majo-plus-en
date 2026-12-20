@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/00_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_010:003A",
+   "offset": 58,
+   "length": 36,
+   "jp": "イブ先生にまほの様子を聞いてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_010:0079",
+   "offset": 121,
+   "length": 26,
+   "jp": "まほがいるのはベッドだぜ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_010:00B5",
+   "offset": 181,
+   "length": 20,
+   "jp": "難しい本ばかりだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_010:00D4",
+   "offset": 212,
+   "length": 8,
+   "jp": "………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_010:00E3",
+   "offset": 227,
+   "length": 22,
+   "jp": "やっぱり漫画はないか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_010:0104",
+   "offset": 260,
+   "length": 38,
+   "jp": "凶器、もとい{br}分厚い本が置いてあるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

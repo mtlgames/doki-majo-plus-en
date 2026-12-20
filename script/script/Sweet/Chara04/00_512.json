@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_512.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_512:0027",
+   "offset": 39,
+   "length": 62,
+   "jp": "西村さん、冗談はやめてください。{br}そんな人じゃないはずですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_512:0074",
+   "offset": 116,
+   "length": 34,
+   "jp": "冗談ではない…ということですか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_512:00A5",
+   "offset": 165,
+   "length": 16,
+   "jp": "西村さんなら…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

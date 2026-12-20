@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_514:0027",
+   "offset": 39,
+   "length": 30,
+   "jp": "みゅ？　キス…？　魚ですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_514:0054",
+   "offset": 84,
+   "length": 74,
+   "jp": "にぃ…。そっちのキスですかに。{br}れんげどん、{br}心の準備ができてないのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_514:00AD",
+   "offset": 173,
+   "length": 12,
+   "jp": "あーたん…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

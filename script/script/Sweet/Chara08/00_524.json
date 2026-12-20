@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_524.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_524:0036",
+   "offset": 54,
+   "length": 42,
+   "jp": "…もう帰っちゃうの？{br}まだ一緒にいたい…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_524:0074",
+   "offset": 116,
+   "length": 56,
+   "jp": "まだ…帰らないでほしいかも…。{br}もう少し…遊びたいし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_524:00BB",
+   "offset": 187,
+   "length": 46,
+   "jp": "それなら…少し休め…。{br}それで大丈夫だろう…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_524:0114",
+   "offset": 276,
+   "length": 10,
+   "jp": "…帰れば？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_524:012D",
+   "offset": 301,
+   "length": 36,
+   "jp": "…帰ればいい。{br}別にいる必要ないし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_524:0160",
+   "offset": 352,
+   "length": 60,
+   "jp": "まだ帰らないの？　そんなに{br}疲れたっていうなら、早く帰れば？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_00/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_006:001A",
+   "offset": 26,
+   "length": 56,
+   "jp": "体育館の屋上にプールがあるのは{br}誰もが知っている情報だ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_006:0059",
+   "offset": 89,
+   "length": 36,
+   "jp": "なら、なんで改めて思ったんだオレ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_006:0088",
+   "offset": 136,
+   "length": 80,
+   "jp": "体育館や屋上から部活動をしている{br}生徒の声が聞こえてくるような{br}気がするけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_006:00DF",
+   "offset": 223,
+   "length": 40,
+   "jp": "今が夜だってことを{br}すっかり忘れてたな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_006:0112",
+   "offset": 274,
+   "length": 48,
+   "jp": "体育館や屋上プールからは{br}特に物音は聞こえない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_006:0149",
+   "offset": 329,
+   "length": 58,
+   "jp": "外が明るい分、なにも物音が{br}聞こえないと逆に不気味だな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

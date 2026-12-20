@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/00/10_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/10_3_000:001F",
+   "offset": 31,
+   "length": 68,
+   "jp": "よし。誰もいないみたいだし{br}今のうちに調べておくか。{br}行くぞ、ルル！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/10_3_000:008C",
+   "offset": 140,
+   "length": 48,
+   "jp": "特に変わったところはないな。{br}怪しいところは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

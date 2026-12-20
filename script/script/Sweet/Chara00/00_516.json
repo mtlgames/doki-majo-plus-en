@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_516:0036",
+   "offset": 54,
+   "length": 42,
+   "jp": "まほは妹じゃなきゃ{br}ダメなんでしょうか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_516:0074",
+   "offset": 116,
+   "length": 54,
+   "jp": "アクジさん…。アクジさんは{br}妹のほうがいいんですか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_516:00B9",
+   "offset": 185,
+   "length": 64,
+   "jp": "まほは…アクジさんの妹なんて…。{br}い、いえ…なんでもないです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_516:0124",
+   "offset": 292,
+   "length": 72,
+   "jp": "えぇ！？{br}そ、それは…あの…えっと…。{br}お、お母さんに聞いてみないと…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_516:0180",
+   "offset": 384,
+   "length": 42,
+   "jp": "だ、ダメです～。{br}勝手に決められません～！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_516:01B9",
+   "offset": 441,
+   "length": 16,
+   "jp": "ダメなんです～！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

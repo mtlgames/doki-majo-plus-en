@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_516:0031",
+   "offset": 49,
+   "length": 66,
+   "jp": "おねーたん。{br}うにー…しっくりくるのですが、{br}微妙なのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_516:0082",
+   "offset": 130,
+   "length": 54,
+   "jp": "おねーたん、おねえちゃん…。{br}うにに…悩むのですに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_516:00CC",
+   "offset": 204,
+   "length": 46,
+   "jp": "にー…。れんげどんは{br}普通に呼びたいとです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_516:0120",
+   "offset": 288,
+   "length": 22,
+   "jp": "おねえちゃんですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_516:014A",
+   "offset": 330,
+   "length": 62,
+   "jp": "にー。行くのですよー。{br}おねえちゃん！{br}これでいいのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_516:0197",
+   "offset": 407,
+   "length": 46,
+   "jp": "みー…。あんまり言うのは{br}恥ずかしいのですに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

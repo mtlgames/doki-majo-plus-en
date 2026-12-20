@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_524.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_524:0036",
+   "offset": 54,
+   "length": 40,
+   "jp": "えーっと…{br}メガネがいいってことよね…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_524:006D",
+   "offset": 109,
+   "length": 40,
+   "jp": "ほめられてるってことで{br}いいのかしら…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_524:00A4",
+   "offset": 164,
+   "length": 54,
+   "jp": "うーん…。{br}どうもほめられてる気分に{br}なれないわね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_524:0105",
+   "offset": 261,
+   "length": 30,
+   "jp": "ど、どうしたのよ、いきなり…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_524:0132",
+   "offset": 306,
+   "length": 24,
+   "jp": "萌えって…だ、大丈夫…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_524:0159",
+   "offset": 345,
+   "length": 50,
+   "jp": "大丈夫じゃないみたいね…。{br}叩けばなおるかしら…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

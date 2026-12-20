@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/01_06/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_002:0031",
+   "offset": 49,
+   "length": 16,
+   "jp": "渡り廊下の壁だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_002:004C",
+   "offset": 76,
+   "length": 34,
+   "jp": "壁には○×ゲームをしたあとがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_002:0075",
+   "offset": 117,
+   "length": 28,
+   "jp": "誰だよ、壁に書いたヤツは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/01_06/00_002:009C",
+   "offset": 156,
+   "length": 26,
+   "jp": "○×ゲームに使われた壁だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

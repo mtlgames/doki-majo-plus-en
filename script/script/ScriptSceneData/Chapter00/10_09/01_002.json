@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_09/01_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_002:0037",
+   "offset": 55,
+   "length": 84,
+   "jp": "そうそう、そのちょーしです。{br}このまま次はテレビをタッチして{br}調べてみるのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_002:00B2",
+   "offset": 178,
+   "length": 74,
+   "jp": "ＬボタンかＲボタンで{br}探索するキャラクターを{br}ルル様に切り替えるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_002:0103",
+   "offset": 259,
+   "length": 28,
+   "jp": "そしてテレビを調べるのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_002:0146",
+   "offset": 326,
+   "length": 66,
+   "jp": "早いとこテーブルの上にいる黒いのを{br}スライドして取るのですよ～…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

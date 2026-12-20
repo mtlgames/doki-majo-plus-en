@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_503.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_503:0027",
+   "offset": 39,
+   "length": 38,
+   "jp": "え？　え？{br}それもしかして私のこと！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_503:0061",
+   "offset": 97,
+   "length": 62,
+   "jp": "ふふふふふ！{br}アクジもやっと私が魔女だって{br}わかったみたいね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_503:00AE",
+   "offset": 174,
+   "length": 44,
+   "jp": "もっと呼んでいいのよ？{br}ほら、遠慮しないで！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

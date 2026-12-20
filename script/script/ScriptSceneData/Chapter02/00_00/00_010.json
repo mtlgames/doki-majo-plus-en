@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_00/00_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_010:001E",
+   "offset": 30,
+   "length": 28,
+   "jp": "教室の照明が光を放っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_010:0045",
+   "offset": 69,
+   "length": 24,
+   "jp": "照明はいつもどおりだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_010:0068",
+   "offset": 104,
+   "length": 44,
+   "jp": "３－Ａの照明は{br}いつもどおり光を放っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_00/00_010:009F",
+   "offset": 159,
+   "length": 44,
+   "jp": "３－Ａの照明は{br}いつもどおり光を放っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/41/01_2_276.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_276:000D",
+   "offset": 13,
+   "length": 34,
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_276:003A",
+   "offset": 58,
+   "length": 80,
+   "jp": "逆パンダと一緒に働くメイド喫茶…、{br}これはなかなか需要がありそうな{br}気がするな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

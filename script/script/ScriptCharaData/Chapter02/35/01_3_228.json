@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter02/35/01_3_228.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter02/35/01_3_228:001C",
+   "offset": 28,
+   "length": 28,
+   "jp": "な、なんでこんなところに！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/35/01_3_228:0046",
+   "offset": 70,
+   "length": 34,
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/35/01_3_228:0078",
+   "offset": 120,
+   "length": 22,
+   "jp": "…ここに住んでたのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

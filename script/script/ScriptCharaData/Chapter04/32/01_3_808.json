@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/32/01_3_808.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_808:0016",
+   "offset": 22,
+   "length": 68,
+   "jp": "この本を取ったら崩れちまうよな…。{br}ちゃんと上から取ってかないと…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

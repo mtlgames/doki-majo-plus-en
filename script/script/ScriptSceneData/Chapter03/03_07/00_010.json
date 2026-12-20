@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_07/00_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:002E",
+   "offset": 46,
+   "length": 58,
+   "jp": "これはカジノのカードゲームが{br}プレイできるゲームなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:0074",
+   "offset": 116,
+   "length": 82,
+   "jp": "この筐体はなぜかこの位置に{br}配置されてしまいあまりプレイする人が{br}いないのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:00CD",
+   "offset": 205,
+   "length": 96,
+   "jp": "まぁ、普通のゲームにはさまれるように{br}設置されてるからな…。{br}これだとやりづらい人もいるだろ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:0156",
+   "offset": 342,
+   "length": 82,
+   "jp": "ちなみに、このゲームは{br}流石にれんげどんには早すぎるので{br}いまだ未プレイなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:01AF",
+   "offset": 431,
+   "length": 80,
+   "jp": "早いって、たかがゲームだろ？{br}別にそういうのは気にしなくても{br}いいんじゃないか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:020B",
+   "offset": 523,
+   "length": 94,
+   "jp": "いいえ、ダメなのです！{br}そのあたりの線引きをしっかりするのも{br}ゲーム戦士のたしなみなのです！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:0270",
+   "offset": 624,
+   "length": 18,
+   "jp": "そ、そうなのか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_010:0299",
+   "offset": 665,
+   "length": 58,
+   "jp": "カジノのカードゲームがプレイできる{br}筐体が設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

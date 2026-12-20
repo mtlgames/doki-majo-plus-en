@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter07/47/01_3_326.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter07/47/01_3_326:0007",
+   "offset": 7,
+   "length": 48,
+   "jp": "黒いパンダが手すりの上で{br}バランスを取っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/47/01_3_326:003E",
+   "offset": 62,
+   "length": 78,
+   "jp": "バランス感覚の特訓でもしてるのか？{br}それともサーフィンの練習でも{br}してるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/47/01_3_326:0093",
+   "offset": 147,
+   "length": 44,
+   "jp": "まぁどっちにしても{br}このままじゃ危ねぇな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

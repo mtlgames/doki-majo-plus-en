@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/01_03/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:001E",
+   "offset": 30,
+   "length": 28,
+   "jp": "事務室の受付が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:0045",
+   "offset": 69,
+   "length": 52,
+   "jp": "事務室の受付って{br}基本的になにをやってるんだろうな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:0080",
+   "offset": 128,
+   "length": 14,
+   "jp": "………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:0095",
+   "offset": 149,
+   "length": 20,
+   "jp": "………来客の応対か？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:00B0",
+   "offset": 176,
+   "length": 14,
+   "jp": "暇そうだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:00C9",
+   "offset": 201,
+   "length": 28,
+   "jp": "暇そうな受付が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:00EC",
+   "offset": 236,
+   "length": 36,
+   "jp": "仕事がいまいち思いつかないんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:011B",
+   "offset": 283,
+   "length": 28,
+   "jp": "暇そうな受付が存在している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/01_03/00_005:013E",
+   "offset": 318,
+   "length": 36,
+   "jp": "仕事がいまいち思いつかないんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

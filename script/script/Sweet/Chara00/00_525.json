@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_525.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_525:0027",
+   "offset": 39,
+   "length": 42,
+   "jp": "え？　まほのことですか…？{br}人違いじゃ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_525:0065",
+   "offset": 101,
+   "length": 58,
+   "jp": "あれ？　そういえば、{br}昔、誰かにそう呼ばれたような気が…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_525:00AE",
+   "offset": 174,
+   "length": 24,
+   "jp": "きっと気のせいですよね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

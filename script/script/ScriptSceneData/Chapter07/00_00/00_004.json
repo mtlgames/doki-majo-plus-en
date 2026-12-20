@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_00/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_004:001A",
+   "offset": 26,
+   "length": 42,
+   "jp": "指でこするとキュッキュッ{br}という音がなる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_004:004B",
+   "offset": 75,
+   "length": 30,
+   "jp": "洗剤でも使っているのだろうか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_004:0074",
+   "offset": 116,
+   "length": 58,
+   "jp": "そういえば、この学園でガラスが{br}割れたという話を聞かない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_004:00B5",
+   "offset": 181,
+   "length": 70,
+   "jp": "生徒の素行がいいのか{br}この分厚いガラスのおかげかは{br}わからないけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_004:0106",
+   "offset": 262,
+   "length": 56,
+   "jp": "この窓のおかげで学園の治安は{br}今日も安全に守られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

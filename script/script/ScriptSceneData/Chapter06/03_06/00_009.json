@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_06/00_009.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:001A",
+   "offset": 26,
+   "length": 28,
+   "jp": "会計をするためのレジがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:003D",
+   "offset": 61,
+   "length": 66,
+   "jp": "こういう喫茶店とかの飲食店は{br}一日にどれぐらい稼げてるんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:0086",
+   "offset": 134,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:0097",
+   "offset": 151,
+   "length": 54,
+   "jp": "い、いや別に金を盗むための{br}事前確認とかじゃないぞ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:00D4",
+   "offset": 212,
+   "length": 30,
+   "jp": "…て、誰に弁解してんだオレ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:00FD",
+   "offset": 253,
+   "length": 54,
+   "jp": "このレジは最近出始めた{br}お釣りが勝手に出てくるやつか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:013A",
+   "offset": 314,
+   "length": 72,
+   "jp": "お釣りを勝手に計算してくれるなんて{br}便利だよなぁ。{br}間違えることないし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_009:018D",
+   "offset": 397,
+   "length": 82,
+   "jp": "自分が会計をしようとすると{br}なぜか他の客も会計に立つという{br}不思議な現象が起こる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

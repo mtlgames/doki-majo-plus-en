@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/40/01_2_279.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/40/01_2_279:000D",
+   "offset": 13,
+   "length": 34,
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/40/01_2_279:003A",
+   "offset": 58,
+   "length": 62,
+   "jp": "ゲームの宣伝してるみたいだけど、{br}バイトとして手伝ってるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/40/01_2_279:007F",
+   "offset": 127,
+   "length": 54,
+   "jp": "なんの看板なんだ？{br}えっと…、{c_p6}ＰＡＮＤＡの挑戦２{c_def}？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/40/01_2_279:00BC",
+   "offset": 188,
+   "length": 20,
+   "jp": "…自社商品の宣伝…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

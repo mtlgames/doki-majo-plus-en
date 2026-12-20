@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/33/01_3_215.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/33/01_3_215:0016",
+   "offset": 22,
+   "length": 68,
+   "jp": "（つるはしで抵抗されたらヤバイな…{br}　まずはコレをなんとかしないと）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/33/01_3_215:0068",
+   "offset": 104,
+   "length": 32,
+   "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/33/01_3_215:0098",
+   "offset": 152,
+   "length": 42,
+   "jp": "それにしても、{br}この下になにかあったのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

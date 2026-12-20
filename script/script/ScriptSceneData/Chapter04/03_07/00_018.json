@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_07/00_018.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_018:001C",
+   "offset": 28,
+   "length": 32,
+   "jp": "奥の柱にポスターが貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_018:0055",
+   "offset": 85,
+   "length": 70,
+   "jp": "あそこには新しく入る予定のゲームの{br}ポスターが貼られているのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_018:00C4",
+   "offset": 196,
+   "length": 36,
+   "jp": "新しいゲームが待ち遠しいのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_018:00F4",
+   "offset": 244,
+   "length": 34,
+   "jp": "うにー、早くやりたいのですよー！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_018:011D",
+   "offset": 285,
+   "length": 20,
+   "jp": "お前は少し落ち着け！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_018:0148",
+   "offset": 328,
+   "length": 42,
+   "jp": "宣伝用のゲームのポスターが{br}貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

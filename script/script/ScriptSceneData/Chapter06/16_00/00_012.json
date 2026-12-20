@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/16_00/00_012.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:001A",
+   "offset": 26,
+   "length": 74,
+   "jp": "あんなに美味そうに食べてたから、{br}メリーってきつねうどんが{br}好物なのかな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:006B",
+   "offset": 107,
+   "length": 52,
+   "jp": "…そういえばオレって{br}食べ物で何が好物なんだろうな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:00A6",
+   "offset": 166,
+   "length": 46,
+   "jp": "はっ！！{br}もちろんカレーに決まってんだろう！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:00DB",
+   "offset": 219,
+   "length": 86,
+   "jp": "くっ！　メリーがあまりにも{br}美味そうにきつねうどんを{br}食べるから一瞬忘れちまったぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:013F",
+   "offset": 319,
+   "length": 28,
+   "jp": "メリーの顔で怪しい部分は…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:0162",
+   "offset": 354,
+   "length": 72,
+   "jp": "って、他人の顔で怪しい部分を{br}探すって結構失礼なこと{br}なんじゃないのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:01B1",
+   "offset": 433,
+   "length": 28,
+   "jp": "顔を調べるのはやめておくか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_012:01DB",
+   "offset": 475,
+   "length": 80,
+   "jp": "顔で怪しい部分はないし、{br}これ以上調べるのは失礼かも{br}しれないからやめておこう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

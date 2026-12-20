@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/32/01_3_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_509:0016",
+   "offset": 22,
+   "length": 24,
+   "jp": "本がドミノにされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_509:0035",
+   "offset": 53,
+   "length": 74,
+   "jp": "逆パンダがコレをやるには{br}結構大変だったろうな…。{br}成功してほしいもんだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_509:008A",
+   "offset": 138,
+   "length": 28,
+   "jp": "失敗に終わったドミノがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

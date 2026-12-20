@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter08/18_00/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_007:0016",
+   "offset": 22,
+   "length": 56,
+   "jp": "カタツムリがかわいすぎて{br}きあらなんかどうでもいいぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_007:0086",
+   "offset": 134,
+   "length": 26,
+   "jp": "どう見てもカタツムリだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_007:00AB",
+   "offset": 171,
+   "length": 24,
+   "jp": "きあらの胸…ちいさいな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_007:00CF",
+   "offset": 207,
+   "length": 26,
+   "jp": "まぁそこがいいんだけれど。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_007:00F9",
+   "offset": 249,
+   "length": 42,
+   "jp": "ひゃうっ…！　な…に？{br}…なにか……した？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

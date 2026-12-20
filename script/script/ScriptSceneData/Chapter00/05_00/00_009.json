@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/05_00/00_009.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_009:002A",
+   "offset": 42,
+   "length": 34,
+   "jp": "テーブルはキレイに掃除されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_009:0057",
+   "offset": 87,
+   "length": 40,
+   "jp": "実は最近、{br}大掃除をしたばかりだからな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_009:0086",
+   "offset": 134,
+   "length": 60,
+   "jp": "今ならばこのカッコイイちょい悪が{br}映るくらいにキレイだぜ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_009:00C9",
+   "offset": 201,
+   "length": 40,
+   "jp": "……さすがに{br}自分で言うのは照れるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_009:00FC",
+   "offset": 252,
+   "length": 48,
+   "jp": "テーブルは{br}ちょい悪の姿をキレイに反射している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_009:0133",
+   "offset": 307,
+   "length": 48,
+   "jp": "鏡もビックリのこの反射力…。{br}さすがはオレだぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

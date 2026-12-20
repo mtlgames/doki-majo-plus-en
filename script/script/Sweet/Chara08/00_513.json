@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_513:0027",
+   "offset": 39,
+   "length": 44,
+   "jp": "キス…？{br}なんでお前としなくちゃいけない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_513:0062",
+   "offset": 98,
+   "length": 62,
+   "jp": "さっき、拒否したのわからなかった？{br}これだから男は鈍くて嫌…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_513:00AF",
+   "offset": 175,
+   "length": 34,
+   "jp": "……そんなに言うなら…してあげる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_520:0027",
+   "offset": 39,
+   "length": 66,
+   "jp": "おねえちゃん…？{br}ふむ…。わかった。{br}おねえちゃん。これでいいか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_520:0078",
+   "offset": 120,
+   "length": 66,
+   "jp": "もう１度…か？{br}…いいか？　これで最後だぞ？{br}お…おねえちゃん…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_520:00C9",
+   "offset": 201,
+   "length": 26,
+   "jp": "さ、最後だと言っただろう！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

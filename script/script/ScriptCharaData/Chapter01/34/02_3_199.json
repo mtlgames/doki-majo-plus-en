@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/34/02_3_199.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:0007",
+   "offset": 7,
+   "length": 34,
+   "jp": "逆パンダが暑さで倒れているようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:0030",
+   "offset": 48,
+   "length": 20,
+   "jp": "おーい、大丈夫かー？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:004B",
+   "offset": 75,
+   "length": 18,
+   "jp": "……………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:0064",
+   "offset": 100,
+   "length": 24,
+   "jp": "ちょっと揺すってみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:00A2",
+   "offset": 162,
+   "length": 14,
+   "jp": "………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=101 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:00C0",
+   "offset": 192,
+   "length": 28,
+   "jp": "　{br}{xoff:13}キモをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/34/02_3_199:00E7",
+   "offset": 231,
+   "length": 64,
+   "jp": "お前は逆パンダじゃなくて魚なんだから{br}無理しなくていいんだぞ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter08/04_14/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:0036",
+   "offset": 54,
+   "length": 34,
+   "jp": "おおっ！　こんなところにキノコが！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:0063",
+   "offset": 99,
+   "length": 60,
+   "jp": "うーん、{br}このキノコ石でできてるのか…{br}これじゃ食えねぇな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:00AA",
+   "offset": 170,
+   "length": 30,
+   "jp": "っていうか、キノコじゃないし！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:00EA",
+   "offset": 234,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:010D",
+   "offset": 269,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:0130",
+   "offset": 304,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_14/00_005:0153",
+   "offset": 339,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

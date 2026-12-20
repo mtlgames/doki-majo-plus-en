@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/32/01_3_209.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_209:0042",
+   "offset": 66,
+   "length": 24,
+   "jp": "し、失敗…みたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_209:0078",
+   "offset": 120,
+   "length": 32,
+   "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/32/01_3_209:00AE",
+   "offset": 174,
+   "length": 32,
+   "jp": "努力が実らなかったみたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

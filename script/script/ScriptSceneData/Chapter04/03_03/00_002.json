@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_03/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_002:001A",
+   "offset": 26,
+   "length": 20,
+   "jp": "路地裏の建物がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_002:0039",
+   "offset": 57,
+   "length": 42,
+   "jp": "色んなビルがあるけど…{br}なんのビルなんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_03/00_002:006E",
+   "offset": 110,
+   "length": 26,
+   "jp": "路地裏には謎のビルが多い。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

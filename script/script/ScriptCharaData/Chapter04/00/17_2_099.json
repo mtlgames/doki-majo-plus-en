@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/00/17_2_099.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:005E",
+   "offset": 94,
+   "length": 44,
+   "jp": "（なんか、{br}　もっと触りたくなってきたな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:0091",
+   "offset": 145,
+   "length": 34,
+   "jp": "って、オレはなにを考えてるんだ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:00BA",
+   "offset": 186,
+   "length": 38,
+   "jp": "別に誰も見てないんだ…{br}ヤっちまえよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=38 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:00E7",
+   "offset": 231,
+   "length": 46,
+   "jp": "ダメだよアクジ！{br}そんなことしてはいけないよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=39 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:011C",
+   "offset": 284,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:012D",
+   "offset": 301,
+   "length": 46,
+   "jp": "ま、まだゆーまも{br}汗をかいてるみたいだしな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:0162",
+   "offset": 354,
+   "length": 30,
+   "jp": "し、しっかりと拭いてやろう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:01AB",
+   "offset": 427,
+   "length": 8,
+   "jp": "うぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/17_2_099:01BA",
+   "offset": 442,
+   "length": 68,
+   "jp": "かなり苦しそうだな…。{br}ちゃんとマジメに{br}汗を拭いてやらないとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

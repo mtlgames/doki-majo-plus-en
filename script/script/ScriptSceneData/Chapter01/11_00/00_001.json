@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_001:003A",
+   "offset": 58,
+   "length": 36,
+   "jp": "イブ先生にまほの様子を聞いてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_001:0079",
+   "offset": 121,
+   "length": 26,
+   "jp": "まほがいるのはベッドだぜ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_001:00B5",
+   "offset": 181,
+   "length": 66,
+   "jp": "床がステンレスなら反射して見え{icon1}{icon0}{br}って、なに考えてるんだオレ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_001:0102",
+   "offset": 258,
+   "length": 36,
+   "jp": "保健室だし{br}ちゃんと掃除してあるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_001:013C",
+   "offset": 316,
+   "length": 36,
+   "jp": "…？{br}今なにか音がしたような気が…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

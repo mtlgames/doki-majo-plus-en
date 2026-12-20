@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_517:0027",
+   "offset": 39,
+   "length": 46,
+   "jp": "きゃわ！？{br}アクジさまがヘンタイさんですぅ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_517:0069",
+   "offset": 105,
+   "length": 60,
+   "jp": "ダメですぅ…。アクジさまにぃ、{br}そんなことできないですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_517:00B9",
+   "offset": 185,
+   "length": 62,
+   "jp": "できないっつってんだろうがボケ！{br}何度言わせやがんだ？　あぁ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

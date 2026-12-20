@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/02_11/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:001E",
+   "offset": 30,
+   "length": 44,
+   "jp": "レンガの敷き詰められた{br}地面が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:0055",
+   "offset": 85,
+   "length": 50,
+   "jp": "よくもまぁ、{br}こんなにも丁寧に敷き詰めたものだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:008E",
+   "offset": 142,
+   "length": 36,
+   "jp": "これはきっと三男の仕事に違いないな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:00B9",
+   "offset": 185,
+   "length": 76,
+   "jp": "長男だと藁葺きの地面になるし、{br}次男だとフローリングに{br}なってしまうからな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:010C",
+   "offset": 268,
+   "length": 26,
+   "jp": "……どこのおとぎ話だよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:0131",
+   "offset": 305,
+   "length": 68,
+   "jp": "藁でもなく、フローリングでもない{br}素材で作られた地面が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:017C",
+   "offset": 380,
+   "length": 42,
+   "jp": "素直にレンガって言えば{br}いいじゃねぇか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:01B1",
+   "offset": 433,
+   "length": 68,
+   "jp": "藁でもなく、フローリングでもない{br}素材で作られた地面が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_11/00_001:01FC",
+   "offset": 508,
+   "length": 42,
+   "jp": "素直にレンガって言えば{br}いいじゃねぇか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

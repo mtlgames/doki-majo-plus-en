@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/43/01_3_028.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/43/01_3_028:0026",
+   "offset": 38,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/43/01_3_028:0049",
+   "offset": 73,
+   "length": 26,
+   "jp": "スピーカーは沈黙している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/43/01_3_028:006E",
+   "offset": 110,
+   "length": 26,
+   "jp": "スピーカーは沈黙している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/43/01_3_028:0093",
+   "offset": 147,
+   "length": 26,
+   "jp": "スピーカーは沈黙している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/43/01_3_028:00B8",
+   "offset": 184,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/43/01_3_028:00DB",
+   "offset": 219,
+   "length": 24,
+   "jp": "ゆかがあってゆかったね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

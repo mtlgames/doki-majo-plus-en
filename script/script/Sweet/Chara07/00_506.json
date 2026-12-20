@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_506.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_506:0036",
+   "offset": 54,
+   "length": 34,
+   "jp": "くすっ。ずっと？{br}いつまでかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_506:0067",
+   "offset": 103,
+   "length": 80,
+   "jp": "ずっとといわれても…{br}どれくらいだかわからないわ？{br}私のさじ加減でいいのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_506:00C6",
+   "offset": 198,
+   "length": 60,
+   "jp": "え、ええ…。{br}まぁ…あなたといるのも{br}悪くはない…ものね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_506:0128",
+   "offset": 296,
+   "length": 20,
+   "jp": "丁重にお断りするわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_506:0150",
+   "offset": 336,
+   "length": 100,
+   "jp": "ま、まぁ…そんなに言うんだったら…。{br}あなたの熱意に負けたわ。いいわ、{br}今日だけは一緒にいてあげる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_506:01C3",
+   "offset": 451,
+   "length": 62,
+   "jp": "一緒にいてあげるって言ったでしょう？{br}聞いてなかったのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

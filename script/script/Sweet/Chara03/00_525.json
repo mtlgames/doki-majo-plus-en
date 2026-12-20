@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_525.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_525:0027",
+   "offset": 39,
+   "length": 16,
+   "jp": "制服は嫌なのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:0075",
+   "offset": 117,
+   "length": 72,
+   "jp": "ふむ…。ご主人さまにだけなら…{br}いいかもしれないな…。{br}少し待っていろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:00D3",
+   "offset": 211,
+   "length": 30,
+   "jp": "……………………………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:0104",
+   "offset": 260,
+   "length": 14,
+   "jp": "ど、どうだ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:0119",
+   "offset": 281,
+   "length": 58,
+   "jp": "やっぱり似合うな…。最高だよ。{br}オレのメイドなだけあるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:0164",
+   "offset": 356,
+   "length": 34,
+   "jp": "ありがとうございます、ご主人さま！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=46 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:0192",
+   "offset": 402,
+   "length": 28,
+   "jp": "それでは、着替えてきますね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=50 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_525:01EB",
+   "offset": 491,
+   "length": 68,
+   "jp": "も、もういいだろう？{br}さすがにそう何度も着替えるのは{br}大変なんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=73 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

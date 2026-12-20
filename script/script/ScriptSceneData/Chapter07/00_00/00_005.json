@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_00/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_005:001A",
+   "offset": 26,
+   "length": 72,
+   "jp": "ここの掲示板はなぜかたまに{br}スーパーなどの広告紙が{br}貼られたりしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_005:0069",
+   "offset": 105,
+   "length": 48,
+   "jp": "タマゴ１パック５０円！{br}１分間のタイムサービス！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_005:00A0",
+   "offset": 160,
+   "length": 56,
+   "jp": "１分間って…。{br}なんか戦場になりそうだな{br}その売り場…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_005:00E3",
+   "offset": 227,
+   "length": 48,
+   "jp": "新製品！{br}トイレットペーパー{br}トリプルロール！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_005:011A",
+   "offset": 282,
+   "length": 36,
+   "jp": "トリプルって…すげぇ分厚そうだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_005:0149",
+   "offset": 329,
+   "length": 62,
+   "jp": "よく見ると結構いい情報が載ってるな。{br}まほが見たら喜びそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/02_04/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_007:001A",
+   "offset": 26,
+   "length": 38,
+   "jp": "日除けのための屋根が{br}設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_007:0047",
+   "offset": 71,
+   "length": 72,
+   "jp": "これで直射日光を浴びて{br}気分が悪くなっても休む場所には{br}困らないだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_007:009A",
+   "offset": 154,
+   "length": 96,
+   "jp": "ここだけ屋根をつけるならいっそ{br}オープンドームみたいに開閉できる{br}屋根だったらカッコイイのに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_007:0101",
+   "offset": 257,
+   "length": 48,
+   "jp": "まぁそこまで予算がなかったとは{br}思うんだけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_007:013C",
+   "offset": 316,
+   "length": 40,
+   "jp": "半透明なブルーの屋根が{br}設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

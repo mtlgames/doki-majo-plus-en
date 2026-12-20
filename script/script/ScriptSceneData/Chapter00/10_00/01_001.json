@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_00/01_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:001E",
+   "offset": 30,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:0023",
+   "offset": 35,
+   "length": 40,
+   "jp": "お兄さん？{br}リボンに興味があるんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:0056",
+   "offset": 86,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:005B",
+   "offset": 91,
+   "length": 46,
+   "jp": "お兄さん。{br}このリボンかわいいと思いませんか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:0099",
+   "offset": 153,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:009E",
+   "offset": 158,
+   "length": 44,
+   "jp": "えへへへ。{br}このリボン、お気に入りなんです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:00D5",
+   "offset": 213,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_001:00DA",
+   "offset": 218,
+   "length": 74,
+   "jp": "お兄さん。{br}リボンはもういいからネコちゃんを{br}なでなでしてあげてください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/10_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/10_001:001E",
+   "offset": 30,
+   "length": 26,
+   "jp": "一体だれがこんなことを…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/10_001:0043",
+   "offset": 67,
+   "length": 58,
+   "jp": "それにしても節操がないな…。{br}お札ならなんでもいいのかよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/10_001:0088",
+   "offset": 136,
+   "length": 24,
+   "jp": "さっさとはがしちまうか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_06/00_016.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_016:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "こちら側とキッチンをわける{br}カーテンが束ねられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_016:0057",
+   "offset": 87,
+   "length": 98,
+   "jp": "あのカーテンが閉められたところは{br}見たことないが、いったいどういう時に{br}閉められているのだろうか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_016:00C4",
+   "offset": 196,
+   "length": 80,
+   "jp": "キッチンを隔てているカーテンも{br}ピンク色などかわいい色や{br}形にしているんだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_016:011B",
+   "offset": 283,
+   "length": 66,
+   "jp": "こういうところでも店の雰囲気を{br}出すように気をつけているのだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_016:0168",
+   "offset": 360,
+   "length": 60,
+   "jp": "厨房を仕切るカーテンがあるが{br}特に気にすることはないだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_501.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_501:0027",
+   "offset": 39,
+   "length": 50,
+   "jp": "あら？　急にどうしたの？{br}西村クンらしくないわね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_501:006D",
+   "offset": 109,
+   "length": 54,
+   "jp": "先生、そんなふうに{br}呼ばれたくないわ。{br}だから…ね…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_501:00B7",
+   "offset": 183,
+   "length": 54,
+   "jp": "もう…先生の話、{br}聞いてなかったのね？{br}困った子ね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

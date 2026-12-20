@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_07/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_006:001C",
+   "offset": 28,
+   "length": 32,
+   "jp": "クレーンゲームが設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_006:0055",
+   "offset": 85,
+   "length": 72,
+   "jp": "これはスウィーツ・アイランドですに。{br}アームの弱さに定評があるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_006:00C6",
+   "offset": 198,
+   "length": 88,
+   "jp": "このスウィーツ・アイランドは{br}かなりのテクニックがないと{br}ほとんど成功しないのですが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_006:012A",
+   "offset": 298,
+   "length": 18,
+   "jp": "挑戦するですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_006:0143",
+   "offset": 323,
+   "length": 10,
+   "jp": "しねぇよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_006:0164",
+   "offset": 356,
+   "length": 46,
+   "jp": "アームの弱いクレーンゲームが{br}設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

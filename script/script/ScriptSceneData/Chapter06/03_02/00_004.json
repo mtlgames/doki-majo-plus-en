@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_02/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:0029",
+   "offset": 41,
+   "length": 40,
+   "jp": "ワルイ薬局のマスコットが{br}置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:005C",
+   "offset": 92,
+   "length": 10,
+   "jp": "マスコット",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:0067",
+   "offset": 103,
+   "length": 30,
+   "jp": "余がワルイ薬局のマスコットだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "マスコット",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=47 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:008C",
+   "offset": 140,
+   "length": 24,
+   "jp": "なっ！？　しゃべった！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:00AF",
+   "offset": 175,
+   "length": 10,
+   "jp": "マスコット",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:00BA",
+   "offset": 186,
+   "length": 8,
+   "jp": "………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "マスコット",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=47 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:00C9",
+   "offset": 201,
+   "length": 40,
+   "jp": "しゃべったと思ったけど、{br}気のせいか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_004:00FC",
+   "offset": 252,
+   "length": 54,
+   "jp": "薬局のマスコットが消えてる…{br}どこに行っちまったんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

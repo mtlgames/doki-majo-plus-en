@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_510.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_510:0036",
+   "offset": 54,
+   "length": 34,
+   "jp": "ええ。先生も西村クンのこと好きよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_510:0067",
+   "offset": 103,
+   "length": 34,
+   "jp": "情熱的なのね？{br}先生、うれしいわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_510:0098",
+   "offset": 152,
+   "length": 80,
+   "jp": "何度も言ってくれるのは{br}うれしいけど…そういうのは{br}１回だけのほうが格好いいわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_510:0113",
+   "offset": 275,
+   "length": 42,
+   "jp": "ふふ。ありがとう。{br}なかなか情熱的なのね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_510:0151",
+   "offset": 337,
+   "length": 70,
+   "jp": "あらあら、２回も言われたら{br}答えなくちゃいけないわね。{br}先生も好きよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_510:01A6",
+   "offset": 422,
+   "length": 60,
+   "jp": "そう何度も言っちゃダメよ。{br}そういう言葉は大事にしないとね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

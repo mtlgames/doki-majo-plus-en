@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_07/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:0029",
+   "offset": 41,
+   "length": 32,
+   "jp": "クレーンゲームが設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:0062",
+   "offset": 98,
+   "length": 72,
+   "jp": "これはスウィーツ・アイランドですに。{br}アームの弱さに定評があるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:00D3",
+   "offset": 211,
+   "length": 88,
+   "jp": "このスウィーツ・アイランドは{br}かなりのテクニックがないと{br}ほとんど成功しないのですが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:0137",
+   "offset": 311,
+   "length": 18,
+   "jp": "挑戦するですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:0150",
+   "offset": 336,
+   "length": 10,
+   "jp": "しねぇよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:0171",
+   "offset": 369,
+   "length": 46,
+   "jp": "アームの弱いクレーンゲームが{br}設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:01BD",
+   "offset": 445,
+   "length": 30,
+   "jp": "クレーンゲームが置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=49 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:01E6",
+   "offset": 486,
+   "length": 54,
+   "jp": "そういえば、れんげが{br}アームが弱いとか言ってた様な…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=54 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_006:0227",
+   "offset": 551,
+   "length": 48,
+   "jp": "クレーンゲームはアームが弱いので{br}注意が必要だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=59 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

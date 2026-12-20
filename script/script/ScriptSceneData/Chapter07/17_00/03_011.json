@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/17_00/03_011.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/17_00/03_011:001C",
+   "offset": 28,
+   "length": 52,
+   "jp": "あやめがオレに何かしてほしい{br}ようなこと言ってたな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/17_00/03_011:0057",
+   "offset": 87,
+   "length": 62,
+   "jp": "よくわからないけど、{br}早く何かをしたほうがいい{br}予感がする…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/17_00/03_011:00B2",
+   "offset": 178,
+   "length": 84,
+   "jp": "あーたん。{br}れんげどんのゲーム的直感が早く行動{br}したほうが良いといっているですよ～。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/17_00/03_011:010D",
+   "offset": 269,
+   "length": 64,
+   "jp": "早く行動しろ言ったってな…。{br}あやめのヤツ、何しようとしてんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

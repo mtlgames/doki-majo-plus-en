@@ -1,0 +1,66 @@
+{
+ "source": "_Data/ItemData/Data/ItemCaption_03.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:ItemCaption_03:000C",
+   "offset": 12,
+   "length": 62,
+   "jp": "{c_def}サクラ姫と８つの桃{br}{nl}幼い少女が好みそうな{nl}かわいらしい絵本。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0 item_id=0"
+  },
+  {
+   "id": "t:ItemCaption_03:0052",
+   "offset": 82,
+   "length": 62,
+   "jp": "{c_def}あやめの趣味？{br}{nl}どうやら、かわいらしいものが{nl}好きなようだ。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1 item_id=1"
+  },
+  {
+   "id": "t:ItemCaption_03:0098",
+   "offset": 152,
+   "length": 64,
+   "jp": "{c_def}ルル{br}{nl}浄化されかけたルル様…。{nl}やはり天使ではないのだろうか？",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2 item_id=0"
+  },
+  {
+   "id": "t:ItemCaption_03:00E0",
+   "offset": 224,
+   "length": 53,
+   "jp": "{c_def}あやめのスタンプカード{br}{nl}これで常連街道まっしぐら！",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=3 item_id=6"
+  },
+  {
+   "id": "t:ItemCaption_03:011D",
+   "offset": 285,
+   "length": 64,
+   "jp": "{c_def}メイドさんの写真{br}{nl}ターゲットの{nl}変わり果てた姿が映っている…。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=4 item_id=0"
+  }
+ ]
+}

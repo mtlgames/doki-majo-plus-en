@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter08/18_00/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_008:0016",
+   "offset": 22,
+   "length": 56,
+   "jp": "カタツムリがかわいすぎて{br}きあらなんかどうでもいいぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_008:0086",
+   "offset": 134,
+   "length": 26,
+   "jp": "どう見てもカタツムリだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_008:00AB",
+   "offset": 171,
+   "length": 36,
+   "jp": "おなか…{br}すべすべでやわらかいな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/18_00/00_008:00DF",
+   "offset": 223,
+   "length": 42,
+   "jp": "ひっ…！　おなか…動いて…{br}ダ、ダメェ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

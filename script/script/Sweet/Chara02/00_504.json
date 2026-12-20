@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_504.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_504:0027",
+   "offset": 39,
+   "length": 40,
+   "jp": "にに！{br}それはれんげどんのことなのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_504:0063",
+   "offset": 99,
+   "length": 62,
+   "jp": "あーたんも段々と、{br}れんげどんのことが{br}わかってきたのですに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_504:00B5",
+   "offset": 181,
+   "length": 42,
+   "jp": "にー。そう呼ばれるのは{br}嬉しいのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

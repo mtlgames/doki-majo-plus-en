@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_05/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_003:001A",
+   "offset": 26,
+   "length": 52,
+   "jp": "天井は一部の焦げ跡を除けば{br}割とキレイなほうだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_003:0055",
+   "offset": 85,
+   "length": 76,
+   "jp": "他の教室と比べると汚れてるのは{br}実験とかして煙がたったりするから{br}だろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_003:00AC",
+   "offset": 172,
+   "length": 74,
+   "jp": "あ、あの焦げ跡、この前オレが{br}やっちまったときのか？{br}まだ直ってないのか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_003:00FD",
+   "offset": 253,
+   "length": 80,
+   "jp": "理科室は直しても直しても{br}すぐ汚れちまうから、掃除するヤツも{br}あきらめてるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_003:0154",
+   "offset": 340,
+   "length": 80,
+   "jp": "まぁ、床や壁ならなんとかなるかも{br}しれないけど、天井はちょっと{br}やり辛いからな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_003:01AF",
+   "offset": 431,
+   "length": 64,
+   "jp": "天井には黒いシミや焦げ跡らしきものが{br}結構たくさんあって目立つ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

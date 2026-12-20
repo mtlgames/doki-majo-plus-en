@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/02_02/01_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:001E",
+   "offset": 30,
+   "length": 50,
+   "jp": "グラウンドの整地をするための{br}道具が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:006D",
+   "offset": 109,
+   "length": 42,
+   "jp": "おお！！{br}これが噂の幸せのトンボですねー！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:009E",
+   "offset": 158,
+   "length": 28,
+   "jp": "それはトンボ違いだろうが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:00CF",
+   "offset": 207,
+   "length": 52,
+   "jp": "グラウンドの整地をするための{br}トンボが置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:010A",
+   "offset": 266,
+   "length": 34,
+   "jp": "さすがにこれが飛んだら大騒ぎだろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:0137",
+   "offset": 311,
+   "length": 52,
+   "jp": "グラウンドの整地をするための{br}トンボが置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_005:0172",
+   "offset": 370,
+   "length": 34,
+   "jp": "さすがにこれが飛んだら大騒ぎだろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

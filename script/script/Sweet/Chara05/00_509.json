@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_509:0027",
+   "offset": 39,
+   "length": 52,
+   "jp": "はぁい！　メリィたん、{br}どこまでもついていくですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_509:006A",
+   "offset": 106,
+   "length": 38,
+   "jp": "メリィ、{br}どこまでもついていきますぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_509:009F",
+   "offset": 159,
+   "length": 50,
+   "jp": "メリィたんの言葉がぁ、{br}信じられないんですかぁ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

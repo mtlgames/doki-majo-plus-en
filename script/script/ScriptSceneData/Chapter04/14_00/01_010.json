@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/14_00/01_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:0035",
+   "offset": 53,
+   "length": 6,
+   "jp": "うっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:0042",
+   "offset": 66,
+   "length": 44,
+   "jp": "やべっ！{br}ケガしてるところを触っちまった…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:0079",
+   "offset": 121,
+   "length": 60,
+   "jp": "ゆーまが痛がるから{br}このあたりは触らないように{br}しないとな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:00C0",
+   "offset": 192,
+   "length": 26,
+   "jp": "ゆーまの腕にはケガがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:00E1",
+   "offset": 225,
+   "length": 32,
+   "jp": "触らないように注意しないとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:010C",
+   "offset": 268,
+   "length": 24,
+   "jp": "ゆーまの腕にケガがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:012B",
+   "offset": 299,
+   "length": 46,
+   "jp": "なんでだろう…{br}守ってあげたい気分になるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:0166",
+   "offset": 358,
+   "length": 18,
+   "jp": "ゆーまのケガだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/01_010:017F",
+   "offset": 383,
+   "length": 42,
+   "jp": "言ってくれれば{br}オレが治療してやるのに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

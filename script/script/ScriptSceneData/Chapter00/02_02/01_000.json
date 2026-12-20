@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/02_02/01_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_000:001E",
+   "offset": 30,
+   "length": 30,
+   "jp": "体育倉庫前（シーン）ですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

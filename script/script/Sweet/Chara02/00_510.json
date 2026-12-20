@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_510.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_510:0031",
+   "offset": 49,
+   "length": 48,
+   "jp": "うにー。あーたんじゃなくちゃ{br}ダメなのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_510:0070",
+   "offset": 112,
+   "length": 52,
+   "jp": "れんげどんには{br}あーたんじゃなくちゃ{br}ダメなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_510:00B3",
+   "offset": 179,
+   "length": 46,
+   "jp": "何度も同じこというのは{br}恥ずかしいのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_510:010C",
+   "offset": 268,
+   "length": 32,
+   "jp": "うに？　なにがダメなのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_510:0140",
+   "offset": 320,
+   "length": 68,
+   "jp": "ににー。{br}なにがダメなのか、れんげどんには{br}さっぱりなのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_510:0198",
+   "offset": 408,
+   "length": 58,
+   "jp": "あーたんが何を言いたいのか{br}れんげどんにはわからんとです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

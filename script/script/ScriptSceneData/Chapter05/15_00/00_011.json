@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/15_00/00_011.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:0023",
+   "offset": 35,
+   "length": 66,
+   "jp": "ふふっ、揉んでくれるのかしら？{br}先生すぐに硬くなっちゃうのよね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:0088",
+   "offset": 136,
+   "length": 24,
+   "jp": "あら？　揉んでくれるの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:00B0",
+   "offset": 176,
+   "length": 22,
+   "jp": "西村クン、上手なのね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:00DD",
+   "offset": 221,
+   "length": 12,
+   "jp": "いい感じよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:00F9",
+   "offset": 249,
+   "length": 22,
+   "jp": "西村クン、上手なのね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:011F",
+   "offset": 287,
+   "length": 26,
+   "jp": "忘れられなくなっちゃう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:015B",
+   "offset": 347,
+   "length": 16,
+   "jp": "そう…ソコよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=47 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:017B",
+   "offset": 379,
+   "length": 18,
+   "jp": "ん…気持ちいい…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_011:019D",
+   "offset": 413,
+   "length": 16,
+   "jp": "あン…いいわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=59 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

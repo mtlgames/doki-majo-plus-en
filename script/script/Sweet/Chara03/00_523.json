@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_523.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_523:0022",
+   "offset": 34,
+   "length": 40,
+   "jp": "なっ！？{br}なにを…なにを言っている…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_523:005E",
+   "offset": 94,
+   "length": 56,
+   "jp": "す、するわけがないだろう！{br}もう少し考えて発言しろっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_523:00A5",
+   "offset": 165,
+   "length": 72,
+   "jp": "キ、キミがあたしのご主人さまなら…{br}してやらなくもないが…。だ、だが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/01_06/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_006:001E",
+   "offset": 30,
+   "length": 22,
+   "jp": "この先に図書室がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_006:003B",
+   "offset": 59,
+   "length": 90,
+   "jp": "正確には図書室の壁だけどな。{br}それにしても図書室なんて、{br}あまり行ったことなかったよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_006:00A0",
+   "offset": 160,
+   "length": 36,
+   "jp": "大量の本を持ってる生徒が歩いている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_006:00CB",
+   "offset": 203,
+   "length": 40,
+   "jp": "すげぇ、１０冊以上{br}重ねて持ってるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_006:00FE",
+   "offset": 254,
+   "length": 30,
+   "jp": "渡り廊下の先には図書室がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_006:0127",
+   "offset": 295,
+   "length": 30,
+   "jp": "渡り廊下の先には図書室がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

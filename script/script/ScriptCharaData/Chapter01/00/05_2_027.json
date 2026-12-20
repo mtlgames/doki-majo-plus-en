@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/05_2_027.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_027:0031",
+   "offset": 49,
+   "length": 14,
+   "jp": "ポンポンだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_027:004A",
+   "offset": 74,
+   "length": 14,
+   "jp": "ポンポンだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_027:0063",
+   "offset": 99,
+   "length": 14,
+   "jp": "ポンポンだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_027:0080",
+   "offset": 128,
+   "length": 14,
+   "jp": "ポンポンだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

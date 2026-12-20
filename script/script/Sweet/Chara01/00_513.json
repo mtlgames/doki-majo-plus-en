@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_513:0027",
+   "offset": 39,
+   "length": 18,
+   "jp": "な、なによ急に…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_513:0048",
+   "offset": 72,
+   "length": 38,
+   "jp": "て、照れるじゃない…。{br}やめてよね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_513:0082",
+   "offset": 130,
+   "length": 48,
+   "jp": "何度も言わないでよね…。{br}恥ずかしいんだから…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

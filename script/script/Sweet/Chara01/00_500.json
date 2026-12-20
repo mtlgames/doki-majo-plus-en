@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_500.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_500:0027",
+   "offset": 39,
+   "length": 8,
+   "jp": "なぁに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_500:0043",
+   "offset": 67,
+   "length": 32,
+   "jp": "なぁに？　用があるんじゃないの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_500:0072",
+   "offset": 114,
+   "length": 70,
+   "jp": "なんなの？{br}さっきから呼んでばかりで…。{br}用があるならいいなさいよね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

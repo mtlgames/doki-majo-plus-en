@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/02_12/01_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_12/01_006:001A",
+   "offset": 26,
+   "length": 28,
+   "jp": "噴水前に設置されたベンチだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_12/01_006:0041",
+   "offset": 65,
+   "length": 58,
+   "jp": "昼休みにここで弁当を{br}食べてるカップルが結構いるんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_12/01_006:0082",
+   "offset": 130,
+   "length": 60,
+   "jp": "ただ、ベンチは多くないから{br}競争率がかなり高いらしいけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_12/01_006:00C9",
+   "offset": 201,
+   "length": 56,
+   "jp": "噴水前ではカップルによる{br}ベンチ争奪戦が行われるようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

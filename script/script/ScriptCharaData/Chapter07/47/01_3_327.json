@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter07/47/01_3_327.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter07/47/01_3_327:0007",
+   "offset": 7,
+   "length": 64,
+   "jp": "掲示板に貼られている{br}部員募集のポスターの紙を{br}じっと見ている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/47/01_3_327:004E",
+   "offset": 78,
+   "length": 34,
+   "jp": "そんなにこの部活が{br}気になるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

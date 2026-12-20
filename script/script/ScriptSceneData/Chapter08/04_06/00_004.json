@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter08/04_06/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:002E",
+   "offset": 46,
+   "length": 10,
+   "jp": "床萌えー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:0043",
+   "offset": 67,
+   "length": 20,
+   "jp": "崖が壁を作っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:0062",
+   "offset": 98,
+   "length": 60,
+   "jp": "うーん、{br}こっちが沈んだんだか{br}向こうが飛び出したんだか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:00A9",
+   "offset": 169,
+   "length": 40,
+   "jp": "明日あたり{br}向こうがへこんでたりしてな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:00DC",
+   "offset": 220,
+   "length": 22,
+   "jp": "そこそこの高さの崖だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:010F",
+   "offset": 271,
+   "length": 32,
+   "jp": "ちょっとがんばれば登れそうだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:013A",
+   "offset": 314,
+   "length": 58,
+   "jp": "崖を登ってるマッチョな{br}２人組はいないし、叫んでもないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter08/04_06/00_004:017F",
+   "offset": 383,
+   "length": 10,
+   "jp": "床萌えー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

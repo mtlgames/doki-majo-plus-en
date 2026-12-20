@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_02/00_011.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_011:001A",
+   "offset": 26,
+   "length": 26,
+   "jp": "商店街のゲームセンターだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_011:003B",
+   "offset": 59,
+   "length": 68,
+   "jp": "商店街のって言っても{br}ここ以外にゲームセンターって{br}ないんだけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_011:008A",
+   "offset": 138,
+   "length": 54,
+   "jp": "やたらとポスターが貼ってあるな。{br}すごい宣伝意欲だ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_02/00_011:00CB",
+   "offset": 203,
+   "length": 52,
+   "jp": "ゲームセンター、{br}ＳＵＰＥＲＧＡＭＥＣＬＵＢがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_07/00_013.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:002E",
+   "offset": 46,
+   "length": 56,
+   "jp": "ここにはゲーセンのスケジュールが{br}書かれているのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:006D",
+   "offset": 109,
+   "length": 40,
+   "jp": "大会とかは{br}しばらくやらないみたいだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:00A1",
+   "offset": 161,
+   "length": 68,
+   "jp": "だからといって油断はできないのです！{br}れんげどんは常に精進せねば！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:00EC",
+   "offset": 236,
+   "length": 24,
+   "jp": "そ、そうか…がんばれよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:011B",
+   "offset": 283,
+   "length": 34,
+   "jp": "ゲームセンターのスケジュール表だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:0156",
+   "offset": 342,
+   "length": 30,
+   "jp": "次の大会が待ち遠しいのですよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_013:018B",
+   "offset": 395,
+   "length": 40,
+   "jp": "ゲームセンターの{br}スケジュール表がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

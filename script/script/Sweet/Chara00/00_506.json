@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_506.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_506:0027",
+   "offset": 39,
+   "length": 18,
+   "jp": "あ、アクジさん…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_506:004D",
+   "offset": 77,
+   "length": 40,
+   "jp": "あの…それ{br}まほのことじゃないですよね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_506:0084",
+   "offset": 132,
+   "length": 38,
+   "jp": "ひゃあ！{br}マッホマンじゃありません～！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

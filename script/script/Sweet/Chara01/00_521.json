@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_521:0027",
+   "offset": 39,
+   "length": 84,
+   "jp": "ちいさいって、なにが…？{br}って、まさか…へ、ヘンタイ！！{br}それに失礼よ！　バカッ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_521:008F",
+   "offset": 143,
+   "length": 62,
+   "jp": "ヘンタイ！{br}それ以上言わないでよね！{br}気にしてるんだからっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_521:00E1",
+   "offset": 225,
+   "length": 38,
+   "jp": "しつこいわね…。{br}なんなのよ、もう！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/33/01_3_524.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/33/01_3_524:0016",
+   "offset": 22,
+   "length": 48,
+   "jp": "とこから繋がっているか{br}わからないロープがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/33/01_3_524:004D",
+   "offset": 77,
+   "length": 64,
+   "jp": "上のほうにロープを縛るところなんて{br}なかった気がしたんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/33/01_3_524:0098",
+   "offset": 152,
+   "length": 46,
+   "jp": "さっきの逆パンダ、{br}なんか楽しそうだったな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/33/01_3_524:00CD",
+   "offset": 205,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/33/01_3_524:00DE",
+   "offset": 222,
+   "length": 86,
+   "jp": "い、いや別にオレもターザンごっこして{br}あ～あぁ～！{br}とかいいたいわけじゃないからな！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

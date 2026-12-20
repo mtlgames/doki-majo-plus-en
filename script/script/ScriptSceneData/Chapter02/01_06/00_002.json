@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/01_06/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_002:001E",
+   "offset": 30,
+   "length": 54,
+   "jp": "ん？　壁に黒いシミがあるな…。{br}こんなの前にあったか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_002:005F",
+   "offset": 95,
+   "length": 28,
+   "jp": "壁には黒いシミがついている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_002:0082",
+   "offset": 130,
+   "length": 78,
+   "jp": "このシミ、こすると消えるな…。{br}もしかして鉛筆とかで{br}描かれたんじゃないのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_002:00DB",
+   "offset": 219,
+   "length": 38,
+   "jp": "渡り廊下の壁には{br}落書きがされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/01_06/00_002:010C",
+   "offset": 268,
+   "length": 38,
+   "jp": "渡り廊下の壁には{br}落書きがされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

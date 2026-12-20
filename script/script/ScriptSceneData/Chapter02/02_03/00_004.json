@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/02_03/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_03/00_004:001A",
+   "offset": 26,
+   "length": 50,
+   "jp": "体育倉庫の床には、{br}特に変わったものはなさそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_03/00_004:0057",
+   "offset": 87,
+   "length": 68,
+   "jp": "石灰とかこぼれてるイメージだったけど{br}意外とキレイにされてるんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/02_03/00_004:00A6",
+   "offset": 166,
+   "length": 40,
+   "jp": "体育倉庫の床は{br}キレイに掃除されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

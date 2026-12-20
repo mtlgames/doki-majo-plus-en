@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/15_00/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_007:0023",
+   "offset": 35,
+   "length": 48,
+   "jp": "この手にぴったりのアレ、{br}早く握らせて欲しいわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_007:007A",
+   "offset": 122,
+   "length": 26,
+   "jp": "ふふふっ、握って欲しいの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_007:00A4",
+   "offset": 164,
+   "length": 32,
+   "jp": "西村クンの…{br}意外と大きいのね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_007:00D4",
+   "offset": 212,
+   "length": 44,
+   "jp": "改まって握手なんて{br}やっぱり恥ずかしいわね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_007:0110",
+   "offset": 272,
+   "length": 22,
+   "jp": "早く先生に握らせて…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

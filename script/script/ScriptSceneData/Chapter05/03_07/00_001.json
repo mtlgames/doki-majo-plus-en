@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_07/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_07/00_001:002E",
+   "offset": 46,
+   "length": 30,
+   "jp": "む、床に興味があるのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_07/00_001:0075",
+   "offset": 117,
+   "length": 54,
+   "jp": "そんなにくまなく探しても{br}コインは落ちてないのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_07/00_001:00B2",
+   "offset": 178,
+   "length": 30,
+   "jp": "別にコインなんか探してねーよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_07/00_001:00E7",
+   "offset": 231,
+   "length": 30,
+   "jp": "床には特になにも落ちていない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter07/38/01_3_536.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_536:0016",
+   "offset": 22,
+   "length": 58,
+   "jp": "体育館の床にはパンダの絵が{br}白線でデカデカと描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_536:0057",
+   "offset": 87,
+   "length": 28,
+   "jp": "うーん…、意外と上手いな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_536:007E",
+   "offset": 126,
+   "length": 64,
+   "jp": "あーあ、またでかく{br}ラクガキしやがって。{br}しょうがねぇなぁ～…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/38/01_3_536:00DF",
+   "offset": 223,
+   "length": 22,
+   "jp": "ふぅ、これでよしっと！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

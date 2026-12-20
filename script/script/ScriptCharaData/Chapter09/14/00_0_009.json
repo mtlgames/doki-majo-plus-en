@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter09/14/00_0_009.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_009:001E",
+   "offset": 30,
+   "length": 90,
+   "jp": "キミ…？　どうしたんだ？　近くを{br}通ったから寄らせてもらったんだが、{br}カギはあいてるし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_009:007F",
+   "offset": 127,
+   "length": 50,
+   "jp": "いくらなんでも{br}カギをかけないなんて、無用心だぞ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_009:00BD",
+   "offset": 189,
+   "length": 30,
+   "jp": "って…なっ、なにを見ている！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_009:00E2",
+   "offset": 226,
+   "length": 40,
+   "jp": "あやめ！？{br}こ、これには深いわけが…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_009:0111",
+   "offset": 273,
+   "length": 46,
+   "jp": "いい訳など聞かん！{br}反省するがいい！　天誅！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_009:015F",
+   "offset": 351,
+   "length": 12,
+   "jp": "ぐはっ…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

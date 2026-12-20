@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_01/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:001A",
+   "offset": 26,
+   "length": 44,
+   "jp": "体育館の床は一見、{br}キレイに見えるのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:004D",
+   "offset": 77,
+   "length": 60,
+   "jp": "ここには部活に燃える生徒たちの{br}熱き汗と涙が染み込んでいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:0090",
+   "offset": 144,
+   "length": 104,
+   "jp": "青春物語の一部のように見ればいいかも{br}しれないけど、聞きようによっては{br}なんか嫌な感じがしなくもない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:0103",
+   "offset": 259,
+   "length": 86,
+   "jp": "小さい時には雑巾がけレースを{br}やらされた記憶があるけど、{br}今はモップがけだけだよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:0160",
+   "offset": 352,
+   "length": 58,
+   "jp": "雑巾がけなんて新学期が始まるとき{br}くらいで普段やんないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:01A1",
+   "offset": 417,
+   "length": 94,
+   "jp": "ふっ…、しかし完全なるちょい悪に{br}なったオレにとってはもはやモップがけ{br}すらやらなくなったが！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_001:020A",
+   "offset": 522,
+   "length": 86,
+   "jp": "体育館の床は何色もラインが{br}引かれていて、いくつかの球技の{br}コートラインを表している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

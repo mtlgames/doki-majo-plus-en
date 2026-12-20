@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_524.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_524:0027",
+   "offset": 39,
+   "length": 36,
+   "jp": "アクジさん。{br}お腹がすいたんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_524:005A",
+   "offset": 90,
+   "length": 58,
+   "jp": "お腹がすいた…んですね。{br}でも、もう少し我慢してください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_524:00A3",
+   "offset": 163,
+   "length": 44,
+   "jp": "今食べると、{br}あとでご飯が食べられませんよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_01/00_009.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_009:002E",
+   "offset": 46,
+   "length": 36,
+   "jp": "一部が真っ黒に{br}なっている机がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_009:005D",
+   "offset": 93,
+   "length": 32,
+   "jp": "なんなんだ？{br}この黒い部分は…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_009:0084",
+   "offset": 132,
+   "length": 42,
+   "jp": "机には数学の公式が{br}びっちり書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_009:00B5",
+   "offset": 181,
+   "length": 48,
+   "jp": "これ、テストの時カンニングに{br}なるんじゃねぇか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_01/00_009:00F0",
+   "offset": 240,
+   "length": 32,
+   "jp": "常時カンニングができる机がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

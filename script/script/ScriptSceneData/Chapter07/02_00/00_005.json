@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_00/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:001A",
+   "offset": 26,
+   "length": 46,
+   "jp": "校舎のほうからは特に人の気配は{br}感じられない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:004F",
+   "offset": 79,
+   "length": 64,
+   "jp": "って、この距離で人の気配を{br}感じられたらある種の達人レベルだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:009A",
+   "offset": 154,
+   "length": 62,
+   "jp": "校舎の女子更衣室あたりの窓を見ると、{br}人影らしきものが見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:00DF",
+   "offset": 223,
+   "length": 64,
+   "jp": "誰か残ってるのか？{br}けど、さっき見たときには{br}誰もいなかった{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:0126",
+   "offset": 294,
+   "length": 10,
+   "jp": "{icon1}{icon2}スッ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:0137",
+   "offset": 311,
+   "length": 68,
+   "jp": "消えた？{br}それとも気のせいだったのか？{br}わからないことだらけだぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_005:0186",
+   "offset": 390,
+   "length": 62,
+   "jp": "見たところ、{br}校舎に不審な点は特にない。{br}いつも通りの校舎だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

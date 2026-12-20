@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_511:0036",
+   "offset": 54,
+   "length": 40,
+   "jp": "アクジさん…。{br}ダメじゃ…ないですっ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_511:006D",
+   "offset": 109,
+   "length": 40,
+   "jp": "アクジさんじゃなきゃ、{br}ダメなんです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_511:00A9",
+   "offset": 169,
+   "length": 46,
+   "jp": "もっと自信を持ってください！{br}ふぁいとですっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_511:0102",
+   "offset": 258,
+   "length": 18,
+   "jp": "え？　あ、あの…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_511:0123",
+   "offset": 291,
+   "length": 36,
+   "jp": "ダ、ダメって…どういう意味ですか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_511:015B",
+   "offset": 347,
+   "length": 50,
+   "jp": "アクジさんはダメじゃないですよ？{br}ふぁいとですっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

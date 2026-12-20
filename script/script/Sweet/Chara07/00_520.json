@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_520:0022",
+   "offset": 34,
+   "length": 34,
+   "jp": "別に。{br}あなたには関係ないことよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_520:0053",
+   "offset": 83,
+   "length": 72,
+   "jp": "……そうでもしなきゃ{br}いけない状況だったのよ…。{br}いえ、なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_520:00AF",
+   "offset": 175,
+   "length": 40,
+   "jp": "けなされているように{br}聞こえるんだけど？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

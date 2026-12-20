@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_505:0027",
+   "offset": 39,
+   "length": 24,
+   "jp": "…なんだ？　気持ち悪い。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_505:0053",
+   "offset": 83,
+   "length": 30,
+   "jp": "その呼び方はやめろ。不愉快だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_505:0080",
+   "offset": 128,
+   "length": 60,
+   "jp": "やめないというのであれば、{br}いっそのこと浄化しても構わんが？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

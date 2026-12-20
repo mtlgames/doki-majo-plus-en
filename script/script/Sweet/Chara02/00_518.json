@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_518.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_518:0027",
+   "offset": 39,
+   "length": 44,
+   "jp": "スティック…？{br}マイコントローラーですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_518:0062",
+   "offset": 98,
+   "length": 46,
+   "jp": "あーたんのコントローラーは{br}どんなのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_518:00A4",
+   "offset": 164,
+   "length": 62,
+   "jp": "にー…。見せてくれないのです…。{br}あーたん、意地悪なのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

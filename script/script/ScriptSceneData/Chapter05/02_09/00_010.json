@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/02_09/00_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/02_09/00_010:001A",
+   "offset": 26,
+   "length": 32,
+   "jp": "ジャンクフードの店の看板がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/02_09/00_010:0045",
+   "offset": 69,
+   "length": 56,
+   "jp": "看板には{br}ＣｏｏｋｉｎｇＭｏｒｎｉｎｇ{br}と書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/02_09/00_010:0084",
+   "offset": 132,
+   "length": 58,
+   "jp": "モーニングって…{br}朝飯にはあまり利用されて{br}ないような…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/02_09/00_010:00C9",
+   "offset": 201,
+   "length": 60,
+   "jp": "昼飯に多く利用されるが、{br}店の名前はクッキングモーニングだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

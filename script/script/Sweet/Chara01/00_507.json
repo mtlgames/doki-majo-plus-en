@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_507:0036",
+   "offset": 54,
+   "length": 54,
+   "jp": "も、もう…冗談はやめてよね…。{br}恥ずかしいんだから…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_507:007B",
+   "offset": 123,
+   "length": 18,
+   "jp": "…あ、ありがとう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_507:009C",
+   "offset": 156,
+   "length": 40,
+   "jp": "アクジも…その…{br}か、格好いいわ…よ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_507:00EA",
+   "offset": 234,
+   "length": 20,
+   "jp": "なっ…！　なにを…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_507:0112",
+   "offset": 274,
+   "length": 50,
+   "jp": "な、何度も言わないでよね！{br}恥ずかしいんだから！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_507:0153",
+   "offset": 339,
+   "length": 40,
+   "jp": "そんなこと言ったって{br}なにもでないわよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

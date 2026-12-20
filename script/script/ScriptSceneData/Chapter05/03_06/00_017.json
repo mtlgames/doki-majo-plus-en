@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_06/00_017.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_017:0016",
+   "offset": 22,
+   "length": 34,
+   "jp": "カーテンがつけられている柱がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_017:003F",
+   "offset": 63,
+   "length": 80,
+   "jp": "一見したところ新しい感じがするが{br}よく見ると少し変色してる部分も{br}あったりする。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_017:0096",
+   "offset": 150,
+   "length": 62,
+   "jp": "おそらくキッチンから出る{br}料理の煙で変色してしまったのだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_017:00E3",
+   "offset": 227,
+   "length": 44,
+   "jp": "茶色い柱があるが、{br}特に気になることはない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

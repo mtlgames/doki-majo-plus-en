@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/00_011.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_011:003A",
+   "offset": 58,
+   "length": 36,
+   "jp": "イブ先生にまほの様子を聞いてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_011:0079",
+   "offset": 121,
+   "length": 26,
+   "jp": "まほがいるのはベッドだぜ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_011:00B5",
+   "offset": 181,
+   "length": 58,
+   "jp": "小物入れか。{br}中身が気になるが{br}今はそんな場合じゃねぇな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_011:00FA",
+   "offset": 250,
+   "length": 42,
+   "jp": "缶切り！？{br}なんでこんなものが入ってんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/00_011:012F",
+   "offset": 303,
+   "length": 44,
+   "jp": "グラフが入っていたけど…。{br}なんのグラフだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

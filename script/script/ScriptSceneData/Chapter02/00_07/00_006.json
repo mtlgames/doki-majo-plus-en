@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/00_07/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_006:001E",
+   "offset": 30,
+   "length": 40,
+   "jp": "五線が引かれた{br}音楽室専用の黒板がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_006:004D",
+   "offset": 77,
+   "length": 50,
+   "jp": "ん？　なんか縦線が{br}いたるところに書かれてるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_006:008A",
+   "offset": 138,
+   "length": 34,
+   "jp": "五線に縦線が追加された黒板がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_006:00B3",
+   "offset": 179,
+   "length": 36,
+   "jp": "誰かがあみだくじに使ったみたいだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_006:00E2",
+   "offset": 226,
+   "length": 40,
+   "jp": "あみだくじに{br}使われることがある黒板だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/00_07/00_006:0115",
+   "offset": 277,
+   "length": 40,
+   "jp": "あみだくじに{br}使われることがある黒板だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

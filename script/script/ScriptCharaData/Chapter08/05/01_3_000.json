@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/05/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:001B",
+   "offset": 27,
+   "length": 38,
+   "jp": "よし、次はお前だ。{br}頼んだぜ、マリア！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:005F",
+   "offset": 95,
+   "length": 50,
+   "jp": "ええっ！？{br}わ、私…？{br}そんな…まだ心の準備が{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:0098",
+   "offset": 152,
+   "length": 88,
+   "jp": "なんだよ。いつもだったら{br}大魔女だとかなんだとか言って{br}真っ先に飛びついてくるってのに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:00F7",
+   "offset": 247,
+   "length": 34,
+   "jp": "それはそうだけど…ううん、違うわ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:012F",
+   "offset": 303,
+   "length": 64,
+   "jp": "大魔女としての見せ場、こういうときは{br}最後まで取っておくものよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:0176",
+   "offset": 374,
+   "length": 30,
+   "jp": "…へいへい。{br}わかりましたよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/05/01_3_000:01A5",
+   "offset": 421,
+   "length": 48,
+   "jp": "仕方ねぇ。{br}それじゃ、他のヤツから試してみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/02_04/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:001A",
+   "offset": 26,
+   "length": 56,
+   "jp": "あそこの扉を開けると{br}おそらく体育館へ続いているだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:0059",
+   "offset": 89,
+   "length": 52,
+   "jp": "って、今来たばかりなのに{br}なんで曖昧な言い方なんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:0094",
+   "offset": 148,
+   "length": 40,
+   "jp": "…いやボケとかじゃないぞ！？{br}決して！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:00C7",
+   "offset": 199,
+   "length": 86,
+   "jp": "屋上プール…。なんで屋上に{br}プールなんて作ったんだ？{br}まぁ敷地的な問題なんだろうけど。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:0124",
+   "offset": 292,
+   "length": 58,
+   "jp": "それ以外に理想があるとすれば{br}いい景色が見たかったからか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:0165",
+   "offset": 357,
+   "length": 66,
+   "jp": "まぁ、いくら考えても{br}推測の域を出ないんだから{br}考えるだけ無駄か。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:01B2",
+   "offset": 434,
+   "length": 28,
+   "jp": "体育館へ続く出入り口がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_002:01D5",
+   "offset": 469,
+   "length": 88,
+   "jp": "ここまで上がってくるのに{br}なかなかの労力を要するのが{br}一つのデメリットのような気がする。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

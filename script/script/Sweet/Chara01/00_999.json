@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_999.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_999:0016",
+   "offset": 22,
+   "length": 28,
+   "jp": "（おっ、もうこんな時間か…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_999:0039",
+   "offset": 57,
+   "length": 24,
+   "jp": "さてと、そろそろ帰るか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_999:0072",
+   "offset": 114,
+   "length": 70,
+   "jp": "あれ？　帰っちゃうの？{br}せっかくだから{br}ご飯でも食べていけばいいのに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_999:00BF",
+   "offset": 191,
+   "length": 56,
+   "jp": "そういうわけにはいかねーよ。{br}おばさんにも迷惑だろうし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_999:0108",
+   "offset": 264,
+   "length": 58,
+   "jp": "もうっ、ちょい悪のくせに{br}そういうところは律儀なんだから。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_999:0149",
+   "offset": 329,
+   "length": 58,
+   "jp": "それこそがちょい悪道！　なんてな。{br}じゃあまたな、マリア。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

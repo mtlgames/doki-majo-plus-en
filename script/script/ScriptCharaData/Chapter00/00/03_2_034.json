@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/00/03_2_034.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:001E",
+   "offset": 30,
+   "length": 34,
+   "jp": "ジャージが無造作にかけられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:004B",
+   "offset": 75,
+   "length": 46,
+   "jp": "そう言えば、{br}担任もこのジャージだったよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:0080",
+   "offset": 128,
+   "length": 42,
+   "jp": "先生と生徒が同じジャージって{br}珍しいよな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:00B1",
+   "offset": 177,
+   "length": 32,
+   "jp": "………誰に聞いてるんだろうな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:00DC",
+   "offset": 220,
+   "length": 36,
+   "jp": "ジャージがロッカーにかけられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:0107",
+   "offset": 263,
+   "length": 30,
+   "jp": "下のみなのは…なんでだろうな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:0130",
+   "offset": 304,
+   "length": 36,
+   "jp": "ジャージがロッカーにかけられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/03_2_034:015B",
+   "offset": 347,
+   "length": 30,
+   "jp": "下のみなのは…なんでだろうな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

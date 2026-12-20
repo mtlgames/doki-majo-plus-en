@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/11_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/11_001:0021",
+   "offset": 33,
+   "length": 54,
+   "jp": "魔法陣の中を円を描くように{br}ぐりぐり擦るがいいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/11_001:0068",
+   "offset": 104,
+   "length": 54,
+   "jp": "魔法陣の中を円を描くように{br}ぐりぐり擦るがいいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/11_001:00AF",
+   "offset": 175,
+   "length": 54,
+   "jp": "魔法陣の中を円を描くように{br}ぐりぐり擦るがいいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

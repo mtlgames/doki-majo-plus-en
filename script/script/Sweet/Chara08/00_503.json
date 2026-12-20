@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_503.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_503:0027",
+   "offset": 39,
+   "length": 20,
+   "jp": "それがどうかしたの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_503:004F",
+   "offset": 79,
+   "length": 30,
+   "jp": "悪い…？{br}別に人それぞれだし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_503:007C",
+   "offset": 124,
+   "length": 38,
+   "jp": "…しつこい。{br}嫌味にしかきこえないし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

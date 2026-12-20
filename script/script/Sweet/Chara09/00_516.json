@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_516:0022",
+   "offset": 34,
+   "length": 72,
+   "jp": "い、いつから{br}そんな趣味になったのですか？{br}ルル様はびっくりなのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_516:0079",
+   "offset": 121,
+   "length": 24,
+   "jp": "ち、近寄るな、なのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_516:00A5",
+   "offset": 165,
+   "length": 62,
+   "jp": "うぅ…シモベがおかしいのです…。{br}どうしちゃったのですかー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

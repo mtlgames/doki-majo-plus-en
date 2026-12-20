@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter09/14/00_0_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:003B",
+   "offset": 59,
+   "length": 62,
+   "jp": "シモベよ、{br}ついに見つけてしまいましたか…。{br}心して聞くです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:0085",
+   "offset": 133,
+   "length": 100,
+   "jp": "ルル様は天使界の任務とは別に、{br}秘密裏にある呪われたＤＶＤを闇に葬る{br}という命令を受けていたのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:00F0",
+   "offset": 240,
+   "length": 72,
+   "jp": "見たものは１週間以内に{br}口に出すのもおそろしいできごとが{br}起こるのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:0144",
+   "offset": 324,
+   "length": 30,
+   "jp": "そのＤＶＤというのがこれです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:016D",
+   "offset": 365,
+   "length": 14,
+   "jp": "やべぇっ…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:0182",
+   "offset": 386,
+   "length": 90,
+   "jp": "って、んなわけあるか！{br}思いっきり最初のほうで{c_p6}萌えーなセリフ{c_def}{br}って言ってただろうが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter09/14/00_0_006:01E8",
+   "offset": 488,
+   "length": 10,
+   "jp": "ったく…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

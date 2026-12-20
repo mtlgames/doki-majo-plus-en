@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_513:0027",
+   "offset": 39,
+   "length": 40,
+   "jp": "あらあら。{br}突然なにを言い出すのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_513:0063",
+   "offset": 99,
+   "length": 20,
+   "jp": "先生と…したいの…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_513:008B",
+   "offset": 139,
+   "length": 32,
+   "jp": "もう…そんなに言われたら…ね…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

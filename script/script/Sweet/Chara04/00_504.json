@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_504.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_504:0036",
+   "offset": 54,
+   "length": 58,
+   "jp": "かわいいだなんてそんな…。{br}でも、ありがとうございます…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_504:007F",
+   "offset": 127,
+   "length": 82,
+   "jp": "なぜでしょう…。西村さんに{br}そう言われると、嬉しいと思ってしまう{br}ボクがいます…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_504:00E5",
+   "offset": 229,
+   "length": 62,
+   "jp": "あの…あんまり{br}言わないでください…。{br}恥ずかしいですから…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_504:014E",
+   "offset": 334,
+   "length": 34,
+   "jp": "西村さん、からかわないでください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_504:0184",
+   "offset": 388,
+   "length": 54,
+   "jp": "やめてください。{br}そういうこと言われるのはちょっと…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_504:01C9",
+   "offset": 457,
+   "length": 80,
+   "jp": "かわいいっていうのは{br}好意かもしれませんがその…{br}すいませんが、やめてください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

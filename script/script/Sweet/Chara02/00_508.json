@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_508.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_508:0036",
+   "offset": 54,
+   "length": 40,
+   "jp": "にー…。{br}そう聞かれると困るのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_508:006D",
+   "offset": 109,
+   "length": 34,
+   "jp": "うに…。{br}も、もちろんなのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_508:009E",
+   "offset": 158,
+   "length": 52,
+   "jp": "そんなこと言わなくても{br}あーたんにはわかるのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_508:00FD",
+   "offset": 253,
+   "length": 38,
+   "jp": "に。{br}それは言わなくてもわかるのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_508:0132",
+   "offset": 306,
+   "length": 64,
+   "jp": "れんげどんとあーたんの心は{br}ゲーム魂でつながっているのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_508:0181",
+   "offset": 385,
+   "length": 66,
+   "jp": "言葉は交わさずとも{br}魂がつながっていれば{br}気持ちは伝わるのですに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

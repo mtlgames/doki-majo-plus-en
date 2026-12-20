@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/28/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/28/01_3_000:0035",
+   "offset": 53,
+   "length": 12,
+   "jp": "シモベよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/28/01_3_000:0048",
+   "offset": 72,
+   "length": 36,
+   "jp": "なんだルル？{br}珍しく神妙な顔をして。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/28/01_3_000:0078",
+   "offset": 120,
+   "length": 70,
+   "jp": "最近、身の危険を感じるのですよ。{br}誰かに見られているような気がして{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/28/01_3_000:00C5",
+   "offset": 197,
+   "length": 38,
+   "jp": "…あいつかな……。{br}いや、まさかな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/28/01_3_000:012A",
+   "offset": 298,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=30 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

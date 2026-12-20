@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/00/08_2_100.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_100:0031",
+   "offset": 49,
+   "length": 80,
+   "jp": "ダメだ…カギがかかってる。{br}扉も頑丈そうだし、{br}無理にやっても開きそうにないぞ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_100:0088",
+   "offset": 136,
+   "length": 64,
+   "jp": "（やっぱり、カギがないとダメか。{br}　保管場所は…職員室だったな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_100:00DD",
+   "offset": 221,
+   "length": 20,
+   "jp": "この鍵で開くはずだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_100:010B",
+   "offset": 267,
+   "length": 14,
+   "jp": "よし、入るぞ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_100:0136",
+   "offset": 310,
+   "length": 66,
+   "jp": "やっぱりいないか。{br}隠れてるわけでもなさそうだし、{br}一体どこへ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

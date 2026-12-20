@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_505:0027",
+   "offset": 39,
+   "length": 84,
+   "jp": "オヤジ天使？{br}はて？　それは誰のことなんでしょう？{br}ルル様にはサッパリなのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_505:008A",
+   "offset": 138,
+   "length": 76,
+   "jp": "せっかく可愛くしてるのですから、{br}もう少しまともなことを{br}言うといいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_505:00EA",
+   "offset": 234,
+   "length": 68,
+   "jp": "こんなにかわいいルル様に向かって{br}オヤジ天使と…しつこいのですよー！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

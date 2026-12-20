@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_507:0031",
+   "offset": 49,
+   "length": 44,
+   "jp": "そんなこと言っても、{br}なにもでないのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_507:0071",
+   "offset": 113,
+   "length": 76,
+   "jp": "……あ、ありがとなのですっ。{br}い、一応はお礼を言っとこうかと{br}思いまして…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_507:00D1",
+   "offset": 209,
+   "length": 50,
+   "jp": "シ、シモベ…。{br}もう少し恥じらいをもつのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_507:0129",
+   "offset": 297,
+   "length": 76,
+   "jp": "な…なにをいきなり…。{br}そ、そんなこと言われても…{br}ルル様は困るのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_507:0189",
+   "offset": 393,
+   "length": 36,
+   "jp": "シモベも…{br}か、格好いいのですよ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_507:01BC",
+   "offset": 444,
+   "length": 40,
+   "jp": "な、何度も言われると{br}照れるのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

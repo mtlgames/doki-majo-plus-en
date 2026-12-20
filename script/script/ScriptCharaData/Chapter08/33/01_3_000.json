@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/33/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/33/01_3_000:00E8",
+   "offset": 232,
+   "length": 40,
+   "jp": "ん？　向こうから走ってくるのは{br}紫仔…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=49 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/33/01_3_000:0138",
+   "offset": 312,
+   "length": 34,
+   "jp": "はぁい、西村くん。{br}じゃあまたね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=60 wflag=26 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/33/01_3_000:016F",
+   "offset": 367,
+   "length": 20,
+   "jp": "……行っちまったよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=66 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/33/01_3_000:018A",
+   "offset": 394,
+   "length": 48,
+   "jp": "トレーニングか？{br}このクソ暑いのによくやるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=69 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_998.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_998:0009",
+   "offset": 9,
+   "length": 66,
+   "jp": "さて、まほの部屋に{br}長居しててもなんだし…{br}そろそろ戻るとするか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_998:0052",
+   "offset": 82,
+   "length": 16,
+   "jp": "自分の部屋へ戻る",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_998:0063",
+   "offset": 99,
+   "length": 20,
+   "jp": "まほと一緒にいたい！",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_998:007E",
+   "offset": 126,
+   "length": 28,
+   "jp": "それじゃあ、そろそろ戻るわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_998:00A1",
+   "offset": 161,
+   "length": 38,
+   "jp": "はいっ。{br}まほもお勉強をはじめますね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_998:00CE",
+   "offset": 206,
+   "length": 26,
+   "jp": "おう、じゃあまた夕飯時に！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

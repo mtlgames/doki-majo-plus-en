@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_517:0031",
+   "offset": 49,
+   "length": 52,
+   "jp": "ののしるですかに？{br}うにに…ちょっと待つのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_517:0079",
+   "offset": 121,
+   "length": 72,
+   "jp": "まだまだなのです。{br}うに？　違うのですかに？{br}にー…。難しいのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_517:00D0",
+   "offset": 208,
+   "length": 38,
+   "jp": "れんげどんには{br}難しすぎるのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_517:011C",
+   "offset": 284,
+   "length": 50,
+   "jp": "れんげどんにはそんなスキルは{br}ついとらんのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_517:0162",
+   "offset": 354,
+   "length": 22,
+   "jp": "スキル不足なのですに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_517:0187",
+   "offset": 391,
+   "length": 42,
+   "jp": "何度言われても{br}スキルは付加されんとです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

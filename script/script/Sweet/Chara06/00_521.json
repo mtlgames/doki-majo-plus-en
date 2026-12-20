@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_521:0036",
+   "offset": 54,
+   "length": 20,
+   "jp": "もう…見ちゃダメよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_521:005E",
+   "offset": 94,
+   "length": 56,
+   "jp": "こぉら。もう…男の子は{br}すぐにそうやってイっちゃうのね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_521:00A5",
+   "offset": 165,
+   "length": 42,
+   "jp": "そういうことは{br}大きな声でいっちゃダメよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_521:00FA",
+   "offset": 250,
+   "length": 58,
+   "jp": "あらあら、それはどこのことを{br}言ってるのかしら？　ふふっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_521:0148",
+   "offset": 328,
+   "length": 76,
+   "jp": "そうね、でも男の子は{br}すぐ大きくなっちゃうから{br}先生、びっくりしちゃうのよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_521:01A3",
+   "offset": 419,
+   "length": 68,
+   "jp": "西村クンも、あと少ししたら{br}もっと大きくなれるわ。{br}ふふ…楽しみね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

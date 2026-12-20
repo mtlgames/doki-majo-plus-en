@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/05_2_031.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_031:0035",
+   "offset": 53,
+   "length": 50,
+   "jp": "なんで放り出しておくんだ？{br}オレには理解できん…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_031:00A4",
+   "offset": 164,
+   "length": 24,
+   "jp": "ほぅ？　スカートですか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_031:00C8",
+   "offset": 200,
+   "length": 64,
+   "jp": "これを隠しておけばパンツ丸見えな{br}オナゴを観賞できるわけですな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_031:0114",
+   "offset": 276,
+   "length": 18,
+   "jp": "いや、それはない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_031:0152",
+   "offset": 338,
+   "length": 84,
+   "jp": "やはりスカートは単体より{br}履かれているときにふわっと{br}翻った瞬間が一番なのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_031:01CD",
+   "offset": 461,
+   "length": 34,
+   "jp": "想像しただけでよだれが…じゅるっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=56 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

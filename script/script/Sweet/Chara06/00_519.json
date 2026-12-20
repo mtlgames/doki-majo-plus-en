@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_519.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_519:0022",
+   "offset": 34,
+   "length": 34,
+   "jp": "ぱふぱふ…？{br}それってなにかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:0069",
+   "offset": 105,
+   "length": 58,
+   "jp": "あらあら、そうね…。{br}それじゃあ、こっちにいらっしゃい…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:00C3",
+   "offset": 195,
+   "length": 32,
+   "jp": "ふふっ…。西村クン…。いくわよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:00EF",
+   "offset": 239,
+   "length": 10,
+   "jp": "ぱふぱふ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:0105",
+   "offset": 261,
+   "length": 10,
+   "jp": "ぱふぱふ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:011B",
+   "offset": 283,
+   "length": 10,
+   "jp": "ぱふぱふ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:0154",
+   "offset": 340,
+   "length": 34,
+   "jp": "ふふっ、先生の…どうだったかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:017D",
+   "offset": 381,
+   "length": 40,
+   "jp": "ああ、最高だった…！{br}先生、ありがとな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=56 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_519:01D0",
+   "offset": 464,
+   "length": 24,
+   "jp": "もう…ダメよ、西村クン。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=70 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

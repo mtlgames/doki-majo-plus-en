@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_995.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_995:002C",
+   "offset": 44,
+   "length": 80,
+   "jp": "でも、人生ってどうなるか{br}わかったもんじゃないな。{br}だってイブ先生とオレが{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_995:00A2",
+   "offset": 162,
+   "length": 34,
+   "jp": "うふっ！{br}結婚しちゃうんだものね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_995:00F0",
+   "offset": 240,
+   "length": 48,
+   "jp": "これからはイブって呼んで…。{br}ね？　ア、ク、ジ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/05_2_032.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:001A",
+   "offset": 26,
+   "length": 18,
+   "jp": "これって担任のか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:0065",
+   "offset": 101,
+   "length": 82,
+   "jp": "ジャージですかー。{br}もっと色気のある…たとえば{br}ブルマなんかはどこでしょうかねぇ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:00BE",
+   "offset": 190,
+   "length": 24,
+   "jp": "おまえ…なに言ってんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:0102",
+   "offset": 258,
+   "length": 76,
+   "jp": "ブルマはすでに{br}過去の遺物なのでしょうかねぇ？{br}嘆かわしいことなのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:0155",
+   "offset": 341,
+   "length": 28,
+   "jp": "いや…だからなに言ってんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:019D",
+   "offset": 413,
+   "length": 50,
+   "jp": "まぁ、ジャージも{br}ありっちゃあ、ありですけどねぇ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=49 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_032:01DB",
+   "offset": 475,
+   "length": 28,
+   "jp": "おまえはなんでもありだろ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

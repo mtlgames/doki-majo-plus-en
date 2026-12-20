@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_503.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_503:0027",
+   "offset": 39,
+   "length": 24,
+   "jp": "誰がヒステリーですか！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_503:0053",
+   "offset": 83,
+   "length": 36,
+   "jp": "もう！　なんなのよ！{br}失礼じゃない！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_503:008B",
+   "offset": 139,
+   "length": 54,
+   "jp": "何度も何度も言わないでよね！{br}どういうつもりなのよ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

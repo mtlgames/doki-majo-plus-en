@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_06/00_018.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_018:001A",
+   "offset": 26,
+   "length": 48,
+   "jp": "レジの後ろには料理を{br}作るためのキッチンがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_018:0051",
+   "offset": 81,
+   "length": 42,
+   "jp": "キッチンていつも{br}オープンされてるよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_018:0082",
+   "offset": 130,
+   "length": 48,
+   "jp": "料理を作るところを{br}見せるためのサービスなのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_018:00BD",
+   "offset": 189,
+   "length": 68,
+   "jp": "キッチンから料理しているとは{br}思えない青い光が奥から{br}溢れ出ている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_018:0108",
+   "offset": 264,
+   "length": 52,
+   "jp": "いったいなんの料理をしたら{br}あんな光が出るんだよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_06/00_018:0147",
+   "offset": 327,
+   "length": 80,
+   "jp": "キッチンで料理をしているのだろうか。{br}美味しそうな匂いがこちらまで{br}漂ってくる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

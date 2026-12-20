@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_511:0027",
+   "offset": 39,
+   "length": 26,
+   "jp": "け、結婚…！？　本気なの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_511:0050",
+   "offset": 80,
+   "length": 54,
+   "jp": "……ほ、本気みたいね。{br}わかったわ…。あなたとなら…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_511:00BF",
+   "offset": 191,
+   "length": 66,
+   "jp": "さ、さっきのは{br}冗談で返事したわけじゃないわ。{br}わかってるわよね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

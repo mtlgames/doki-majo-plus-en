@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_509:0031",
+   "offset": 49,
+   "length": 12,
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_509:004C",
+   "offset": 76,
+   "length": 82,
+   "jp": "も…もちろんです…。{br}まほがアクジさんのことを{br}嫌いになるなんて…ないですから…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_509:00AD",
+   "offset": 173,
+   "length": 40,
+   "jp": "アクジさんはまほのこと…{br}好きですか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_509:0100",
+   "offset": 256,
+   "length": 62,
+   "jp": "はい！{br}アクジさんはお兄ちゃんみたいで{br}とっても大好きですっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_509:0152",
+   "offset": 338,
+   "length": 46,
+   "jp": "あ、あの…{br}さっきの返答じゃダメなんですか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_509:018F",
+   "offset": 399,
+   "length": 32,
+   "jp": "そんなに何度もいえないです～…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

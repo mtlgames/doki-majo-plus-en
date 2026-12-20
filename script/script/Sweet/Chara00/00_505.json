@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_505:0027",
+   "offset": 39,
+   "length": 8,
+   "jp": "ひゃあ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_505:003E",
+   "offset": 62,
+   "length": 18,
+   "jp": "…か、火星ですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_505:005F",
+   "offset": 95,
+   "length": 8,
+   "jp": "ひゃあ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

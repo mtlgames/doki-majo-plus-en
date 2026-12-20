@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/00_05/00_009.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:001E",
+   "offset": 30,
+   "length": 40,
+   "jp": "ある意味で凶器な{br}木の椅子が置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:004D",
+   "offset": 77,
+   "length": 56,
+   "jp": "トゲは結構深くまで刺さるから{br}注意しないといけないな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:0090",
+   "offset": 144,
+   "length": 28,
+   "jp": "木でできた椅子が置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:00B7",
+   "offset": 183,
+   "length": 78,
+   "jp": "これはまたナイスな椅………{br}あ、あぶねぇ…{br}うっかり罠に嵌るところだったぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:010C",
+   "offset": 268,
+   "length": 68,
+   "jp": "まぁ、木の椅子はトゲが{br}刺さったりするから{br}あまり好きじゃないな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:015B",
+   "offset": 347,
+   "length": 40,
+   "jp": "ある意味で凶器な{br}木の椅子が置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/00_05/00_009:018A",
+   "offset": 394,
+   "length": 56,
+   "jp": "トゲは結構深くまで刺さるから{br}注意しないといけないな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

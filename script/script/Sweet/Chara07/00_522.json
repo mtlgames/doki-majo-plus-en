@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_522:0027",
+   "offset": 39,
+   "length": 18,
+   "jp": "失礼ね！　もう！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_522:004D",
+   "offset": 77,
+   "length": 70,
+   "jp": "……悪かったわね。{br}私だって、好きでこんな風に…。{br}…なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_522:00A2",
+   "offset": 162,
+   "length": 64,
+   "jp": "う、うるさい…。{br}そんなこと言わないでちょうだい。{br}困るのよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

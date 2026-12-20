@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_507:0036",
+   "offset": 54,
+   "length": 62,
+   "jp": "メリィたんはぁ…{br}アクジさまのことぉ、{br}好きじゃないですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_507:0088",
+   "offset": 136,
+   "length": 54,
+   "jp": "メリィたんはぁ、アクジさまのこと{br}大好きなんですぅ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_507:00CD",
+   "offset": 205,
+   "length": 60,
+   "jp": "アクジさまぁ、メリィたんのことが{br}信用できないんですかぁ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_507:0134",
+   "offset": 308,
+   "length": 12,
+   "jp": "はいですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_507:0154",
+   "offset": 340,
+   "length": 66,
+   "jp": "メリィたんがぁ、アクジさまのことを{br}嫌いだなんてありえないですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_507:01A5",
+   "offset": 421,
+   "length": 18,
+   "jp": "世界一好きですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

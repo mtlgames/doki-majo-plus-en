@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_02/00_018.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_018:001A",
+   "offset": 26,
+   "length": 90,
+   "jp": "この緑色のグニャグニャした生物らしき{br}ヤツはこのゲームセンターの{br}マスコットキャラなのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_018:007B",
+   "offset": 123,
+   "length": 42,
+   "jp": "ウインクしてるけどこれは…{br}かわいいのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_018:00AC",
+   "offset": 172,
+   "length": 74,
+   "jp": "まぁかわいく思える人には{br}そう思えるんだろうけど、{br}オレはどうだろうな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_018:0101",
+   "offset": 257,
+   "length": 66,
+   "jp": "ゲーム中では確かこいつは下に向かって{br}弾を落とすタイプの敵だっけ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_018:014A",
+   "offset": 330,
+   "length": 82,
+   "jp": "もしかしたら、こいつもなにかを{br}落としてくるのかもしれない…。{br}気をつけないと…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_018:01A7",
+   "offset": 423,
+   "length": 70,
+   "jp": "ヤツの下にいるといつか{br}なにかを落としそうな気がして{br}真下に行けない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

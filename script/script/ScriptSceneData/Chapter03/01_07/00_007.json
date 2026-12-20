@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/01_07/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:001A",
+   "offset": 26,
+   "length": 76,
+   "jp": "ここって校舎に囲まれて陽が{br}あたらないかと思ったけど、{br}そうでもないんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:006D",
+   "offset": 109,
+   "length": 54,
+   "jp": "まぁ、建てる時にちゃんと考えて{br}建てられたんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:00AE",
+   "offset": 174,
+   "length": 44,
+   "jp": "地面には何種類かのタイルが{br}並べられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:00E1",
+   "offset": 225,
+   "length": 66,
+   "jp": "やっぱりこういうところの地面は{br}デザイン性も考えられてるんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:012A",
+   "offset": 298,
+   "length": 54,
+   "jp": "まぁ、道路みたいに灰色一色じゃ{br}味気ないだろうしな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:016B",
+   "offset": 363,
+   "length": 40,
+   "jp": "キレイに舗装された{br}地面が広がっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_07/00_007:019A",
+   "offset": 410,
+   "length": 48,
+   "jp": "これだけキレイなら{br}気分もよくなるってもんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

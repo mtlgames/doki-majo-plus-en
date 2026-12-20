@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/01_06/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_06/00_004:0031",
+   "offset": 49,
+   "length": 16,
+   "jp": "渡り廊下の窓だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_06/00_004:004C",
+   "offset": 76,
+   "length": 50,
+   "jp": "窓がちょっと濡れてるな…{br}誰か窓拭きでもしたのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_06/00_004:0089",
+   "offset": 137,
+   "length": 42,
+   "jp": "渡り廊下の窓は{br}掃除されたばかりのようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

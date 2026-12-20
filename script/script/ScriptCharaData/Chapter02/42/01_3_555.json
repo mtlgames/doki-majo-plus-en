@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter02/42/01_3_555.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter02/42/01_3_555:000A",
+   "offset": 10,
+   "length": 32,
+   "jp": "って、シェフじゃなかったのかよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_519.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_519:0022",
+   "offset": 34,
+   "length": 72,
+   "jp": "こ、これでも{br}気をつけてはいるからね…。{br}維持するのは結構大変なのよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_519:007E",
+   "offset": 126,
+   "length": 32,
+   "jp": "なに？　あんまり見ないでくれる？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_519:00B2",
+   "offset": 178,
+   "length": 80,
+   "jp": "くっ…！　何度も…！{br}嫌がらせ？　それともあてつけ？{br}いい加減にしてちょうだい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

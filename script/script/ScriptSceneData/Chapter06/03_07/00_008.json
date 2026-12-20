@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_07/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:002E",
+   "offset": 46,
+   "length": 68,
+   "jp": "これは一種の的当てゲームなのです。{br}銃で的の赤い部分を狙うのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:007E",
+   "offset": 126,
+   "length": 82,
+   "jp": "ちなみに、これは一切センサーなどを{br}使用していない完全アナログな{br}的当てなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:00D7",
+   "offset": 215,
+   "length": 20,
+   "jp": "アナログなのかよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:0114",
+   "offset": 276,
+   "length": 52,
+   "jp": "台に置かれた銃で、{br}的の中心にある赤い部分を狙い{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:0154",
+   "offset": 340,
+   "length": 34,
+   "jp": "撃つべし！{br}撃つべし！{br}撃つべし！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:0182",
+   "offset": 386,
+   "length": 8,
+   "jp": "ふっ{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:0196",
+   "offset": 406,
+   "length": 56,
+   "jp": "っと、銃口に息を吹きかけて、{br}台に戻すのが礼儀なのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:01D5",
+   "offset": 469,
+   "length": 28,
+   "jp": "なんか無駄にかっこいいな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_07/00_008:0208",
+   "offset": 520,
+   "length": 36,
+   "jp": "アナログな的当てゲームの筐体がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

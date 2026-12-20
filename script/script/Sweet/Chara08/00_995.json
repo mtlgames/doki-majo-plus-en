@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_995.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_995:002C",
+   "offset": 44,
+   "length": 90,
+   "jp": "こうして、オレたち二人は{br}どちらからともなく、自然に{br}互いを求め続けるようになっていった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_995:008D",
+   "offset": 141,
+   "length": 70,
+   "jp": "二人だけの時間を重ねるにつれて{br}少しずつ愛情は深まり続け…{br}そして{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_995:00DA",
+   "offset": 218,
+   "length": 72,
+   "jp": "うふふ。あの子たちったら…。{br}先生、驚いちゃったわ。{br}あんな年なのに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_995:0143",
+   "offset": 323,
+   "length": 22,
+   "jp": "結婚しちゃうんだもの！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_995:0185",
+   "offset": 389,
+   "length": 70,
+   "jp": "感謝しなさい。{br}お、お前はオトコだけど…{br}誰よりも一番…愛してあげる！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

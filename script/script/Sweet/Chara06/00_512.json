@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_512.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_512:0022",
+   "offset": 34,
+   "length": 70,
+   "jp": "西村クンって、大胆なのね。{br}でも、冗談でもそんなこと言っちゃ{br}ダメよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_512:007C",
+   "offset": 124,
+   "length": 72,
+   "jp": "あら？{br}もしかして冗談じゃないのかしら？{br}ふふ…。先生、期待しちゃうわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_512:0104",
+   "offset": 260,
+   "length": 32,
+   "jp": "先生でいいの…よね？{br}ふふっ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

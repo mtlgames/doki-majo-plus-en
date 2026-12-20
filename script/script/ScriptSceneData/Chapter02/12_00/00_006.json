@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/12_00/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_006:0037",
+   "offset": 55,
+   "length": 34,
+   "jp": "奥に変わったところはありませんよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_006:0097",
+   "offset": 151,
+   "length": 44,
+   "jp": "マジックシェルターか…{br}どうすりゃいいんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_006:00CE",
+   "offset": 206,
+   "length": 44,
+   "jp": "マジックシェルターか…{br}どうすりゃいいんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_006:0105",
+   "offset": 261,
+   "length": 44,
+   "jp": "マジックシェルターか…{br}どうすりゃいいんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_006:013C",
+   "offset": 316,
+   "length": 42,
+   "jp": "まずはこのオヤジを{br}なんとかしないとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

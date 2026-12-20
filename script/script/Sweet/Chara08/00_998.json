@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_998.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_998:0009",
+   "offset": 9,
+   "length": 44,
+   "jp": "長居するのもなんだし…{br}そろそろ帰ろうかな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_998:003C",
+   "offset": 60,
+   "length": 8,
+   "jp": "家に帰る",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_998:0045",
+   "offset": 69,
+   "length": 12,
+   "jp": "まだ帰らない",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_998:0058",
+   "offset": 88,
+   "length": 24,
+   "jp": "じゃあ、そろそろ帰るわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_998:007C",
+   "offset": 124,
+   "length": 10,
+   "jp": "……そう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_998:008D",
+   "offset": 141,
+   "length": 10,
+   "jp": "じゃあな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_998:00AA",
+   "offset": 170,
+   "length": 20,
+   "jp": "もうちょっとだけ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

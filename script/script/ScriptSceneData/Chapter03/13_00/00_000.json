@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/13_00/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_000:001E",
+   "offset": 30,
+   "length": 42,
+   "jp": "あやめタッチイベント{br}（シーン）ですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

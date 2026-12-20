@@ -1,0 +1,1591 @@
+{
+ "source": "arm9.bin",
+ "range": "0x0215F078..0x0217AB9C",
+ "format": "arm9",
+ "entries": [
+  {
+   "id": "a:0215F078",
+   "offset": 1437816,
+   "length": 4,
+   "jp": "はい",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02021920"
+   ]
+  },
+  {
+   "id": "a:0215F080",
+   "offset": 1437824,
+   "length": 6,
+   "jp": "いいえ",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02021924"
+   ]
+  },
+  {
+   "id": "a:0215F438",
+   "offset": 1438776,
+   "length": 69,
+   "jp": "データを書けませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 69,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0202306C"
+   ]
+  },
+  {
+   "id": "a:0215F480",
+   "offset": 1438848,
+   "length": 69,
+   "jp": "データを読めませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 69,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02023070"
+   ]
+  },
+  {
+   "id": "a:0215F5EC",
+   "offset": 1439212,
+   "length": 28,
+   "jp": "セーブしてもよろしいですか？",
+   "en": "",
+   "max": 28,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020231C4"
+   ]
+  },
+  {
+   "id": "a:0215F688",
+   "offset": 1439368,
+   "length": 28,
+   "jp": "ロードしてもよろしいですか？",
+   "en": "",
+   "max": 28,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0202333C"
+   ]
+  },
+  {
+   "id": "a:0215F6A8",
+   "offset": 1439400,
+   "length": 12,
+   "jp": "ロード中です",
+   "en": "",
+   "max": 12,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020233EC"
+   ]
+  },
+  {
+   "id": "a:0215F6B8",
+   "offset": 1439416,
+   "length": 2,
+   "jp": "．",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020233F4"
+   ]
+  },
+  {
+   "id": "a:0215F6BC",
+   "offset": 1439420,
+   "length": 20,
+   "jp": "ロードが終わりました",
+   "en": "",
+   "max": 20,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02023428"
+   ]
+  },
+  {
+   "id": "a:0215F738",
+   "offset": 1439544,
+   "length": 28,
+   "jp": "セーブしてもよろしいですか？",
+   "en": "",
+   "max": 28,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020235DC"
+   ]
+  },
+  {
+   "id": "a:0215F758",
+   "offset": 1439576,
+   "length": 12,
+   "jp": "セーブ中です",
+   "en": "",
+   "max": 12,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0202368C"
+   ]
+  },
+  {
+   "id": "a:0215F768",
+   "offset": 1439592,
+   "length": 2,
+   "jp": "．",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02023694"
+   ]
+  },
+  {
+   "id": "a:0215F76C",
+   "offset": 1439596,
+   "length": 20,
+   "jp": "セーブが終わりました",
+   "en": "",
+   "max": 20,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020236C8"
+   ]
+  },
+  {
+   "id": "a:0215F8FC",
+   "offset": 1439996,
+   "length": 2,
+   "jp": "０",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244C4"
+   ]
+  },
+  {
+   "id": "a:0215F900",
+   "offset": 1440000,
+   "length": 2,
+   "jp": "１",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244C8"
+   ]
+  },
+  {
+   "id": "a:0215F904",
+   "offset": 1440004,
+   "length": 2,
+   "jp": "２",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244CC"
+   ]
+  },
+  {
+   "id": "a:0215F908",
+   "offset": 1440008,
+   "length": 2,
+   "jp": "３",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244D0"
+   ]
+  },
+  {
+   "id": "a:0215F90C",
+   "offset": 1440012,
+   "length": 2,
+   "jp": "４",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244D4"
+   ]
+  },
+  {
+   "id": "a:0215F910",
+   "offset": 1440016,
+   "length": 2,
+   "jp": "５",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244D8"
+   ]
+  },
+  {
+   "id": "a:0215F914",
+   "offset": 1440020,
+   "length": 2,
+   "jp": "６",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244DC"
+   ]
+  },
+  {
+   "id": "a:0215F918",
+   "offset": 1440024,
+   "length": 2,
+   "jp": "７",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244E0"
+   ]
+  },
+  {
+   "id": "a:0215F91C",
+   "offset": 1440028,
+   "length": 2,
+   "jp": "８",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244E4"
+   ]
+  },
+  {
+   "id": "a:0215F920",
+   "offset": 1440032,
+   "length": 2,
+   "jp": "９",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020244E8"
+   ]
+  },
+  {
+   "id": "a:0215F924",
+   "offset": 1440036,
+   "length": 20,
+   "jp": "データが壊れています",
+   "en": "",
+   "max": 20,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02025164"
+   ]
+  },
+  {
+   "id": "a:0215F93C",
+   "offset": 1440060,
+   "length": 12,
+   "jp": "クリアデータ",
+   "en": "",
+   "max": 12,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02025168"
+   ]
+  },
+  {
+   "id": "a:0215F94C",
+   "offset": 1440076,
+   "length": 2,
+   "jp": "★",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0202516C"
+   ]
+  },
+  {
+   "id": "a:0215F950",
+   "offset": 1440080,
+   "length": 6,
+   "jp": "最終話",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02025204"
+   ]
+  },
+  {
+   "id": "a:0215F958",
+   "offset": 1440088,
+   "length": 6,
+   "jp": "第%s話",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02025208"
+   ]
+  },
+  {
+   "id": "a:0215F960",
+   "offset": 1440096,
+   "length": 8,
+   "jp": "%s%s日目",
+   "en": "",
+   "max": 8,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020252FC"
+   ]
+  },
+  {
+   "id": "a:0215F96C",
+   "offset": 1440108,
+   "length": 4,
+   "jp": "終了",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02025300"
+   ]
+  },
+  {
+   "id": "a:0215F974",
+   "offset": 1440116,
+   "length": 4,
+   "jp": "午前",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020253C4"
+   ]
+  },
+  {
+   "id": "a:0215F97C",
+   "offset": 1440124,
+   "length": 4,
+   "jp": "午後",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020253C8"
+   ]
+  },
+  {
+   "id": "a:0215F984",
+   "offset": 1440132,
+   "length": 6,
+   "jp": "放課後",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020253CC"
+   ]
+  },
+  {
+   "id": "a:0215FBC0",
+   "offset": 1440704,
+   "length": 32,
+   "jp": "サバイバルモードが追加されました",
+   "en": "",
+   "max": 32,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026BA4"
+   ]
+  },
+  {
+   "id": "a:0215FBE4",
+   "offset": 1440740,
+   "length": 40,
+   "jp": "フリー魔女チェックモードが追加されました",
+   "en": "",
+   "max": 40,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026C14"
+   ]
+  },
+  {
+   "id": "a:0215FC10",
+   "offset": 1440784,
+   "length": 36,
+   "jp": "エクストラエピソードが追加されました",
+   "en": "",
+   "max": 36,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026C84"
+   ]
+  },
+  {
+   "id": "a:0215FC38",
+   "offset": 1440824,
+   "length": 26,
+   "jp": "ギャラリーが追加されました",
+   "en": "",
+   "max": 26,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026CF4"
+   ]
+  },
+  {
+   "id": "a:0215FC54",
+   "offset": 1440852,
+   "length": 30,
+   "jp": "フリースイーツが追加されました",
+   "en": "",
+   "max": 30,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026D64"
+   ]
+  },
+  {
+   "id": "a:0215FC74",
+   "offset": 1440884,
+   "length": 34,
+   "jp": "スターラディッシュが追加されました",
+   "en": "",
+   "max": 34,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026DD4"
+   ]
+  },
+  {
+   "id": "a:0215FC98",
+   "offset": 1440920,
+   "length": 28,
+   "jp": "どき魔女図鑑が追加されました",
+   "en": "",
+   "max": 28,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02026E44"
+   ]
+  },
+  {
+   "id": "a:0215FCB8",
+   "offset": 1440952,
+   "length": 69,
+   "jp": "データを書けませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 69,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0202768C"
+   ]
+  },
+  {
+   "id": "a:0215FD00",
+   "offset": 1441024,
+   "length": 69,
+   "jp": "データを読めませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 69,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02027690"
+   ]
+  },
+  {
+   "id": "a:0215FE50",
+   "offset": 1441360,
+   "length": 69,
+   "jp": "データを書けませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 69,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02028510"
+   ]
+  },
+  {
+   "id": "a:0215FE98",
+   "offset": 1441432,
+   "length": 32,
+   "jp": "バックアップメモリの初期化中です",
+   "en": "",
+   "max": 32,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02028514"
+   ]
+  },
+  {
+   "id": "a:0215FEBC",
+   "offset": 1441468,
+   "length": 2,
+   "jp": "．",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02028520"
+   ]
+  },
+  {
+   "id": "a:02160914",
+   "offset": 1444116,
+   "length": 69,
+   "jp": "データを読めませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 69,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02031030"
+   ]
+  },
+  {
+   "id": "a:02162854",
+   "offset": 1452116,
+   "length": 26,
+   "jp": "ぐへへ…そちもワルよのう…",
+   "en": "",
+   "max": 26,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0204FB50"
+   ]
+  },
+  {
+   "id": "a:02162B7C",
+   "offset": 1452924,
+   "length": 2,
+   "jp": "０",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548C8"
+   ]
+  },
+  {
+   "id": "a:02162B80",
+   "offset": 1452928,
+   "length": 2,
+   "jp": "１",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548CC"
+   ]
+  },
+  {
+   "id": "a:02162B84",
+   "offset": 1452932,
+   "length": 2,
+   "jp": "２",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548D0"
+   ]
+  },
+  {
+   "id": "a:02162B88",
+   "offset": 1452936,
+   "length": 2,
+   "jp": "３",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548D4"
+   ]
+  },
+  {
+   "id": "a:02162B8C",
+   "offset": 1452940,
+   "length": 2,
+   "jp": "４",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548D8"
+   ]
+  },
+  {
+   "id": "a:02162B90",
+   "offset": 1452944,
+   "length": 2,
+   "jp": "５",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548DC"
+   ]
+  },
+  {
+   "id": "a:02162B94",
+   "offset": 1452948,
+   "length": 2,
+   "jp": "６",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548E0"
+   ]
+  },
+  {
+   "id": "a:02162B98",
+   "offset": 1452952,
+   "length": 2,
+   "jp": "７",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548E4"
+   ]
+  },
+  {
+   "id": "a:02162B9C",
+   "offset": 1452956,
+   "length": 2,
+   "jp": "８",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548E8"
+   ]
+  },
+  {
+   "id": "a:02162BA0",
+   "offset": 1452960,
+   "length": 2,
+   "jp": "９",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020548EC"
+   ]
+  },
+  {
+   "id": "a:02163DAC",
+   "offset": 1457580,
+   "length": 6,
+   "jp": "選択肢",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020586F0"
+   ]
+  },
+  {
+   "id": "a:0216676C",
+   "offset": 1468268,
+   "length": 24,
+   "jp": "好きな話を選ぶのですよー",
+   "en": "",
+   "max": 24,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02069894"
+   ]
+  },
+  {
+   "id": "a:02166788",
+   "offset": 1468296,
+   "length": 14,
+   "jp": "くんかくんか…",
+   "en": "",
+   "max": 14,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02069898"
+   ]
+  },
+  {
+   "id": "a:02166798",
+   "offset": 1468312,
+   "length": 24,
+   "jp": "………ゲホッ！　ゲホッ！",
+   "en": "",
+   "max": 24,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0206989C"
+   ]
+  },
+  {
+   "id": "a:02167E40",
+   "offset": 1474112,
+   "length": 4,
+   "jp": "%s＋",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02085518"
+   ]
+  },
+  {
+   "id": "a:02167E4C",
+   "offset": 1474124,
+   "length": 26,
+   "jp": "練習相手を選ぶのですよ～！",
+   "en": "",
+   "max": 26,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02085520"
+   ]
+  },
+  {
+   "id": "a:02167E68",
+   "offset": 1474152,
+   "length": 7,
+   "jp": "%s＋ と",
+   "en": "",
+   "max": 7,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02085668"
+   ]
+  },
+  {
+   "id": "a:02167E70",
+   "offset": 1474160,
+   "length": 5,
+   "jp": "%s と",
+   "en": "",
+   "max": 5,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0208566C"
+   ]
+  },
+  {
+   "id": "a:02167E78",
+   "offset": 1474168,
+   "length": 16,
+   "jp": "戦うのですか～？",
+   "en": "",
+   "max": 16,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02085674"
+   ]
+  },
+  {
+   "id": "a:02167E8C",
+   "offset": 1474188,
+   "length": 16,
+   "jp": "戦うのですか～？",
+   "en": "",
+   "max": 16,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02085678"
+   ]
+  },
+  {
+   "id": "a:0216AC68",
+   "offset": 1485928,
+   "length": 80,
+   "jp": "設定が反映されませんでした。{nl}電源をお切りになり、{nl}カードを差込み直してください。",
+   "en": "",
+   "max": 80,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0216ABA4"
+   ]
+  },
+  {
+   "id": "a:0216BFB4",
+   "offset": 1490868,
+   "length": 24,
+   "jp": "回想シーンに移りますか？",
+   "en": "",
+   "max": 24,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020BCBA8"
+   ]
+  },
+  {
+   "id": "a:0216BFD0",
+   "offset": 1490896,
+   "length": 28,
+   "jp": "好きな写真を選ぶのですよー。",
+   "en": "",
+   "max": 28,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020BCD80"
+   ]
+  },
+  {
+   "id": "a:0216EEA4",
+   "offset": 1502884,
+   "length": 4,
+   "jp": "はい",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020EBD20"
+   ]
+  },
+  {
+   "id": "a:0216EEAC",
+   "offset": 1502892,
+   "length": 6,
+   "jp": "いいえ",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x020EBD24"
+   ]
+  },
+  {
+   "id": "a:02177614",
+   "offset": 1537556,
+   "length": 14,
+   "jp": "終了しますか？",
+   "en": "",
+   "max": 14,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02117288"
+   ]
+  },
+  {
+   "id": "a:02177624",
+   "offset": 1537572,
+   "length": 4,
+   "jp": "はい",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0211728C"
+   ]
+  },
+  {
+   "id": "a:0217762C",
+   "offset": 1537580,
+   "length": 6,
+   "jp": "いいえ",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02117290"
+   ]
+  },
+  {
+   "id": "a:02177634",
+   "offset": 1537588,
+   "length": 4,
+   "jp": "はい",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02117294"
+   ]
+  },
+  {
+   "id": "a:0217763C",
+   "offset": 1537596,
+   "length": 6,
+   "jp": "いいえ",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02117298"
+   ]
+  },
+  {
+   "id": "a:02177644",
+   "offset": 1537604,
+   "length": 74,
+   "jp": "保存できませんでした。{nl}電源をお切りになり、{nl}カードを差込み直してください。",
+   "en": "",
+   "max": 74,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02117310"
+   ]
+  },
+  {
+   "id": "a:02178DC0",
+   "offset": 1543616,
+   "length": 12,
+   "jp": "プロフィール",
+   "en": "",
+   "max": 12,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0212A500"
+   ]
+  },
+  {
+   "id": "a:0217A0BC",
+   "offset": 1548476,
+   "length": 20,
+   "jp": "誰に会いに行こうか？",
+   "en": "",
+   "max": 20,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x021414E8"
+   ]
+  },
+  {
+   "id": "a:0217A0D4",
+   "offset": 1548500,
+   "length": 5,
+   "jp": "%s に",
+   "en": "",
+   "max": 5,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x021415BC"
+   ]
+  },
+  {
+   "id": "a:0217A0DC",
+   "offset": 1548508,
+   "length": 14,
+   "jp": "行ってみるか？",
+   "en": "",
+   "max": 14,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x021415C0"
+   ]
+  },
+  {
+   "id": "a:0217A8D4",
+   "offset": 1550548,
+   "length": 6,
+   "jp": "ルル様",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A990"
+   ]
+  },
+  {
+   "id": "a:0217A8DC",
+   "offset": 1550556,
+   "length": 8,
+   "jp": "司書さん",
+   "en": "",
+   "max": 8,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A988"
+   ]
+  },
+  {
+   "id": "a:0217A8E8",
+   "offset": 1550568,
+   "length": 8,
+   "jp": "聖夜イブ",
+   "en": "",
+   "max": 8,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A984"
+   ]
+  },
+  {
+   "id": "a:0217A8F4",
+   "offset": 1550580,
+   "length": 8,
+   "jp": "赤井まほ",
+   "en": "",
+   "max": 8,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A96C"
+   ]
+  },
+  {
+   "id": "a:0217A900",
+   "offset": 1550592,
+   "length": 10,
+   "jp": "小田れんげ",
+   "en": "",
+   "max": 10,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A974"
+   ]
+  },
+  {
+   "id": "a:0217A90C",
+   "offset": 1550604,
+   "length": 10,
+   "jp": "御堂あやめ",
+   "en": "",
+   "max": 10,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A978"
+   ]
+  },
+  {
+   "id": "a:0217A918",
+   "offset": 1550616,
+   "length": 10,
+   "jp": "望月ゆーま",
+   "en": "",
+   "max": 10,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A97C"
+   ]
+  },
+  {
+   "id": "a:0217A924",
+   "offset": 1550628,
+   "length": 10,
+   "jp": "綿引メリー",
+   "en": "",
+   "max": 10,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A980"
+   ]
+  },
+  {
+   "id": "a:0217A930",
+   "offset": 1550640,
+   "length": 10,
+   "jp": "夏南きあら",
+   "en": "",
+   "max": 10,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A98C"
+   ]
+  },
+  {
+   "id": "a:0217A93C",
+   "offset": 1550652,
+   "length": 10,
+   "jp": "安倍マリア",
+   "en": "",
+   "max": 10,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217A970"
+   ]
+  },
+  {
+   "id": "a:0217AAE0",
+   "offset": 1551072,
+   "length": 12,
+   "jp": "初期化中です",
+   "en": "",
+   "max": 12,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217AB08"
+   ]
+  },
+  {
+   "id": "a:0217AAF0",
+   "offset": 1551088,
+   "length": 14,
+   "jp": "初期化しました",
+   "en": "",
+   "max": 14,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217AB0C"
+   ]
+  },
+  {
+   "id": "a:0217AB18",
+   "offset": 1551128,
+   "length": 26,
+   "jp": "との歩みをやり直しますか？",
+   "en": "",
+   "max": 26,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0217AB04"
+   ]
+  },
+  {
+   "id": "a:0217AB40",
+   "offset": 1551168,
+   "length": 4,
+   "jp": "はい",
+   "en": "",
+   "max": 4,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02153958"
+   ]
+  },
+  {
+   "id": "a:0217AB48",
+   "offset": 1551176,
+   "length": 6,
+   "jp": "いいえ",
+   "en": "",
+   "max": 6,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x0215395C"
+   ]
+  },
+  {
+   "id": "a:0217AB50",
+   "offset": 1551184,
+   "length": 2,
+   "jp": "．",
+   "en": "",
+   "max": 2,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x02153968"
+   ]
+  },
+  {
+   "id": "a:0217AB54",
+   "offset": 1551188,
+   "length": 76,
+   "jp": "初期化出来ませんでした。{nl}電源をお切りになり、{nl}カードを差込み直してください。",
+   "en": "",
+   "max": 76,
+   "box": "arm9_rodata",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "in-place slot; relocate in phase 5",
+   "kind": "arm9_string",
+   "refs": [
+    "0x021539F4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/ItemData/Data/ItemCaption_06.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:ItemCaption_06:000C",
+   "offset": 12,
+   "length": 92,
+   "jp": "{c_def}メリーの証拠写真その１{br}{nl}きぐるみでプールに入っていたのに{nl}この写真では足元が濡れていない。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0 item_id=0"
+  },
+  {
+   "id": "t:ItemCaption_06:0070",
+   "offset": 112,
+   "length": 94,
+   "jp": "{c_def}メリーの証拠写真その２{br}{nl}盛大にきつねうどんを食べていたのに{nl}うどんつゆが全く付着していない。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1 item_id=0"
+  },
+  {
+   "id": "t:ItemCaption_06:00D6",
+   "offset": 214,
+   "length": 74,
+   "jp": "{c_def}きぐるみの一部{br}{nl}メリーのきぐるみの一部。{nl}さぞかしモフモフなことだろう。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2 item_id=9"
+  }
+ ]
+}

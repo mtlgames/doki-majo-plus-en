@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_518.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_518:0036",
+   "offset": 54,
+   "length": 46,
+   "jp": "わかってるわよ…。{br}あなたに言われなくても…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_518:0073",
+   "offset": 115,
+   "length": 72,
+   "jp": "わ、わかってるわ…。{br}自分でもわかってるの…。{br}言わないでちょうだい…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_518:00CA",
+   "offset": 202,
+   "length": 70,
+   "jp": "わかってるわ…。{br}せめてあなたの前だけは…。{br}ううん、なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_518:013B",
+   "offset": 315,
+   "length": 52,
+   "jp": "なっ！？　失礼な！{br}言われなくったってわかってます！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_518:017E",
+   "offset": 382,
+   "length": 66,
+   "jp": "そういうあなたは怠け者よ！{br}いい？{br}これ以上言わないでちょうだい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_518:01D4",
+   "offset": 468,
+   "length": 50,
+   "jp": "これ以上言うなと言ったはずよ？{br}私を怒らせたいの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

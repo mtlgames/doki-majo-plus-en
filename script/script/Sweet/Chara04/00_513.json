@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_513:0027",
+   "offset": 39,
+   "length": 38,
+   "jp": "せ、先輩…。{br}あの…これでいいですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_513:0061",
+   "offset": 97,
+   "length": 40,
+   "jp": "西村先輩！{br}ふふっ。なんだか新鮮ですね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_513:0098",
+   "offset": 152,
+   "length": 54,
+   "jp": "先輩と呼ぶよりも、{br}ボクは西村さんとお呼びしたいです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

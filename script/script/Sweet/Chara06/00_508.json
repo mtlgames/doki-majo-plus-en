@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_508.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_508:0036",
+   "offset": 54,
+   "length": 50,
+   "jp": "ふふ…。そんなこと言われると{br}本気になっちゃうわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_508:007C",
+   "offset": 124,
+   "length": 46,
+   "jp": "ふふっ。言葉で言わなくちゃ{br}わからないかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_508:00BE",
+   "offset": 190,
+   "length": 54,
+   "jp": "言わなくてもわかってるでしょう？{br}ふふ…意地悪なのね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_508:011F",
+   "offset": 287,
+   "length": 60,
+   "jp": "あらあら、顔が赤いわよ？{br}先生が優しくしてあげましょうか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_508:016F",
+   "offset": 367,
+   "length": 62,
+   "jp": "もう…そんなにしちゃって…。{br}先生、見過ごせなくなっちゃうわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_508:01C1",
+   "offset": 449,
+   "length": 84,
+   "jp": "ふふっ。もちろん好きよ。{br}先生と生徒として、ね？{br}あら？　残念そうな顔ね？　ふふっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

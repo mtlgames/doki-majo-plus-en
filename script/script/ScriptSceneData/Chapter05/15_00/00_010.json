@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/15_00/00_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_010:0023",
+   "offset": 35,
+   "length": 40,
+   "jp": "このチョーカー{br}先生に似合ってるかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_010:006E",
+   "offset": 110,
+   "length": 20,
+   "jp": "ふふっ、触ってみる？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_010:0092",
+   "offset": 146,
+   "length": 28,
+   "jp": "どう？{br}先生の鼓動…感じる？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/15_00/00_010:00BE",
+   "offset": 190,
+   "length": 30,
+   "jp": "赤いマーク、つけて欲しいわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

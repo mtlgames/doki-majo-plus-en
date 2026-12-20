@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_513:0022",
+   "offset": 34,
+   "length": 34,
+   "jp": "ふぅん…。{br}そういう趣味だったの。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_513:0058",
+   "offset": 88,
+   "length": 78,
+   "jp": "悪いけど、もう近づかないでくれる？{br}ヘンタイとお近づきになるつもりは{br}ないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_513:00B5",
+   "offset": 181,
+   "length": 44,
+   "jp": "しつこいわね…。{br}いい加減にしてちょうだい！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

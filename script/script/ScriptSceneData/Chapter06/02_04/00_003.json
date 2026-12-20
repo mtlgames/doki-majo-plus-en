@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/02_04/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:001A",
+   "offset": 26,
+   "length": 92,
+   "jp": "ここのフェンスはより安全性を{br}求められているのか、校舎の屋上と{br}比べて若干高く金網も太めだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:007D",
+   "offset": 125,
+   "length": 66,
+   "jp": "プールではしゃぐ生徒のことも{br}考えてより強化されて作られたんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:00CA",
+   "offset": 202,
+   "length": 54,
+   "jp": "このフェンスが頑丈か、{br}試しに力の限り揺らしてみるか！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:010B",
+   "offset": 267,
+   "length": 20,
+   "jp": "うっをおぉぉーー！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg_ex"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:012B",
+   "offset": 299,
+   "length": 40,
+   "jp": "はぁはぁ…、{br}まったくビクともしねぇ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:015A",
+   "offset": 346,
+   "length": 46,
+   "jp": "まぁ、これなら体当たりしても{br}大丈夫そうだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:0193",
+   "offset": 403,
+   "length": 42,
+   "jp": "かなり頑丈に作られている{br}フェンスがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_003:01C4",
+   "offset": 452,
+   "length": 40,
+   "jp": "これで生徒の安全は{br}とりあえず守られた。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

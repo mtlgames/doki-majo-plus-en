@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_07/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:003B",
+   "offset": 59,
+   "length": 84,
+   "jp": "ここのゲーセンは壁や天井まで{br}しっかり掃除しているので{br}とても好感がもてるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:00B8",
+   "offset": 184,
+   "length": 48,
+   "jp": "壁ばかり見ててもゲームは{br}うまくならんのです！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:00EF",
+   "offset": 239,
+   "length": 46,
+   "jp": "わ、悪ぃ…。{br}（別にうまくなりたいわけじゃ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:0134",
+   "offset": 308,
+   "length": 48,
+   "jp": "ゲームセンターの壁には{br}多分防音が施されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:0182",
+   "offset": 386,
+   "length": 50,
+   "jp": "ゲームセンターの壁に{br}変わったところはなさそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:01BF",
+   "offset": 447,
+   "length": 58,
+   "jp": "やっぱこういうところの壁って{br}防音とかされてるんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=47 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_003:0204",
+   "offset": 516,
+   "length": 48,
+   "jp": "ゲームセンターの壁には{br}多分防音が施されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=52 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

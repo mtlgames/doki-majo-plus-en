@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/10/01_0_010.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/10/01_0_010:0037",
+   "offset": 55,
+   "length": 84,
+   "jp": "そうそう、そのちょーしです。{br}このまま次はテレビをタッチして{br}調べてみるのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/10/01_0_010:00B2",
+   "offset": 178,
+   "length": 74,
+   "jp": "ＬボタンかＲボタンで{br}探索するキャラクターを{br}ルル様に切り替えるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/10/01_0_010:0103",
+   "offset": 259,
+   "length": 28,
+   "jp": "そしてテレビを調べるのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/10/01_0_010:0134",
+   "offset": 308,
+   "length": 70,
+   "jp": "（なんだ…こいつは？{br}　そもそも、なんで{br}　オレの家にいるんだよ！？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

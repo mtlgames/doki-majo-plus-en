@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_502.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_502:0027",
+   "offset": 39,
+   "length": 36,
+   "jp": "様づけなんて…{br}なにか裏でもあるの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_502:005A",
+   "offset": 90,
+   "length": 64,
+   "jp": "どういうつもりかしらないけど、{br}様をつけてもなにも変わらない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_502:00AE",
+   "offset": 174,
+   "length": 30,
+   "jp": "しつこい…。{br}少しは黙ったら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

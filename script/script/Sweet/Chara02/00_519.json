@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_519.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_519:0027",
+   "offset": 39,
+   "length": 48,
+   "jp": "みゅ？　れんげどんのなにが{br}ちいさいのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_519:006B",
+   "offset": 107,
+   "length": 84,
+   "jp": "うにに？　もしかしてれんげどんの…。{br}みゅ！？{br}あーたん…見ちゃダメなのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_519:00D3",
+   "offset": 211,
+   "length": 30,
+   "jp": "み、見ちゃダメなのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

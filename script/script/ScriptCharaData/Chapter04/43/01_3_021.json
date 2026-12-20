@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/43/01_3_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/43/01_3_021:007A",
+   "offset": 122,
+   "length": 28,
+   "jp": "ジャンジャン買っていくアル！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=32 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/43/01_3_021:00B8",
+   "offset": 184,
+   "length": 28,
+   "jp": "ジャンジャン買っていくアル！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=32 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/43/01_3_021:00DF",
+   "offset": 223,
+   "length": 28,
+   "jp": "ゆっくりしていってね、アル！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=32 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/43/01_3_021:0106",
+   "offset": 262,
+   "length": 30,
+   "jp": "お金いっぱい落としていくアル！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=32 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/43/01_3_021:0134",
+   "offset": 308,
+   "length": 34,
+   "jp": "買わないならさっさと出てくヨロシ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=32 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

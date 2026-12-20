@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/01_03/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:001E",
+   "offset": 30,
+   "length": 26,
+   "jp": "すのこに絵が描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:0043",
+   "offset": 67,
+   "length": 60,
+   "jp": "なんでアニメ調の絵なんだろうな？{br}……{c_p6}すのこちゃん{c_def}って。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:0086",
+   "offset": 134,
+   "length": 14,
+   "jp": "………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:009B",
+   "offset": 155,
+   "length": 46,
+   "jp": "なんでも擬人化すれば{br}いいってもんじゃないぞ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:00D0",
+   "offset": 208,
+   "length": 58,
+   "jp": "電車やお米まで擬人化されている今では{br}むなしい叫びだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:0115",
+   "offset": 277,
+   "length": 60,
+   "jp": "すのこには{c_p6}すのこちゃん{c_def}{br}なるキャラクターが描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:0158",
+   "offset": 344,
+   "length": 64,
+   "jp": "こういうキャラクターを作った人の{br}妄想能力はすごいものだよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:01A3",
+   "offset": 419,
+   "length": 60,
+   "jp": "すのこには{c_p6}すのこちゃん{c_def}{br}なるキャラクターが描かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/01_03/00_007:01E6",
+   "offset": 486,
+   "length": 64,
+   "jp": "こういうキャラクターを作った人の{br}妄想能力はすごいものだよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

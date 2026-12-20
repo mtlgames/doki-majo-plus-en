@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_998.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_998:0009",
+   "offset": 9,
+   "length": 24,
+   "jp": "（さて、どうするかな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_998:0028",
+   "offset": 40,
+   "length": 12,
+   "jp": "そろそろ帰る",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_998:0035",
+   "offset": 53,
+   "length": 26,
+   "jp": "もう少し司書さんといたい！",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_998:0056",
+   "offset": 86,
+   "length": 46,
+   "jp": "それじゃあ、司書さん。{br}オレはそろそろ帰るぞ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_998:00AA",
+   "offset": 170,
+   "length": 4,
+   "jp": "司書",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_998:00AF",
+   "offset": 175,
+   "length": 30,
+   "jp": "くすっ、気をつけて帰りなさい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "司書",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=11 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_998:00D4",
+   "offset": 212,
+   "length": 16,
+   "jp": "おう、じゃあな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

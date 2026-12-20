@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_520:0027",
+   "offset": 39,
+   "length": 56,
+   "jp": "はわわ…！　もちろんですぅ！{br}ぎゅーってしてくださぁい！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_520:006E",
+   "offset": 110,
+   "length": 46,
+   "jp": "い、いいんですかぁ？{br}メリィ、嬉しいですぅ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_520:00AB",
+   "offset": 171,
+   "length": 68,
+   "jp": "何度でも抱きしめてくださぁい！{br}メリィ幸せで死んじゃいそうですぅ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

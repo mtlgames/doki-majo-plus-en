@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_05/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:001A",
+   "offset": 26,
+   "length": 20,
+   "jp": "キュッキュッキュッ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:0035",
+   "offset": 53,
+   "length": 18,
+   "jp": "ちょい悪参上…と。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:004E",
+   "offset": 78,
+   "length": 102,
+   "jp": "これでここにオレの足跡を残した。{br}冬になってここに息をかけたヤツが{br}オレの名を知ることになるだろう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:00CD",
+   "offset": 205,
+   "length": 28,
+   "jp": "あんた名前書いてないからね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:00F0",
+   "offset": 240,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:010F",
+   "offset": 271,
+   "length": 88,
+   "jp": "体内時計っていうか感覚的には{br}夜のはずなのに外が明るいと{br}なんか変な気分になってくるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:016E",
+   "offset": 366,
+   "length": 74,
+   "jp": "このままだとちょい悪リズムが{br}崩されてしまう！{br}早くこの状況を解決せねば！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_004:01C3",
+   "offset": 451,
+   "length": 48,
+   "jp": "窓はいたってキレイで、{br}特に気にする必要もない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

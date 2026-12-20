@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_07/00_016.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_016:002E",
+   "offset": 46,
+   "length": 38,
+   "jp": "あそこにあるのは{br}古い格ゲーなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_016:0060",
+   "offset": 96,
+   "length": 76,
+   "jp": "れんげどんのように{br}レゲー好きのゲーム戦士が{br}よくプレイしているのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_016:00D5",
+   "offset": 213,
+   "length": 62,
+   "jp": "ちなみにあそこのレゲーは{br}れんげどんも時々プレイするのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_016:011F",
+   "offset": 287,
+   "length": 56,
+   "jp": "ラディッシュを極めたあとは{br}あのゲームを極めるのですに！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_016:015E",
+   "offset": 350,
+   "length": 28,
+   "jp": "あ、ああ…極められたらな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_016:0191",
+   "offset": 401,
+   "length": 34,
+   "jp": "古い格ゲーの筐体が設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

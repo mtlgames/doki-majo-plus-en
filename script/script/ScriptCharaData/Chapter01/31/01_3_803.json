@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/31/01_3_803.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/31/01_3_803:0007",
+   "offset": 7,
+   "length": 20,
+   "jp": "うまそうな弁当だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

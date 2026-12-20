@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_511:0031",
+   "offset": 49,
+   "length": 42,
+   "jp": "メリィ…その言葉を{br}待ってたんですぅ…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_511:006A",
+   "offset": 106,
+   "length": 28,
+   "jp": "メリィたんも…好きですぅ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_511:0095",
+   "offset": 149,
+   "length": 44,
+   "jp": "そんなに何度も…！{br}メリィ、嬉しいですぅ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_511:00EC",
+   "offset": 236,
+   "length": 58,
+   "jp": "はわわ…！　アクジさまぁ、{br}もう１回言ってくださいですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_511:013A",
+   "offset": 314,
+   "length": 46,
+   "jp": "うぅ…。{br}メリィたん、感激ですぅ…えぐえぐ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_511:0177",
+   "offset": 375,
+   "length": 24,
+   "jp": "メリィたんも好きですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

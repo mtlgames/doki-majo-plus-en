@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_00/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:001A",
+   "offset": 26,
+   "length": 62,
+   "jp": "かくれんぼをすれば真っ先に{br}見つかりそうなポイントその１だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:005F",
+   "offset": 95,
+   "length": 66,
+   "jp": "…けど、その発想を逆手にとって{br}隠れてみるのもいいかもしれない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:00AC",
+   "offset": 172,
+   "length": 70,
+   "jp": "そうだ！{br}今度ここに隠れて授業をやり過ごせるか{br}どうか実験してみるか！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:00F9",
+   "offset": 249,
+   "length": 64,
+   "jp": "それが証明されたら今度はどれくらいで{br}気づかれるかやってみよう！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:0140",
+   "offset": 320,
+   "length": 100,
+   "jp": "オレの予想では教卓のしたで{br}カスタネットを鳴らしながら口笛を吹く{br}あたりまではギリギリなんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:01AF",
+   "offset": 431,
+   "length": 30,
+   "jp": "黒板の前に教卓が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_008:01D4",
+   "offset": 468,
+   "length": 72,
+   "jp": "秘密のポイントをゲットするために、{br}実験はなんとしても成功させてみせる！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_06/00_019.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:001A",
+   "offset": 26,
+   "length": 32,
+   "jp": "淡い白い光が店内を照らしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:0041",
+   "offset": 65,
+   "length": 48,
+   "jp": "こういう店の照明で青とか{br}ピンクとかあるのかな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:0078",
+   "offset": 120,
+   "length": 50,
+   "jp": "やっぱり店のイメージに{br}あった色を選ぶんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:00B5",
+   "offset": 181,
+   "length": 90,
+   "jp": "蛍光灯の光って直視しても{br}あんまり目が痛くならないけど…、{br}ずっと見てても大丈夫なのか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:0116",
+   "offset": 278,
+   "length": 12,
+   "jp": "じーっ……。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:0129",
+   "offset": 297,
+   "length": 20,
+   "jp": "うぉ！　まぶしっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:0148",
+   "offset": 328,
+   "length": 52,
+   "jp": "白い光を放っている{br}蛍光灯がいくつも並べられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_019:0183",
+   "offset": 387,
+   "length": 66,
+   "jp": "害はなさそうだが、ずっと直視するのは{br}やめておいた方がよさそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

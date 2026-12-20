@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_513:0036",
+   "offset": 54,
+   "length": 20,
+   "jp": "ど、努力はしよう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_513:0059",
+   "offset": 89,
+   "length": 54,
+   "jp": "そんなに冷たく接した覚えは{br}ないのだが…。残念だな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_513:009E",
+   "offset": 158,
+   "length": 60,
+   "jp": "優しく…。{br}どうしたらいいのだ…。{br}いや…最善は尽くそう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_513:0100",
+   "offset": 256,
+   "length": 18,
+   "jp": "…どういう意味だ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_513:0126",
+   "offset": 294,
+   "length": 70,
+   "jp": "ふむ…。{br}なにやら切実なものを感じるな…。{br}少しくらいは考慮しよう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_513:017B",
+   "offset": 379,
+   "length": 50,
+   "jp": "優しくしてくれといわれても…{br}どうしていいのか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

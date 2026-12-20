@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_523.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_523:0027",
+   "offset": 39,
+   "length": 16,
+   "jp": "大きく…ですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_523:0070",
+   "offset": 112,
+   "length": 66,
+   "jp": "わかりました。{br}あの…恥ずかしいので、{br}少し目を閉じててください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_523:00CD",
+   "offset": 205,
+   "length": 28,
+   "jp": "もう目を開けて大丈夫ですっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_523:00FB",
+   "offset": 251,
+   "length": 8,
+   "jp": "おぉ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_523:0114",
+   "offset": 276,
+   "length": 30,
+   "jp": "あの、もうそろそろいいですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_523:013E",
+   "offset": 318,
+   "length": 20,
+   "jp": "おう！　ありがとな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=47 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_523:018B",
+   "offset": 395,
+   "length": 52,
+   "jp": "そう言ってくれるのは{br}うれしいですけど、ダメですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=68 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

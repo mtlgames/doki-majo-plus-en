@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/00/15_2_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:0026",
+   "offset": 38,
+   "length": 52,
+   "jp": "昨日は暗すぎて、{br}周りの様子もわからなかったからな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:0061",
+   "offset": 97,
+   "length": 68,
+   "jp": "明るいうちなら、{br}昨日は見落としたものも{br}見つけ出せるかも知れない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:00AC",
+   "offset": 172,
+   "length": 42,
+   "jp": "ふっ…我ながら、{br}ちょい悪のさえが怖いぜ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:00F4",
+   "offset": 244,
+   "length": 72,
+   "jp": "なるほどー。{br}犯人と家政婦は、現場に戻るものだと{br}よく言いますからねー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:0148",
+   "offset": 328,
+   "length": 84,
+   "jp": "いや、家政婦は仕事だろ。{br}それ以前に、その例えも{br}なんだか違う気がするんだけれど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:01A3",
+   "offset": 419,
+   "length": 86,
+   "jp": "でもまぁ、ＵＭＡが目撃されるのが{br}オフィス街ばかりってのは{br}なにか理由があるのかもな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_000:0200",
+   "offset": 512,
+   "length": 58,
+   "jp": "考えてても始まらねーか。{br}よしっ、今はとにかく証拠探しだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

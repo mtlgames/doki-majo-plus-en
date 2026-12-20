@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_00/01_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:001E",
+   "offset": 30,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:0023",
+   "offset": 35,
+   "length": 62,
+   "jp": "お兄さん。{br}見てるだけじゃなくて{br}なでなでしてあげてください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:0071",
+   "offset": 113,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:0076",
+   "offset": 118,
+   "length": 42,
+   "jp": "おとなしい子だから{br}怖くなんてないですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:00AB",
+   "offset": 171,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:00B0",
+   "offset": 176,
+   "length": 46,
+   "jp": "ほらお兄さん。{br}この子だってなでられたいって。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:00E8",
+   "offset": 232,
+   "length": 10,
+   "jp": "ニャーン。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=47 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:00FD",
+   "offset": 253,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_005:0102",
+   "offset": 258,
+   "length": 48,
+   "jp": "お兄さん。{br}優しくなでなでしてあげてくださいね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

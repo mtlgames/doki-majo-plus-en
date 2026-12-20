@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_521:0027",
+   "offset": 39,
+   "length": 34,
+   "jp": "もちろん１秒間でできるのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_521:0058",
+   "offset": 88,
+   "length": 82,
+   "jp": "それができなければ、今頃{br}れんげどんは数々のゲーム戦士の{br}前に敗れていたのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_521:00B9",
+   "offset": 185,
+   "length": 58,
+   "jp": "れんげどんの特技なのです。{br}あーたんも身につけるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

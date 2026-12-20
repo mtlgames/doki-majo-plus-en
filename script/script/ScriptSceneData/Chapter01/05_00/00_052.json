@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/05_00/00_052.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:008C",
+   "offset": 140,
+   "length": 48,
+   "jp": "（{c_p6}お茶漬け{c_def}か。{br}　具の作り方まで書いてある）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:00C7",
+   "offset": 199,
+   "length": 50,
+   "jp": "（{c_p6}冷奴{c_def}か。{br}　簡単につくれて美味いから嬉しい）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:0104",
+   "offset": 260,
+   "length": 78,
+   "jp": "（{c_p6}卯の花の卵とじ{c_def}か。{br}　卯の花を作る要領で{br}　最期に卵を入れるみたいだな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:015D",
+   "offset": 349,
+   "length": 76,
+   "jp": "（{c_p6}おでん{c_def}か。{br}　具に{c_p6}うめやき{c_def}ってあるけど…{br}　うめやきってなんだ？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:01B4",
+   "offset": 436,
+   "length": 86,
+   "jp": "（{c_p6}目玉焼き{c_def}か。{br}　ターンオーバーを覚える為に{br}　三日間食べ続けたことがあったな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:0215",
+   "offset": 533,
+   "length": 54,
+   "jp": "（{c_p6}かす汁{c_def}か。{br}　旬の時期以外でも食べたくなるよな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:0256",
+   "offset": 598,
+   "length": 58,
+   "jp": "（{c_p6}きんぴらひじき{c_def}か。{br}　少量で色々な具を摂取できるな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/05_00/00_052:029B",
+   "offset": 667,
+   "length": 58,
+   "jp": "（{c_p6}いわしの甘露煮{c_def}か。{br}　一度作ったら長く食べれそうだ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

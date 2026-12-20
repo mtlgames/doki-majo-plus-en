@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_517:0022",
+   "offset": 34,
+   "length": 20,
+   "jp": "お、おにいちゃん…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_517:004A",
+   "offset": 74,
+   "length": 56,
+   "jp": "えっと…いきますね。{br}おにいちゃん！{br}これでいいですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_517:0091",
+   "offset": 145,
+   "length": 36,
+   "jp": "何度も言うのは…恥ずかしいんですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

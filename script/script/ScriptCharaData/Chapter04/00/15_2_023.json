@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/00/15_2_023.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_023:000E",
+   "offset": 14,
+   "length": 12,
+   "jp": "受け止めろ！",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 choice=0/3",
+   "kind": "choice"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_023:001B",
+   "offset": 27,
+   "length": 16,
+   "jp": "危ない、避けろ！",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 choice=1/3",
+   "kind": "choice"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/00/15_2_023:002C",
+   "offset": 44,
+   "length": 18,
+   "jp": "カウンターを狙え！",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 choice=2/3",
+   "kind": "choice"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_00/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_007:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "黒板の上には校内放送用の{br}スピーカーが設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_007:005B",
+   "offset": 91,
+   "length": 56,
+   "jp": "スピーカーからなにか流れるかと{br}思い耳を傾けてみるが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_007:009A",
+   "offset": 154,
+   "length": 66,
+   "jp": "こんな時間、こんな状況で{br}校内放送が流れたらそれこそ{br}不自然だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_007:00E7",
+   "offset": 231,
+   "length": 52,
+   "jp": "スピーカーからはなにか{br}聞こえてきそうな気配はない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_00/00_007:0122",
+   "offset": 290,
+   "length": 46,
+   "jp": "この状況をなんとかして{br}また明日聞くとするか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

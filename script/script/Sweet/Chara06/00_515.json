@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_515.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_515:0022",
+   "offset": 34,
+   "length": 58,
+   "jp": "先生におねえちゃんって{br}呼ばれたいなんて…変わってるのね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_515:0070",
+   "offset": 112,
+   "length": 50,
+   "jp": "ふふっ、いいわ。{br}おねえちゃん。これでどうかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_515:00B1",
+   "offset": 177,
+   "length": 72,
+   "jp": "あまり何度も言うのは{br}先生だって恥ずかしいのよ？{br}わかってくれるわよね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

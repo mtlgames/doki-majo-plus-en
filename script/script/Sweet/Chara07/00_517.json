@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_517:0022",
+   "offset": 34,
+   "length": 38,
+   "jp": "にぎる？{br}なにをにぎればいいのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_517:0057",
+   "offset": 87,
+   "length": 30,
+   "jp": "………悪いけど、にぎらないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_517:0084",
+   "offset": 132,
+   "length": 56,
+   "jp": "にぎらないと言っているでしょ！{br}しつこいわね！　もう！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

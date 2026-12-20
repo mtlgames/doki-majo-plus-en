@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_501.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_501:0027",
+   "offset": 39,
+   "length": 68,
+   "jp": "おぉ！{br}ルル様と呼ぶとはシモベもようやく{br}わかってきたようですねー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_501:007F",
+   "offset": 127,
+   "length": 68,
+   "jp": "ふふふ…。{br}これからもルル様のシモベとして{br}精一杯がんばるのですよ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_501:00D2",
+   "offset": 210,
+   "length": 52,
+   "jp": "ルル様のシモベになれたことを{br}光栄に思うのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

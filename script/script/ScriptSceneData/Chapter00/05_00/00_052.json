@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/05_00/00_052.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:008C",
+   "offset": 140,
+   "length": 52,
+   "jp": "（{c_p6}ラムカレー{c_def}か。{br}　にしても、すごく赤いなコレ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:00CB",
+   "offset": 203,
+   "length": 54,
+   "jp": "（{c_p6}サバカレー{c_def}か。{br}　この前食べた時はうまかったな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:010C",
+   "offset": 268,
+   "length": 50,
+   "jp": "（{c_p6}エビカレー{c_def}か。{br}　…具はエビだけみたいだな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:0149",
+   "offset": 329,
+   "length": 76,
+   "jp": "（{c_p6}味噌カレー{c_def}か。{br}　似た感じのカレーを昔食べたな…。{br}　結構うまかった）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:01A0",
+   "offset": 416,
+   "length": 48,
+   "jp": "（{c_p6}鍋カレー{c_def}か。{br}　は、白菜を入れるのか！？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:01DB",
+   "offset": 475,
+   "length": 60,
+   "jp": "（{c_p6}デンキカレー{c_def}か。{br}　ルーを２種類作らないとダメなのか）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:0222",
+   "offset": 546,
+   "length": 90,
+   "jp": "（{c_p6}モヤシカレー{c_def}か。{br}　モヤシ以外にも具があってよかった。{br}　…肉は入れないみたいだな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/05_00/00_052:0287",
+   "offset": 647,
+   "length": 88,
+   "jp": "（{c_p6}とんこつカレー{c_def}か。{br}　見た目が豚の角煮に似ている。{br}　…こりゃ１皿じゃ済まねぇな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_03/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_005:001A",
+   "offset": 26,
+   "length": 42,
+   "jp": "色々と仕事内容が不明な{br}受付窓口が見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_005:004B",
+   "offset": 75,
+   "length": 58,
+   "jp": "あんまり関わったことないから{br}なにやってるかさっぱりだぜ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_005:0090",
+   "offset": 144,
+   "length": 70,
+   "jp": "受付をしてる人の仕事って{br}来客の受付だけか？{br}あとは事務系の仕事とか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_005:00DD",
+   "offset": 221,
+   "length": 80,
+   "jp": "もしそうなら、影でこの学園を支えてる{br}ってことになるのか…。{br}結構大変そうだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_005:0138",
+   "offset": 312,
+   "length": 28,
+   "jp": "受付には誰も待機していない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_005:015B",
+   "offset": 347,
+   "length": 66,
+   "jp": "こんな時間にこんな状況だしな、{br}いたら明らかに不自然な気がするぜ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

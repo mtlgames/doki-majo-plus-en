@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_00/01_009.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:0023",
+   "offset": 35,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:0028",
+   "offset": 40,
+   "length": 34,
+   "jp": "ひゃあ！{br}お、お兄さん…なにを…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:005A",
+   "offset": 90,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:005F",
+   "offset": 95,
+   "length": 38,
+   "jp": "お、お兄さん！{br}や、やめてください…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:0090",
+   "offset": 144,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:0095",
+   "offset": 149,
+   "length": 36,
+   "jp": "お、お兄さん…もう止めてください…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:00C4",
+   "offset": 196,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_009:00C9",
+   "offset": 201,
+   "length": 80,
+   "jp": "お兄さん…。{br}ネコちゃんも待っていますから…。{br}早くなでなでしてあげてください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

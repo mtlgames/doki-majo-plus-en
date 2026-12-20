@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/12_00/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_004:0037",
+   "offset": 55,
+   "length": 34,
+   "jp": "窓に変わったところはありませんよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_004:0097",
+   "offset": 151,
+   "length": 36,
+   "jp": "渡り廊下の窓はキレイに磨かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_004:00C2",
+   "offset": 194,
+   "length": 40,
+   "jp": "汚れとか気にしてる{br}場合じゃないよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_004:00F5",
+   "offset": 245,
+   "length": 82,
+   "jp": "マジックシェルターを{br}どうにかしなきゃいけないんだ。{br}窓を気にしてる場合じゃない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_004:0152",
+   "offset": 338,
+   "length": 44,
+   "jp": "マジックシェルターか…{br}どうすりゃいいんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_004:0189",
+   "offset": 393,
+   "length": 42,
+   "jp": "まずはこのオヤジを{br}なんとかしないとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

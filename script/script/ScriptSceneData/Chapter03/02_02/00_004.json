@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/02_02/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:001E",
+   "offset": 30,
+   "length": 44,
+   "jp": "ボールやマットなどが{br}収められた倉庫がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:0055",
+   "offset": 85,
+   "length": 72,
+   "jp": "ふと思ったんだが、{br}なんでこんな離れにあるのに{br}中にマットがあるんだ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:00A4",
+   "offset": 164,
+   "length": 64,
+   "jp": "普通は体育館で使うものだろうし…{br}それにしては体育館が遠いよな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:00EB",
+   "offset": 235,
+   "length": 66,
+   "jp": "…これ以上は考えるのを止めておくか。{br}ヒットマンに消されちまう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:0138",
+   "offset": 312,
+   "length": 50,
+   "jp": "利用するには不便そうな{br}体育倉庫が立ち並んでいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:0171",
+   "offset": 369,
+   "length": 60,
+   "jp": "まぁ、きっとオレにはわからないような{br}意味があるんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:01B8",
+   "offset": 440,
+   "length": 50,
+   "jp": "利用するには不便そうな{br}体育倉庫が立ち並んでいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/02_02/00_004:01F1",
+   "offset": 497,
+   "length": 60,
+   "jp": "まぁ、きっとオレにはわからないような{br}意味があるんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_512.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_512:0022",
+   "offset": 34,
+   "length": 36,
+   "jp": "す、好き…？{br}なにが好きなのですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_512:0055",
+   "offset": 85,
+   "length": 50,
+   "jp": "ま、まさか…。{br}い、いえ…なんでもないのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_512:0096",
+   "offset": 150,
+   "length": 64,
+   "jp": "そんなふうに好きだってだけ{br}言われても、ルル様は困るのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

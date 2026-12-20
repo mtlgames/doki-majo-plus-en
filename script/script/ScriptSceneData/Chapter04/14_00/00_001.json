@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/14_00/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/00_001:0028",
+   "offset": 40,
+   "length": 56,
+   "jp": "駐車場には気にするほどの物は{br}落ちていないようですねー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/00_001:0067",
+   "offset": 103,
+   "length": 32,
+   "jp": "（こいつ、本気で言ってるのか？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/00_001:00AF",
+   "offset": 175,
+   "length": 40,
+   "jp": "ん？　下になにか{br}落ちてるみたいだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/00_001:00E2",
+   "offset": 226,
+   "length": 26,
+   "jp": "駐車場になにか落ちている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/00_001:0103",
+   "offset": 259,
+   "length": 16,
+   "jp": "アレは…手帳か？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/14_00/00_001:011E",
+   "offset": 286,
+   "length": 42,
+   "jp": "駐車場には手帳のようなものが{br}落ちている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

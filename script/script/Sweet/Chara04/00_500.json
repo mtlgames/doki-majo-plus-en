@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_500.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_500:0027",
+   "offset": 39,
+   "length": 22,
+   "jp": "はい、なんでしょうか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_500:0051",
+   "offset": 81,
+   "length": 26,
+   "jp": "西村さん、どうかしました？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_500:007A",
+   "offset": 122,
+   "length": 78,
+   "jp": "あの…西村さん…？{br}なにか用があるんじゃ…。{br}い、いえ！　なんでもありません！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

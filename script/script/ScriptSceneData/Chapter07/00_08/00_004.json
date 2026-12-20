@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_08/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_004:001A",
+   "offset": 26,
+   "length": 66,
+   "jp": "薬品が入ったビンはあまり減ってなく、{br}ほぼ満タンの量が入っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_004:0063",
+   "offset": 99,
+   "length": 44,
+   "jp": "怪我したときに頼れるのは{br}ここだけだからな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_004:0096",
+   "offset": 150,
+   "length": 64,
+   "jp": "薬とか切らさないようにいつも{br}薬品の残量に注意を払っているのか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_004:00E1",
+   "offset": 225,
+   "length": 78,
+   "jp": "色々な薬品を取り揃えてるのは{br}なにがあってもいいように、{br}だと思うんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_004:0136",
+   "offset": 310,
+   "length": 64,
+   "jp": "このハートマークが描かれた{br}ラベルのビンは一体なんの薬なんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_004:0181",
+   "offset": 385,
+   "length": 70,
+   "jp": "薬品が入った棚は鍵がかかっていて{br}勝手に取り出せないようになっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

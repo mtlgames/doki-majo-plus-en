@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/05_2_025.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:0031",
+   "offset": 49,
+   "length": 68,
+   "jp": "まほのバッグじゃないみたいだな。{br}大きく{c_p6}ちよ{c_def}って書いてあるし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:007C",
+   "offset": 124,
+   "length": 52,
+   "jp": "（これって間違いなく{br}　ちよちゃんのなんだろうな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:00CE",
+   "offset": 206,
+   "length": 42,
+   "jp": "おやおや、{br}頭の悪さがにじみ出てますねぇ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:00FF",
+   "offset": 255,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:011E",
+   "offset": 286,
+   "length": 30,
+   "jp": "それにしても軽いバッグだな{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:0147",
+   "offset": 327,
+   "length": 32,
+   "jp": "っていうか、なにも入ってねぇ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:0173",
+   "offset": 371,
+   "length": 30,
+   "jp": "さすがにこれは…大丈夫なのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:019C",
+   "offset": 412,
+   "length": 40,
+   "jp": "これについては{br}もう語らないでおこう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_025:01E5",
+   "offset": 485,
+   "length": 36,
+   "jp": "これはまほさんのではないようですね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=52 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

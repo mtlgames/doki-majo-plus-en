@@ -1,0 +1,42 @@
+{
+ "source": "_Data/ItemData/Data/ItemCaption_04.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:ItemCaption_04:000C",
+   "offset": 12,
+   "length": 53,
+   "jp": "{c_def}ＵＭＡの新聞記事{br}{nl}新聞にごく小さく載っている記事。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0 item_id=1"
+  },
+  {
+   "id": "t:ItemCaption_04:0049",
+   "offset": 73,
+   "length": 58,
+   "jp": "{c_def}ゆーまの生徒手帳{br}{nl}生徒手帳の写真でさえも{nl}パジャマか…。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1 item_id=7"
+  },
+  {
+   "id": "t:ItemCaption_04:008B",
+   "offset": 139,
+   "length": 58,
+   "jp": "{c_def}使い古しの包帯{br}{nl}少し血の痕が付いた包帯。{nl}もしかして…。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2 item_id=8"
+  }
+ ]
+}

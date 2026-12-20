@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_05/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_004:001A",
+   "offset": 26,
+   "length": 44,
+   "jp": "ここをダンボールで滑ると{br}楽しいんだよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_004:004D",
+   "offset": 77,
+   "length": 58,
+   "jp": "着地に失敗して大転倒したのは{br}今となってはいい思い出だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_004:008E",
+   "offset": 142,
+   "length": 30,
+   "jp": "もちろん小さい頃の話だけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_004:00B7",
+   "offset": 183,
+   "length": 92,
+   "jp": "ここには色んな人間がふれている。{br}手の細菌がたくさんついてたり{br}トイレから洗ってない手で…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_004:011A",
+   "offset": 282,
+   "length": 56,
+   "jp": "考えるのはやめよう…。{br}なにも触れられなくなっちまう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_004:015D",
+   "offset": 349,
+   "length": 56,
+   "jp": "手すりを触ってみたけど粘着性はない。{br}よかったよかった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

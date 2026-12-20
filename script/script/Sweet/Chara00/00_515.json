@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_515.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_515:0022",
+   "offset": 34,
+   "length": 14,
+   "jp": "そ、それは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_515:0044",
+   "offset": 68,
+   "length": 62,
+   "jp": "あの…い、いきなりはちょっと…。{br}で、でも！　ほっぺたなら…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_515:0096",
+   "offset": 150,
+   "length": 44,
+   "jp": "困ります…。{br}アクジさん、やめてください…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/36/01_3_829.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_829:0016",
+   "offset": 22,
+   "length": 60,
+   "jp": "非常ベルがある。{br}特に変わった様子はないように{br}思えたが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_829:0059",
+   "offset": 89,
+   "length": 68,
+   "jp": "なんか違和感をというか{br}変な感じがするんだよな…。{br}なにかあるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_829:00A8",
+   "offset": 168,
+   "length": 70,
+   "jp": "非常ベルの後ろは空洞になっていて{br}ベッドなどの生活用具が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_829:00F5",
+   "offset": 245,
+   "length": 64,
+   "jp": "非常ベルの後ろがこんなふうに{br}なってたなんて全然知らなかったな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_829:013C",
+   "offset": 316,
+   "length": 82,
+   "jp": "いや、もしかしたら{br}こういう感じに改造したのか？{br}う～ん…、謎は深まるばかりだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

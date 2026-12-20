@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_514:0027",
+   "offset": 39,
+   "length": 42,
+   "jp": "なんで私が{br}お前を踏まなくちゃいけない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_514:0065",
+   "offset": 101,
+   "length": 20,
+   "jp": "近寄るな、ヘンタイ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_514:008D",
+   "offset": 141,
+   "length": 38,
+   "jp": "近寄るなと言ったんだ。{br}…追い出すぞ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_10/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:003C",
+   "offset": 60,
+   "length": 68,
+   "jp": "さっきまで夜だったのに{br}今じゃこんなに明るい…。{br}不思議な感覚だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:008B",
+   "offset": 139,
+   "length": 28,
+   "jp": "結構外が暗くなってきたな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:00AE",
+   "offset": 174,
+   "length": 22,
+   "jp": "まほ…どこにいるんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:00CF",
+   "offset": 207,
+   "length": 56,
+   "jp": "明るいから錯覚しちまうけど、{br}今は夜のはずなんだよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:010E",
+   "offset": 270,
+   "length": 54,
+   "jp": "早くなんとかしないと{br}オレの生活リズムが狂っちまうぜ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:014F",
+   "offset": 335,
+   "length": 62,
+   "jp": "ここから外を見渡せることができたが、{br}まほの姿は見当たらない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:0194",
+   "offset": 404,
+   "length": 32,
+   "jp": "どこいっちまったんだよ、まほ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_004:01BF",
+   "offset": 447,
+   "length": 90,
+   "jp": "窓の鍵はしっかりかけられている。{br}窓を割らない限りここから{br}侵入することはできないだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

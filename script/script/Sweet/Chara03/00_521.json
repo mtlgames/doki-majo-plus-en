@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_521:0036",
+   "offset": 54,
+   "length": 40,
+   "jp": "さすがに今呼ぶのは{br}抵抗があるのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_521:0072",
+   "offset": 114,
+   "length": 72,
+   "jp": "そ、そこまで言うなら仕方ない…。{br}ご…ご主人さま！{br}こ、これでいいか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_521:00C9",
+   "offset": 201,
+   "length": 46,
+   "jp": "も、もういいだろ！{br}さすがに恥ずかしいんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_521:011D",
+   "offset": 285,
+   "length": 32,
+   "jp": "ここはメイド喫茶ではないのだが？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_521:014C",
+   "offset": 332,
+   "length": 60,
+   "jp": "メイド喫茶ではないといっただろう？{br}聞こえていなかったのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_521:019C",
+   "offset": 412,
+   "length": 50,
+   "jp": "ふむ…。仕事以外では{br}あまり言いたくないのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

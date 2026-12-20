@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_08/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_002:001A",
+   "offset": 26,
+   "length": 42,
+   "jp": "壁も床も天井も淡い青色で{br}統一してるのか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_002:004B",
+   "offset": 75,
+   "length": 86,
+   "jp": "やっぱりこういう特別な部屋は{br}部屋の色合いにも気をつけて{br}設計とか塗装とかしてんのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_002:00AC",
+   "offset": 172,
+   "length": 46,
+   "jp": "壁に触れてみるとほんのり{br}あたたかさを感じた。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_002:00E1",
+   "offset": 225,
+   "length": 52,
+   "jp": "部屋の熱を逃がさないように{br}作られているのだろうか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_08/00_002:0120",
+   "offset": 288,
+   "length": 52,
+   "jp": "淡い青色の壁には色々と設計者の{br}工夫が施されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/05_00/01_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:002A",
+   "offset": 42,
+   "length": 48,
+   "jp": "テレビ台の中には{br}ＤＶＤプレーヤーが置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:0065",
+   "offset": 101,
+   "length": 58,
+   "jp": "あれ？{br}中に何か入ってるな…{br}入れた覚えはねぇんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:00A6",
+   "offset": 166,
+   "length": 38,
+   "jp": "なんだこれ……{c_p6}ぬいぐるみのいる家{c_def}？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:00D3",
+   "offset": 211,
+   "length": 46,
+   "jp": "な、なんだこれ…。{br}ぬいぐるみだらけの家が…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:0108",
+   "offset": 264,
+   "length": 30,
+   "jp": "何でこんなのが入っているんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:012D",
+   "offset": 301,
+   "length": 50,
+   "jp": "ルルの仕業かもしれないから…{br}あとで聞いておくか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:016A",
+   "offset": 362,
+   "length": 58,
+   "jp": "ＤＶＤプレーヤーの中には{br}ぬいぐるみ的な何かが入っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_006:01AB",
+   "offset": 427,
+   "length": 64,
+   "jp": "部屋が埋もれるほどのぬいぐるみとか{br}…さすがにこれはすごいな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/31/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/31/01_3_000:00ED",
+   "offset": 237,
+   "length": 36,
+   "jp": "ん？　今、ちよちゃんがいたような…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=52 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/31/01_3_000:0118",
+   "offset": 280,
+   "length": 12,
+   "jp": "気のせいか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=55 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/31/01_3_000:012B",
+   "offset": 299,
+   "length": 48,
+   "jp": "……そういやあいつら{br}どこで寝泊まりしてるんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=58 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/04/03_2_120.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/04/03_2_120:0007",
+   "offset": 7,
+   "length": 68,
+   "jp": "（逆パンダもこんなことになるなんて{br}　夢にも思わなかっただろうな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

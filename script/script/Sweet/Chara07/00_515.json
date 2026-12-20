@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_515.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_515:0027",
+   "offset": 39,
+   "length": 54,
+   "jp": "あら？　私にそんなことを？{br}くすっ…。言ってほしいの？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_515:0071",
+   "offset": 113,
+   "length": 64,
+   "jp": "…いいわ。ただし１回だけよ。{br}…おねえちゃん。これでいいかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_515:00C0",
+   "offset": 192,
+   "length": 50,
+   "jp": "１回だけと言ったはずよ。{br}聞いてなかったのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

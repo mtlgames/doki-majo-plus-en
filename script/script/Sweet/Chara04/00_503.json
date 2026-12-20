@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_503.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_503:0022",
+   "offset": 34,
+   "length": 50,
+   "jp": "バナナ…ですか。{br}あ、もしかして食べたいんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_503:0063",
+   "offset": 99,
+   "length": 50,
+   "jp": "おいしいですね、バナナ。{br}ボク、大好きなんですっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_503:00A9",
+   "offset": 169,
+   "length": 68,
+   "jp": "そんなにバナナが{br}食べたいんですか？{br}すいません、家には今なくて…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_513.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_513:0054",
+   "offset": 84,
+   "length": 96,
+   "jp": "アクジさま…！　もちろんですぅ！{br}アクジさまに一生ついていくですぅ！{br}幸せにしてくださいねぇ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_513:00CB",
+   "offset": 203,
+   "length": 24,
+   "jp": "夢じゃないですよねぇ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_513:00F2",
+   "offset": 242,
+   "length": 40,
+   "jp": "メリィたん、{br}今、世界で一番幸せですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

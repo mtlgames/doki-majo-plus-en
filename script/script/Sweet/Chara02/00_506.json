@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_506.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_506:0036",
+   "offset": 54,
+   "length": 32,
+   "jp": "に…。{br}ありがとなのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_506:006A",
+   "offset": 106,
+   "length": 50,
+   "jp": "あーたんに言われると{br}なんだか照れるのですよー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_506:00AB",
+   "offset": 171,
+   "length": 66,
+   "jp": "そんなに何度も{br}言わないでほしいのですよー。{br}恥ずかしいとです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_506:0118",
+   "offset": 280,
+   "length": 42,
+   "jp": "うに？{br}あーたん、いきなりどうしたのです？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_506:0151",
+   "offset": 337,
+   "length": 86,
+   "jp": "あーたんがそんなこと言うなんて{br}珍しいのです。もしかして、{br}洗脳でもされたのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_506:01BB",
+   "offset": 443,
+   "length": 62,
+   "jp": "にに…。{br}何度も言われるとれんげどんも{br}照れてしまうのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

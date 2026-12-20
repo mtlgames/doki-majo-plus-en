@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/01_07/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:001A",
+   "offset": 26,
+   "length": 22,
+   "jp": "防護シェルターがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:0037",
+   "offset": 55,
+   "length": 72,
+   "jp": "これは夜遅くになるか{br}緊急時な時にシャッターが{br}下ろす規則になっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:0086",
+   "offset": 134,
+   "length": 70,
+   "jp": "あとは雨が降ったときも{br}下ろすんだっけか？{br}校舎がずぶ濡れになるから。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:00D7",
+   "offset": 215,
+   "length": 46,
+   "jp": "柱の左側にシェルターを操作する{br}パネルがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:010C",
+   "offset": 268,
+   "length": 84,
+   "jp": "一般生徒にはこれを開けることは{br}できず管理を任せれた人が鍵で{br}開けるしか方法はない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:016B",
+   "offset": 363,
+   "length": 36,
+   "jp": "生徒たちを守る防護シェルターがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_002:0196",
+   "offset": 406,
+   "length": 48,
+   "jp": "緊急事態でこいつを使う日が{br}こなければいいな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

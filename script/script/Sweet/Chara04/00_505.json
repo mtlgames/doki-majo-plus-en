@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_505:0036",
+   "offset": 54,
+   "length": 36,
+   "jp": "ボクも西村さんと一緒にいたいですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_505:0069",
+   "offset": 105,
+   "length": 102,
+   "jp": "あなたにずっとと言われてしまうと、{br}期待してしまうのはなぜでしょうか…。{br}いえ、気にしないでください。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_505:00E3",
+   "offset": 227,
+   "length": 52,
+   "jp": "ふふっ。西村さん、{br}今日はずっと一緒にいましょうね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_505:013D",
+   "offset": 317,
+   "length": 28,
+   "jp": "ずっとってどれくらいですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_505:0168",
+   "offset": 360,
+   "length": 62,
+   "jp": "えっと…今日くらいなら{br}大丈夫ですが…。{br}どうかしたんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_505:01BA",
+   "offset": 442,
+   "length": 42,
+   "jp": "あまり何度も言われると{br}恥ずかしいです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_502.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_502:0027",
+   "offset": 39,
+   "length": 28,
+   "jp": "……ケンカを売っているのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_502:0057",
+   "offset": 87,
+   "length": 72,
+   "jp": "よろしい、ならばこちらも{br}本気を出させてもらうとするか…。{br}なんてな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_502:00AE",
+   "offset": 174,
+   "length": 68,
+   "jp": "頼む。いつものように呼んでくれ。{br}でないとなんだか落ち着かないんだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

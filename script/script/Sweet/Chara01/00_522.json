@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_522:0027",
+   "offset": 39,
+   "length": 74,
+   "jp": "なに言ってんのよ…。{br}これがないと見えないんだから{br}はずすわけないでしょ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_522:0080",
+   "offset": 128,
+   "length": 16,
+   "jp": "はずさないわよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_522:009F",
+   "offset": 159,
+   "length": 56,
+   "jp": "はずさないって言ってるじゃない。{br}もう、しつこいわね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

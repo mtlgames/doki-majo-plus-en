@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_02/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:001A",
+   "offset": 26,
+   "length": 36,
+   "jp": "あやめがバイトしてるメイド喫茶だな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:0045",
+   "offset": 69,
+   "length": 54,
+   "jp": "今度みんなを連れてあやめの{br}バイト姿を見物してみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:0082",
+   "offset": 130,
+   "length": 80,
+   "jp": "しっかりやっているかチェックする{br}ついでに茶化しに行くのが{br}本当の目的だけどな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:00DD",
+   "offset": 221,
+   "length": 72,
+   "jp": "手ぶらで行くのもなんだしなぁ…{br}なにか手土産的なものでも{br}持って行くか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:012C",
+   "offset": 300,
+   "length": 84,
+   "jp": "そうだな…ここは店の売り上げにも{br}貢献するという形で{br}ネコ耳をプレゼントでもするか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:0187",
+   "offset": 391,
+   "length": 92,
+   "jp": "これで客の入りは倍増しになって{br}オレたちもあやめを茶化すことが{br}できる！　まさに一石二鳥！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:01EA",
+   "offset": 490,
+   "length": 64,
+   "jp": "まぁ、そんなことしたら命が{br}いくつあっても足りない気がするけど。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_02/00_007:0235",
+   "offset": 565,
+   "length": 50,
+   "jp": "メイド喫茶が見える。{br}今度はみんなで行ってみよう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

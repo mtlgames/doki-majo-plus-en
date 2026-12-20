@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/41/01_2_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_000:005A",
+   "offset": 90,
+   "length": 30,
+   "jp": "お帰りなさいませ、ご主人さま！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_000:007F",
+   "offset": 127,
+   "length": 48,
+   "jp": "よう、あやめ！{br}相変わらずバイトに精が出てるな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_000:00BB",
+   "offset": 187,
+   "length": 44,
+   "jp": "またキミか…。{br}来てしまったのなら仕方ない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_000:00F3",
+   "offset": 243,
+   "length": 34,
+   "jp": "ごゆっくりしていってくださいませ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

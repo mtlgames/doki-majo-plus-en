@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_00/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_004:001A",
+   "offset": 26,
+   "length": 84,
+   "jp": "いつもははっきり見えるビルが、{br}今はゆらゆらと揺れてその姿が{br}はっきりとわからない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_004:0075",
+   "offset": 117,
+   "length": 46,
+   "jp": "やっぱりこれもこの状況と{br}関係してんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_004:00AE",
+   "offset": 174,
+   "length": 50,
+   "jp": "向こうに見えるビルは{br}たまに消えたり現れたりする。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_004:00E7",
+   "offset": 231,
+   "length": 96,
+   "jp": "いつもの景色と大して変わりはないのに{br}少し状況が違うだけでこんなに{br}違和感を持つものなんてな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_004:014E",
+   "offset": 334,
+   "length": 46,
+   "jp": "早く解決していつもの風景を{br}取り戻すとするか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_004:0187",
+   "offset": 391,
+   "length": 54,
+   "jp": "ビルの影はゆらゆらと揺れ、{br}時々消えたり現れたりする。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

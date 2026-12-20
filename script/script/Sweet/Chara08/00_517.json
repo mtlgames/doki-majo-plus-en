@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_517:0027",
+   "offset": 39,
+   "length": 32,
+   "jp": "ふーん…。そういう趣味なんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_517:005B",
+   "offset": 91,
+   "length": 84,
+   "jp": "くだらない。救いようがない。最悪。{br}男なんて、所詮そういう生き物。{br}だから、嫌い…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_517:00BE",
+   "offset": 190,
+   "length": 66,
+   "jp": "そういうのおおっぴらに{br}言わないほうが身のため…。{br}これは忠告…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

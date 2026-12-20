@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_502.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_502:0027",
+   "offset": 39,
+   "length": 18,
+   "jp": "あ、アクジさん…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_502:004D",
+   "offset": 77,
+   "length": 54,
+   "jp": "アクジさんにはそういうふうに{br}呼んでほしくないです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_502:0097",
+   "offset": 151,
+   "length": 82,
+   "jp": "むー…。アクジさん、{br}そういうふうに呼ばないでください…。{br}まほはまほですから…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

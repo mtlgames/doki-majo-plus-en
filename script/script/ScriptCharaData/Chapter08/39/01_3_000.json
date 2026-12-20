@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/39/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/39/01_3_000:00D8",
+   "offset": 216,
+   "length": 24,
+   "jp": "ん？　あれはちよちゃん？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/39/01_3_000:010E",
+   "offset": 270,
+   "length": 56,
+   "jp": "あ、ストーカーセンパイ！{br}見てください、ピザの斜塔です！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=54 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/39/01_3_000:0152",
+   "offset": 338,
+   "length": 70,
+   "jp": "まてまて、どう見ても灯台じゃねぇか！{br}それにピザってなんだ、ピザって。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=58 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/39/01_3_000:01A4",
+   "offset": 420,
+   "length": 44,
+   "jp": "え～、ちがうんですかぁ？{br}ガッカリですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=62 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/39/01_3_000:01ED",
+   "offset": 493,
+   "length": 20,
+   "jp": "……なんだったんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=71 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

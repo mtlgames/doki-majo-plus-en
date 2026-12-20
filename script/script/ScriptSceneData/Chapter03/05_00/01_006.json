@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/05_00/01_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:002A",
+   "offset": 42,
+   "length": 48,
+   "jp": "テレビ台の中には{br}ＤＶＤプレーヤーが置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:0065",
+   "offset": 101,
+   "length": 58,
+   "jp": "あれ？{br}中に何か入ってるな…{br}入れた覚えはねぇんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:00A6",
+   "offset": 166,
+   "length": 50,
+   "jp": "なんだこれ……{br}{c_p6}アーケードゲーマーＸＸＸ{c_def}４巻？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:00DF",
+   "offset": 223,
+   "length": 80,
+   "jp": "ＸＸＸでトリプルエックスか…。{br}まぁ、れんげのだろうけど{br}なんで入ってるんだ…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:0136",
+   "offset": 310,
+   "length": 70,
+   "jp": "この無川次長ってヤツが{br}アーケードゲームをクリアしていく{br}って番組か。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:0183",
+   "offset": 387,
+   "length": 32,
+   "jp": "へぇ、なかなか面白いじゃないか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:01AA",
+   "offset": 426,
+   "length": 42,
+   "jp": "今度れんげに言って{br}他の巻も借りてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:01DF",
+   "offset": 479,
+   "length": 54,
+   "jp": "ＤＶＤプレーヤーの中には{br}ゲーム的な何かが入っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_006:021C",
+   "offset": 540,
+   "length": 26,
+   "jp": "これはなかなかはまるな…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

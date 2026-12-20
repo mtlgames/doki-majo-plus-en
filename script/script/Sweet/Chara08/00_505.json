@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_505:0031",
+   "offset": 49,
+   "length": 42,
+   "jp": "かわいい…など…{br}言われても…困る…し…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_505:006A",
+   "offset": 106,
+   "length": 28,
+   "jp": "…………………………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_505:009A",
+   "offset": 154,
+   "length": 44,
+   "jp": "お前の言葉は安いな…。{br}…何度も言うからだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_505:00F1",
+   "offset": 241,
+   "length": 20,
+   "jp": "…かわいい？　私が？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_505:0119",
+   "offset": 281,
+   "length": 42,
+   "jp": "…どういうつもり？{br}ほめても何もでないし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_505:0152",
+   "offset": 338,
+   "length": 34,
+   "jp": "あんまり言ってると本気にするし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

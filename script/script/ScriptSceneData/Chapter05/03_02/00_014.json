@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_02/00_014.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:001A",
+   "offset": 26,
+   "length": 46,
+   "jp": "パン屋から焼きたてのパンの光が{br}溢れ出ている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:004F",
+   "offset": 79,
+   "length": 52,
+   "jp": "って、パン屋から光が出ている？{br}意味がわからないぞ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:008E",
+   "offset": 142,
+   "length": 50,
+   "jp": "パン屋から相変わらず{br}なにかの光が溢れ出している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:00C7",
+   "offset": 199,
+   "length": 16,
+   "jp": "なんの光なんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:00DE",
+   "offset": 222,
+   "length": 60,
+   "jp": "店内をのぞくと新作パンコーナーの{br}一角から光が爆発している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:0121",
+   "offset": 289,
+   "length": 78,
+   "jp": "光の隙間からかすかに見える{br}パンの商品名は『フラッシュパン』{br}と書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:0176",
+   "offset": 374,
+   "length": 82,
+   "jp": "フラッシュパンって…{br}なんだかよくわからねぇけど、{br}食べたら危険そうなパンだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_014:01D3",
+   "offset": 467,
+   "length": 62,
+   "jp": "フラッシュパンの光は衰えることなく{br}今も店から溢れ出している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

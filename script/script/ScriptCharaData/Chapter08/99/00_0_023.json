@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/99/00_0_023.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/99/00_0_023:0023",
+   "offset": 35,
+   "length": 196,
+   "jp": "　{br}　{br}　{br}{xoff:0E}こうして、オレたちの魔女探しは{br}{xoff:15}終わりを迎えた。{br}　　　　　　　　　　　　　　　　　　{br}{xoff:14}それから数週間後…{br}{xoff:0D}あの魔女探しの仲間たちとの関係は{br}{xoff:12}当然、今も続いている。",
+   "en": "",
+   "max": 65535,
+   "box": "script_novel",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 flag=1 speaker_id=255",
+   "kind": "novel"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/99/00_0_023:0105",
+   "offset": 261,
+   "length": 252,
+   "jp": "　{br}{xoff:15}近くに残った者、{br}{xoff:11}オレたちとは違う世界で、{br}{xoff:13}遠く離れて暮らす者…{br}　　　　　　　　　　　　　　　　　　{br}{xoff:11}どちらもあのときのまま。{br}　　　　　　　　　{br}{xoff:12}みんなの心の繋がりは、{br}{xoff:10}なにも変わりはしないのだと{br}{xoff:14}オレは信じている。",
+   "en": "",
+   "max": 65535,
+   "box": "script_novel",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 flag=1 speaker_id=255",
+   "kind": "novel"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/99/00_0_023:021F",
+   "offset": 543,
+   "length": 70,
+   "jp": "　{br}　{br}　{br}　{br}　{br}{xoff:1A}でも…{br}{xoff:0E}オレとアイツとの関係は{spd:18}…………",
+   "en": "",
+   "max": 65535,
+   "box": "script_novel",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 flag=1 speaker_id=255",
+   "kind": "novel"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/99/00_0_023:029B",
+   "offset": 667,
+   "length": 52,
+   "jp": "あふっ、あふっ……{br}アクジ君…僕ちん幸せなんだな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=30 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/99/00_0_023:02DB",
+   "offset": 731,
+   "length": 52,
+   "jp": "ほ、本当に僕でいいのかな？{br}う…うれしいんだなっ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=30 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

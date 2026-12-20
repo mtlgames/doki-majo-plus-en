@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/34/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:0102",
+   "offset": 258,
+   "length": 28,
+   "jp": "あ！　ストーカーセンパーイ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=57 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:0129",
+   "offset": 297,
+   "length": 22,
+   "jp": "誰がストーカーだっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=61 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:014B",
+   "offset": 331,
+   "length": 76,
+   "jp": "…っていうか、なにやってるんだ？{br}カニの上に乗って…。{br}…いや、運ばれてる？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=65 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:019E",
+   "offset": 414,
+   "length": 70,
+   "jp": "仲良くなったカニさんが{br}ちよをどこかに{br}連れて行きたいみたいなんです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=68 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:01EB",
+   "offset": 491,
+   "length": 26,
+   "jp": "（獲物にされてるんじゃ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=71 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:0211",
+   "offset": 529,
+   "length": 62,
+   "jp": "あ、移動するみたいです。{br}センパイ、それじゃあしつれいします！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=75 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/34/01_3_000:0272",
+   "offset": 626,
+   "length": 18,
+   "jp": "……行っちまった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=86 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

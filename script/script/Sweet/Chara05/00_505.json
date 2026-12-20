@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_505:0036",
+   "offset": 54,
+   "length": 38,
+   "jp": "あわわわ…。{br}あ、ありがとですぅ…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_505:006B",
+   "offset": 107,
+   "length": 46,
+   "jp": "アクジさまもぉ…{br}とーってもステキですよぉ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_505:00AD",
+   "offset": 173,
+   "length": 48,
+   "jp": "そんなに言われるとぉ…{br}メリィ、照れるですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_505:0108",
+   "offset": 264,
+   "length": 72,
+   "jp": "きゃは！{br}アクジさまったらぁ、当たり前のこと{br}言わないでくださいですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_505:0164",
+   "offset": 356,
+   "length": 52,
+   "jp": "アクジさまに言われるとぉ、{br}とーっても嬉しいですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_505:01AC",
+   "offset": 428,
+   "length": 48,
+   "jp": "そんなに言われると{br}メリィ、恥ずかしいですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

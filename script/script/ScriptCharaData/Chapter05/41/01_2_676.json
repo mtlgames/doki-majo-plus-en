@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/41/01_2_676.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_676:0007",
+   "offset": 7,
+   "length": 68,
+   "jp": "ビシッと執事服を着こなしている{br}パンダがテーブルの上で待機している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/41/01_2_676:0052",
+   "offset": 82,
+   "length": 62,
+   "jp": "あの着こなし…。{br}オレの学ランとなにか{br}通ずるものを感じるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

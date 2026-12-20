@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_521:0022",
+   "offset": 34,
+   "length": 74,
+   "jp": "…なにを堂々と言っている。{br}もう少し自重したらどう？{br}あわれに見てくる…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_521:0080",
+   "offset": 128,
+   "length": 72,
+   "jp": "お前になら…。{br}…なんて言うと思った？{br}言うわけないでしょう…ふふっ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_521:00D7",
+   "offset": 215,
+   "length": 40,
+   "jp": "しつこい…。{br}いつまで言ってるつもり…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/41/01_2_575.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/41/01_2_575:0016",
+   "offset": 22,
+   "length": 46,
+   "jp": "テーブルの上には{br}盛り付けられたサラダがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/41/01_2_575:004B",
+   "offset": 75,
+   "length": 48,
+   "jp": "サラダに添えられている{br}この黒いものはなんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/41/01_2_575:0082",
+   "offset": 130,
+   "length": 28,
+   "jp": "まさか…食べ物じゃないよな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/41/01_2_575:00A9",
+   "offset": 169,
+   "length": 46,
+   "jp": "逆パンダが除かれた{br}サラダの盛り合わせがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/41/01_2_575:00DE",
+   "offset": 222,
+   "length": 84,
+   "jp": "…さっきまで黒い生物が{br}いたと思うと、このサラダも{br}ちょっと食べられそうにないな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

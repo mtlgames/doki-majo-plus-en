@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_517:0022",
+   "offset": 34,
+   "length": 40,
+   "jp": "お、お兄ちゃん…。{br}これでいいですか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_517:005E",
+   "offset": 94,
+   "length": 52,
+   "jp": "お兄ちゃんっ！{br}ふふっ、パターンを変えてみたのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_517:00A1",
+   "offset": 161,
+   "length": 56,
+   "jp": "シモベ、そんなふうに何度も{br}言わせないでほしいのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/05_2_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_021:003A",
+   "offset": 58,
+   "length": 36,
+   "jp": "ほんとはちょっと着てみたかったり…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_021:0065",
+   "offset": 101,
+   "length": 44,
+   "jp": "いやいや、それはない！{br}冷静になるんだオレ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_021:009C",
+   "offset": 156,
+   "length": 50,
+   "jp": "ハンガーにまでかけて{br}床置きってどういうことだよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_021:0106",
+   "offset": 262,
+   "length": 12,
+   "jp": "着るですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_021:0122",
+   "offset": 290,
+   "length": 12,
+   "jp": "着ねぇよ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/05_2_021:015A",
+   "offset": 346,
+   "length": 54,
+   "jp": "この制服の持ち主は{br}バスト７５というところですかねぇ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

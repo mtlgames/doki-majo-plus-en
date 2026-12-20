@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_05/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_005:001A",
+   "offset": 26,
+   "length": 26,
+   "jp": "理科準備室への扉が見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_005:003B",
+   "offset": 59,
+   "length": 92,
+   "jp": "中には実験用具やらなにやら{br}いっぱい道具が置いてあるけど、{br}今はすごいことになっていそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_005:00A2",
+   "offset": 162,
+   "length": 92,
+   "jp": "理科準備室にはビーカーやフラスコ、{br}試験管など一般的な実験用具が{br}置かれていたはずだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_005:0105",
+   "offset": 261,
+   "length": 70,
+   "jp": "いまやマリアが住みついたせいで、{br}中の様子はまったく想像がつかないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_005:0152",
+   "offset": 338,
+   "length": 80,
+   "jp": "実際、あそこに入ったのは{br}マリアが居座る前の話だから{br}現状どうなのか知らない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_05/00_005:01AD",
+   "offset": 429,
+   "length": 44,
+   "jp": "開けてはならない黄泉への扉が{br}そこにある…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/01/01_3_027.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:0022",
+   "offset": 34,
+   "length": 20,
+   "jp": "………………ゴリラ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:0041",
+   "offset": 65,
+   "length": 14,
+   "jp": "ゴリラがいる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:0056",
+   "offset": 86,
+   "length": 10,
+   "jp": "…なんで？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:006B",
+   "offset": 107,
+   "length": 6,
+   "jp": "ゴリラ",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:0072",
+   "offset": 114,
+   "length": 18,
+   "jp": "ウホッ！　ウホッ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "ゴリラ",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=59 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:008B",
+   "offset": 139,
+   "length": 36,
+   "jp": "なにか言ってるのかもしれないけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:00BB",
+   "offset": 187,
+   "length": 26,
+   "jp": "まったく意味がわからねえ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:00E0",
+   "offset": 224,
+   "length": 6,
+   "jp": "ゴリラ",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/01/01_3_027:00E7",
+   "offset": 231,
+   "length": 18,
+   "jp": "ウホッ！　ウホッ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "ゴリラ",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=59 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

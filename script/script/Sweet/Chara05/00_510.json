@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_510.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_510:0036",
+   "offset": 54,
+   "length": 60,
+   "jp": "はぅぅ…！{br}そんなに見つめられたらぁ…{br}恥ずかしいですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_510:0086",
+   "offset": 134,
+   "length": 42,
+   "jp": "アクジさまの目も{br}とってもキレイですぅ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_510:00BF",
+   "offset": 191,
+   "length": 60,
+   "jp": "このままずーっと{br}メリィたんのこと{br}見ててもいいですよぉ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_510:0126",
+   "offset": 294,
+   "length": 44,
+   "jp": "きゃはっ！{br}アクジさまったらぁ、正直ですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_510:0166",
+   "offset": 358,
+   "length": 54,
+   "jp": "そんなに言われたらぁ、{br}メリィ、照れちゃいますぅ～～！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_510:01AB",
+   "offset": 427,
+   "length": 48,
+   "jp": "アクジさまの目もぉ、{br}とーってもステキですぅ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

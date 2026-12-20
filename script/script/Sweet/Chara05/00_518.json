@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_518.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_518:0022",
+   "offset": 34,
+   "length": 48,
+   "jp": "にぎる…ですかぁ？{br}なにをにぎればいいんですぅ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_518:0061",
+   "offset": 97,
+   "length": 58,
+   "jp": "なにをにぎったらいいのか{br}メリィたん、わからないですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_518:00AF",
+   "offset": 175,
+   "length": 32,
+   "jp": "アクジさまぁ、しつこいですぅ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

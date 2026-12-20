@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/36/01_3_729.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:001B",
+   "offset": 27,
+   "length": 4,
+   "jp": "ん？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:0026",
+   "offset": 38,
+   "length": 48,
+   "jp": "インターホン？{br}こんなものが壁についてたっけか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:005D",
+   "offset": 93,
+   "length": 54,
+   "jp": "怪しすぎるけど、{br}とりあえず押してみるか。{br}ポチッと。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:00C0",
+   "offset": 192,
+   "length": 66,
+   "jp": "非常ベルの後ろから{br}ワインを片手にガウンをきた{br}変な生物が出てた。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:0109",
+   "offset": 265,
+   "length": 42,
+   "jp": "…こいつはこんなところに{br}住んでいるのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:0144",
+   "offset": 324,
+   "length": 40,
+   "jp": "ボタンを押しても{br}特になにも起こらない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/36/01_3_729:0173",
+   "offset": 371,
+   "length": 56,
+   "jp": "このボタンは逆パンダを{br}呼び出すための呼び鈴だったのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

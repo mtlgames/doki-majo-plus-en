@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_515.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_515:0031",
+   "offset": 49,
+   "length": 50,
+   "jp": "おにーたん。{br}こう呼んだほうがしっくりくるのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_515:0077",
+   "offset": 119,
+   "length": 64,
+   "jp": "にー。{br}あーたんはそういうふうに{br}呼ばれるほうがいいのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_515:00CB",
+   "offset": 203,
+   "length": 56,
+   "jp": "うにー…。{br}れんげどんはあーたんと{br}呼びたいのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_515:012E",
+   "offset": 302,
+   "length": 16,
+   "jp": "おにいちゃん…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_515:014D",
+   "offset": 333,
+   "length": 48,
+   "jp": "あーたんはそういう属性を{br}持っているのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_515:018C",
+   "offset": 396,
+   "length": 42,
+   "jp": "あーたんに新たな属性が{br}付加されたのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

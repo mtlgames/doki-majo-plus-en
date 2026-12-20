@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_514:0022",
+   "offset": 34,
+   "length": 80,
+   "jp": "なにバカなことを言ってるのよ…。{br}本当、あなたって…。{br}はぁ…。なんでもないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_514:0081",
+   "offset": 129,
+   "length": 70,
+   "jp": "あなたがどういう趣味をしてようと{br}文句はいわないけど、{br}呼ばないわよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_514:00DB",
+   "offset": 219,
+   "length": 42,
+   "jp": "くどいわね…。{br}呼ばないといったでしょう？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

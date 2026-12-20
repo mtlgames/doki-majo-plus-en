@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/16_00/00_013.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "変なところは…特に見当たらないな。{br}髪とかも普通だし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:0057",
+   "offset": 87,
+   "length": 66,
+   "jp": "そうですね。{br}メリーさんの髪、ツヤツヤで{br}とてもうらやましいです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:00A0",
+   "offset": 160,
+   "length": 42,
+   "jp": "女の子の髪の手入れって{br}大変そうだよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:00D8",
+   "offset": 216,
+   "length": 80,
+   "jp": "きぐるみもそうだけど、{br}メリーの髪もちょっとモフモフ{br}してそうで触ってみたいな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:012F",
+   "offset": 303,
+   "length": 50,
+   "jp": "どんな手入れをしているか{br}まほも少し知りたいです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:0168",
+   "offset": 360,
+   "length": 40,
+   "jp": "また今度あったら{br}色々確かめてみようぜ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:0197",
+   "offset": 407,
+   "length": 6,
+   "jp": "はい！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_013:01AB",
+   "offset": 427,
+   "length": 40,
+   "jp": "メリーの髪で特に{br}あやしい部分はないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

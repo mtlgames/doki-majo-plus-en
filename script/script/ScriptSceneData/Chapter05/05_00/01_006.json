@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/05_00/01_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:002A",
+   "offset": 42,
+   "length": 48,
+   "jp": "テレビ台の中には{br}ＤＶＤプレーヤーが置いてある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:0065",
+   "offset": 101,
+   "length": 58,
+   "jp": "あれ？{br}中に何か入ってるな…{br}入れた覚えはねぇんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:00A6",
+   "offset": 166,
+   "length": 30,
+   "jp": "なんだこれ……{c_p6}バナナ祭り{c_def}？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:00CB",
+   "offset": 203,
+   "length": 28,
+   "jp": "バナナを投げつけ合う祭り…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:00F2",
+   "offset": 242,
+   "length": 30,
+   "jp": "な、なんてもったいないことを！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:0117",
+   "offset": 279,
+   "length": 44,
+   "jp": "せめてスタッフが{br}あとで美味しく食べようぜ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:014E",
+   "offset": 334,
+   "length": 54,
+   "jp": "ＤＶＤプレーヤーの中には{br}バナナ的な何かが入っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_006:018B",
+   "offset": 395,
+   "length": 40,
+   "jp": "何だかバナナが{br}食べたくなってくるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

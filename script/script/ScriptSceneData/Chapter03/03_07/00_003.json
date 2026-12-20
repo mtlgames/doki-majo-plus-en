@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_07/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_003:002E",
+   "offset": 46,
+   "length": 84,
+   "jp": "ここのゲーセンは壁や天井まで{br}しっかり掃除しているので{br}とても好感がもてるのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_003:00AB",
+   "offset": 171,
+   "length": 48,
+   "jp": "壁ばかり見ててもゲームは{br}うまくならんのです！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_003:00E2",
+   "offset": 226,
+   "length": 46,
+   "jp": "わ、悪ぃ…。{br}（別にうまくなりたいわけじゃ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_07/00_003:0127",
+   "offset": 295,
+   "length": 48,
+   "jp": "ゲームセンターの壁には{br}多分防音が施されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

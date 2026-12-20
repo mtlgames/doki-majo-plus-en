@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/01/01_3_120.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_120:0019",
+   "offset": 25,
+   "length": 66,
+   "jp": "をを！？{br}職員室からカギを盗むとは～！{br}これは立派な犯罪ですよー！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_120:006B",
+   "offset": 107,
+   "length": 46,
+   "jp": "違うだろ！{br}このカギは、しばらく借りるだけだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_120:00A1",
+   "offset": 161,
+   "length": 90,
+   "jp": "体育倉庫なんて授業でも使わねぇし、{br}返せば文句はないんだろ？{br}どうせ、誰も気付かないって！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_120:0107",
+   "offset": 263,
+   "length": 64,
+   "jp": "ったく、お前は協力したいのか{br}邪魔したいのか、ハッキリしてくれ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/01/01_3_120:0171",
+   "offset": 369,
+   "length": 32,
+   "jp": "{c_p6}体育倉庫のカギ{c_def}を手に入れた！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

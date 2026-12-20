@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/03_1_408.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:001A",
+   "offset": 26,
+   "length": 32,
+   "jp": "あら。{br}いらっしゃい、西村クン。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:004B",
+   "offset": 75,
+   "length": 34,
+   "jp": "どうしたの。{br}先生に何か用かしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:007B",
+   "offset": 123,
+   "length": 72,
+   "jp": "ああ。今朝連れてきた女の子{icon1}{icon0}{br}赤井まほの様子を{br}見にきたんだけれど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:00D4",
+   "offset": 212,
+   "length": 64,
+   "jp": "うふふ、わかったわ。{br}それじゃ、先生とベッドに{br}行きましょうか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:011B",
+   "offset": 283,
+   "length": 72,
+   "jp": "安心して。{br}そんなに恐がらなくても大丈夫よ。{br}さ、こっちにいらっしゃい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:0174",
+   "offset": 372,
+   "length": 84,
+   "jp": "せ、先生と…ベッドのほうに。{br}まほを寝かせてあるから様子を{br}見ようって…意味だよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_408:01D4",
+   "offset": 468,
+   "length": 70,
+   "jp": "（イブ先生が言うと、{br}　なんかオトナの会話に{br}　聞こえるんだよなぁ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

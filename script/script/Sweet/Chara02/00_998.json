@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_998.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_998:0009",
+   "offset": 9,
+   "length": 46,
+   "jp": "（長居するのもあれだし…{br}　そろそろ帰るか？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_998:003E",
+   "offset": 62,
+   "length": 12,
+   "jp": "そろそろ帰る",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_998:004B",
+   "offset": 75,
+   "length": 20,
+   "jp": "まだまだれんげと遊ぶ",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_998:0066",
+   "offset": 102,
+   "length": 24,
+   "jp": "じゃあ、そろそろ帰るな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_998:00A4",
+   "offset": 164,
+   "length": 36,
+   "jp": "あーたん、また一緒に遊ぶのですよー！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_998:00D4",
+   "offset": 212,
+   "length": 20,
+   "jp": "おう！　また今度な！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_998:00FB",
+   "offset": 251,
+   "length": 34,
+   "jp": "（いや、まだまだ遊び足りないぜ！）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

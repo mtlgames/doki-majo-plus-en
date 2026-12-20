@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_509:0027",
+   "offset": 39,
+   "length": 28,
+   "jp": "あら、なにを好きなのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_509:0057",
+   "offset": 87,
+   "length": 68,
+   "jp": "くすっ。なにが好きか、{br}言ったらどう？{br}それとも、言えないのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=80 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_509:00AF",
+   "offset": 175,
+   "length": 42,
+   "jp": "好きだ好きだって…{br}バカのひとつ覚えね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=80 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

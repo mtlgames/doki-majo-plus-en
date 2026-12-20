@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_999.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_999:0016",
+   "offset": 22,
+   "length": 22,
+   "jp": "（もうこんな時間か…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_999:0033",
+   "offset": 51,
+   "length": 54,
+   "jp": "それじゃ、司書さん。{br}オレはそろそろ帰らせてもらうぞ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_999:008A",
+   "offset": 138,
+   "length": 4,
+   "jp": "司書",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_999:008F",
+   "offset": 143,
+   "length": 44,
+   "jp": "あら、そう？{br}それじゃ気をつけて帰りなさい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "司書",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=11 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

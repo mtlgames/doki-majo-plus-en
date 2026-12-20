@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_00/01_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:0023",
+   "offset": 35,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:0028",
+   "offset": 40,
+   "length": 34,
+   "jp": "お兄さん？{br}どこを見てるんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:0055",
+   "offset": 85,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:005A",
+   "offset": 90,
+   "length": 42,
+   "jp": "そんなにじっと見て…{br}どうかしたんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:008F",
+   "offset": 143,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:0094",
+   "offset": 148,
+   "length": 44,
+   "jp": "お兄さん…。{br}目つきがちょっと…怖いです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:00CB",
+   "offset": 203,
+   "length": 4,
+   "jp": "少女",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_00/01_003:00D0",
+   "offset": 208,
+   "length": 76,
+   "jp": "お兄さん。{br}そんなところを見ていないで{br}ネコちゃんをなでてあげてくださいっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "少女",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_06/00_014.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_014:001A",
+   "offset": 26,
+   "length": 32,
+   "jp": "天井から装飾品がつるされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_014:0041",
+   "offset": 65,
+   "length": 58,
+   "jp": "こういう飾りのことを{br}なんていったっけ？{br}えぇと…レース？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_014:0082",
+   "offset": 130,
+   "length": 42,
+   "jp": "あんまりこういう知識って{br}ないんだよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_014:00B3",
+   "offset": 179,
+   "length": 50,
+   "jp": "まぁちょい悪だからそんな知識{br}必要ないんだけどな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_014:00F0",
+   "offset": 240,
+   "length": 82,
+   "jp": "やっぱりこういう飾りの色って{br}華やかな色にすると店内の{br}雰囲気が明るくなるんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_014:014D",
+   "offset": 333,
+   "length": 72,
+   "jp": "ピンク色をした装飾品が{br}天井から飾られて店内の{br}雰囲気を明るくしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

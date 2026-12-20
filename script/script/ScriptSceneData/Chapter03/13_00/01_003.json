@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/13_00/01_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/01_003:0021",
+   "offset": 33,
+   "length": 40,
+   "jp": "キミ？{br}もうそこには竹が刺さっているぞ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

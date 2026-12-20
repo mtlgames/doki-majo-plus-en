@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_01/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:001A",
+   "offset": 26,
+   "length": 82,
+   "jp": "演劇部の活動や文化祭があるときは{br}このステージが今の姿とは一変して{br}華やかになる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:0073",
+   "offset": 115,
+   "length": 62,
+   "jp": "演劇かぁ…。{br}演劇部は文化祭に向けて{br}今忙しい時期だったかな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:00B8",
+   "offset": 184,
+   "length": 62,
+   "jp": "人前に出るって結構恥ずかしそう{br}だけど、実際どうなんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:0101",
+   "offset": 257,
+   "length": 28,
+   "jp": "今度ここでなにかあったら…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:0124",
+   "offset": 292,
+   "length": 64,
+   "jp": "ちょい悪！　オンステージ！！{br}って感じで乗っ取ってみたりするか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:016B",
+   "offset": 363,
+   "length": 58,
+   "jp": "成功すればちょい悪が全生徒に{br}知れ渡りオレの時代がくる！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:01AC",
+   "offset": 428,
+   "length": 20,
+   "jp": "ザ・ちょい悪革命！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:01C7",
+   "offset": 455,
+   "length": 48,
+   "jp": "…て思ったけど、{br}面倒臭そうだしやめておくか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_008:0202",
+   "offset": 514,
+   "length": 92,
+   "jp": "最近ステージの使用頻度が高いからか、{br}幕など普段は掃除されない部分まで{br}キレイにされている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

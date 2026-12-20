@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_507:0036",
+   "offset": 54,
+   "length": 58,
+   "jp": "に…。れんげどんもあーたんと{br}ずっと一緒にいたいのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_507:007F",
+   "offset": 127,
+   "length": 34,
+   "jp": "れ、れんげどん…嬉しいのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_507:00B0",
+   "offset": 176,
+   "length": 46,
+   "jp": "ずっとれんげどんと一緒に{br}いてほしいのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_507:0109",
+   "offset": 265,
+   "length": 34,
+   "jp": "に？　いきなりどうしたのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_507:013F",
+   "offset": 319,
+   "length": 52,
+   "jp": "うに。それなら今日は徹夜で{br}レゲー祭りなのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_507:0182",
+   "offset": 386,
+   "length": 68,
+   "jp": "今夜は寝かせないのですよ。{br}と、一度でいいから{br}言ってみたいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

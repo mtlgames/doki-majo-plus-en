@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter01/11_00/12_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:004D",
+   "offset": 77,
+   "length": 10,
+   "jp": "うわっ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:005E",
+   "offset": 94,
+   "length": 52,
+   "jp": "…って、窓に映ったオレか。{br}ビビらせるんじゃねぇよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:00E1",
+   "offset": 225,
+   "length": 26,
+   "jp": "窓にオレの姿が映っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:0138",
+   "offset": 312,
+   "length": 12,
+   "jp": "な、なんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=58 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:0150",
+   "offset": 336,
+   "length": 2,
+   "jp": "声",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=62 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:0153",
+   "offset": 339,
+   "length": 26,
+   "jp": "まほ…に、気を…つけろ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "声",
+   "status": "untranslated",
+   "notes": "sub=None cmd=62 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:01AF",
+   "offset": 431,
+   "length": 20,
+   "jp": "な、なんだったんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=87 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter01/11_00/12_004:0212",
+   "offset": 530,
+   "length": 26,
+   "jp": "窓にオレの姿が映っている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=106 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

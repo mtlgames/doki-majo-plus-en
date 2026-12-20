@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_522:0022",
+   "offset": 34,
+   "length": 20,
+   "jp": "西村さん、なにを…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:0070",
+   "offset": 112,
+   "length": 74,
+   "jp": "ふふっ…。西村さんに言われて{br}しまったら断れませんね…。{br}では、いきます。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:00DD",
+   "offset": 221,
+   "length": 74,
+   "jp": "これでいいですか？{br}その…こういうのを着るのは{br}やっぱり恥ずかしいです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:0140",
+   "offset": 320,
+   "length": 54,
+   "jp": "…恥ずかしがることなんてない。{br}すごく…似合ってる…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:01A1",
+   "offset": 417,
+   "length": 64,
+   "jp": "えへへ…。ありがとうございます！{br}それじゃあ、着替えてきますね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:021C",
+   "offset": 540,
+   "length": 58,
+   "jp": "西村さん、そういうのはあまり{br}口にしないほうがいいですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=64 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter02/00/06_1_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_021:0025",
+   "offset": 37,
+   "length": 26,
+   "jp": "なんだ？{br}このオヤジは…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_021:005C",
+   "offset": 92,
+   "length": 34,
+   "jp": "このおじさんはどなたなんでしょう？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_021:00B4",
+   "offset": 180,
+   "length": 56,
+   "jp": "おじさんには悪いですけど、{br}早くどいてもらいましょう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter02/00/06_1_021:0101",
+   "offset": 257,
+   "length": 50,
+   "jp": "このオヤジには悪いけど、{br}今すぐどいてもらうぜ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

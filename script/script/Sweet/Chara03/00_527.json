@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_527.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_527:0036",
+   "offset": 54,
+   "length": 18,
+   "jp": "も、もちろんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_527:0057",
+   "offset": 87,
+   "length": 62,
+   "jp": "キミは…かわいいものは嫌いか…？{br}そうでないならいいのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_527:00A4",
+   "offset": 164,
+   "length": 72,
+   "jp": "もちろん好きだ…。{br}だが、キミと比べたら…。{br}あ、いや、なんでもない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_527:0112",
+   "offset": 274,
+   "length": 14,
+   "jp": "…す、好きだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_527:0134",
+   "offset": 308,
+   "length": 36,
+   "jp": "す、好きだが、それがどうかしたのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_527:0167",
+   "offset": 359,
+   "length": 60,
+   "jp": "だから好きだと言っているだろう！{br}何度言わせるつもりだっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_517:0022",
+   "offset": 34,
+   "length": 18,
+   "jp": "な！？　なにを…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_517:0043",
+   "offset": 67,
+   "length": 42,
+   "jp": "じょ、冗談はやめてくれ…。{br}困るだろう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_517:007C",
+   "offset": 124,
+   "length": 66,
+   "jp": "ほ、本気なのか…？{br}それなら…わ、わかった…。{br}少し緊張するな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

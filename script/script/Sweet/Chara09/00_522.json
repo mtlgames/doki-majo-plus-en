@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_522:0027",
+   "offset": 39,
+   "length": 58,
+   "jp": "は、はぁ…。そうですか…。{br}えっと、ルル様はどうしたら…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_522:0070",
+   "offset": 112,
+   "length": 46,
+   "jp": "じゃ、じゃあ、{br}ちょこっとだけ…なのですっ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_522:00B2",
+   "offset": 178,
+   "length": 82,
+   "jp": "もうダメなのですっ…！{br}そんなに何度もさわらせるほど、{br}ルル様は甘くないのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

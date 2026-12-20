@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_06/00_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_021:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "足元に少し違和感があると思ったら{br}なんか暖かいんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_021:0057",
+   "offset": 87,
+   "length": 58,
+   "jp": "寒いときでも大丈夫なように{br}床暖房みたいになっているのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_021:009C",
+   "offset": 156,
+   "length": 40,
+   "jp": "床には汚れもなく{br}チリ一つ落ちていない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_021:00CB",
+   "offset": 203,
+   "length": 60,
+   "jp": "やっぱり飲食店は目に付くゴミとか{br}残さないようにしてんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_021:010E",
+   "offset": 270,
+   "length": 42,
+   "jp": "清潔感がある店なら{br}食事も美味くなるしな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_06/00_021:0143",
+   "offset": 323,
+   "length": 80,
+   "jp": "メイド喫茶の床は常に{br}清潔感を損なわないように{br}掃除されているみたいでキレイだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

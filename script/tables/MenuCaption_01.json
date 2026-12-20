@@ -1,0 +1,66 @@
+{
+ "source": "_Data/AdvMove/MenuData/MenuCaption_01.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:MenuCaption_01:0003",
+   "offset": 3,
+   "length": 34,
+   "jp": "これまでの進行状況をセーブします。",
+   "en": "",
+   "max": 65535,
+   "box": "menu_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0"
+  },
+  {
+   "id": "t:MenuCaption_01:0027",
+   "offset": 39,
+   "length": 36,
+   "jp": "保存している進行状況をロードします。",
+   "en": "",
+   "max": 65535,
+   "box": "menu_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1"
+  },
+  {
+   "id": "t:MenuCaption_01:004D",
+   "offset": 77,
+   "length": 36,
+   "jp": "逆パンダ、キモの捕獲数を表示します。",
+   "en": "",
+   "max": 65535,
+   "box": "menu_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2"
+  },
+  {
+   "id": "t:MenuCaption_01:0073",
+   "offset": 115,
+   "length": 40,
+   "jp": "これまでに取得した証拠一覧を表示します。",
+   "en": "",
+   "max": 65535,
+   "box": "menu_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=3"
+  },
+  {
+   "id": "t:MenuCaption_01:009D",
+   "offset": 157,
+   "length": 54,
+   "jp": "探索時のタッチ方法やサウンド音量などの設定を行います。",
+   "en": "",
+   "max": 65535,
+   "box": "menu_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=4"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_01/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:001A",
+   "offset": 26,
+   "length": 50,
+   "jp": "鉄骨の柱と柱の間には{br}色んなボールが挟まっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:0053",
+   "offset": 83,
+   "length": 72,
+   "jp": "バレーボールとか{br}バドミントンの羽とか{br}フットサルのボールはまだわかる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:00A2",
+   "offset": 162,
+   "length": 62,
+   "jp": "…けどバスケットボールが{br}あそこに挟まっているのはすごいな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:00EB",
+   "offset": 235,
+   "length": 38,
+   "jp": "よく見たらさらに{br}おかしなものがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:0118",
+   "offset": 280,
+   "length": 42,
+   "jp": "紙飛行機に雑巾に…。{br}あと、あれは画鋲か？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:0149",
+   "offset": 329,
+   "length": 76,
+   "jp": "どうやったらあんな軽い物を{br}あんなところまで届かせることが{br}できるんだよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:01A0",
+   "offset": 416,
+   "length": 52,
+   "jp": "天井には照明と通常より高い{br}バスケットゴールがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_01/00_002:01DB",
+   "offset": 475,
+   "length": 52,
+   "jp": "その他にも鉄骨の柱には{br}挟まれた被害者たちが見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_502.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_502:0027",
+   "offset": 39,
+   "length": 62,
+   "jp": "うにに。{br}れんげどん、そう呼ばれるのは{br}なれているのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_502:0079",
+   "offset": 121,
+   "length": 82,
+   "jp": "にー。れんげどんが、{br}いかにゲームを愛しているかが{br}周りに伝わっている証拠ですに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_502:00DA",
+   "offset": 218,
+   "length": 50,
+   "jp": "否定はせんのですが、{br}ちょっとしつこいのですに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

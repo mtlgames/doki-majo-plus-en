@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/03_07/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:002E",
+   "offset": 46,
+   "length": 72,
+   "jp": "あれはハンドルで自機を操作して{br}道からでないようにする{br}ゲームなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:0082",
+   "offset": 130,
+   "length": 70,
+   "jp": "何気に物理計算がしっかりされていて、{br}これまた難易度が高いのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:00F1",
+   "offset": 241,
+   "length": 106,
+   "jp": "このゲームは見た目が簡単そうなので{br}多くのチャレンジャーがいたのですが、{br}皆返り討ちにあっているのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:0167",
+   "offset": 359,
+   "length": 58,
+   "jp": "そのせいであのゲームは新人潰しの{br}異名が付いているのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:01A8",
+   "offset": 424,
+   "length": 24,
+   "jp": "新人潰し…恐ろしいな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:01D7",
+   "offset": 471,
+   "length": 36,
+   "jp": "新人潰しの異名を持つゲームの筐体だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/03_07/00_007:0202",
+   "offset": 514,
+   "length": 30,
+   "jp": "いったいどれほどの犠牲者が…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter04/39/01_2_569.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter04/39/01_2_569:001E",
+   "offset": 30,
+   "length": 78,
+   "jp": "…なんかゲーセンのマットが{br}不自然すぎるぐらいに{br}盛り上がっているんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/39/01_2_569:0077",
+   "offset": 119,
+   "length": 12,
+   "jp": "…もぞもぞ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/39/01_2_569:008A",
+   "offset": 138,
+   "length": 50,
+   "jp": "なんか中で動き回っているけど{br}なんなんだ、これ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/39/01_2_569:00C7",
+   "offset": 199,
+   "length": 84,
+   "jp": "さっきからモゾモゾと…{br}気になってしょうがないだろうが！！{br}お前いったい誰なんだ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter04/39/01_2_569:012F",
+   "offset": 303,
+   "length": 12,
+   "jp": "お前かよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

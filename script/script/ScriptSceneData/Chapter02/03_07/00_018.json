@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/03_07/00_018.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:0029",
+   "offset": 41,
+   "length": 32,
+   "jp": "奥の柱にポスターが貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:0062",
+   "offset": 98,
+   "length": 70,
+   "jp": "あそこには新しく入る予定のゲームの{br}ポスターが貼られているのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:00D1",
+   "offset": 209,
+   "length": 36,
+   "jp": "新しいゲームが待ち遠しいのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:0101",
+   "offset": 257,
+   "length": 34,
+   "jp": "うにー、早くやりたいのですよー！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:012A",
+   "offset": 298,
+   "length": 20,
+   "jp": "お前は少し落ち着け！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:0155",
+   "offset": 341,
+   "length": 42,
+   "jp": "宣伝用のゲームのポスターが{br}貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=42 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:019D",
+   "offset": 413,
+   "length": 54,
+   "jp": "ゲームセンターの柱には{br}ゲームのポスターが貼ってある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=49 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:01DE",
+   "offset": 478,
+   "length": 78,
+   "jp": "あれはなんのゲームなんだ？{br}うーん、やっぱれんげがいないと{br}よくわかんねぇな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=54 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/03_07/00_018:0237",
+   "offset": 567,
+   "length": 42,
+   "jp": "なにかのゲームのポスターが{br}貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=59 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

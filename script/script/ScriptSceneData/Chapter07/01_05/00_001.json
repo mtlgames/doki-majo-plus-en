@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_05/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_001:001A",
+   "offset": 26,
+   "length": 44,
+   "jp": "ん？　ここだけ壁の色が{br}違うけど…クサッ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_001:004D",
+   "offset": 77,
+   "length": 92,
+   "jp": "これはあれか！？　水分を大量に{br}含んだ雑巾を放置してカビらせたものを{br}壁に投げつけたのか！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_001:00B0",
+   "offset": 176,
+   "length": 70,
+   "jp": "なんて惨いことを…。{br}誰だよこんな極悪非道なことを{br}やらかしたのは！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_001:0101",
+   "offset": 257,
+   "length": 64,
+   "jp": "うぅ…なんかここを意識すると{br}臭いが際立つような気がしてきた…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_001:0148",
+   "offset": 328,
+   "length": 34,
+   "jp": "あんまり壁は意識しないでおこう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_05/00_001:0175",
+   "offset": 373,
+   "length": 42,
+   "jp": "臭い！{br}もうダメだ！！{br}ここを離脱する！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/30/01_3_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/30/01_3_021:0018",
+   "offset": 24,
+   "length": 60,
+   "jp": "ったく、やるなとは言わないけど{br}ちゃんと片付けておけよな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

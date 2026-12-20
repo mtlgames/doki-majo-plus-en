@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_503.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_503:0027",
+   "offset": 39,
+   "length": 68,
+   "jp": "はて？{br}そんなふうにシモベに呼ばれるとは{br}思ってもみなかったのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_503:007A",
+   "offset": 122,
+   "length": 90,
+   "jp": "シモベがゲーオタみたいになるのは{br}勘弁なのですよ？　シモベはシモベの{br}ままがいいのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_503:00E3",
+   "offset": 227,
+   "length": 48,
+   "jp": "シモベよ、ルル様の話は{br}聞いてなかったのですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

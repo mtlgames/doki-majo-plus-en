@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/05_00/01_052.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:008C",
+   "offset": 140,
+   "length": 54,
+   "jp": "（{c_p6}ポテトチップス{c_def}か。{br}　家で作ったことはないな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:00CD",
+   "offset": 205,
+   "length": 56,
+   "jp": "（{c_p6}マヨネーズ{c_def}か。{br}　…って、そのまま食べるのかよ！）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:0110",
+   "offset": 272,
+   "length": 60,
+   "jp": "（{c_p6}粉砕ラーメン{c_def}か。{br}　作り方というより砕き方だな、コレ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:0157",
+   "offset": 343,
+   "length": 64,
+   "jp": "（{c_p6}アイスキャンデー{c_def}か。{br}　あずきでの作り方しか載っていない）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:01A2",
+   "offset": 418,
+   "length": 50,
+   "jp": "（{c_p6}ふがし{c_def}か。{br}　さすがに店で買っちまうかな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:01DF",
+   "offset": 479,
+   "length": 82,
+   "jp": "（{c_p6}のしいか{c_def}か。{br}　一回作ったら当分はもちそうだ。{br}　…当分イカ臭いままだけど）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:023C",
+   "offset": 572,
+   "length": 88,
+   "jp": "（{c_p6}ポップコーン{c_def}か。{br}　しょうゆバターが結構好きだけど{br}　載ってるのはキャラメル味だ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/05_00/01_052:029F",
+   "offset": 671,
+   "length": 58,
+   "jp": "（{c_p6}ペロペロキャンデー{c_def}か。{br}　これ、家で作れるのか！？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

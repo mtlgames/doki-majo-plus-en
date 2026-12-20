@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/02_04/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:001A",
+   "offset": 26,
+   "length": 56,
+   "jp": "プールを使用する部活動は{br}わりとたくさんあった気がする。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:0059",
+   "offset": 89,
+   "length": 88,
+   "jp": "水泳部、水球部、シンクロ部、{br}釣り部とあり、プールの使用は{br}ローテーションとなっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:00B8",
+   "offset": 184,
+   "length": 70,
+   "jp": "水泳とか水球とかはいいんだけど、{br}釣り部はなんか衛生的に大丈夫なのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:0109",
+   "offset": 265,
+   "length": 52,
+   "jp": "プールを見ると何本かの生足が{br}水面から出てきている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:0144",
+   "offset": 324,
+   "length": 28,
+   "jp": "しかし、残念ながらあれは…、",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:0167",
+   "offset": 359,
+   "length": 18,
+   "jp": "男の生足なのだ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:0180",
+   "offset": 384,
+   "length": 46,
+   "jp": "男子シンクロ部しかないんだよ{br}ウチの学園は…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:01B5",
+   "offset": 437,
+   "length": 52,
+   "jp": "いや、なにかを期待していた{br}わけじゃないんだけどな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/02_04/00_005:01F4",
+   "offset": 500,
+   "length": 70,
+   "jp": "プールの水は透き通っていて{br}まるで飛び込め、と誘っている{br}かのようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

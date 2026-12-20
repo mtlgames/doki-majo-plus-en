@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/00/17_2_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:001F",
+   "offset": 31,
+   "length": 58,
+   "jp": "いた！{br}よっしゃ、このままなら{br}なんとか追いつけそうだぞ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:0072",
+   "offset": 114,
+   "length": 26,
+   "jp": "は、はい。{br}急ぎましょう！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:00C0",
+   "offset": 192,
+   "length": 12,
+   "jp": "きゃわっ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:00D9",
+   "offset": 217,
+   "length": 40,
+   "jp": "お、おいメリー！{br}ちょっと待てってば！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:0129",
+   "offset": 297,
+   "length": 72,
+   "jp": "……ふぅ。{br}まいったな。ここまで追って来たのに{br}突然見失っちまうとは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=46 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:0178",
+   "offset": 376,
+   "length": 78,
+   "jp": "（距離だって、そんなに離れて{br}　なかったし、もう一息だって{br}　思ったのにな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=49 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:01CD",
+   "offset": 461,
+   "length": 40,
+   "jp": "ああ、くっそ～。{br}なんか納得いかねーぞ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=52 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/00/17_2_000:01FC",
+   "offset": 508,
+   "length": 102,
+   "jp": "…まほとも、途中ではぐれちまったし。{br}今日はとことんついてねぇな。{br}しかたねー、大人しく帰るとするか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=55 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

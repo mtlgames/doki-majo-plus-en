@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/22/02_1_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:0032",
+   "offset": 50,
+   "length": 66,
+   "jp": "ストーカーセンパイ！{br}今日もいちだんとちょい悪が{br}輝いていますね！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:0080",
+   "offset": 128,
+   "length": 76,
+   "jp": "お財布の中身からも、{br}輝きがあふれ出してますよ。{br}いよっ、この色男センパイ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:00D8",
+   "offset": 216,
+   "length": 50,
+   "jp": "なんか、慣れてきたな。{br}…もしかして、またなのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:0116",
+   "offset": 278,
+   "length": 60,
+   "jp": "さっすがストーカーセンパイ！{br}なんでもお見通しなんですねー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:0159",
+   "offset": 345,
+   "length": 46,
+   "jp": "おっといけねぇ、用事を思い出した。{br}じゃあな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:0198",
+   "offset": 408,
+   "length": 56,
+   "jp": "あ～待ってくださいよー。{br}かっこいいちょい悪のセンパイ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:01DC",
+   "offset": 476,
+   "length": 52,
+   "jp": "そんな急に走られたら、{br}ちよは追いつけないですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=25 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:021C",
+   "offset": 540,
+   "length": 64,
+   "jp": "ったく、しかたねーな…。{br}ほら、行くぞ。{br}ちゃんとついて来いよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/22/02_1_000:026D",
+   "offset": 621,
+   "length": 8,
+   "jp": "はぁい！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=25 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

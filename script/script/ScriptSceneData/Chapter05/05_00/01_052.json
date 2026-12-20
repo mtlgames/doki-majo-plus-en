@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/05_00/01_052.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:008C",
+   "offset": 140,
+   "length": 84,
+   "jp": "（{c_p6}ポテトサラダ{c_def}か。{br}　小さめな具と大きめな具では、{br}　また違ったおいしさがある）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:00EB",
+   "offset": 235,
+   "length": 56,
+   "jp": "（{c_p6}ミモザサラダ{c_def}か。{br}　黄身の色合いがとてもキレイだ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:012E",
+   "offset": 302,
+   "length": 80,
+   "jp": "（{c_p6}シーフードサラダ{c_def}か。{br}　これだけ具沢山なら、{br}　メインのおかずにできるな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:0189",
+   "offset": 393,
+   "length": 76,
+   "jp": "（{c_p6}サラダうどん{c_def}か。{br}　もう少し葉を細かくしたほうが{br}　食べやすそうだな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:01E0",
+   "offset": 480,
+   "length": 56,
+   "jp": "（{c_p6}アボカドサラダ{c_def}か。{br}　マグロの角切りも入れるのか）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:0223",
+   "offset": 547,
+   "length": 100,
+   "jp": "（{c_p6}ゴーヤーとソーセージのサラダ{c_def}か。{br}　これ、ソーセージというより{br}　{c_p6}コンビーフ{c_def}じゃないか？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:0292",
+   "offset": 658,
+   "length": 86,
+   "jp": "（{c_p6}春雨のサラダ{c_def}か。{br}　キュウリやハムも細切りにして、{br}　マヨネーズで混ぜ込むのか）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/05_00/01_052:02F3",
+   "offset": 755,
+   "length": 88,
+   "jp": "（{c_p6}生ほうれん草のサラダ{c_def}か。{br}　白味噌でソースをつくるのか？{br}　甘い感じになりそうだ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

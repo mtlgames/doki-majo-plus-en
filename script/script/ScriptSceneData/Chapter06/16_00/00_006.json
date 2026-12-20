@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/16_00/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:001A",
+   "offset": 26,
+   "length": 58,
+   "jp": "天井は別にあやしいところは{br}何もなさそうなんだけどなぁ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:005B",
+   "offset": 91,
+   "length": 48,
+   "jp": "あーたん！{br}そう思い込むのは{br}大変危険なのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:0092",
+   "offset": 146,
+   "length": 10,
+   "jp": "何でだよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:00A3",
+   "offset": 163,
+   "length": 88,
+   "jp": "こういうものは真下に行くと{br}竹槍やら大量に頭上から{br}降ってくるトラップがあるのですよ～。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:0102",
+   "offset": 258,
+   "length": 98,
+   "jp": "ゲームと現実を一緒にすんなよ…。{br}てか、それだと真っ先に罠に{br}かかるのはメリーってことになるだろ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:016B",
+   "offset": 363,
+   "length": 96,
+   "jp": "そうでした～。プレイヤーは{br}あーたんなのですからボスが勝手に{br}やられてしまうのはバグなのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:01D2",
+   "offset": 466,
+   "length": 44,
+   "jp": "だからゲームと現実を{br}一緒にすんなっての！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:020C",
+   "offset": 524,
+   "length": 76,
+   "jp": "（れんげがあんなこと言うから{br}　少し天井が気になってきた{br}　じゃねぇかよ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_006:0266",
+   "offset": 614,
+   "length": 72,
+   "jp": "（天井はあんまりあやしいと{br}　思えないな…。{br}　他の箇所を調べてみるか）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

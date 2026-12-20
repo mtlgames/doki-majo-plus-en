@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_511:0031",
+   "offset": 49,
+   "length": 58,
+   "jp": "ダメなわけ…ないじゃない…。{br}あ、ううん、なんでもないわ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_511:007A",
+   "offset": 122,
+   "length": 60,
+   "jp": "ねぇ、私じゃダメ…？{br}ふふっ！　なーんてね！{br}びっくりした？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_511:00CA",
+   "offset": 202,
+   "length": 58,
+   "jp": "あんたじゃダメなんて{br}私は一言も言ってないわ！{br}ふふっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_511:012F",
+   "offset": 303,
+   "length": 72,
+   "jp": "え？　そ、それって…まさか…。{br}ううん、そんなわけないわよね、{br}うん…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_511:0186",
+   "offset": 390,
+   "length": 88,
+   "jp": "あ…えっと…ダメ…じゃないわ…。{br}だって、私はあんたが……あっ…。{br}なんでもないわっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_511:01F2",
+   "offset": 498,
+   "length": 30,
+   "jp": "ふふっ！　ダメじゃないわよっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

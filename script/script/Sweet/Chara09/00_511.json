@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_511:0036",
+   "offset": 54,
+   "length": 56,
+   "jp": "え？　あ、はい…。{br}えっと…あ、ありがとうございます…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_511:007D",
+   "offset": 125,
+   "length": 66,
+   "jp": "い、今、シモベの目にはルル様しか…。{br}いえ…なんでもないのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_511:00CE",
+   "offset": 206,
+   "length": 72,
+   "jp": "な、なんですか…？　ルル様だって、{br}恥ずかしくなるときはあるのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_511:0141",
+   "offset": 321,
+   "length": 62,
+   "jp": "シモベにそんなこと言われるとは…。{br}あ、ありがとなのですよ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_511:0193",
+   "offset": 403,
+   "length": 50,
+   "jp": "そんなこと言われると、{br}少しくすぐったいのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_511:01D4",
+   "offset": 468,
+   "length": 70,
+   "jp": "ルル様は恥ずかしいのです…。{br}だ、だからあんまり言うな、{br}なのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

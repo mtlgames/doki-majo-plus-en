@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_510.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_510:0022",
+   "offset": 34,
+   "length": 46,
+   "jp": "ずっと…。{br}それは寝食もともに…ということか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_510:005F",
+   "offset": 95,
+   "length": 50,
+   "jp": "そ、それっていわゆる{br}プロポーズというやつでは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_510:00A0",
+   "offset": 160,
+   "length": 46,
+   "jp": "あ、ああ…。{br}まぁ…今日くらいならいいだろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

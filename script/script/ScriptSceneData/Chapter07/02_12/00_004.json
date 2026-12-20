@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_12/00_004.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:001A",
+   "offset": 26,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:002F",
+   "offset": 47,
+   "length": 8,
+   "jp": "ビシッ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:0050",
+   "offset": 80,
+   "length": 32,
+   "jp": "シモベ？{br}何をしているのですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:0077",
+   "offset": 119,
+   "length": 62,
+   "jp": "実はこの像と同じポーズを取ると{br}秘密の隠し通路が現れるんだ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:00C1",
+   "offset": 193,
+   "length": 98,
+   "jp": "ふぅ…ついにシモベもゲーオタと一緒で{br}ゲーム脳になってしまったですか…。{br}何とも嘆かわしいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:012A",
+   "offset": 298,
+   "length": 54,
+   "jp": "お、おい！{br}ちょっと冗談だって！！{br}どこ行くんだよ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_12/00_004:0175",
+   "offset": 373,
+   "length": 56,
+   "jp": "噴水の像と同じポーズをしても、{br}特に何も起こらなかった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

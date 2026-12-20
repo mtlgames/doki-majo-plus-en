@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter04/05_00/01_052.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:008C",
+   "offset": 140,
+   "length": 98,
+   "jp": "（{c_p6}いちごのホールケーキ{c_def}か。{br}　生クリームは外側に塗らずに、{br}　上から垂れ落ちたような見せ方だ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:00F9",
+   "offset": 249,
+   "length": 90,
+   "jp": "（{c_p6}シナモンロール{c_def}か。{br}　商店街に専門店ができてたな…{br}　どっから人気が出たんだろう？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:015E",
+   "offset": 350,
+   "length": 56,
+   "jp": "（{c_p6}氷ぜんざい{c_def}か。{br}　オレは{c_p6}氷しるこ{c_def}の方が好みだ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:01A1",
+   "offset": 417,
+   "length": 90,
+   "jp": "（{c_p6}どうぶつクッキー{c_def}か。{br}　このかわいさを出すためには、{br}　大変な労力がかかりそうだ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:0206",
+   "offset": 518,
+   "length": 52,
+   "jp": "（{c_p6}和風パフェ{c_def}か。{br}　た、鯛焼きが刺さってるぞ…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:0245",
+   "offset": 581,
+   "length": 84,
+   "jp": "（{c_p6}かんざらし{c_def}か。{br}　ウチで作るとどうしても、{br}　{c_p6}かんざらし風の白玉{c_def}になるな）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:02A4",
+   "offset": 676,
+   "length": 88,
+   "jp": "（{c_p6}モンブランプリン{c_def}か。{br}　オレの大好物のひとつだ。{br}　絶妙なハーモニーがたまらない）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter04/05_00/01_052:0307",
+   "offset": 775,
+   "length": 80,
+   "jp": "（{c_p6}シュークリーム{c_def}か。{br}　テディベア型のシュー生地だ…{br}　って、作れねえよ！）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

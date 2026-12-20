@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_505:0022",
+   "offset": 34,
+   "length": 54,
+   "jp": "あんたに言われると{br}なぜだか嫌味にしか聞こえないわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_505:0067",
+   "offset": 103,
+   "length": 54,
+   "jp": "やめてよね。あんたに{br}そういうふうに呼ばれたくないわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_505:00AC",
+   "offset": 172,
+   "length": 28,
+   "jp": "……やめてって言ったわよね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

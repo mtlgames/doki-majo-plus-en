@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_02/00_011.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_011:001A",
+   "offset": 26,
+   "length": 36,
+   "jp": "商店街の唯一のゲームセンターがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_011:0045",
+   "offset": 69,
+   "length": 88,
+   "jp": "街の学生とかみんなここに来るから、{br}放課後とか休みの日とか結構{br}人がいたりするんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_011:00A8",
+   "offset": 168,
+   "length": 58,
+   "jp": "ゲームセンターの入り口に{br}やたらとポスターが貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_011:00E9",
+   "offset": 233,
+   "length": 86,
+   "jp": "けど、このポスターはそろそろ{br}はがした方がいいんじゃねぇのか？{br}結構前のヤツなんだし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_011:014A",
+   "offset": 330,
+   "length": 56,
+   "jp": "新旧問わず様々なゲームポスターが{br}入り口に貼られている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

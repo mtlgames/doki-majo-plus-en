@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_04/01_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:001A",
+   "offset": 26,
+   "length": 88,
+   "jp": "この学園のプールは体育館の屋上に{br}できているため、常に日光を{br}浴び続けていることになる。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:0079",
+   "offset": 121,
+   "length": 94,
+   "jp": "なのでプールサイドの素材は{br}熱を吸収しにくく、放熱性に優れている{br}ものが使われているみたいだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:00DE",
+   "offset": 222,
+   "length": 52,
+   "jp": "これで安心してプールサイドを{br}歩けるということだな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:011D",
+   "offset": 285,
+   "length": 70,
+   "jp": "二色の三角形の模様が織り合わさって{br}なかなか奇抜なデザインをしている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:016A",
+   "offset": 362,
+   "length": 92,
+   "jp": "放熱性などの効率だけではなく{br}デザインにもこだわっている{br}ところに職人魂を感じざるをえない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:01D1",
+   "offset": 465,
+   "length": 34,
+   "jp": "放熱性に優れたプールサイドがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/01_001:01FA",
+   "offset": 506,
+   "length": 40,
+   "jp": "これで足の裏の安全は{br}守られたであろう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

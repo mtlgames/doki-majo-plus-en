@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_514:0027",
+   "offset": 39,
+   "length": 44,
+   "jp": "ふふっ。おにいちゃん。{br}これでいいのかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_514:0062",
+   "offset": 98,
+   "length": 40,
+   "jp": "西村クンも{br}変わった趣味を持ってるのね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_514:0099",
+   "offset": 153,
+   "length": 52,
+   "jp": "先生にはちょっと理解できないわ…。{br}ごめんなさいね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_516:0036",
+   "offset": 54,
+   "length": 20,
+   "jp": "踏んで…ほしいの…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_516:0059",
+   "offset": 89,
+   "length": 58,
+   "jp": "まぁ…あんたの頼みなら…{br}って、実際にやるわけないでしょ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_516:00A7",
+   "offset": 167,
+   "length": 98,
+   "jp": "さすがにあんたを踏みつけるのは{br}気が引けるのよ…。なんでって？{br}す、少しは察しなさいよね…もう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_516:0134",
+   "offset": 308,
+   "length": 36,
+   "jp": "ヘンタイ！{br}なにが踏んでくれよっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_516:016C",
+   "offset": 364,
+   "length": 64,
+   "jp": "はぁ…少しは慎みなさいよ…。{br}でないと本当にヘンタイになるわよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_516:01BB",
+   "offset": 443,
+   "length": 22,
+   "jp": "踏むわけないでしょ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

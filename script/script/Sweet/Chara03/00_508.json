@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_508.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_508:0027",
+   "offset": 39,
+   "length": 40,
+   "jp": "黒…？　なにを言ってるんだ？{br}キミは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_508:0063",
+   "offset": 99,
+   "length": 38,
+   "jp": "黒、黒といわれても…。{br}困るのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_508:009D",
+   "offset": 157,
+   "length": 30,
+   "jp": "はぁ…。いい加減にしてくれ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

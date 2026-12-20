@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_516.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_516:0027",
+   "offset": 39,
+   "length": 66,
+   "jp": "なにをいきなり…。{br}西村さん、冗談はやめてください。{br}笑えません。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_516:0078",
+   "offset": 120,
+   "length": 40,
+   "jp": "無理いわないでください…。{br}困ります…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_516:00AF",
+   "offset": 175,
+   "length": 32,
+   "jp": "ボクにどうしろって言うんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/16_00/00_015.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:001A",
+   "offset": 26,
+   "length": 86,
+   "jp": "うーん…、美味そうに食べる{br}姿を見てるとオレもきつねうどんを{br}食べたくなってきたな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:0077",
+   "offset": 119,
+   "length": 60,
+   "jp": "また今度メリー誘って{br}オレもきつねうどんを{br}注文しようかな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:00C1",
+   "offset": 193,
+   "length": 34,
+   "jp": "どうアクジ？{br}何かわかったかしら？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:00EA",
+   "offset": 234,
+   "length": 62,
+   "jp": "わからねぇなぁ…。{br}うどんが関係しているとは{br}思うんだけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:012F",
+   "offset": 303,
+   "length": 62,
+   "jp": "そうね、さらに言うと{br}うどんの汁ときぐるみが{br}関係してるわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:0174",
+   "offset": 372,
+   "length": 54,
+   "jp": "うどんの汁ときぐるみが{br}関係してる？{br}どういうことだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:01B1",
+   "offset": 433,
+   "length": 54,
+   "jp": "それは自分で探すのよ。{br}おかしいと思うところを指して。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/16_00/00_015:01F5",
+   "offset": 501,
+   "length": 88,
+   "jp": "（マリアはうどんの汁ときぐるみが{br}　関係してるって言ってたな…。{br}　どういうことだ…？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

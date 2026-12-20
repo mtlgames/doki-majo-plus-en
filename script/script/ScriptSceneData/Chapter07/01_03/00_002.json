@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/01_03/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_002:001A",
+   "offset": 26,
+   "length": 56,
+   "jp": "１階の天井には割と控えめに{br}光を放っている蛍光灯がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_002:0059",
+   "offset": 89,
+   "length": 60,
+   "jp": "そんな控えめになるなよ！{br}もっと自己主張してもいいんだぞ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_002:009C",
+   "offset": 156,
+   "length": 42,
+   "jp": "…なんでオレは蛍光灯を{br}説得させてるんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_002:00D1",
+   "offset": 209,
+   "length": 82,
+   "jp": "こう見ると天井っていうか{br}２階の廊下の床が結構薄く{br}見えるんだけど、大丈夫なのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_002:012A",
+   "offset": 298,
+   "length": 62,
+   "jp": "歩いてる時にいきなり床が崩れたり…{br}ってことはさすがにないか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/01_03/00_002:0173",
+   "offset": 371,
+   "length": 38,
+   "jp": "１階の天井と２階の廊下は{br}表裏一体だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

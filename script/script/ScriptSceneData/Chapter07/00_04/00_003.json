@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_04/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_003:001A",
+   "offset": 26,
+   "length": 62,
+   "jp": "図書室の壁はキレイにされていて{br}ラクガキどころか汚れ一つない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_003:005F",
+   "offset": 95,
+   "length": 56,
+   "jp": "使用している生徒たちが{br}大切に図書室を扱っている証拠だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_003:00A2",
+   "offset": 162,
+   "length": 64,
+   "jp": "小さなラクガキが一つでもあると{br}思っていたんだけど…全くないな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_003:00E9",
+   "offset": 233,
+   "length": 82,
+   "jp": "まぁ、あの司書さんのテリトリーで{br}そんな無謀なことするやつが{br}いるとは思えねぇし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_003:0142",
+   "offset": 322,
+   "length": 50,
+   "jp": "見つかったらなにをされるのやら…{br}ああ、恐ろしい！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_003:017F",
+   "offset": 383,
+   "length": 54,
+   "jp": "キレイな壁が特徴の一つである{br}図書室の壁がそこにある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

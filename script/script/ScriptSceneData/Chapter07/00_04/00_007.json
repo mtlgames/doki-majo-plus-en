@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_04/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:001A",
+   "offset": 26,
+   "length": 12,
+   "jp": "カチカチッ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:002D",
+   "offset": 45,
+   "length": 82,
+   "jp": "ここも電気が消えないか…。{br}やっぱり異常だよな、この状況。{br}早くなんとかしないと。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:008A",
+   "offset": 138,
+   "length": 94,
+   "jp": "このままでは学園中のありとあらゆる{br}電気を消すことができず、電気代が{br}大変なことになっちまう！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:00EF",
+   "offset": 239,
+   "length": 94,
+   "jp": "そして信じられないくらいの電気代を{br}請求され学園は支払うことができずに{br}廃園となってしまう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:0154",
+   "offset": 340,
+   "length": 26,
+   "jp": "なんて恐ろしい計画なんだ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:0175",
+   "offset": 373,
+   "length": 26,
+   "jp": "…って、そんなわけないか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_007:019A",
+   "offset": 410,
+   "length": 72,
+   "jp": "照明をじっと見ているといくら優しい{br}光とはいえ目が痛くなってきてしまう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

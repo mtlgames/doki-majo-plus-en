@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/13/01_0_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/13/01_0_000:0031",
+   "offset": 49,
+   "length": 28,
+   "jp": "むむむ…。{br}ないアルネー…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=32 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/13/01_0_000:0054",
+   "offset": 84,
+   "length": 56,
+   "jp": "（ん？　あれは…購買部の…。{br}　一体なにやってんだ…？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/13/01_0_000:0098",
+   "offset": 152,
+   "length": 54,
+   "jp": "むむ！{br}あっちになにかありそうアル！{br}行くアル～～！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=32 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/13/01_0_000:00E6",
+   "offset": 230,
+   "length": 68,
+   "jp": "…なんなんだ、一体。あれじゃあ、{br}ただの怪しい人にしか見えないぞ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=26 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/13/01_0_000:0148",
+   "offset": 328,
+   "length": 54,
+   "jp": "ふんっ！{br}あの購買部員はもともと{br}怪しい人なのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/13/01_0_000:0185",
+   "offset": 389,
+   "length": 66,
+   "jp": "それもそうか。{br}何か売れそうなガラクタでも{br}探しているんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

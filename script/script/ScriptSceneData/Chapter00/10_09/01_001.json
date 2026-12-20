@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/10_09/01_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:0037",
+   "offset": 55,
+   "length": 38,
+   "jp": "そうです！{br}それが調べるなのですよ～！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:006E",
+   "offset": 110,
+   "length": 46,
+   "jp": "まぁ、これくらいは朝飯前ですねぇ。{br}ではでは！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:00A3",
+   "offset": 163,
+   "length": 16,
+   "jp": "　{br}{xoff:19}【取る】",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:00BF",
+   "offset": 191,
+   "length": 36,
+   "jp": "次は、取るをやってみましょうかねー？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:00EA",
+   "offset": 234,
+   "length": 84,
+   "jp": "ほれ、テーブルの上になにかいるので、{br}そいつをスライドして{br}取ってみるがいいのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:0168",
+   "offset": 360,
+   "length": 82,
+   "jp": "ＬボタンかＲボタンで{br}探索するキャラクターを{br}ルル様に切り替えて調べるのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/10_09/01_001:01E1",
+   "offset": 481,
+   "length": 70,
+   "jp": "テーブルの上にいる黒いアイツを{br}スライドしてめこっと{br}取るのですよ～！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=51 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

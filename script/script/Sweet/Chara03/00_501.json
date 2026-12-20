@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_501.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_501:0022",
+   "offset": 34,
+   "length": 48,
+   "jp": "なんのつもりかは知らないが…{br}やめてくれないか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_501:0061",
+   "offset": 97,
+   "length": 24,
+   "jp": "やめろと言ったはずだが？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_501:0088",
+   "offset": 136,
+   "length": 76,
+   "jp": "ふざけるのも{br}大概にしておいたほうがいい。{br}これはキミのために言ってるんだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_998.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_998:0007",
+   "offset": 7,
+   "length": 68,
+   "jp": "さてと、マリアの家に{br}ずっといても迷惑だろうし、{br}そろそろ帰るかな？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_998:0052",
+   "offset": 82,
+   "length": 10,
+   "jp": "自宅へ帰る",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_998:005D",
+   "offset": 93,
+   "length": 12,
+   "jp": "もう少し遊ぶ",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_998:0070",
+   "offset": 112,
+   "length": 28,
+   "jp": "さて、オレはそろそろ帰るわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_998:00AD",
+   "offset": 173,
+   "length": 78,
+   "jp": "あら、そう。{br}それじゃ、これからＵＦＯに関する{br}レポートでもまとめようかしら。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_998:0102",
+   "offset": 258,
+   "length": 40,
+   "jp": "そ、そうか。{br}それじゃ、がんばってくれ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

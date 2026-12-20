@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_02/00_006.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:001A",
+   "offset": 26,
+   "length": 26,
+   "jp": "商店街で唯一の本屋がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:003B",
+   "offset": 59,
+   "length": 78,
+   "jp": "店頭にはマンガや情報誌、{br}絵本や小説など種類を問わず{br}色々な本が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:0094",
+   "offset": 148,
+   "length": 44,
+   "jp": "雑誌で週刊誌と月刊誌は{br}見たことあるけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:00C7",
+   "offset": 199,
+   "length": 100,
+   "jp": "この時刊誌と年刊誌ってなんなんだ？{br}もしかして毎時出されるヤツと{br}年に一回しか出されないってことか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:0132",
+   "offset": 306,
+   "length": 56,
+   "jp": "毎時って…そんな速さで新しい雑誌が{br}作れるわけないし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:0171",
+   "offset": 369,
+   "length": 82,
+   "jp": "年刊誌にいたっては誰が以前の話とか{br}覚えてるんだよ…。{br}忘れちまうよ一年経てば…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:01CE",
+   "offset": 462,
+   "length": 60,
+   "jp": "本屋には常識では考えられないような{br}雑誌が少し置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_006:0211",
+   "offset": 529,
+   "length": 46,
+   "jp": "出版の仕組みなど、{br}少し気になるところである。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

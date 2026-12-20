@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Sweet/ASRWordData/DicData/DicData02.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:DicData02:0002",
+   "offset": 2,
+   "length": 8,
+   "jp": "共通辞書",
+   "en": "",
+   "max": 255,
+   "box": "sweet_category",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0"
+  },
+  {
+   "id": "t:DicData02:000B",
+   "offset": 11,
+   "length": 8,
+   "jp": "呼びかけ",
+   "en": "",
+   "max": 255,
+   "box": "sweet_category",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1"
+  },
+  {
+   "id": "t:DicData02:0014",
+   "offset": 20,
+   "length": 16,
+   "jp": "届け、オレの思い",
+   "en": "",
+   "max": 255,
+   "box": "sweet_category",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2"
+  },
+  {
+   "id": "t:DicData02:0025",
+   "offset": 37,
+   "length": 12,
+   "jp": "伝えたい言葉",
+   "en": "",
+   "max": 255,
+   "box": "sweet_category",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=3"
+  },
+  {
+   "id": "t:DicData02:0032",
+   "offset": 50,
+   "length": 16,
+   "jp": "抑えられない衝動",
+   "en": "",
+   "max": 255,
+   "box": "sweet_category",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=4"
+  },
+  {
+   "id": "t:DicData02:0043",
+   "offset": 67,
+   "length": 20,
+   "jp": "れんげに言いたいこと",
+   "en": "",
+   "max": 255,
+   "box": "sweet_category",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=5"
+  }
+ ]
+}

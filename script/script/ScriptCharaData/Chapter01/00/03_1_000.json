@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter01/00/03_1_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_000:003F",
+   "offset": 63,
+   "length": 82,
+   "jp": "おおっ、金髪キョニュー！{br}まほさんの居ぬ間に、{br}新しいオナゴに手をつけるとは……。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=14 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_000:009D",
+   "offset": 157,
+   "length": 32,
+   "jp": "そちも、なかなかちょい悪よのぅ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_000:00C9",
+   "offset": 201,
+   "length": 64,
+   "jp": "それのどこがちょい悪なんだよ。{br}別に誰にも手なんかつけてねーし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_000:0110",
+   "offset": 272,
+   "length": 90,
+   "jp": "それに、まほの居ぬ間にって、{br}そもそもオレたちは、そのまほの様子を{br}見に来ただけだろうが！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter01/00/03_1_000:0171",
+   "offset": 369,
+   "length": 64,
+   "jp": "ルル。お前がしゃべると{br}話がややこしくなる。{br}少し黙っててくれ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

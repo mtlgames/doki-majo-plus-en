@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_517.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_517:0027",
+   "offset": 39,
+   "length": 62,
+   "jp": "え？　あ、あの…西村さん…？{br}いきなり叫んでどうしたんですか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_517:0077",
+   "offset": 119,
+   "length": 22,
+   "jp": "ボクもノーマルですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_517:009C",
+   "offset": 156,
+   "length": 74,
+   "jp": "あまりそういうことは{br}何度もいわないほうが…。{br}誤解されてしまいますし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

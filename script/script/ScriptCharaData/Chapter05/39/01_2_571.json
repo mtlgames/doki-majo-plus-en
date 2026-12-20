@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter05/39/01_2_571.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter05/39/01_2_571:0007",
+   "offset": 7,
+   "length": 18,
+   "jp": "ん？　なんだこれ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/39/01_2_571:0023",
+   "offset": 35,
+   "length": 34,
+   "jp": "　{br}　　　誰かの財布を手に入れた！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/39/01_2_571:0050",
+   "offset": 80,
+   "length": 50,
+   "jp": "財布を拾ったら警察に届けるのが{br}常識なんだけど…、",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/39/01_2_571:0089",
+   "offset": 137,
+   "length": 60,
+   "jp": "この財布、なんか普通の財布と{br}違って子供っぽいっというか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter05/39/01_2_571:00CC",
+   "offset": 204,
+   "length": 82,
+   "jp": "中身もおもちゃみたいな{br}お札が入ってるし…なんだこれ？{br}とりあえず、持っておくか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

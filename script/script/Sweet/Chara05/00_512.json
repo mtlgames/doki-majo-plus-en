@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara05/00_512.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara05/00_512:0036",
+   "offset": 54,
+   "length": 62,
+   "jp": "うぅ…えぐえぐ…。メリィたん…{br}今、世界で一番幸せですぅ…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_512:0083",
+   "offset": 131,
+   "length": 30,
+   "jp": "メリィたんも…愛してるですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_512:00B0",
+   "offset": 176,
+   "length": 82,
+   "jp": "アクジさまが何度も言うなら…{br}メリィたんも何度も言うですぅ！{br}愛してるですぅ！！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_512:012D",
+   "offset": 301,
+   "length": 90,
+   "jp": "ふぇっ？　はわわわぁっ！？{br}い…今、愛してるって…。{br}も、もう一度言ってくださいですぅ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_512:0196",
+   "offset": 406,
+   "length": 86,
+   "jp": "アクジさまにそんなこといわれるなんて{br}最高に幸せですぅ！{br}メリィたんも愛してるですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=8 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara05/00_512:0200",
+   "offset": 512,
+   "length": 44,
+   "jp": "何度も何度も言うなんてぇ…{br}愛が深いですぅ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=8 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

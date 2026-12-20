@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_02/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:001A",
+   "offset": 26,
+   "length": 24,
+   "jp": "店頭に本が置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:0039",
+   "offset": 57,
+   "length": 32,
+   "jp": "小さい子供向けの絵本コーナーか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:0060",
+   "offset": 96,
+   "length": 84,
+   "jp": "こういう回す絵本コーナーって{br}本屋でよく見かけるけど、{br}なんで絵本限定なんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:00BB",
+   "offset": 187,
+   "length": 88,
+   "jp": "子供がクルクル回して楽しいからか？{br}うーん…世の中は自分が知らない謎で{br}満ち溢れてるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:011E",
+   "offset": 286,
+   "length": 34,
+   "jp": "『マッチ売りの少女と７匹の狼』…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:0147",
+   "offset": 327,
+   "length": 62,
+   "jp": "なんか見たことあるようで{br}なにかが違う絵本を見つけちまった…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:018C",
+   "offset": 396,
+   "length": 84,
+   "jp": "てかタイトルからすでに絶望感を{br}感じる本ははたして絵本として{br}出していいものなのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:01EB",
+   "offset": 491,
+   "length": 82,
+   "jp": "まともな本と見たこともない{br}わけのわからない絵本が混ざって{br}店頭に展示されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_008:0244",
+   "offset": 580,
+   "length": 58,
+   "jp": "本について深く追求するのは{br}やめておいた方がよさそうだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

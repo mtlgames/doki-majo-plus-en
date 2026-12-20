@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter05/03_02/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_003:001A",
+   "offset": 26,
+   "length": 64,
+   "jp": "ワルイ薬局…。{br}オレとなにか通ずるものを{br}感じずにはいられない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_003:0065",
+   "offset": 101,
+   "length": 52,
+   "jp": "名前の割にはこの店の薬って{br}よく効くって噂を聞くな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_003:00A0",
+   "offset": 160,
+   "length": 102,
+   "jp": "オレはあんまり体調が悪くなることは{br}ないけど、薬が必要になったときは{br}ここの商品を買うことにしとくか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter05/03_02/00_003:0111",
+   "offset": 273,
+   "length": 66,
+   "jp": "中をのぞくと薬以外に栄養ドリンクや{br}サプリメントなど置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

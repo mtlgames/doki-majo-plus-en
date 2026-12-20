@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_511:0027",
+   "offset": 39,
+   "length": 48,
+   "jp": "け、結婚！？{br}西村さん、冗談はやめてください…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_511:006B",
+   "offset": 107,
+   "length": 54,
+   "jp": "そんな、結婚だなんて…。{br}ボクたちは仲間…なんですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_511:00DA",
+   "offset": 218,
+   "length": 14,
+   "jp": "西村さん……！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

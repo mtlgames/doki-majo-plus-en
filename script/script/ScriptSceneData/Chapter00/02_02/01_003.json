@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter00/02_02/01_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:001E",
+   "offset": 30,
+   "length": 30,
+   "jp": "奥にもう１つの体育倉庫がある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:0047",
+   "offset": 71,
+   "length": 94,
+   "jp": "なんでわざわざ２つ建てたんだろうな？{br}容量が足りないとかなら{br}大きいのを建てればいいだろうに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:00BE",
+   "offset": 190,
+   "length": 48,
+   "jp": "やれやれ、{br}まったくシモベは狭量な人間ですねー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:00FA",
+   "offset": 250,
+   "length": 88,
+   "jp": "あの２つの倉庫は隠し通路で{br}繋がっていて犯罪の隠ぺい工作を{br}するために作られたのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:0159",
+   "offset": 345,
+   "length": 54,
+   "jp": "いや、それはないから…。{br}テレビの見すぎだろ…お前…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:01A4",
+   "offset": 420,
+   "length": 36,
+   "jp": "もう１つの体育倉庫が建てられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:01CF",
+   "offset": 463,
+   "length": 64,
+   "jp": "時が経つにつれて足りなくなった…{br}と考えるのが妥当なんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:021A",
+   "offset": 538,
+   "length": 36,
+   "jp": "もう１つの体育倉庫が建てられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter00/02_02/01_003:0245",
+   "offset": 581,
+   "length": 64,
+   "jp": "時が経つにつれて足りなくなった…{br}と考えるのが妥当なんだろうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

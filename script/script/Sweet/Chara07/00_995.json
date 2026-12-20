@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_995.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_995:0028",
+   "offset": 40,
+   "length": 90,
+   "jp": "こうして、オレたち二人は{br}どちらからともなく、自然に{br}互いを求め続けるようになっていった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_995:0089",
+   "offset": 137,
+   "length": 74,
+   "jp": "二人だけの時間を重ねるにつれて{br}少しずつ愛情は深まり続け…{br}そして{icon1}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_995:00DA",
+   "offset": 218,
+   "length": 70,
+   "jp": "うふふ、あの子たちったら…{br}先生、驚いちゃったわ。{br}あんな歳なのに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_995:0141",
+   "offset": 321,
+   "length": 22,
+   "jp": "結婚しちゃうんだもの！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_995:0183",
+   "offset": 387,
+   "length": 4,
+   "jp": "司書",
+   "en": "",
+   "max": 255,
+   "box": "script_name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 speaker_id=255",
+   "kind": "custom_name"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_995:0188",
+   "offset": 392,
+   "length": 96,
+   "jp": "あなたがあまりにかわいそうだから、{br}仕方なくこうしてあげるのよ？{br}くすっ…嘘に決まってるでしょ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "司書",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=11 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

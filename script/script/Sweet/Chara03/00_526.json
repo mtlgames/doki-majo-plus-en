@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_526.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_526:0027",
+   "offset": 39,
+   "length": 36,
+   "jp": "…なるわけないだろう。{br}現実を見ろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_526:0084",
+   "offset": 132,
+   "length": 42,
+   "jp": "まぁ、少しだけなら…。{br}そこで待っていろ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_526:00C4",
+   "offset": 196,
+   "length": 30,
+   "jp": "……………………………………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=30 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_526:00F5",
+   "offset": 245,
+   "length": 36,
+   "jp": "ま、待たせたな…。{br}これでいいか…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_526:0120",
+   "offset": 288,
+   "length": 16,
+   "jp": "…………最高だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_526:013C",
+   "offset": 316,
+   "length": 60,
+   "jp": "喜んでもらえてなによりだ。{br}それでは、着替えてくるとしよう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=44 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_526:01B5",
+   "offset": 437,
+   "length": 28,
+   "jp": "キミがあわれに見えてくる…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=67 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

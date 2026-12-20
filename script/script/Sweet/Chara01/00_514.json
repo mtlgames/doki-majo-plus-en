@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_514:0027",
+   "offset": 39,
+   "length": 62,
+   "jp": "け、結婚…！？{br}そ、そういうのは{br}もう少し大人になってから…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_514:00A6",
+   "offset": 166,
+   "length": 58,
+   "jp": "えっと…その…あ、ありがとう…。{br}でも、わ…私でいいの…？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_514:00E7",
+   "offset": 231,
+   "length": 40,
+   "jp": "ああ…。{br}おまえじゃなきゃダメなんだ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_514:0116",
+   "offset": 278,
+   "length": 14,
+   "jp": "アクジ………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_514:0136",
+   "offset": 310,
+   "length": 40,
+   "jp": "うん…ありがとう…。{br}すごく嬉しいわ…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

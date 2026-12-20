@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_522:0036",
+   "offset": 54,
+   "length": 52,
+   "jp": "まほはがんばる人の味方です！{br}がんばってくださいっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_522:007E",
+   "offset": 126,
+   "length": 50,
+   "jp": "ふぁいとですっ！{br}アクジさん、がんばってください！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_522:00C4",
+   "offset": 196,
+   "length": 58,
+   "jp": "まほはいつでも応援してます！{br}アクジさん、ふぁいとですっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_522:0129",
+   "offset": 297,
+   "length": 14,
+   "jp": "ふぁいとです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=29 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_522:014B",
+   "offset": 331,
+   "length": 50,
+   "jp": "アクジさんは強い子ですっ！{br}がんばってくださいっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_522:0191",
+   "offset": 401,
+   "length": 74,
+   "jp": "まだ応援が足りませんか？{br}では…がんばってくださいっ！{br}ふぁいとですっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

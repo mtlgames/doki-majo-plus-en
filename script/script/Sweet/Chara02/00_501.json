@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_501.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_501:0027",
+   "offset": 39,
+   "length": 62,
+   "jp": "みゅ？{br}あーたん、フルネームで呼ぶなんて{br}どうしたのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_501:0074",
+   "offset": 116,
+   "length": 66,
+   "jp": "みー。あーたんがなんで{br}そういうふうに呼ぶか、{br}わからんとですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_501:00CA",
+   "offset": 202,
+   "length": 44,
+   "jp": "にー…。謎はますます{br}深まるばかりなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

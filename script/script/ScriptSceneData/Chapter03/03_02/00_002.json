@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/03_02/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:001A",
+   "offset": 26,
+   "length": 58,
+   "jp": "ふぅ…今日もいい天気だな。{br}鳥同士がじゃれ合ってるほどに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:005B",
+   "offset": 91,
+   "length": 64,
+   "jp": "空を見上げると一匹の緑色の鳥が{br}前にいる白い鳩を追いかけている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:00A2",
+   "offset": 162,
+   "length": 52,
+   "jp": "なんとなく鳩は緑色の鳥から{br}逃げているように思えた。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:00E1",
+   "offset": 225,
+   "length": 52,
+   "jp": "あの鳩は後ろにいる変な鳥から{br}逃げてるのか？　あっ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:011C",
+   "offset": 284,
+   "length": 58,
+   "jp": "白い鳩が高速で緑の鳥の頭を突き、{br}緑の鳥は落下していった。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:015D",
+   "offset": 349,
+   "length": 52,
+   "jp": "求婚に失敗した、って感じか。{br}自然の世界は厳しいな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/03_02/00_002:019C",
+   "offset": 412,
+   "length": 66,
+   "jp": "空を見上げても先ほどの鳥たちは{br}すでに移動したのか、姿が見えない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

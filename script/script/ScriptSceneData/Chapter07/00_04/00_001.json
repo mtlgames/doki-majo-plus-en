@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_04/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_001:001A",
+   "offset": 26,
+   "length": 96,
+   "jp": "図書室の床は足音がしないような{br}設計になっているのか、その場で{br}足踏みをしても大きな音がしない。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_001:0081",
+   "offset": 129,
+   "length": 70,
+   "jp": "部屋に合った設計をしてるってわけか。{br}いい仕事するじゃねぇか、設計士！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_001:00D2",
+   "offset": 210,
+   "length": 76,
+   "jp": "傷とか汚れとか結構つきそうな{br}色してるのに、全くそんな跡は{br}見当たらねぇな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_001:0125",
+   "offset": 293,
+   "length": 96,
+   "jp": "もともと傷がつきにくい素材を{br}使ってるのか、掃除してるヤツが{br}頑張っているのかわからねぇけど…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_001:018C",
+   "offset": 396,
+   "length": 26,
+   "jp": "キレイなのはいいことだな！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_04/00_001:01B1",
+   "offset": 433,
+   "length": 44,
+   "jp": "音が響きにくくかつキレイな床が{br}そこにある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

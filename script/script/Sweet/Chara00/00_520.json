@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_520:0027",
+   "offset": 39,
+   "length": 92,
+   "jp": "にぎる…？　あ、もしかして、{br}お寿司が食べたいんですか？{br}でも、まほ握ったことがないので…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_520:0097",
+   "offset": 151,
+   "length": 50,
+   "jp": "ごめんなさい…。{br}まほにはお寿司はにぎれません…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_520:00D8",
+   "offset": 216,
+   "length": 76,
+   "jp": "あの…ちらし寿司ならなんとか…。{br}ダメでしょうか…？{br}……ダメ…ですよね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=3 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

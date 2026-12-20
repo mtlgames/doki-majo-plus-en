@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter08/60/01_3_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter08/60/01_3_000:0022",
+   "offset": 34,
+   "length": 102,
+   "jp": "さてと、これからなにをしようかな？{br}遠泳、釣りに日光浴。童心に返っての{br}虫取りも結構面白かったっけ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/60/01_3_000:008F",
+   "offset": 143,
+   "length": 96,
+   "jp": "そうそう！　昨日の夜は怪談大会を{br}やったから、日暮れのあとには{br}肝だめしってのも悪くなさそうだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/60/01_3_000:00F6",
+   "offset": 246,
+   "length": 10,
+   "jp": "…………。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/60/01_3_000:0107",
+   "offset": 263,
+   "length": 88,
+   "jp": "いや、違う。そうじゃねぇ！{br}せっかく南の島に来たんだから、{br}もっと思い出を作らないと！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/60/01_3_000:0166",
+   "offset": 358,
+   "length": 70,
+   "jp": "そうだよ。{br}ここんとこ、二人っきりになる機会も{br}ほとんどなかったし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter08/60/01_3_000:01B3",
+   "offset": 435,
+   "length": 92,
+   "jp": "みんなとの思い出ばかりじゃなくて、{br}二人だけの思い出も作らないと。{br}あいつと一緒に…そう{icon1}{icon0}",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

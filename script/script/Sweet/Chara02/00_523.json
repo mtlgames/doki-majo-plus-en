@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_523.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_523:0027",
+   "offset": 39,
+   "length": 52,
+   "jp": "みゅ？　あーたんはそんなことも{br}知らないのですかに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_523:006A",
+   "offset": 106,
+   "length": 94,
+   "jp": "ネオジオポケットのマスコット{br}キャラクターなのです。あーたんなら{br}知ってると思ったのですに…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=5 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_523:00DC",
+   "offset": 220,
+   "length": 74,
+   "jp": "に？　忘れてしまったのですかに？{br}ネオジオポケットの{br}マスコットなのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=5 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

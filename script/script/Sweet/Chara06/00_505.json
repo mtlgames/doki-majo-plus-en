@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_505.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_505:0036",
+   "offset": 54,
+   "length": 50,
+   "jp": "あらあら、かわいいだなんて…。{br}ふふ…ありがとう。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_505:0077",
+   "offset": 119,
+   "length": 74,
+   "jp": "先生、そんなこと言われるなんて{br}思ってなかったから{br}びっくりしちゃったわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=12 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_505:00D5",
+   "offset": 213,
+   "length": 58,
+   "jp": "もうやめてちょうだい。{br}先生だって、照れるときはあるのよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_505:013A",
+   "offset": 314,
+   "length": 40,
+   "jp": "ふふっ。{br}そういう西村クンは格好いいわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_505:0176",
+   "offset": 374,
+   "length": 60,
+   "jp": "西村クンにそういわれると{br}なんだか体が熱くなってきちゃうわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_505:01C1",
+   "offset": 449,
+   "length": 62,
+   "jp": "そんなに何度も言われたら{br}先生だって恥ずかしくなっちゃうのよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

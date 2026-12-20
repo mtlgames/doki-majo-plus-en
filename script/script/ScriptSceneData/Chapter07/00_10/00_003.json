@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_10/00_003.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "特に目立った汚れやシミはなく{br}パッと見キレイに見える。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:0057",
+   "offset": 87,
+   "length": 74,
+   "jp": "普通壁とかって誰かが意図して{br}ラクガキとかしない限り{br}汚れないもんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:00AC",
+   "offset": 172,
+   "length": 88,
+   "jp": "パッと見キレイに見える壁だが、{br}よく見ると端っこのほうに{br}文字らしきものが書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:010B",
+   "offset": 267,
+   "length": 46,
+   "jp": "文字が小さくて見にくいな。{br}えーと、なになに？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:0140",
+   "offset": 320,
+   "length": 64,
+   "jp": "こんな小さい字を{br}必死に読もうとするなんて…。{br}ヒマなんですね？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:0187",
+   "offset": 391,
+   "length": 34,
+   "jp": "くっそぉ！！{br}罠にかけられたぁ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_003:01B4",
+   "offset": 436,
+   "length": 64,
+   "jp": "一部の壁には読む人に対する{br}憎たらしいメッセージが書かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

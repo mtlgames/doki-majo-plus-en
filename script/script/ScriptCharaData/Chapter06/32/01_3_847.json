@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter06/32/01_3_847.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter06/32/01_3_847:0007",
+   "offset": 7,
+   "length": 62,
+   "jp": "校門の前に謎の学校名が書かれている{br}たて看板らしきものがある。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/32/01_3_847:004C",
+   "offset": 76,
+   "length": 20,
+   "jp": "星嶺パンダ守学園…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/32/01_3_847:0067",
+   "offset": 103,
+   "length": 44,
+   "jp": "まさか、この学園を{br}乗っ取るつもりなのか！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter06/32/01_3_847:009A",
+   "offset": 154,
+   "length": 56,
+   "jp": "と思ったけど、逆パンダにそんなこと{br}できるわけないか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

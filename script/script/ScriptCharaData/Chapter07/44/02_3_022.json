@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter07/44/02_3_022.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter07/44/02_3_022:001A",
+   "offset": 26,
+   "length": 22,
+   "jp": "ロッカーが開いている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/44/02_3_022:003B",
+   "offset": 59,
+   "length": 28,
+   "jp": "ロッカーが開けられてるな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/44/02_3_022:005E",
+   "offset": 94,
+   "length": 98,
+   "jp": "誰のせいかって言われると、{br}どう考えても机の上に乗っているこの{br}黒い生き物のせいだと思うけどな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/44/02_3_022:00C7",
+   "offset": 199,
+   "length": 74,
+   "jp": "あっ、けど一人容疑者がいたな！{br}女子更衣室の窃盗常習犯、{br}駄天使ルルが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/44/02_3_022:011C",
+   "offset": 284,
+   "length": 48,
+   "jp": "開けっ放しにしてあるのも{br}何か落ちつかねぇし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter07/44/02_3_022:0153",
+   "offset": 339,
+   "length": 48,
+   "jp": "さっさとそこの逆パンダ捕まえて{br}閉めるとするか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

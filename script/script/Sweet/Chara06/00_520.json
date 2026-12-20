@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_520.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_520:0027",
+   "offset": 39,
+   "length": 38,
+   "jp": "あらあら。{br}ほめたってなにも出ないわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_520:0061",
+   "offset": 97,
+   "length": 84,
+   "jp": "ふふっ。ありがとう。{br}西村クンの体つきもステキよ。{br}思わず体が熱くなっちゃうほどに。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=10 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_520:00C9",
+   "offset": 201,
+   "length": 44,
+   "jp": "そんなに言われたら先生、{br}熱くなっちゃうわ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=10 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

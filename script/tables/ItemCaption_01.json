@@ -1,0 +1,42 @@
+{
+ "source": "_Data/ItemData/Data/ItemCaption_01.dat",
+ "format": "table",
+ "entries": [
+  {
+   "id": "t:ItemCaption_01:000C",
+   "offset": 12,
+   "length": 56,
+   "jp": "{c_def}お札{br}{nl}購買部で購入したお札。{nl}近頃はやっているらしい。",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=0 item_id=3"
+  },
+  {
+   "id": "t:ItemCaption_01:004C",
+   "offset": 76,
+   "length": 78,
+   "jp": "{c_def}魔法陣の写真{br}{nl}オレの机に描かれていた魔法陣。{nl}誰が何の目的でこんなことを…？",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=1 item_id=0"
+  },
+  {
+   "id": "t:ItemCaption_01:00A2",
+   "offset": 162,
+   "length": 86,
+   "jp": "{c_def}月間ヌゥー増刊・魔法陣特集号{br}{nl}似たような魔法陣ばかりが２３４Ｐ。{nl}…需要はあるのか？",
+   "en": "",
+   "max": 65535,
+   "box": "item_caption",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "entry=2 item_id=4"
+  }
+ ]
+}

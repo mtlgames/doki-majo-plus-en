@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/01_07/00_007.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_007:001A",
+   "offset": 26,
+   "length": 82,
+   "jp": "ここって校舎に囲まれて陽が{br}あたらないかと思ったんだけれど、{br}そうでもないんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_007:0073",
+   "offset": 115,
+   "length": 42,
+   "jp": "建てる時にちゃんと考えて{br}作ってるんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_007:00A8",
+   "offset": 168,
+   "length": 44,
+   "jp": "地面には何種類かのタイルが{br}並べられている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_007:00DB",
+   "offset": 219,
+   "length": 58,
+   "jp": "やっぱりこういう所の地面は{br}デザイン性も考えてるんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_007:011C",
+   "offset": 284,
+   "length": 48,
+   "jp": "まぁ道路みたいに灰色一色じゃ{br}味気ないもんなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/01_07/00_007:0157",
+   "offset": 343,
+   "length": 48,
+   "jp": "地面にはゴミ一つ落ちていない。{br}キレイなものだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

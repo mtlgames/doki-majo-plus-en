@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/00_10/00_001.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:001A",
+   "offset": 26,
+   "length": 66,
+   "jp": "さすが女の子たちが使う{br}更衣室だけあってゴミや汚れは{br}ないんだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:0067",
+   "offset": 103,
+   "length": 32,
+   "jp": "ここに、まほたちの滴る汗が……。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:008E",
+   "offset": 142,
+   "length": 72,
+   "jp": "はっ！！{br}い、いやオレは決してイヤらしい{br}考えをしていたわけじゃなく…！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:00EF",
+   "offset": 239,
+   "length": 58,
+   "jp": "うけけけけ。{br}ついにシモベも本性を{br}現し始めたのですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:0130",
+   "offset": 304,
+   "length": 38,
+   "jp": "ち、違う！！{br}オレはそんなんじゃ…！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:0162",
+   "offset": 354,
+   "length": 64,
+   "jp": "さぁ、本能に逆らうことなく{br}存分にこの床を堪能するとよいのです！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:01A9",
+   "offset": 425,
+   "length": 24,
+   "jp": "違うんだあぁぁーー！！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:01D6",
+   "offset": 470,
+   "length": 70,
+   "jp": "…はぁ…はぁ…あ、危なかった…。{br}危うく戻れなくなるところだったな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/00_10/00_001:0223",
+   "offset": 547,
+   "length": 46,
+   "jp": "冗談でも変な発言をするのは{br}ひかえておこう…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

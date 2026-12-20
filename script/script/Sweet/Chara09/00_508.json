@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_508.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_508:0031",
+   "offset": 49,
+   "length": 76,
+   "jp": "そ、そんなに一緒にいたいなら、{br}シモベがルル様のそばにいるが{br}いいのですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_508:008C",
+   "offset": 140,
+   "length": 30,
+   "jp": "シモベ、離れるな、なのです…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_508:00B9",
+   "offset": 185,
+   "length": 40,
+   "jp": "ルル様から離れたら{br}承知しないのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_508:0107",
+   "offset": 263,
+   "length": 52,
+   "jp": "ずっと？　では、今日１日は{br}ずっと一緒にいるのです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_508:014F",
+   "offset": 335,
+   "length": 50,
+   "jp": "シモベよ、今日はずーっと{br}ルル様と一緒なのですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_508:0190",
+   "offset": 400,
+   "length": 86,
+   "jp": "わかってるのです。{br}シモベよ、そんなに何度も言わなくても{br}ちゃんとルル様はいますよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=2 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

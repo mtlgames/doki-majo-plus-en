@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/05_00/00_052.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:008C",
+   "offset": 140,
+   "length": 62,
+   "jp": "（{c_p6}キャビアオムレツ{c_def}か。{br}　た、卵の銘柄まで指定してある…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:00D5",
+   "offset": 213,
+   "length": 52,
+   "jp": "（{c_p6}海鮮丼{c_def}か。{br}　…ご飯部分はフカヒレだって！？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=23 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:0114",
+   "offset": 276,
+   "length": 78,
+   "jp": "（{c_p6}サーロインステーキ{c_def}か。{br}　超とか最高級とか似合いそうな{br}　雰囲気だな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:016D",
+   "offset": 365,
+   "length": 68,
+   "jp": "（{c_p6}フォアグラのパイ包み{c_def}か。{br}　って、トリュフも入ってるのかよ！）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:01BC",
+   "offset": 444,
+   "length": 76,
+   "jp": "（{c_p6}生ハムメロン{c_def}か。{br}　美味しくする為には、{br}　良い食材を揃えないとな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:0213",
+   "offset": 531,
+   "length": 78,
+   "jp": "（{c_p6}賄いの煮物{c_def}か。{br}　…一体どこの店で、{br}　こんな豪華な賄いを出すんだ！？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=43 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:026C",
+   "offset": 620,
+   "length": 92,
+   "jp": "（{c_p6}ワインゼリー{c_def}か。{br}　フルーツも入ってて色鮮やかだ。{br}　使う銘柄は、ロマネ……読めねぇ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=48 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/05_00/00_052:02D3",
+   "offset": 723,
+   "length": 92,
+   "jp": "（{c_p6}冷製トマトのカペッリーニ{c_def}か。{br}　作りやすい材料なのに、{br}　高級感というか上品さが漂う）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=53 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

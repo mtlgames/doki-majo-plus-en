@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter03/13_00/00_008.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_008:0023",
+   "offset": 35,
+   "length": 26,
+   "jp": "（みこ…そのまんまだな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_008:004D",
+   "offset": 77,
+   "length": 46,
+   "jp": "キミ…。{br}言いたいことは声に出してもらえるか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_008:008B",
+   "offset": 139,
+   "length": 64,
+   "jp": "し、仕方ないだろう！{br}あたしだって好きで{br}こうなったわけじゃ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter03/13_00/00_008:00D6",
+   "offset": 214,
+   "length": 48,
+   "jp": "名前はもういいだろう…。{br}早くゲームにしないか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

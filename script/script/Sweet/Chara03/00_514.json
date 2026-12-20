@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_514.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_514:0027",
+   "offset": 39,
+   "length": 12,
+   "jp": "キ、キミ！？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_514:0042",
+   "offset": 66,
+   "length": 64,
+   "jp": "そ、その…なんといったらよいか…。{br}お…思い浮かばないのだが…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_514:0091",
+   "offset": 145,
+   "length": 42,
+   "jp": "あ、あたしもたぶん…{br}好き…だとは思う…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

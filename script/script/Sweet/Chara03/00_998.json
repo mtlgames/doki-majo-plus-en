@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_998.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_998:0009",
+   "offset": 9,
+   "length": 60,
+   "jp": "（あまり長居するのもあれだよな…{br}　そろそろ帰るとするか？）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:004C",
+   "offset": 76,
+   "length": 12,
+   "jp": "そろそろ帰る",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=0/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:0059",
+   "offset": 89,
+   "length": 22,
+   "jp": "まだまだあやめといたい",
+   "en": "",
+   "max": 255,
+   "box": "script_choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 choice=1/2",
+   "kind": "choice"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:007B",
+   "offset": 123,
+   "length": 38,
+   "jp": "あやめ。{br}オレはそろそろ帰るとするわ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:00C2",
+   "offset": 194,
+   "length": 42,
+   "jp": "わかった。{br}あまり遅くなると危ないからな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:00F3",
+   "offset": 243,
+   "length": 22,
+   "jp": "それじゃ、また今度な！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=20 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:011A",
+   "offset": 282,
+   "length": 30,
+   "jp": "ああ。{br}気をつけて帰るがいい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_998:014B",
+   "offset": 331,
+   "length": 36,
+   "jp": "（いや、この時間ならまだ大丈夫だろ）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

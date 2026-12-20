@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter03/36/01_3_546.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_546:0016",
+   "offset": 22,
+   "length": 60,
+   "jp": "逆パンダを乗せた{br}たこはバランスよく{br}空中にとどまっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_546:0059",
+   "offset": 89,
+   "length": 64,
+   "jp": "こいつを取っちまったら{br}このたこはどっかに飛んで{br}行っちまうな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_546:00A4",
+   "offset": 164,
+   "length": 36,
+   "jp": "たこは風に流されて{br}空へ飛んでいく。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter03/36/01_3_546:00CF",
+   "offset": 207,
+   "length": 54,
+   "jp": "オレもこのたこのように、{br}どこかへ飛んでいきたいぜ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

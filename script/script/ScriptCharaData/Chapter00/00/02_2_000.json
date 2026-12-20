@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/00/02_2_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/02_2_000:0034",
+   "offset": 52,
+   "length": 70,
+   "jp": "地区大会突破おめでとうございますっ！{br}この調子でがんばってくださいっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/02_2_000:0096",
+   "offset": 150,
+   "length": 84,
+   "jp": "へぇ、真ん中の子{icon1}{icon2}赤井まほか。{br}他の子たちと比べても、{br}一人だけ気合い入ってるな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/02_2_000:00F1",
+   "offset": 241,
+   "length": 70,
+   "jp": "魔女のくせに一番かわいいですねー。{br}ルル様の若い頃にそっくりですよー。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/02_2_000:013E",
+   "offset": 318,
+   "length": 30,
+   "jp": "（突っ込むのはやめておこう…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/02_2_000:0163",
+   "offset": 355,
+   "length": 48,
+   "jp": "せっかく来たんだし、{br}部員に話でも聞いてみるか。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

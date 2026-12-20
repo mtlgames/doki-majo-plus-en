@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter06/03_06/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:001A",
+   "offset": 26,
+   "length": 54,
+   "jp": "白色のテーブルクロスが喫茶店内の{br}清潔感を出している。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:0057",
+   "offset": 87,
+   "length": 82,
+   "jp": "色のイメージって結構大事だよな。{br}赤だと落ち着かないし{br}黒だと縁起悪そうだからな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:00B0",
+   "offset": 176,
+   "length": 26,
+   "jp": "やっぱり白色が一番合うな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:00D5",
+   "offset": 213,
+   "length": 90,
+   "jp": "テーブルクロスがしかれたテーブルって{br}なんでかその下に隠れてみたく{br}なっちまうんだよなぁ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:0136",
+   "offset": 310,
+   "length": 48,
+   "jp": "まぁ、今となっては{br}そんな衝動にかられることは…",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:016D",
+   "offset": 365,
+   "length": 16,
+   "jp": "なくもない…な。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter06/03_06/00_002:0188",
+   "offset": 392,
+   "length": 84,
+   "jp": "テーブルには白いテーブルクロスが{br}かけられていて、その上にメニューが{br}置かれている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

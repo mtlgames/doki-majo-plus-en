@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_523.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_523:0027",
+   "offset": 39,
+   "length": 32,
+   "jp": "…うるさい。{br}余計なお世話だし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_523:005B",
+   "offset": 91,
+   "length": 62,
+   "jp": "…お前に言われたくない。{br}別にお前に好かれたいわけでもないし。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_523:00AD",
+   "offset": 173,
+   "length": 86,
+   "jp": "…おせっかいも大概にしたら？{br}小さな親切大きなお世話…{br}アリガタメイワク…意味わかる？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

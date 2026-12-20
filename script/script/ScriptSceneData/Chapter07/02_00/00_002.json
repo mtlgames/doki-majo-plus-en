@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_00/00_002.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:001A",
+   "offset": 26,
+   "length": 62,
+   "jp": "空が明るいから錯覚しそうになるけど、{br}今って確か夜なんだよな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:005F",
+   "offset": 95,
+   "length": 60,
+   "jp": "体内時計が狂い始める前に{br}早くこの状況をなんとかしないとな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:00B8",
+   "offset": 184,
+   "length": 74,
+   "jp": "シモベよ！{br}昼ごはんはまだなのですか！？{br}ルル様はお腹が減ったのですよー！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:0109",
+   "offset": 265,
+   "length": 64,
+   "jp": "お昼はさっき食べたでしょう、{br}ルルおばあちゃん？{br}今は夜ですよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=18 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:0155",
+   "offset": 341,
+   "length": 22,
+   "jp": "おや？　そうでしたか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:0172",
+   "offset": 370,
+   "length": 64,
+   "jp": "ダメだ…こいつの体内時計が{br}完全に壊れる前になんとかしないと…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:01C7",
+   "offset": 455,
+   "length": 36,
+   "jp": "空は昼間と変わらないくらいに明るい。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=33 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:01F2",
+   "offset": 498,
+   "length": 30,
+   "jp": "夜が訪れない学園、星嶺鷹守…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=36 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_00/00_002:0217",
+   "offset": 535,
+   "length": 22,
+   "jp": "なんかカッコイイぜ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

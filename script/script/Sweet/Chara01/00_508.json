@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_508.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_508:0031",
+   "offset": 49,
+   "length": 56,
+   "jp": "ずっと…。{br}……………………。{br}ふふ！　なんでもないわ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_508:0078",
+   "offset": 120,
+   "length": 76,
+   "jp": "そんなこと言われると、{br}期待しちゃうじゃない…。{br}ううん、なんでもないわ…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_508:00D3",
+   "offset": 211,
+   "length": 56,
+   "jp": "ええ！{br}今日はずっと一緒にいてよね！{br}約束よ！　ふふっ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_508:0131",
+   "offset": 305,
+   "length": 34,
+   "jp": "ずっとって…幼馴染なんだし当然よ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_508:0167",
+   "offset": 359,
+   "length": 58,
+   "jp": "え？　違うの？{br}じゃあ、どういう意味…。{br}ま、まさかね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=4 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_508:01B0",
+   "offset": 432,
+   "length": 48,
+   "jp": "そういうことはもっと…{br}ううん、なんでもないわ！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=4 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

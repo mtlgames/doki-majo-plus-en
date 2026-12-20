@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter07/02_04/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/00_005:001A",
+   "offset": 26,
+   "length": 56,
+   "jp": "プールを使用する部活動は{br}わりとたくさんあった気がする。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/00_005:0059",
+   "offset": 89,
+   "length": 88,
+   "jp": "水泳部、水球部、シンクロ部、{br}釣り部とあり、プールの使用は{br}ローテーションとなっている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/00_005:00B8",
+   "offset": 184,
+   "length": 70,
+   "jp": "水泳とか水球とかはいいんだけど、{br}釣り部はなんか衛生的に大丈夫なのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/00_005:0109",
+   "offset": 265,
+   "length": 90,
+   "jp": "朝や放課後は部活連中が{br}プールを使って結構にぎやかなもん{br}なんだけど、今はすごい静かだな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/00_005:016A",
+   "offset": 362,
+   "length": 68,
+   "jp": "明るくても誰もいない時間帯なんだから{br}当たり前っていえば当たり前か。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=16 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter07/02_04/00_005:01B9",
+   "offset": 441,
+   "length": 70,
+   "jp": "プールの水は透き通っていて{br}まるで飛び込め、と誘っている{br}かのようだ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=21 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

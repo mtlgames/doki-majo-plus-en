@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_507.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_507:0022",
+   "offset": 34,
+   "length": 44,
+   "jp": "よ、嫁…？{br}なにを言っているんだ、キミは…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=3 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_507:005D",
+   "offset": 93,
+   "length": 72,
+   "jp": "ま、まぁ…{br}言いたいなら好きに言うがいい。{br}とめるつもりはないし…な…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_507:00B4",
+   "offset": 180,
+   "length": 42,
+   "jp": "そのうち…。{br}い、いや！　なんでもない…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=15 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

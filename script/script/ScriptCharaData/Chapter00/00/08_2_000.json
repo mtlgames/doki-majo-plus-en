@@ -1,0 +1,32 @@
+{
+ "source": "_Data/Script/ScriptCharaData/Chapter00/00/08_2_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_000:0077",
+   "offset": 119,
+   "length": 88,
+   "jp": "ををっ！　またしても倉庫の中に。{br}怪しいですねー。{br}シモベよ、これは断固調べるべきです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=2 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptCharaData/Chapter00/00/08_2_000:00F6",
+   "offset": 246,
+   "length": 58,
+   "jp": "赤井まほが出てきた形跡はないな。{br}さて、どうしたものか…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

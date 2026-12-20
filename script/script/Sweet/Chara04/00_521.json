@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_521.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_521:0027",
+   "offset": 39,
+   "length": 32,
+   "jp": "え？　変身ですか？　困ったな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_521:0081",
+   "offset": 129,
+   "length": 74,
+   "jp": "ふふっ…。西村さんに言われて{br}しまったら断れませんね…。{br}では、いきます。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=22 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_521:00EE",
+   "offset": 238,
+   "length": 78,
+   "jp": "これでいいですか？{br}戦い以外のときに、こんな姿に{br}なるのは恥ずかしいですね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_521:0143",
+   "offset": 323,
+   "length": 54,
+   "jp": "…恥ずかしがることなんてない。{br}すごく…似合ってる…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=37 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_521:0185",
+   "offset": 389,
+   "length": 34,
+   "jp": "えへへ…。{br}ありがとうございます！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=41 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_521:01B3",
+   "offset": 435,
+   "length": 40,
+   "jp": "それじゃあ、{br}ボクはもう元に戻りますね。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_521:0216",
+   "offset": 534,
+   "length": 38,
+   "jp": "は、恥ずかしいです…。{br}すいません…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=65 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

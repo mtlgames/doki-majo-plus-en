@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_519.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_519:0027",
+   "offset": 39,
+   "length": 40,
+   "jp": "人を見かけだけで{br}判断するとは愚かな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=4 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_519:005E",
+   "offset": 94,
+   "length": 22,
+   "jp": "小さいのはお前の器だ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=10 wflag=77 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_519:0088",
+   "offset": 136,
+   "length": 52,
+   "jp": "…黙れ。器の小さなお前に{br}言われる筋合いはないし…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=77 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

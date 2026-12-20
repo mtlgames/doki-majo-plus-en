@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_508.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_508:0036",
+   "offset": 54,
+   "length": 56,
+   "jp": "ダメなんてそんな…。{br}ボクは西村さんだからいいんですよ。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=6 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_508:0082",
+   "offset": 130,
+   "length": 50,
+   "jp": "ダメじゃないですよ。{br}ボクは西村さんがいいんです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=13 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_508:00C3",
+   "offset": 195,
+   "length": 42,
+   "jp": "ボクの思い…{br}伝わってないみたいですね…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=19 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_508:0118",
+   "offset": 280,
+   "length": 58,
+   "jp": "いえ！　西村さんじゃダメなんて{br}そんなことはありません！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=28 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_508:0161",
+   "offset": 353,
+   "length": 32,
+   "jp": "ボクは西村さんだからいいんです。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=34 wflag=7 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_508:0190",
+   "offset": 400,
+   "length": 54,
+   "jp": "ダメなはずはありませんよ。{br}もっと自信持ってください！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=7 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

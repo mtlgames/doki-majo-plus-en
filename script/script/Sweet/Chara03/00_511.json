@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_511.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_511:0031",
+   "offset": 49,
+   "length": 66,
+   "jp": "好き…。{br}あ、い、いや、なんでもない！{br}今のは気にしないでくれ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=5 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_511:0082",
+   "offset": 130,
+   "length": 50,
+   "jp": "そ、そういうふうに聞くなんて…{br}ひ…卑怯だぞっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=11 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_511:00C3",
+   "offset": 195,
+   "length": 50,
+   "jp": "わ…わかっているのだろう…？{br}な、なら聞くなっ！！",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=17 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_511:011B",
+   "offset": 283,
+   "length": 32,
+   "jp": "好きか嫌いか…２択しかないのか？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=25 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_511:014A",
+   "offset": 330,
+   "length": 84,
+   "jp": "好きか嫌いか、というならば好きだな。{br}多少目に余る行為はあれど、{br}嫌いではないしな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=31 wflag=6 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_511:01B2",
+   "offset": 434,
+   "length": 36,
+   "jp": "ん？{br}嫌いではないと言ったはずだが？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=38 wflag=6 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}

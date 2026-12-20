@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/ScriptSceneData/Chapter02/12_00/00_005.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:0037",
+   "offset": 55,
+   "length": 42,
+   "jp": "非常ベルに{br}変わったところはありませんよ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=9 wflag=3 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:009F",
+   "offset": 159,
+   "length": 26,
+   "jp": "非常ベルが設置されている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=24 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:00C0",
+   "offset": 192,
+   "length": 50,
+   "jp": "（ずっと見てると{br}　ちょっと押してみたくなるな…）",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=27 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:00FD",
+   "offset": 253,
+   "length": 46,
+   "jp": "非常ベルが押してほしそうに{br}こちらを見ている。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=32 wflag=0 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:0132",
+   "offset": 306,
+   "length": 58,
+   "jp": "そんなことより{br}マジックシェルターを{br}なんとかしないとな。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=35 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:0177",
+   "offset": 375,
+   "length": 44,
+   "jp": "マジックシェルターか…{br}どうすりゃいいんだ？",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=40 wflag=1 speaker_id=255",
+   "kind": "msg"
+  },
+  {
+   "id": "s:ScriptSceneData/Chapter02/12_00/00_005:01AE",
+   "offset": 430,
+   "length": 42,
+   "jp": "まずはこのオヤジを{br}なんとかしないとな…。",
+   "en": "",
+   "max": 255,
+   "box": "script_msg",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "sub=None cmd=45 wflag=1 speaker_id=255",
+   "kind": "msg"
+  }
+ ]
+}
