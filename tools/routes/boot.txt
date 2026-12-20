@@ -1,0 +1,6 @@
+# Cold boot to past the title: wait, press Start, wait.
+900 -
+6 start
+600 -
+6 a
+600 -
