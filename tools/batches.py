@@ -40,15 +40,15 @@ STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
-# ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
+# ---- ADAPTER: Doki Majo Plus text format (script/*.json, {tokens}, VWF pixel boxes) ----
+TOKEN = re.compile(r"\{[^{}]*\}")  # {br} {nl} {c_*} {icon0/1/2} {spd:XX} {xoff:XX} {var:XXXX}: must survive translation (except FREE)
+FREE = {"{br}", "{nl}", "{end}", "{cr}", "{c_def}", "{c_p1}", "{c_p3}", "{c_p6}", "{spd:"}  # layout/colour/speed codes placed freely; one ending in ":" frees every argument
+VARIABLE = r"\{var:[0-9A-Fa-f]{4}\}"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
-PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
-WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
+HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "様": "-sama", "先生": "-sensei"}  # D1: honorifics kept, hyphenated
+NEWLINE = "{br}"  # how the script writes a line break inside en (item_caption and ARM9 dialog bars use {nl})
+PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): none here ({xoff:XX} shifts, {iconN} draws)
+WIDTH_UNIT = "px"  # VWF pixel widths per visual box group (width_problems, mirroring tools/check_boxes.py)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
@@ -108,10 +108,57 @@ def write_doc(path, doc):
         w.writerows(doc["rows"])
 
 
+# Visual-box budgets come from tools/check_boxes.py (the Phase 5 width gate): docs/boxes.tsv pixel
+# limits + max_lines/max_bytes/line_bytes notes, fonts/en_vwf_widths.tsv glyph widths, and its
+# ARM9 .rodata entry -> group map. Reuse it so the batch gate and the width gate never drift.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    from check_boxes import classify_group as _cb_classify, load_box_rules as _cb_rules, load_widths as _cb_widths, line_pixel_width as _cb_px
+    from tbl import Table as _Tbl
+except Exception:  # pragma: no cover - check_boxes/tbl sit beside this file in tools/
+    _cb_classify = _cb_rules = _cb_widths = _cb_px = _Tbl = None
+_BOX_CACHE = {}
+
+
+def _box_rules():
+    if "rules" not in _BOX_CACHE:
+        _BOX_CACHE["rules"] = _cb_rules() if _cb_rules else {}
+    return _BOX_CACHE["rules"]
+
+
+def _font_widths():
+    if "widths" not in _BOX_CACHE:
+        _BOX_CACHE["widths"] = _cb_widths() if _cb_widths else {}
+    return _BOX_CACHE["widths"]
+
+
+def _en_table():
+    if "en" not in _BOX_CACHE:  # beside this file, so --selftest's temp ROOT still finds the real table
+        _BOX_CACHE["en"] = _Tbl.load(Path(__file__).resolve().parents[1] / "tbl" / "en.tbl") if _Tbl else None
+    return _BOX_CACHE["en"]
+
+
+def _group(entry):
+    """Measured visual box group for an entry, or None for non-displayed data (gallery_title, status=data)."""
+    if _cb_classify is None:
+        return entry.get("box")
+    try:
+        return _cb_classify(entry)
+    except Exception:
+        return entry.get("box")
+
+
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """JP that the English table cannot already encode needs translating: Japanese, fullwidth
+    ASCII/digits/punctuation and symbols (e.g. ARM9 digits) count; pure-ASCII JP and blank/code-only
+    JP do not. gallery_title rows are verified non-displayed developer CG comments (Phase 5) and
+    stay Japanese (listed in script/keep_jp.txt for lint)."""
+    if entry.get("en") or entry.get("status") in ("data", "keep_jp"):
+        return False
+    if entry.get("box") == "gallery_title":
+        return False
+    plain = TOKEN.sub("", entry.get("jp") or "")
+    return bool(plain.strip()) and any(not encodable(c) for c in plain)
 
 
 def group_of(entry):
@@ -128,24 +175,66 @@ def entry_key(entry):
 
 
 def limit_label(entry):
+    """Batch TSV limit column: the entry's visual box budget (check_boxes.py rules), e.g. 'script_msg 216px/3L/255B'."""
+    grp, rule = _group(entry), _box_rules().get(_group(entry) or "")
+    if rule:
+        return f"{grp} {rule['px_max']}px/{rule['max_lines']}L/{rule['max_bytes']}B"
     return f"{entry['max']}" if entry.get("max") else ""
 
 
-def lines(en):
-    """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+def lines(en, entry=None):
+    """The English as the box shows it, one string per line. {br} and {nl} both break lines, except
+    in item_caption where {br} is a colour switch (1B 01) and only {nl} breaks (check_boxes.py)."""
+    s = en.replace("{nl}", "\n")
+    s = s.replace("{br}", "") if entry and entry.get("box") == "item_caption" else s.replace("{br}", "\n")
+    return TOKEN.sub("", s).split("\n")
+
+
+def _raw_lines(en, entry):
+    """Lines split exactly as tools/check_boxes.py splits them for its EN fit check."""
+    if entry.get("box") == "item_caption":
+        return en.split("{nl}")
+    return en.split("{br}" if "{br}" in en else "{nl}")
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One (token-stripped) line's VWF pixel width for its box; falls back to chars with no box rule."""
+    return _cb_px(line, _font_widths()) if _cb_px and _group(entry) else len(line)
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Over the box's measured budget: pixel width per line, line count, encoded byte length and
+    per-line bytes (script_msg) - the same four checks as tools/check_boxes.py."""
+    grp, rule = _group(entry), _box_rules().get(_group(entry) or "")
+    if rule is None:
+        if entry.get("box"):  # a real entry with no measured rule (non-displayed data): no fit gate
+            return []
+        shown = lines(en, entry)  # box-less fixture entries: the generic max is a character budget
+        return [f"over the {entry['max']} limit"] if entry.get("max") and shown and max(width(l, entry) for l in shown) > entry["max"] else []
+    out = []
+    raw = _raw_lines(en, entry)
+    if len(raw) > rule["max_lines"]:
+        out.append(f"{len(raw)} lines over the {rule['max_lines']} line limit ({grp})")
+    tbl = _en_table()
+    try:
+        total_b = len(tbl.encode(en)) if tbl else 0
+    except Exception:  # unencodable text is flagged by problems(); byte budgets cannot be measured
+        total_b = None
+    if total_b is not None and total_b > rule["max_bytes"]:
+        out.append(f"{total_b}B over the {rule['max_bytes']}B limit ({grp})")
+    widths = _font_widths()
+    for i, ln in enumerate(raw, 1):
+        w = _cb_px(ln, widths) if _cb_px else len(ln)
+        if w > rule["px_max"]:
+            out.append(f"line {i} {w}px over the {rule['px_max']}px limit ({grp})")
+        if rule["line_bytes"] and tbl:
+            try:
+                lb = len(tbl.encode(ln))
+            except Exception:
+                lb = 0
+            if lb > rule["line_bytes"]:
+                out.append(f"line {i} {lb}B over the {rule['line_bytes']}B line limit ({grp})")
+    return out
 
 
 def story(synopsis):
@@ -163,7 +252,7 @@ def story(synopsis):
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
+TABLES = ["tbl/en.tbl"]  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
 _glyphs = None
 
 
@@ -171,7 +260,8 @@ def encodable(char):
     """ASCII, or a glyph in TABLES (a heart, "‼"); replace for an encoding a .tbl doesn't describe."""
     global _glyphs
     if _glyphs is None:
-        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
+        repo = ROOT if (ROOT / "tbl").is_dir() else Path(__file__).resolve().parents[1]  # --selftest runs in a temp ROOT
+        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (repo / t).read_text(encoding="utf-8").splitlines()
                    if "=" in line and not line.startswith("#")}
     return " " <= char <= "~" or char in _glyphs
 # ---- end of ADAPTER ----
@@ -619,8 +709,8 @@ def _selftest():
         TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
         SCRIPT.mkdir()
         GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
+        script = [{"id": "a", "jp": "ミンが来た{br}", "en": "", "box": "script_msg"}, {"id": "b", "jp": "タイミング", "en": "", "box": "script_msg"},
+                  {"id": "c", "jp": "", "en": "", "box": "script_msg"}, {"id": "d", "jp": "{var:0115}番", "en": "", "box": "arm9_yesno"}]
         (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
         assert main(["split"]) is None
         assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
@@ -630,20 +720,20 @@ def _selftest():
         out = TL / "b001.out.tsv"
         out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tTiming\nd\t{var:0115}th\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
         assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. {var:0115}\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. {var:0115}\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
         assert main(["check"]) == 0
         assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber {var:0115} of many\n", encoding="utf-8")
         assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\tarm9_yesno 60px/1L/31B\t")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. {var:0115}\n", encoding="utf-8")
+        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. {var:0115}\n", encoding="utf-8")
         try:
             main(["merge", "b001"])
             raise AssertionError("merge replaced English")

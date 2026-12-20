@@ -1,0 +1,69 @@
+# Translator brief - Doki Majo Plus (Nintendo DS, 2008)
+
+You translate part of the Japanese script of Doki Majo Plus into English for a fan patch. It is a school
+adventure/visual novel with comedy: Akuji Nishimura, a blunt high-school boy, is dragged by the angel Lulu
+into hunting a witch hiding among the girls of his school, with dating-sim style "Sweet" conversations,
+evidence-hunting trials, and boss battles. Tone: light, silly, earnest; jokes land at full strength.
+Work only on the batches named in your dispatch, one at a time in the order given, each to a passing check
+before the next. Do all translation yourself; do not dispatch subagents.
+Read files over ~4 KB in parts (Read with offset/limit); a whole read of a big file may come back cut.
+
+## Read first
+1. `docs/style-reference.md` - character voices and approved example pairs. Match this voice.
+2. `build/terms_<batch>.txt` - binding glossary rows for this batch (full table in `glossary.md` if you need more).
+3. `docs/synopsis.md` - plot, routes, who is who and the late reveals. Don't give a reveal away early; keep early lines consistent with what comes later.
+
+## Input: `work/tl/<batch>.tsv`
+`id<TAB>speaker<TAB>box<TAB>limit<TAB>Japanese` - speaker is the JP speaker name (blank = narration or the
+protagonist's unlabelled voice; use it only to judge voice, never translate it: nameplate rows are entries
+of their own). box is the measured text-box group (see `docs/boxes.tsv`); limit is that box's hard budget
+in the form `group NNNpx/LL/BBB` (pixels per line / lines / encoded bytes) - ARM9 rows show box
+`arm9_rodata` with the real mapped group in the limit. Lines are in story order: use neighbours for context.
+Some lines are fragments of one sentence split by effects - make the pieces read in sequence.
+
+## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
+`id<TAB>English`, every input id once, same order. Plain ASCII only: straight quotes `' "`, `...` for
+・・・, `--` for a dash. Fullwidth JP digits/letters/punctuation become halfwidth (０ -> 0, ＢＧＭ -> BGM).
+
+Control codes (copied from the JP, enforced by the check):
+- `{br}` line break (dialogue/novel/choice); `{nl}` line break only in item_caption and ARM9 dialog bars.
+  Break lines at phrase boundaries; a last line under 6 chars that starts lowercase reads as an orphan stub.
+- `{icon0}` `{icon1}` `{icon2}` (button icons, 12px each), `{xoff:XX}` (line shift) and `{var:XXXX}`
+  (drawn number): copy exactly, same count and order. No ordinal suffix glued to a variable
+  ("1th" is a failure: write "No. {var:0115}").
+- `{c_def}` `{c_p1}` `{c_p3}` `{c_p6}` (colour) and `{spd:XX}` (speed): may be placed freely or dropped;
+  in item_caption keep `{c_def}` at the very start and `{br}` after the item title (colour switch there).
+- `printf` formats in ARM9 rows (`%s`): keep the same conversions in the same order.
+- `%` in plain English text outside ARM9 formats is fine as-is.
+
+## Validate
+Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix every reported id until it
+prints OK. Dry-run a long line with `python -X utf8 tools/batches.py fit "text" --box script_msg`
+(or `--id <id>` for an entry's own box). Limits are hard gates, not soft targets: script_msg is
+216px/line, max 3 lines, 55 encoded bytes/line - write tight dialogue, contract ("don't", "I'm"), drop
+filler words before dropping meaning. If a line cannot fit without loss, fit as much as you can and report
+`LONG: id` (never abbreviate names/terms: D4 full names everywhere, engine work first).
+
+## Style
+- Faithful: keep the information and order of ideas; adapt idiom, not meaning; add nothing, skip nothing.
+  Adapt wordplay so the joke still lands (no translator notes).
+- Keep the speaker audible. JP register markers carry voice and must turn into English devices, not vanish:
+  rough boys' ぜ/だぜ/オレ ("Man...", "geez", clipped grammar), Lulu's prim formal ですよー/なのですよー
+  drawl ("I found it, I did--"), humble feminine あの…/ですよ (soft "Um... if it's all right with you..."),
+  drawn-out 〜ぅ/なぁ/ー ("but Mooom"), katakana sfx lines (*Slam!* style with asterisks).
+  A line any speaker could have said is a mistake.
+- Use names and terms exactly as in the glossary (build/terms_<batch>.txt is binding). Honorifics kept,
+  hyphenated: Maho-sama, Akuji-kun, Eve-sensei, Librarian-san. Western name order (Maho Akai).
+- Punctuation: 「」 -> "...", 『』 -> '...', ・・・ -> `...`, ！？ -> `!?`, ー drawl -> stretched word or `...`.
+- Tables wave: pose labels stay short and parallel (普通 Normal, 笑顔 Smile, 超笑顔 Big Smile, 怒り Angry,
+  超怒り Very Angry, 水着 Swimsuit:..., ﾒｲﾄﾞ: Maid:...); voice titles pattern-match (魔法バトル01 ->
+  Magic Battle 01, 会話01 -> Conversation 01); speaker_name/chara_name rows use the glossary name exactly.
+- Known traps: curly quotes and any non-ASCII are unencodable; the speaker column is JP context, not output;
+  `{br}` inside item_caption is NOT a line break (use `{nl}`); a stub last line fails the check.
+
+## Consistency
+Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and
+report it as `NEW TERM`.
+
+## Report (reply with only this)
+Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`.

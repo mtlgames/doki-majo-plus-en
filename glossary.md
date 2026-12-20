@@ -5,25 +5,258 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
 - Honorifics: kept, hyphenated (Yuki-chan). Name order: Western (given name first).
 - Romanisation source: official English names, else an earlier fan patch, else Hepburn without macrons.
+  (2026-12-21: no official English release/names found to follow, so Hepburn is in use; if an official
+  spelling surfaces, update the row here and re-check.)
 - Credits: English.
-- Register / flavour: <set in phase 6>. Sound effects: <*Slam!*>.
+- Register / flavour: contemporary plain English, voices per docs/style-reference.md (provisional until the
+  pilot is approved in-game). Sound effects: *Slam!* style, asterisks kept.
 - Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, ー drawl -> stretched word or ...
+- Fullwidth ASCII, digits and punctuation in JP become halfwidth in EN (０ -> 0, ＢＧＭ -> BGM, ％ -> %).
+- Line breaks: {br} in dialogue/novel/choices; {nl} only in item_caption and ARM9 dialog bars. {icon0}/
+  {icon1}/{icon2}, {xoff:XX} and {var:XXXX} are copied exactly and in order; {c_*} colour codes and
+  {spd:XX} speed codes may be placed freely or dropped (tools/batches.py enforces this).
+- Honorifics after a name are hyphenated: -san, -chan, -kun, -sama, -sensei (Maho-sama, Eve-sensei).
 - <voice notes per character, or point to docs/style-reference.md>
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 西村アクジ | Akuji Nishimura | | protagonist | Akujii |
+| アクジ | Akuji | | protagonist, short form | |
+| 黒アクジ | Black Akuji | | | |
+| 白アクジ | White Akuji | | | |
+| 小アクジ | Little Akuji | | | |
+| 天使ルル | Angel Lulu | | nameplate form | |
+| ルル | Lulu | | | |
+| 赤井まほ | Maho Akai | | | |
+| まほ | Maho | | | |
+| 安倍マリア | Maria Abe | | | |
+| マリア | Maria | | | |
+| 小田れんげ | Renge Oda | | | |
+| れんげ | Renge | | | |
+| 御堂あやめ | Ayame Mido | | | |
+| あやめ | Ayame | | | |
+| 望月ゆーま | Yuma Mochizuki | | | Yuuma |
+| ゆーま | Yuma | | | Yuuma |
+| 綿引メリー | Merry Watabiki | | | Mary |
+| メリー | Merry | | | Mary |
+| 聖夜イブ | Eve Seiya | | teacher heroine | |
+| イブ | Eve | | | |
+| 聖夜ノエル | Noel Seiya | | | |
+| ノエル | Noel | | | |
+| 夏南きあら | Kiara Kanami | | | |
+| きあら | Kiara | | | |
+| 司書 | Librarian | | title, not a personal name | |
+| 代千ちよ | Chiyo Daichisen | | surname reading provisional | |
+| 紫仔ゆかり | Yukari Shishi | | surname reading provisional | |
+| 狩枝えりか | Erika Karieda | | surname reading provisional | |
+| 浪丘オミナ | Omina Namigaoka | | surname reading provisional | |
+| 長南みなみ | Minami Chonan | | surname reading provisional | |
+| 椎野しの | Shino Shiino | | | |
+| 丹下ゲン太 | Genta Tange | | | |
+| 柾楽マサル | Masaru Masara | | surname reading provisional | |
+| 木崎さき | Saki Kizaki | | surname reading provisional | |
+| 穂真あかり | Akari Honma | | surname reading provisional | |
+| 瑞井いずみ | Izumi Mizui | | surname reading provisional | |
+| 比路ソフィ | Sophie Hiro | | surname reading provisional | |
+| 友里かもめ | Kamome Yuri | | surname reading provisional | |
+| 双葉なみ | Nami Futaba | | twin | |
+| 双葉なぎ | Nagi Futaba | | twin | |
+| なみ＆なぎ | Nami & Nagi | | twin pair nameplate | |
+| 渚烈火 | Rekka Nagisa | | surname reading provisional | |
+| 理澄ねおん | Neon Risu | | surname reading provisional | |
+| 桜ひめき | Himaki Sakura | | given-name reading provisional | |
+| 聖花ころん | Koron Seika | | surname reading provisional | |
+| 羽織くれは | Kureha Haori | | surname reading provisional | |
+| 山田喜一郎 | Kiichiro Yamada | | | |
+| 武藤トム | Tom Muto | | | |
+| 神洲セイジ | Seiji Shinshu | | surname reading provisional | |
+| セイジ | Seiji | | short form | |
+| 悪魔クロ | Demon Kuro | | nameplate form | |
+| クロ | Kuro | | short form | |
+| 天使サノメ | Angel Sanome | | nameplate form | |
+| 三鬼松まきみ | Makimi Mikimatsu | | surname reading provisional | |
+| 日麻里まり | Mari Himari | | surname reading provisional | |
+| 矢雅ミケ | Mike Yaga | | surname reading provisional | |
+| 購買部員 | Shop Clerk | | school shop staff title | |
+| 店員 | Clerk | | generic shop staff | |
+| 担任の先生 | Homeroom Teacher | | title | |
+| みず先生 | Mizu-sensei | | | |
+| イブ先生 | Eve-sensei | | address form | |
+| パティシエル | Patissier | | title | |
+| マッホマン | Maho-Man | | pun on Maho + macho, provisional | |
+| ねおぽけくん | NeoPoke-kun | | mascot pun (Neo Geo Pocket), provisional | |
+| ねおぽけ | Neopoke | | mascot short form | |
+| うさ丸 | Usamaru | | | |
+| マスター | Master | | cafe/bar master | |
+| マーロー | Marlow | | | |
+| ライ太 | Raita | | | |
+| ペロケ | Peroke | | provisional | |
+| ペン | Pen | | creature | |
+| ジョー | Joe | | | |
+| ハヤブサ | Hayabusa | | | |
+| ゲンブ | Genbu | | black tortoise creature | |
+| 幻妖斎 | Genyosai | | provisional | |
+| カバ彦 | Kabahiko | | pun name, provisional | |
+| カバ太郎君 | Kabataro-kun | | pun name, provisional | |
+| サンおばさん | Auntie San | | pun name, provisional | |
+| キッチョム | Kitchomu | | creature, provisional | |
+| オブギョウ | Obugyo | | provisional | |
+| イッキュウ | Ikkyu | | | |
+| サヨ | Sayo | | | |
+| シゲル | Shigeru | | | |
+| ソル | Sol | | | |
+| うた | Uta | | | |
+| たいようまん | Taiyo-Man | | sun hero pun | |
+| よふけまん | Yofuke-Man | | late-night hero pun | |
+| カタリベ | Storyteller | | | |
+| オトノサマ | My Lord | | archaic lord address | |
+| マシーナ | Mashina | | custom-nameplate character; role/sex per synopsis | |
+| Ｍ仮面 | Masked M | | | |
+| アクジ＆クロ | Akuji & Kuro | | paired nameplate | |
+| アクジ＆まほ | Akuji & Maho | | paired nameplate | |
+| アクジ＆ルル | Akuji & Lulu | | paired nameplate | |
+| ｱｸｼﾞ＆ｾｲｼﾞ | Akuji & Seiji | | paired nameplate, halfwidth katakana in JP | |
+| ルルＡ | Lulu A | | | |
+| ルルＢ | Lulu B | | | |
+| きあらの姉 | Kiara's Sister | | | |
+| ノエルの心 | Noel's Heart | | inner-voice nameplate | |
+| イブの心 | Eve's Heart | | inner-voice nameplate | |
+| れんげの心 | Renge's Heart | | inner-voice nameplate | |
+| あやめ巫女 | Miko Ayame | | role nameplate | |
+| あやメイド | Maid Ayame | | role pun nameplate | |
+| あぶら | Abura | | addressed as Abura-san | |
+| ？？？ | ??? | | unknown speaker | |
+| 声 | Voice | | speaker label | |
+| 女の声 | Woman's Voice | | speaker label | |
+| みんな | Everyone | | speaker label | |
+| 少女 | Girl | | | |
+| 少年 | Boy | | | |
+| ねこ | Cat | | | |
+| こねこ | Kitten | | | |
+| 子ネコ | Kitten | | | |
+| 校内放送 | School Announcement | | speaker label | |
+| 男子生徒 | Male Student | | | |
+| 女子生徒 | Female Student | | | |
+| 兵士１ | Soldier 1 | | | |
+| 兵士２ | Soldier 2 | | | |
+| おっちゃん | Old Man | | familiar address | |
+| おばちゃん | Auntie | | familiar address | |
+| おじいさん | Old Man | | fairy-tale grandfather | |
+| おばあさん | Old Woman | | fairy-tale grandmother | |
+| ナレーション | Narration | | speaker label | |
+| ナレーター | Narrator | | speaker label | |
+| 実況 | Play-by-Play | | commentary label | |
+| 解説 | Commentary | | commentary label | |
+| 効果音 | Sound Effect | | speaker label for SFX lines | |
+| メッセージ | Message | | speaker label | |
+| テレビ | TV | | | |
+| ＴＶ | TV | | | |
+| ハト | Pigeon | | fairy-tale retainer | |
+| キジ | Pheasant | | fairy-tale retainer | |
+| サル | Monkey | | fairy-tale retainer | |
+| イヌ | Dog | | fairy-tale retainer | |
+| カラス | Crow | | | |
+| ナマケモノ | Sloth | | | |
+| 花 | Flower | | speaker label | |
+| 男 | Man | | speaker label | |
+| 客 | Customer | | speaker label | |
+| 従者 | Attendant | | speaker label | |
+| 赤鬼 | Red Ogre | | fairy-tale character | |
+| サクラ姫 | Princess Sakura | | fairy-tale character | |
+| 桃太郎 | Momotaro | | fairy-tale character | |
+| 桃ホワイト | Peach White | | fairy-tale character | |
+| 桃ブラウン | Peach Brown | | fairy-tale character | |
+| 桃パープル | Peach Purple | | fairy-tale character | |
+| 桃グリーン | Peach Green | | fairy-tale character | |
+| 桃オレンジ | Peach Orange | | fairy-tale character | |
+| 桃イエロー | Peach Yellow | | fairy-tale character | |
+| 桃ピンク | Peach Pink | | fairy-tale character | |
+| 金太郎 | Kintaro | | fairy-tale character | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 前廊下 | Corridor | | EN may add "front" etc.; must contain Corridor | |
+| 廊下 | Corridor | | | |
+| 教室 | Classroom | | | |
+| 職員室 | Staff Room | | | |
+| 図書室 | Library | | | |
+| 理科室 | Science Room | | | |
+| 音楽室 | Music Room | | | |
+| 視聴覚室 | Audio-Visual Room / AV Room | | | |
+| 保健室 | Nurse's Office | | | |
+| 更衣室 | Changing Room | | | |
+| 体育倉庫 | Gym Storage | | | |
+| 体育館 | Gymnasium | | | |
+| 屋上 | Rooftop | | | |
+| 時計塔 | Clock Tower | | | |
+| 食堂 | Cafeteria | | | |
+| 校門 | School Gate | | | |
+| 校舎 | School Building | | | |
+| 昇降口 | Entrance Hall | | | |
+| 中庭 | Courtyard | | | |
+| 渡り廊下 | Connecting Corridor | | must contain Corridor | |
+| グラウンド | Grounds | | school grounds | |
+| 階段 | Stairs | | | |
+| 噴水 | Fountain | | | |
+| 通学路 | School Route | | | |
+| 神社境内 | Shrine Grounds | | | |
+| 神社 | Shrine | | | |
+| 商店街 | Shopping Street | | | |
+| 路地裏 | Alley | | | |
+| オフィス街 | Office District | | | |
+| 喫茶店 | Cafe | | | |
+| メイド喫茶 | Maid Cafe | | | |
+| ゲームセンター | Arcade / Game Center | | | |
+| 遊園地 | Amusement Park | | | |
+| 動物園 | Zoo | | | |
+| 公園 | Park | | amusement park also contains Park | |
+| 水族館 | Aquarium | | | |
+| ビーチ | Beach | | | |
+| ロッジ | Lodge | | | |
+| 洞窟 | Cave | | | |
+| 祭壇 | Altar | | | |
+| 灯台 | Lighthouse | | | |
+| 展望台 | Observation Deck | | | |
+| 天使界 | Angel World | | | |
+| 学校 | School | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 魔女 | Witch / Majo | | Majo when used as a proper name (Doki Majo) | |
+| 魔法 | Magic | | | |
+| 天使 | Angel | | | |
+| 悪魔 | Demon | | | |
+| 魔女チェック | Witch Check | | mode name | |
+| フリースイーツ | Free Sweet | | mode name | |
+| スターラディッシュ | Star Radish | | minigame name (already English in-game) | |
+| サバイバル | Survival | | Survival mode | |
+| 逆パンダ | Reverse Panda | | collectible creature | |
+| エクストラエピソード | Extra Episode | | mode name | |
+| ギャラリー | Gallery | | mode name | |
+| どき魔女図鑑 | Doki Majo Encyclopedia | | Book mode name | |
+| 図鑑 | Encyclopedia | | | |
+| 共通辞書 | Common Dictionary | | Sweet dictionary category | |
+| セーブ | Save | | | |
+| ロード | Load | | | |
+| キモ | Kimo | | collectible creature | Gizmo |
+| シモベ | Servant | | Lulu's word for Akuji/minions; keep consistent | Slave |
+| ゲーオタ | Game Otaku | | Renge's word for a game nerd | |
+| オニーサン | Big Brother | | colloquial 兄さん address | |
+| センパイ | Senpai | | kept, like other honorifics | |
+| ストーカーセンパイ | Stalker Senpai | | nickname | |
+| メリィ | Merry | | spelling variant of メリー in dialogue | Mary |
+| スイーツコミュニケーション | Sweet Communication | | system name, provisional | |
+| オプション | Options | | settings menu | |
+| ネオジオ | Neo Geo | | trademark console name | |
+| ナニコン | Nanicon | | parody console name, provisional | |
+| サイコソルジャー | Psycho Soldier | | SNK game title | |
+| メタルスラッグ | Metal Slug | | SNK game title | |
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

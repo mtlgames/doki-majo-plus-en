@@ -1,0 +1,66 @@
+"""Phase 6 batches adapter tests: the Doki Majo Plus {token}/VWF-pixel wiring of tools/batches.py.
+
+These pin the adapter to tools/check_boxes.py (the Phase 5 width gate) so the two gates cannot drift:
+needs_english coverage over the whole script, pixel/line/byte budgets, and control-code handling.
+"""
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import batches  # noqa: E402
+
+
+def test_needs_english_coverage():
+    entries = [e for _, _, es in batches.docs() for e in es]
+    assert len(entries) == 71421
+    queued = [e for e in entries if batches.needs_english(e)]
+    # Everything except the 130 non-displayed gallery_title dev comments and already-ASCII JP.
+    assert all(e.get("box") != "gallery_title" for e in queued)
+    gallery = [e for e in entries if e.get("box") == "gallery_title"]
+    assert len(gallery) == 130 and not any(batches.needs_english(e) for e in gallery)
+    # ARM9 fullwidth digits/symbols are queued (they need ASCII conversion), pure ASCII is not.
+    assert batches.needs_english({"jp": "０", "en": "", "box": "arm9_rodata"})
+    assert batches.needs_english({"jp": "第%s話", "en": "", "box": "arm9_rodata"})
+    assert not batches.needs_english({"jp": "BGM", "en": "", "box": "script_msg"})
+    assert not batches.needs_english({"jp": "{br}", "en": "", "box": "script_msg"})
+
+
+def test_width_gate_matches_check_boxes_budgets():
+    rules = batches._box_rules()
+    assert rules["script_msg"]["px_max"] == 216 and rules["script_msg"]["line_bytes"] == 55
+    assert rules["arm9_yesno"]["px_max"] == 60 and rules["arm9_yesno"]["max_bytes"] == 31
+    entry = {"jp": "はい", "en": "", "box": "script_msg"}
+    assert batches.width_problems(entry, "Short.") == []
+    long_line = "This English line is deliberately far too wide for the dialogue box to hold."
+    assert any("216px" in p for p in batches.width_problems(entry, long_line))
+    assert any("line limit" in p for p in batches.width_problems(entry, "One.{br}Two.{br}Three.{br}Four."))
+    # {iconN} costs 12px and {var:...} costs 12px (check_boxes.py): a nameplate line of icons overflows 90px.
+    name = {"jp": "x", "en": "", "box": "script_name"}
+    assert batches.width_problems(name, "{icon0}" * 8) != []
+    # item_caption: {br} is a colour switch, only {nl} breaks lines (4 lines max, 186px).
+    item = {"jp": "x", "en": "", "box": "item_caption"}
+    assert batches.width_problems(item, "Title{br}{nl}Body line.") == []
+    assert any("line limit" in p for p in batches.width_problems(item, "A{nl}B{nl}C{nl}D{nl}E"))
+
+
+def test_arm9_entries_classify_to_measured_groups():
+    arm9 = next(es for p, _, es in batches.docs() if p.name == "rodata.json")
+    for e in arm9:
+        grp = batches._group(e)
+        assert grp in batches._box_rules(), (e["id"], grp)
+    assert batches._group({"id": "a:0215F078", "box": "arm9_rodata"}) == "arm9_yesno"
+    assert batches._group({"id": "a:0215F950", "box": "arm9_rodata"}) == "arm9_save_slot_ch"
+
+
+def test_control_codes_and_honorifics():
+    terms = batches.glossary()
+    entry = {"jp": "まほ様！{icon1}", "en": "", "box": "script_msg"}
+    probs = batches.problems(entry, "Oh, Maho!", terms)
+    assert any("control codes differ" in p for p in probs)  # {icon1} dropped
+    assert any("honorific" in p for p in probs)  # 様 after a glossary name needs -sama
+    assert batches.problems(entry, "Oh, Maho-sama!{icon1}", terms) == []
+    entry2 = {"jp": "彼の番号{var:0115}", "en": "", "box": "script_msg"}
+    assert any("ordinal" in p for p in batches.problems(entry2, "His number is {var:0115}th.", terms))
+    assert batches.problems(entry2, "His number is No. {var:0115}.", terms) == []
