@@ -38,7 +38,7 @@ Verified against ARM9 (`0x02079038..0x0207A160`, `0x02040000..0x020419E0`) and l
 - `+0x2CC .. +0x2F3` (`0x28` B): Character flags
 - `+0x2F4 .. +0x343` (`0x28 × s16`): Character affection / sweet gauge (init `100`)
 - `+0x344 .. +0x3A7` (`0x64` B): Reverse Panda capture flags (100 slots)
-- `+0x3A8 .. +0x3BB` (`0x14` B): Bonus flags (20 slots)
+- `+0x3A8 .. +0x3BB` (`0x14` B): Kimo capture flags (20 slots). Setting all 20 to 1 reveals the Kimo tab beside Reverse Panda and fills its grid.
 - `+0x3D0 .. +0x3D7` (`u64`): Play time counter
 - `+0x3D8 .. +0x3E6` (15 B): Inventory item IDs
 - `+0x3E7` (u8): Inventory item count (`0..15`)

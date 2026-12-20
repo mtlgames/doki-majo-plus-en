@@ -3,9 +3,11 @@
 Examples:
     python -X utf8 tools/debug/view_strings.py --demo --rom "rom/Doki Majo Plus (Japan).nds" --out work/qa/viewer_demo
     python -X utf8 tools/debug/view_strings.py --tsv work/qa/block1.tsv --rom build/dokimajo_en.nds --out work/qa/view_b1
+    python -X utf8 tools/debug/view_strings.py --ids s:ScriptCharaData/Chapter01/00/01_2_400:03DF --rom build/dokimajo_en.nds --out work/qa/view_en
 """
 import argparse
 import glob
+import json
 import os
 import subprocess
 import sys
@@ -34,12 +36,51 @@ def make_demo_tsv(out_tsv: Path) -> None:
             f.write(f"{sid}\t{spk}\t{raw.hex()}\t{cname.hex()}\n")
 
 
+def make_dialogue_tsv(out_tsv, rom_path, ids):
+    """Read English dialogue from the build by span order. Offsets in IDs belong to the Japanese ROM."""
+    import ndspy.rom
+    import scriptfmt
+    from tbl import Table
+
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(rom_path))
+    table = Table.load(ROOT / "tbl/en.tbl")
+    rows = {}
+    wanted = set(ids)
+    for relative in sorted({key.rsplit(":", 1)[0].removeprefix("s:") for key in ids}):
+        source = "_Data/Script/" + relative + ".dat"
+        data = rom.getFileByName(source)
+        path = ROOT / "script/script" / (relative + ".json")
+        entries = json.loads(path.read_text(encoding="utf8"))["entries"]
+        names = {}
+        for entry, span in zip(entries, scriptfmt.parse_file(source, data), strict=True):
+            start = span["offset"]
+            raw = data[start:start + span["length"]]
+            cmd = span.get("sub_id"), span.get("cmd")
+            if span["kind"] == "custom_name":
+                names[cmd] = raw.hex()
+            key = entry["id"]
+            if key not in wanted:
+                continue
+            if span["kind"] not in ("msg", "msg_ex") or not entry.get("en"):
+                raise ValueError(f"{key} is not translated dialogue")
+            if raw != table.encode(entry["en"]):
+                raise ValueError(f"{key} differs from the build, rebuild before QA")
+            speaker = span.get("speaker_id", 255)
+            name = names[cmd] if span.get("has_custom_name") else ""
+            rows[key] = f"{key}\t{speaker if speaker < 103 else -1}\t{raw.hex()}\t{name}\n"
+    if wanted - rows.keys():
+        raise ValueError(f"missing dialogue: {sorted(wanted - rows.keys())}")
+    out_tsv.write_text("".join(rows[key] for key in ids), encoding="utf8", newline="\n")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--rom", default=str(ROOT / "rom" / "Doki Majo Plus (Japan).nds"))
     ap.add_argument("--out", required=True)
-    ap.add_argument("--tsv", help="input TSV (id<TAB>speaker_id<TAB>hex_bytes[<TAB>custom_name_hex])")
-    ap.add_argument("--demo", action="store_true", help="generate and view a 6-string demo block")
+    inputs = ap.add_mutually_exclusive_group(required=True)
+    inputs.add_argument("--tsv", help="input TSV (id<TAB>speaker_id<TAB>hex_bytes[<TAB>custom_name_hex])")
+    inputs.add_argument("--demo", action="store_true", help="generate and view a 6-string demo block")
+    inputs.add_argument("--ids", nargs="+", help="translated dialogue IDs to verify and display from --rom")
     ap.add_argument("--frames", type=int, default=6000, help="frame cap (viewer stops early via L.stop())")
     ap.add_argument("--crop", default="0,284,256,100", help="dialogue box crop x,y,w,h for sheet.py (default bottom textbox)")
     ap.add_argument("--zoom", type=int, default=2, help="sheet.py zoom factor")
@@ -54,7 +95,8 @@ def main(argv=None) -> int:
     elif a.tsv:
         tsv_path = Path(a.tsv).resolve()
     else:
-        sys.exit("specify --tsv FILE or --demo")
+        tsv_path = out_dir / "dialogue.tsv"
+        make_dialogue_tsv(tsv_path, a.rom, a.ids)
 
     # Convert to forward slashes for Lua string literal
     lua_tsv = str(tsv_path).replace("\\", "/")
@@ -86,6 +128,8 @@ def main(argv=None) -> int:
     log_text = (out_dir / "log.txt").read_text(encoding="utf-8", errors="replace")
     text_lines = [ln for ln in log_text.splitlines() if ln.startswith("TEXT ")]
     print(f"Viewer captured {len(shots)} shots, {len(text_lines)} TEXT log entries")
+    if a.ids and (len(shots) != len(a.ids) or text_lines != [f"TEXT {key}" for key in a.ids]):
+        sys.exit("viewer did not capture exactly the requested dialogue IDs, use a fresh output folder")
 
     scmd = [
         sys.executable, "-X", "utf8", sheet_py, *shots,

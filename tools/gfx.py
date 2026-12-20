@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 import ndspy.rom  # noqa: E402
+from gfx_oam import Bank  # noqa: E402
 
 ROM_PATH = ROOT / "rom" / "Doki Majo Plus (Japan).nds"
 GFX_DIR = ROOT / "gfx"
@@ -79,6 +80,14 @@ def parse_ncgr(data: bytes):
             bpp = 4 if fmt == 3 else 8
             # Linear flag is bit 0 of flags (NCBR variants); 0 = 2D 8x8 tiled.
             linear = (flags & 1) != 0
+            if not linear and tw == th == 0xFFFF:
+                # 1D sprite banks have no intrinsic row length. Choose a
+                # rectangular grid of whole tiles without padding the payload.
+                tiles, leftover = divmod(char_sz, 8 * bpp)
+                if leftover or not tiles:
+                    raise ValueError("invalid 1D sprite tile count")
+                tw = max(n for n in range(1, 33) if tiles % n == 0)
+                th = tiles // tw
             if tw == 0 or tw == 0xFFFF:
                 tw = 1
             if th == 0 or th == 0xFFFF:
@@ -418,6 +427,80 @@ def build_g4(tsv, files):
     return draw_atlas(src, dict(tsv, after=after, school=school), files, labels, clear)
 
 
+def build_g5(tsv, files):
+    """Map wings. The 48px clock needs narrower letters than the menu."""
+    src = "_Data/AdvMove/MenuIcon/Interface_00_00_m.NCBR"
+    style = dict(outline_idx=10, fill_idx=15, background_idx=14, scale_y=1.25)
+    labels = [(key, (2, 6 + i * 32, 66, 15), style)
+              for i, key in enumerate(("menu", "items", "data", "options"))]
+    outputs = draw_atlas(src, tsv, files, labels)
+    im = outputs[0][2]
+    clock = compact_font()
+    for i, key in enumerate(("am", "pm", "after_school", "midnight")):
+        draw_word(im, tsv[key].upper(), (122, 6 + i * 32, 48, 15), dict(style, scale_y=2), clock)
+    return outputs
+
+
+def compact_font():
+    # Compact clock capitals, doubled vertically. Each integer encodes
+    # one row, most significant bit on the left. Only M and N need 5 columns.
+    rows = {
+        "A": (2, 5, 7, 5, 5), "C": (7, 4, 4, 4, 7), "D": (6, 5, 5, 5, 6),
+        "E": (7, 4, 6, 4, 7), "F": (7, 4, 6, 4, 4), "G": (7, 4, 5, 5, 7),
+        "H": (5, 5, 7, 5, 5), "I": (7, 2, 2, 2, 7), "L": (4, 4, 4, 4, 7),
+        "M": (17, 27, 21, 17, 17), "N": (17, 25, 21, 19, 17), "O": (7, 5, 5, 5, 7),
+        "P": (7, 5, 7, 4, 4), "R": (6, 5, 6, 5, 5), "S": (7, 4, 7, 1, 7),
+        "T": (7, 2, 2, 2, 2),
+        "B": (6, 5, 6, 5, 6), "K": (5, 5, 6, 5, 5), "U": (5, 5, 5, 5, 7),
+        "V": (5, 5, 5, 5, 2), "W": (17, 17, 21, 27, 17), "Y": (5, 5, 2, 2, 2),
+    }
+    clock = {" ": ([], 1)}
+    for c, bits in rows.items():
+        width = max(bits).bit_length()
+        clock[c] = ([(x, y) for y, row in enumerate(bits) for x in range(width)
+                     if row & (1 << (width - 1 - x))], width)
+    return clock
+
+
+def map_bank(files, number):
+    base = f"_Data/AdvMove/MenuIcon/Interface_00_{number:02d}_m."
+    src = base + "NCGR"
+    palette = parse_nclr(files.read(base + "NCLR"))
+    info = parse_ncgr(files.read(src))
+    atlas = indices_to_image(info["w"], info["h"], info["bpp"], info["linear"], info["pixels"], palette)
+    return src, Bank(atlas, palette, files.read(base + "NCER"))
+
+
+def map_labels(tsv, files, number, labels):
+    src, bank = map_bank(files, number)
+    normal, compact = load_font(), compact_font()
+    for i, key, selected, narrow in labels:
+        im = bank.extract(i)
+        style = dict(outline_idx=15 if selected else 1, fill_idx=1 if selected else 15,
+                     tracking=1 if narrow else 0, scale_y=2 if narrow else 1.25)
+        text = tsv[key].upper() if narrow else tsv[key]
+        draw_word(im, text, (0, 0, *im.size), style, compact if narrow else normal)
+        bank.insert(i, im)
+    return [(src, Path(src).stem + ".png", bank.atlas)]
+
+
+def build_g6(tsv, files):
+    """Option tabs, buttons in both states, and labels. Leave BGM/SE/VOICE intact."""
+    buttons = ("system", "sound", "single", "double", "slow", "normal",
+               "fast", "easy", "normal", "hard", "split", "linked")
+    labels = [(2 * i + state, key, bool(state), i >= 4)
+              for i, key in enumerate(buttons) for state in (0, 1)]
+    labels.extend((i, key, False, False) for i, key in
+                  [(24, "mode"), (25, "speed"), (26, "difficulty"), (27, "display"), (31, "message")])
+    return map_labels(tsv, files, 2, labels)
+
+
+def build_g7(tsv, files):
+    """Data screen tabs. Cells 0-14 contain the collectible animations."""
+    labels = [(i, "panda" if i < 17 else "kimo", i % 2 == 0, True) for i in range(15, 19)]
+    return map_labels(tsv, files, 3, labels)
+
+
 def build_g9(tsv, files):
     src = "_Data/BackUp/OBJData/Interface_06_01_m.NCBR"
     style = dict(outline_idx=4, fill_idx=15, background_idx=14, scale_y=1.5)
@@ -440,6 +523,9 @@ GROUPS = {
     "g1": {"title": "G1 Title menu", "build": build_g1},
     "g3": {"title": "G3 Game Over buttons", "build": build_g3},
     "g4": {"title": "G4 Day and time", "build": build_g4},
+    "g5": {"title": "G5 Map menu and clock", "build": build_g5},
+    "g6": {"title": "G6 Options", "build": build_g6},
+    "g7": {"title": "G7 Collectible tabs", "build": build_g7},
     "g9": {"title": "G9 Save and Load", "build": build_g9},
     "g12": {"title": "G12 Reverse Panda and Data", "build": build_g12},
 }

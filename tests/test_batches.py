@@ -64,3 +64,16 @@ def test_control_codes_and_honorifics():
     entry2 = {"jp": "彼の番号{var:0115}", "en": "", "box": "script_msg"}
     assert any("ordinal" in p for p in batches.problems(entry2, "His number is {var:0115}th.", terms))
     assert batches.problems(entry2, "His number is No. {var:0115}.", terms) == []
+    assert batches.problems({"jp": "お客様", "box": "script_msg"}, "Customers", terms) == []
+
+
+def test_refresh_terms_keeps_drafts_untouched(tmp_path, monkeypatch):
+    monkeypatch.setattr(batches, "ROOT", tmp_path)
+    monkeypatch.setattr(batches, "TL", tmp_path)
+    (tmp_path / "b027.tsv").write_text("id\t\tscript_msg\tlimit\t天使の書\n", encoding="utf8")
+    draft = tmp_path / "b027.out.tsv"
+    draft.write_bytes(b"id\tDraft\n")
+    batches.refresh_terms()
+    terms = (tmp_path / "build/terms_b027.txt").read_text(encoding="utf8")
+    assert "天使の書\tAngel's Book\n" in terms
+    assert draft.read_bytes() == b"id\tDraft\n"

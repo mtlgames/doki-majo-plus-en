@@ -1,6 +1,7 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
     python -X utf8 tools/batches.py split [--size 3500]   work/tl/bNNN.tsv and build/terms_bNNN.txt for untranslated JP
+    python -X utf8 tools/batches.py refresh-terms         refresh term sheets for existing batches after glossary edits
     python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, all
                                                           shipped English; FILE: only the lines over their box, for
                                                           a fit agent to shorten and `fix` to apply
@@ -404,6 +405,25 @@ def existing():
     return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
 
 
+def write_terms(name, japanese, terms):
+    jps = " ".join(TOKEN.sub("", text) for text in japanese)
+    lines = [f"{j}\t{ens[0]}\n" for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
+    # Phrasing rules apply to every batch, even without a Japanese keyword.
+    lines.extend(f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") + "\n"
+                 for jpl, ens, avoid in terms if not jpl for a in avoid)
+    (ROOT / f"build/terms_{name}.txt").write_text(
+        "".join(lines) or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
+
+
+def refresh_terms():
+    (ROOT / "build").mkdir(exist_ok=True)
+    terms = glossary()
+    paths = existing()
+    for path in paths:
+        write_terms(path.stem, (r[-1] for r in read_tsv(path)), terms)
+    print(f"refreshed {len(paths)} term sheets")
+
+
 def split(size):
     """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work."""
     index()  # reject ambiguous ids before writing any batches
@@ -435,14 +455,7 @@ def split(size):
             sys.exit(f"{path} already exists")
         rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-        jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
-        used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
-        # the user's phrasing rulings (glossary Phrasing table): every batch, checked by check
-        never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl
-                 for a in av]
-        (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
-                                                      + "".join(f"{x}\n" for x in never)
-                                                      or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
+        write_terms(name, (e["jp"] for e in batch), terms)
     print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
 
 
@@ -648,6 +661,8 @@ def main(argv):
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
     if cmd == "terms":
         return terms()
+    if cmd == "refresh-terms":
+        return refresh_terms()
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)

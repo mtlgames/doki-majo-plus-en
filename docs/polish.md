@@ -131,3 +131,32 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] s:ScriptCharaData/Chapter00/12/01_0_000:076C - Keep the referent vague for the 0817 punchline.
 - [ ] s:ScriptCharaData/Chapter00/21/01_3_000:0032 - Masaru pants here and at 00AD.
 - [ ] s:ScriptCharaData/Chapter00/89/01_3_000:019D - More formal farewell here, 0222 and 02A9.
+
+## Wave 3 (b027-b035)
+- [ ] s:ScriptCharaData/Chapter01/00/01_2_000:0278 - Clarify suspicion about witch business.
+- [ ] s:ScriptCharaData/Chapter00/91/01_0_000:0489 - Check whether Yuma is eligible for Sweet Communication. Use "partner" if so, also 0906 and 0A81.
+- [ ] s:ScriptCharaData/Chapter01/00/03_1_005:00DB - Distinguish how her body works from her build.
+- [ ] s:ScriptCharaData/Chapter01/00/04_1_100:00D0 - Reserve "Paper Talisman" capitals for the named item.
+- [ ] s:ScriptCharaData/Chapter01/00/04_1_120:00FD - Check Lulu's reply against the preceding identification.
+- [ ] s:ScriptCharaData/Chapter01/00/05_2_029:0272 - Restore Lulu's drawl.
+- [ ] s:ScriptCharaData/Chapter01/00/05_2_032:001A - Check whether the belongings are Maho's.
+- [ ] s:ScriptCharaData/Chapter01/00/07_3_000:05E5 - Capitalize Class Rep as in the glossary.
+- [ ] s:ScriptCharaData/Chapter01/00/08_1_000:0787 - Smooth the Angel's Book description into Lulu's speech.
+- [ ] s:ScriptCharaData/Chapter01/00/10_0_000:014C - Check whether Lulu needs biblical diction here.
+- [ ] s:ScriptCharaData/Chapter01/00/11_1_000:0052 - Use blunter language for Akuji's stomach trouble.
+- [ ] s:ScriptCharaData/Chapter01/00/11_1_000:02BD - Align diary indentation with 0280, including 0318 and 0355.
+- [ ] s:ScriptCharaData/Chapter01/00/11_1_000:0716 - Consider rephrasing "another think coming" to avoid a perceived typo.
+- [ ] s:ScriptCharaData/Chapter01/00/12_4_000:0344 - Make clear the talisman came from a store.
+- [ ] s:ScriptCharaData/Chapter01/00/14_3_000:03FF - Consider "figure" for the human silhouette.
+- [ ] s:ScriptCharaData/Chapter01/00/14_3_100:0660 - Confirm speaker type before changing the snapping sound.
+- [ ] s:ScriptCharaData/Chapter01/00/15_3_000:09CD - Check Maho's opening "Why," for register.
+- [ ] s:ScriptCharaData/Chapter01/00/15_3_000:0BB7 - Clarify that Maria could not draw the same circle.
+- [ ] s:ScriptCharaData/Chapter01/00/15_3_000:13E9 - Name Maria-san if she and Lulu-san are the only ones insisting.
+- [ ] s:ScriptCharaData/Chapter01/01/01_3_020:0387 - Reconcile "buy one" with the clerk's demand about the ones he touched.
+- [ ] s:ScriptCharaData/Chapter01/01/01_3_022:01D1 - Use "for sale" to avoid implying a discount.
+- [ ] s:ScriptCharaData/Chapter01/01/01_3_022:0262 - Restore the unusual rhythm of U-SA.
+- [ ] s:ScriptCharaData/Chapter01/01/01_3_023:04DC - Check shop clerk's cadence across scenes.
+- [ ] s:ScriptCharaData/Chapter01/11/01_2_000:038F - Rework the lengthened "sea".
+- [ ] s:ScriptCharaData/Chapter01/12/01_2_000:01C5 - Clarify arm movements.
+- [ ] s:ScriptCharaData/Chapter01/12/01_2_000:032F - Consider a spoken sigh.
+- [ ] s:ScriptCharaData/Chapter01/00/15_3_000:1265 - Differentiate Lulu, Maho and Chiyo's laughs across b033-b035.

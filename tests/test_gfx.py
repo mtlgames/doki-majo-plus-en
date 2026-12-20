@@ -2,6 +2,7 @@
 import sys
 from pathlib import Path
 
+import pytest
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -85,6 +86,42 @@ def test_day_banner_time_slots_are_distinct():
     assert glyph(21).getbbox() and glyph(24).getbbox()
     assert glyph(21).tobytes() != glyph(24).tobytes()  # 前 vs 後
     assert glyph(22).getbbox() and glyph(23).getbbox()  # 放課
+
+
+def test_map_label_rectangles_leave_wings_intact():
+    files = _files()
+    src, _, image = gfx.build_g5(gfx.read_tsv("g5"), files)[0]
+    info = gfx.parse_ncgr(files.read(src))
+    before = gfx.indices_to_image(info["w"], info["h"], info["bpp"], info["linear"], info["pixels"],
+                                  gfx.parse_nclr(files.read(src[:-4] + "NCLR")))
+    for y in range(6, 128, 32):
+        for x, width in ((2, 66), (122, 48)):
+            box = (x, y, x + width, y + 15)
+            assert before.crop(box).tobytes() != image.crop(box).tobytes()
+            before.paste(image.crop(box), (x, y))
+    assert before.tobytes() == image.tobytes()
+
+
+def test_map_cells_round_trip_and_keep_nontext_objects():
+    files = _files()
+    for number, group, changed in [(2, "g6", set(range(28)) | {31}), (3, "g7", set(range(15, 19)))]:
+        src, bank = gfx.map_bank(files, number)
+        raw = files.read(src)
+        labels = {i: bank.extract(i) for i in changed}
+        for i, image in labels.items():
+            bank.insert(i, image)
+        assert gfx.reencode_ncgr(raw, bank.atlas) == raw
+        _, _, edited = gfx.GROUPS[group]["build"](gfx.read_tsv(group), files)[0]
+        bank.atlas = edited
+        for i, original in labels.items():
+            assert bank.extract(i).tobytes() != original.tobytes()
+            bank.insert(i, original)
+        # Undoing only the labels restores every byte, including unused tiles.
+        assert gfx.reencode_ncgr(raw, bank.atlas) == raw
+        tile = bank.cells[i][1][0][2]
+        bank.refs[tile] += 1
+        with pytest.raises(ValueError, match="shared"):
+            bank.insert(i, original)
 
 
 def test_g3_manifest_and_outputs_fit():

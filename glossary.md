@@ -172,6 +172,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 男 | Man | | speaker label | |
 | 客 | Customer / visitor | | Customer for the speaker label, visitor when calling on someone | |
 | 客さん | visitor / customer | | Common noun in お客さん, not a personal name | |
+| 客様 | customer / guest | | Polite common noun in お客様 | |
 | 従者 | Attendant | | speaker label | |
 | 赤鬼 | Red Ogre | | fairy-tale character | |
 | サクラ姫 | Princess Sakura | | fairy-tale character | |
@@ -355,6 +356,15 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 研究会 | research society | | not yet an official club | |
 | オーパーツ | OOPArts | | out-of-place artifacts | |
 | 魔法の国 | Magic Kingdom | | amusement park | |
+| 天使の書 | Angel's Book | | Lulu's guide and diary | |
+| 天使日報 | Daily Angel Report | | | |
+| クイチガイ | contradiction | | deduction prompt | |
+| 乳魔女 | busty witch | | Lulu's nickname for Maho | |
+| フレーメン反応 | flehmen response | | | |
+| スキンシップ | touchy-feely | | preserve the wordplay in Ch1 | |
+| 仮性善人 | quasi-good person | | | |
+| 月刊ヌゥー・魔法陣特集号 | Monthly Nuu: Magic Circles Special | | match the item caption | |
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+- b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.
+- b033: ゆかがあってゆかったね！ becomes "A floor! I'm floored!" to preserve the pun.

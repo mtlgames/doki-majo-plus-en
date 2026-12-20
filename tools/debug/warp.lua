@@ -3,7 +3,9 @@
 -- via [g_CurrentProc + 8] = proc_id.
 --   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='ch1_title'" --frames 1100 --sheet
 --   options, each --var NAME=1: GOD (pin battle HP), NOENC (reserved), FAST (fast text, all unlocks/items)
---   adv_map: --var TIME_SLOT=0 (morning), 1 (afternoon), 2 (after school). Capture frame 730 for the day banner.
+--   adv_map: --var TIME_SLOT=0 (morning), 1 (afternoon), 2 (after school), 3 (midnight).
+--   Capture frame 730 for the day banner and 1000 for the clock.
+--   adv_menu_data: --var KIMO=1 fills the 20 Kimo slots and opens their tab.
 --   scene_states.py regen also passes SCENE_FLAG/SCENE_VAL (RAM byte proving the scene is reached): logs
 --   "SCENE_OK <scene>" / "SCENE_FAIL <scene>" each time that check flips, and the last line must be SCENE_OK.
 -- Addresses are ARM9 CPU bus addresses (0x02000000 main RAM). Lua 5.1 safe (DeSmuME).
@@ -186,14 +188,20 @@ local function trigger(sc)
     for a, v in pairs(sc.mem32) do poke32(a, v) end
   end
   if SCENE == "adv_map" and TIME_SLOT ~= nil then
-    assert(TIME_SLOT == 0 or TIME_SLOT == 1 or TIME_SLOT == 2, "invalid TIME_SLOT")
+    assert(TIME_SLOT == 0 or TIME_SLOT == 1 or TIME_SLOT == 2 or TIME_SLOT == 3, "invalid TIME_SLOT")
     poke(0x0217EE01, TIME_SLOT)
+  end
+  if SCENE == "adv_menu_data" and KIMO then
+    for a = 0x0217EDC0, 0x0217EDD3 do poke(a, 1) end
   end
   local cur = peek32(CUR_PROC_PTR)
   if cur ~= 0 and sc.proc ~= nil then
     poke32(cur + 8, sc.proc)
   end
   if sc.route then queue_route_str(sc.route) end
+  if SCENE == "adv_menu_data" and KIMO then
+    queue_route_str("32 -;6 t167,50;39 -;6 t167,50;60 -")
+  end
 end
 
 -- PROJECT 4: opt-in cheats, applied every frame

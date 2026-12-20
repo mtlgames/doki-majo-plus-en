@@ -5,3 +5,4 @@
 - `references/pipeline.md`: `sheet.py --div 0` raises `ZeroDivisionError`; use `--div 1` for unscaled/zoomed single-tile crops.
 - `references/emulator-qa.md`: `emu.py` takes `--sav` (not `--save`) for battery save injection.
 - `references/platform-nds.md`: Nitro RAHC stores tile height before width. Test rectangular NCBR files, as a square pilot hides a transpose. Use the actual .dat UV limits for each button, including the 88px Free Sweet cell among 128px title labels.
+- `references/graphics.md`: A 1D Nitro sprite bank can have both tile dimensions set to 0xFFFF. Derive a whole-tile grid from the payload and apply the NCER mapping shift to each object's starting tile. A 32-tile-wide preview can have a partial last row.

@@ -43,10 +43,10 @@
       "name": "Translate",
       "check": "python -X utf8 tools/batches.py check",
       "progress": {
-        "merged": ["b001-b026", "b485-b498"],
-        "english_entries": 5516,
-        "next_batch": "b027",
-        "graphics_built": ["G1", "G3", "G4", "G9", "G12"]
+        "merged": ["b001-b035", "b485-b498"],
+        "english_entries": 6764,
+        "next_batch": "b036",
+        "graphics_built": ["G1", "G3", "G4", "G5", "G6", "G7", "G9", "G12"]
       },
       "passes": false
     },
