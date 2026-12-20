@@ -7,11 +7,11 @@
    "offset": 119,
    "length": 88,
    "jp": "ををっ！　またしても倉庫の中に。{br}怪しいですねー。{br}シモベよ、これは断固調べるべきです。",
-   "en": "",
+   "en": "Whoa! Inside the shed again.{br}How suspicious--.{br}Servant, we must investigate for sure.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=27 wflag=2 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 246,
    "length": 58,
    "jp": "赤井まほが出てきた形跡はないな。{br}さて、どうしたものか…。",
-   "en": "",
+   "en": "No sign that Maho Akai came{br}out. Now, what should we do...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=39 wflag=1 speaker_id=255",
    "kind": "msg"
   }

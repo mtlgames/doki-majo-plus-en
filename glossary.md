@@ -201,6 +201,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | オヤジ天使 | Old-Man Angel | | role name | |
 | 駄天使 | Useless Angel | | role name | |
 | 委員長 | Class Rep | | school role | |
+| ごっど姉貴 | Big Sis God | | | |
+| れんげどん | Renge-don | | Renge's self-reference | |
+| あーたん | A-tan | | cutesy address | |
+| 御堂さん | Mido-san | | address form | |
+| 聖夜先生 | Seiya-sensei | | address form | |
+| 店長 | Store Manager | | | |
+| ローランド・ブッツネロ | Roland Buttsnero | | parody game-creator name | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -251,6 +258,14 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 学校 | School | | | |
 | 購買部 | School Shop | | differs from 購買部員 Shop Clerk (person) | |
 | 岩場 | Rocky Area | | | |
+| 魔女界 | Witch World | | | |
+| 星嶺鷹守学園 | Seirei Takamori Academy | | script spelling (furigana せいれいたかもり) | |
+| 星嶺町 | Seirei Town | | | |
+| 明々書房 | Meimei Publishing | | | |
+| 魔界 | Demon World | | | |
+| 智の迷宮 | Labyrinth of Wisdom | | | |
+| 桜の園 | Garden of Cherry Blossoms | | | |
+| 学園七不思議 | Seven Mysteries of the Academy | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -299,6 +314,34 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 究極の善人 | ultimate good person | | | |
 | ウンジャロ | Unjaro | | Extra episode title word, provisional | |
 | ラディッシュ | Radish | | | |
+| 神判 | Divine Judgment | | Lulu's rite/game, distinct from 魔女神判 Witch Judgment | |
+| オカ研 | Occult Club | | | |
+| 天使長 | Chief Angel | | | |
+| エンゼ | Enze | | angel currency | |
+| 巫女 | Miko | | | |
+| ゲーム戦士 | Game Warrior | | | |
+| ナニメダル | Nani Medal | | | |
+| ゴールデンカセット | Golden Cartridge | | | |
+| ポソ | Poso | | parody console name | |
+| オッドセイ | Oddsey | | parody console name (Odyssey) | |
+| マタリ | Matari | | parody console name | |
+| インツリビゾョン | Intrivision | | parody console name | |
+| バングミ5 | Bangumi 5 | | parody console name | |
+| カートリッジ・ビジョン | Cartridge Vision | | parody console name | |
+| アストロ・ウォー | Astro War | | parody game title | |
+| フェーブ豆 | Feve Beans | | French feve; Angel World snack | |
+| 黒フェーブ豆 | Black Feve Beans | | | |
+| エンゼルセンサー | Angel Sensor | | | |
+| 超天使 | Super Angel | | | |
+| エンペ | Angel Paper | | Lulu's shorthand for エンゼルペーパー | Enpe |
+| 花梨 | quince | | | |
+| 紅獅子 | Crimson Lion | | | |
+| 赤の導師 | Red Guide | | | |
+| 大魔女 | Great Witch | | | |
+| トルカ | Tolka | | | |
+| ピポッドハンマー | Pippod Hammer | | pun name, provisional | |
+| エンゼル３分カメラ | Angel 3-Minute Camera | | | |
+| オカルト委員長 | Occult Class Rep | | | |
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

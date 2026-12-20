@@ -7,11 +7,11 @@
    "offset": 26,
    "length": 30,
    "jp": "よし、これで鞄を調べられるな。",
-   "en": "",
+   "en": "All right, now I can check the bag.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
    "kind": "msg"
   }

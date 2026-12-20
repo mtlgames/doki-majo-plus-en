@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 60,
    "jp": "（ん？　ポンポンの下に鞄があるな…{br}　ちょっと除けてみるか）",
-   "en": "",
+   "en": "(Hm? There's a bag under the{br} pom-pom... let me move it aside)",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
    "kind": "msg"
   }
