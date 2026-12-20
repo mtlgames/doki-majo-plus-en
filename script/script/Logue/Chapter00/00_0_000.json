@@ -358,7 +358,7 @@
    "offset": 2086,
    "length": 50,
    "jp": "おあいにくさま！{br}今日は研究会の活動はお休みなの。",
-   "en": "Too bad for you!{br}The research club is off today.",
+   "en": "Too bad for you!{br}The research society's off today.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

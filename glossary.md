@@ -170,7 +170,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ナマケモノ | Sloth | | | |
 | 花 | Flower | | speaker label | |
 | 男 | Man | | speaker label | |
-| 客 | Customer | | speaker label | |
+| 客 | Customer / visitor | | Customer for the speaker label, visitor when calling on someone | |
+| 客さん | visitor / customer | | Common noun in お客さん, not a personal name | |
 | 従者 | Attendant | | speaker label | |
 | 赤鬼 | Red Ogre | | fairy-tale character | |
 | サクラ姫 | Princess Sakura | | fairy-tale character | |
@@ -342,6 +343,18 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ピポッドハンマー | Pippod Hammer | | pun name, provisional | |
 | エンゼル３分カメラ | Angel 3-Minute Camera | | | |
 | オカルト委員長 | Occult Class Rep | | | |
+| 覚醒ゲージ | Awakening Gauge | | battle tutorial | |
+| リロードゲージ | Reload Gauge | | battle tutorial | |
+| オーバーマジック | Over Magic | | finishing move | |
+| 魔女の印 / 魔女のしるし | witch's mark | | | |
+| 極楽タイム | Paradise Time | | | |
+| 走れメロス | Run, Melos! | | story title | |
+| 月刊魅惑の小妖精たち | Monthly Alluring Little Fairies | | magazine | |
+| ミッシングなキモ | Missing Kimo | | nickname | |
+| みなみちん | Minami-chin | | | |
+| 研究会 | research society | | not yet an official club | |
+| オーパーツ | OOPArts | | out-of-place artifacts | |
+| 魔法の国 | Magic Kingdom | | amusement park | |
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

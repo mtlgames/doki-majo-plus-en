@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 14,
    "jp": "垂れ幕がある。",
-   "en": "",
+   "en": "There's a banner here.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 28,
    "length": 66,
    "jp": "なんとか学園って…{br}校門に書いてあるんだから{br}ちゃんと書けよな…。",
-   "en": "",
+   "en": "'Whatsit Academy'...?{br}It's written right on the school gate!{br}Get it right, will ya...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

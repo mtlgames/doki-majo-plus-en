@@ -81,6 +81,10 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
   - Pose labels use the glossary conventions exactly (微笑 Small Smile, 不安 Worried, 呆れ Exasperated)
     and the no-space colon form (Swimsuit:Small Smile) everywhere - no drift between characters.
   - ちょい悪 reads "a slightly-bad guy" (about a person), never "a slightly-bad breakfast" (spoiled food).
+  - Lulu calls Akuji Servant. Keep the capital when using it as his name. For spoken cries, leave
+    off the sound-effect asterisks. Her takeoff cry でゅわっ！ is "Up, up and away!"
+  - お客さん can mean a visitor in a classroom. Keep Customer for the shop speaker label.
+  - At the b026/b027 boundary, echo "nurture love" for 愛をはぐくむ.
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and

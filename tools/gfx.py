@@ -72,7 +72,8 @@ def parse_ncgr(data: bytes):
         magic = data[pos:pos + 4]
         bsz = _u32(data, pos + 4)
         if magic == b"RAHC":
-            tw, th, fmt, mapping, flags = struct.unpack_from("<HHIII", data, pos + 8)
+            # Nitro RAHC stores the tile row count before the column count.
+            th, tw, fmt, mapping, flags = struct.unpack_from("<HHIII", data, pos + 8)
             char_sz = _u32(data, pos + 24)
             char_off = _u32(data, pos + 28)
             bpp = 4 if fmt == 3 else 8
@@ -225,7 +226,8 @@ def load_font():
     img = Image.open(FONT_PNG).convert("1")
     px = img.load()
     widths = {}
-    for line in FONT_WIDTHS.read_text(encoding="utf-8").splitlines()[1:]:
+    # The table has no header. Its first glyph is the ASCII space.
+    for line in FONT_WIDTHS.read_text(encoding="utf-8").splitlines():
         if not line.strip():
             continue
         ch, w = line.split("\t")
@@ -240,7 +242,7 @@ def load_font():
             for x in range(CELL_W):
                 if px[cx + x, cy + y]:
                     pts.append((x, y))
-        glyphs[ch] = (pts, widths.get(ch, CELL_W))
+        glyphs[ch] = (pts, widths[ch])
     return glyphs
 
 
@@ -312,9 +314,7 @@ def draw_word(im: Image.Image, text: str, box: tuple, style: dict, font: dict):
     outline = dilate(body, radius=ol) if ol else set()
     px = im.load()
     # Clear the box first, then paint outline, then body with optional bevel.
-    for y in range(y0, y0 + bh):
-        for x in range(x0, x0 + bw):
-            px[x, y] = 0
+    im.paste(style.get("background_idx", 0), (x0, y0, x0 + bw, y0 + bh))
     for x, y in outline:
         px[x, y] = style["outline_idx"]
     fill = style["fill_idx"]
@@ -371,8 +371,77 @@ def build_g3(tsv: dict, files: RomFiles):
     return [(src, "Interface_05_01_m.png", im)]
 
 
+def draw_atlas(src, tsv, files, labels, clear=()):
+    """Draw a linear texture. Boxes use x, y, width, height in source pixels."""
+    info = parse_ncgr(files.read(src))
+    palette = parse_nclr(files.read(src[:-4] + "NCLR"))
+    im = indices_to_image(info["w"], info["h"], info["bpp"], info["linear"], info["pixels"], palette)
+    font = load_font()
+    for x, y, w, h in clear:
+        im.paste(0, (x, y, x + w, y + h))
+    for key, box, style in labels:
+        draw_word(im, tsv[key], box, style, font)
+    return [(src, Path(src).stem + ".png", im)]
+
+
+def build_g1(tsv, files):
+    src = "_Data/MainTitle/OBJData/MainTitle01_01.NCBR"
+    # Two columns of five cells and a separate Free Sweet button at the bottom.
+    keys = ("new_game", "continue", "extra", "gallery", "extra_episode",
+            "survival", "free_witch_check", "options", "encyclopedia", "star_radish")
+    style = dict(outline_idx=15, fill_idx=2, scale_y=1.75, bold=True,
+                 gradient_idx=[14, 12, 10, 8, 6, 4, 2, 2])
+    labels = []
+    for i, key in enumerate(keys):
+        box = (128 * (i // 5), 24 * (i % 5), 128, 24)
+        face = dict(style, tracking=0, bold=False) if key == "encyclopedia" else style
+        labels.append((key, box, face))
+    # The last button samples x=0..87 only (MainTitle01_01.dat, cells 20/21).
+    labels.append(("free_sweet", (0, 232, 88, 24), style))
+    return draw_atlas(src, tsv, files, labels)
+
+
+def build_g4(tsv, files):
+    src = "_Data/AdvMove/DayInfo/Interface_00_04_m.NCBR"
+    # 午前 and 午後 share 午. Put the clock labels on 前 and 後 instead.
+    # 放課後 also draws 後, so PM doubles as a badge after After School.
+    after, school = tsv["after_school"].split(" ", 1)
+    style = dict(outline_idx=1, fill_idx=11, scale_y=2, gradient_idx=[3, 5, 7, 9, 10, 11])
+    labels = [
+        ("am", (216, 128, 32, 32), dict(style, scale_x=1.25)),
+        ("pm", (184, 192, 32, 32), dict(style, scale_x=1.25)),
+        ("after", (184, 160, 28, 32), dict(style, tracking=0)),
+        ("school", (216, 160, 32, 32), dict(style, tracking=0)),
+        ("day_suffix", (221, 192, 27, 32), style),
+    ]
+    clear = [(184, 128, 32, 32), (184, 160, 32, 32), (216, 192, 32, 32), (184, 224, 32, 32)]
+    return draw_atlas(src, dict(tsv, after=after, school=school), files, labels, clear)
+
+
+def build_g9(tsv, files):
+    src = "_Data/BackUp/OBJData/Interface_06_01_m.NCBR"
+    style = dict(outline_idx=4, fill_idx=15, background_idx=14, scale_y=1.5)
+    return draw_atlas(src, tsv, files, [
+        ("save", (7, 190, 44, 15), style),
+        ("load", (7, 222, 44, 15), style),
+    ])
+
+
+def build_g12(tsv, files):
+    src = "_Data/Talk/Interface_00_00_00_m.NCBR"
+    style = dict(outline_idx=2, fill_idx=154, scale_y=1.5)
+    return draw_atlas(src, tsv, files, [
+        ("reverse_panda", (0, 147, 85, 14), dict(style, tracking=0)),
+        ("data", (3, 183, 39, 15), dict(style, background_idx=34)),
+    ])
+
+
 GROUPS = {
+    "g1": {"title": "G1 Title menu", "build": build_g1},
     "g3": {"title": "G3 Game Over buttons", "build": build_g3},
+    "g4": {"title": "G4 Day and time", "build": build_g4},
+    "g9": {"title": "G9 Save and Load", "build": build_g9},
+    "g12": {"title": "G12 Reverse Panda and Data", "build": build_g12},
 }
 
 

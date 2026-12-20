@@ -7,11 +7,11 @@
    "offset": 35,
    "length": 14,
    "jp": "よし、ここだ！",
-   "en": "",
+   "en": "Okay, here it is!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 56,
    "length": 32,
    "jp": "………で、体育倉庫の鍵はどれだ？",
-   "en": "",
+   "en": "...So which one's the{br}Gym Storage key?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=13 wflag=1 speaker_id=255",
    "kind": "msg"
   }

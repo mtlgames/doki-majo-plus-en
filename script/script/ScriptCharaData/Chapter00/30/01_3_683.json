@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 30,
    "jp": "ん？　ティッシュをくれるのか？",
-   "en": "",
+   "en": "Hm? You're giving me tissues?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   }

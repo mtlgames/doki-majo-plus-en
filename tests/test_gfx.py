@@ -1,4 +1,4 @@
-"""Graphics-text pipeline tests (tools/gfx.py + pilot group G3)."""
+"""Graphics-text pipeline tests for the indexed NitroFS atlases."""
 import sys
 from pathlib import Path
 
@@ -14,6 +14,77 @@ def _files():
     import ndspy.rom
     rom = ndspy.rom.NintendoDSRom(gfx.ROM_PATH.read_bytes())
     return gfx.RomFiles(rom)
+
+
+def test_graphics_use_the_space_advance_from_the_first_font_row():
+    font = gfx.load_font()
+    assert font[" "][1] == 3
+    assert gfx.text_mask("Doki Majo Encyclopedia", font, tracking=0)[1] <= 126
+
+
+def test_rectangular_atlases_keep_row_order():
+    files = _files()
+    for src in (
+        "_Data/BackUp/OBJData/Interface_06_01_m.NCBR",
+        "_Data/Talk/Interface_00_00_00_m.NCBR",
+    ):
+        orig = files.read(src)
+        info = gfx.parse_ncgr(orig)
+        assert (info["w"], info["h"]) == (128, 256)
+        palette = gfx.parse_nclr(files.read(src[:-4] + "NCLR"))
+        im = gfx.indices_to_image(128, 256, info["bpp"], info["linear"], info["pixels"], palette)
+        assert gfx.reencode_ncgr(orig, im) == orig
+
+
+def test_registered_redraws_match_build_inputs():
+    files = _files()
+    targets = set()
+    for group, spec in gfx.GROUPS.items():
+        directory = gfx.OUT_DIR / group
+        outputs = spec["build"](gfx.read_tsv(group), files)
+        expected = []
+        for src, name, image in outputs:
+            assert src not in targets
+            targets.add(src)
+            expected.append(f"{src}\t{name}")
+            with Image.open(directory / name) as saved:
+                assert saved.mode == "P"
+                assert saved.size == image.size
+                assert saved.tobytes() == image.tobytes()
+                orig = files.read(src)
+                encoded = gfx.reencode_ncgr(orig, saved)
+                assert len(encoded) == len(orig)
+                assert encoded != orig
+        assert (directory / "manifest.tsv").read_text(encoding="utf8").splitlines() == expected
+
+
+def test_free_sweet_fits_both_title_button_states():
+    files = _files()
+    src, _, im = gfx.build_g1(gfx.read_tsv("g1"), files)[0]
+    cells = files.read(src[:-4] + "dat")
+    ink = im.crop((0, 232, im.width, 256)).getbbox()
+    assert ink
+    for cell in (20, 21):
+        start = 1 + 5 * cell
+        x0, y0, x1, y1 = cells[start:start + 4]
+        assert x0 < ink[0] and ink[2] <= x1
+        assert y0 < 232 + ink[1] and 232 + ink[3] <= y1
+
+
+def test_day_banner_time_slots_are_distinct():
+    files = _files()
+    src, _, im = gfx.build_g4(gfx.read_tsv("g4"), files)[0]
+    cells = files.read(src[:-4] + "dat")
+
+    def glyph(i):
+        start = 1 + 5 * i
+        x0, y0, x1, y1 = cells[start:start + 4]
+        return im.crop((x0, y0, x1 + 1, y1 + 1))
+
+    assert not glyph(20).getbbox()  # 午, shared by both
+    assert glyph(21).getbbox() and glyph(24).getbbox()
+    assert glyph(21).tobytes() != glyph(24).tobytes()  # 前 vs 後
+    assert glyph(22).getbbox() and glyph(23).getbbox()  # 放課
 
 
 def test_g3_manifest_and_outputs_fit():

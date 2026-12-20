@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 30,
    "jp": "ちょっと小柄なチア部員がいる。",
-   "en": "",
+   "en": "There's a pretty short cheerleader{br}over there.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   }

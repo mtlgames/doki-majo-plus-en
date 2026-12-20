@@ -82,3 +82,52 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] t:WordData02:056C - "What about NeoPoke-kun?" shifts question -> "Who's NeoPoke-kun?"
 - [ ] t:WordData02:05A7 - "I'll be" flattens teen voice -> "I'm gonna be a Game Warrior!"
 - [ ] t:WordData07:004F - ヒステリー "Hysteria" abstract; nickname reads better "Hysterical"
+
+## Wave 2 (b017-b026)
+- [ ] G4 - The day banner draws digits before Day and shares PM with After School. Check animation spacing and consider reversing the day order in the engine.
+- [ ] s:ScriptCharaData/Chapter00/00/11_4_000:0EC9 - "By whom?" is formal for Akuji.
+- [ ] s:ScriptCharaData/Chapter00/00/11_4_000:2291 - Restore Lulu's prim "you must not panic."
+- [ ] s:ScriptCharaData/Chapter00/00/12_3_000:01DB - Only Akuji will miss class. Use "I".
+- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:002D - Vocalize panting.
+- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:044D - Shorten Akuji's choice to "Yeah, teach me!"
+- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:0779 - Colour all of "heart pound".
+- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:0EF9 - Blue hearts shatter.
+- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:1314 - Check singular God against the setting.
+- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:1440 - Preserve Akuji's sarcastic humility.
+- [ ] s:ScriptCharaData/Chapter00/05/01_1_000:012C - Move the space outside the colour tag.
+- [ ] s:ScriptCharaData/Chapter00/05/02_0_000:0708 - Address Akuji directly.
+- [ ] s:ScriptCharaData/Chapter00/05/03_1_000:0370 - Check "chosen one" with 03D7.
+- [ ] s:ScriptCharaData/Chapter00/10/01_0_000:05A0 - Give the tap an English sound.
+- [ ] s:ScriptCharaData/Chapter00/11/01_0_000:0300 - "In that case" for Lulu's decision to act.
+- [ ] s:ScriptCharaData/Chapter00/11/04_1_000:05F9 - Replace "last hand" and its echo at 0659.
+- [ ] s:ScriptCharaData/Chapter00/12/01_0_000:00FA - Try "simply irresistible".
+- [ ] s:ScriptCharaData/Chapter00/12/01_0_000:0397 - Smooth the "real man" line.
+- [ ] s:ScriptCharaData/Chapter00/14/01_2_000:0A6C - Sound flustered rather than dismissive.
+- [ ] s:ScriptCharaData/Chapter00/14/01_2_000:0B94 - Clarify what they are old enough for.
+- [ ] s:ScriptCharaData/Chapter00/14/01_2_000:0C07 - Use !? and "part of culture".
+- [ ] s:ScriptCharaData/Chapter00/14/01_2_000:0C43 - Soften "hunts" to "looks for".
+- [ ] s:ScriptCharaData/Chapter00/15/01_1_000:0264 - Convey fatigue with a sigh.
+- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:03F7 - Use Lulu's title "Servant".
+- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0644 - Make Akuji's demand blunter.
+- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0929 - Localize laugh and 0DF2 reaction.
+- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0989 - Use a sliding door sound.
+- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0C87 - Pause between whole words.
+- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0FCC - Capture the intrigue of "something outrageous".
+- [ ] s:ScriptCharaData/Chapter00/17/01_1_000:0291 - Try "Nah, none of my business."
+- [ ] s:ScriptCharaData/Chapter00/17/01_1_000:0512 - Drop the opening "So".
+- [ ] s:ScriptCharaData/Chapter00/17/01_1_000:0840 - Use present tense for liking iced tea.
+- [ ] s:ScriptCharaData/Chapter00/17/01_1_000:1214 - Give Akuji a louder cheer.
+- [ ] s:ScriptCharaData/Chapter00/18/01_1_000:05D7 - Match the echoed wording at 0631.
+- [ ] s:ScriptCharaData/Chapter00/18/02_0_000:00F5 - Quote "Our classroom" as an echo.
+- [ ] s:ScriptCharaData/Chapter00/18/02_0_000:027C - Smooth the hesitant opening.
+- [ ] s:ScriptCharaData/Chapter00/18/02_0_000:0AA6 - Use "Y-yeah..." for agreement.
+- [ ] s:ScriptCharaData/Chapter00/19/01_2_000:0431 - Check "interesting" against the callback.
+- [ ] s:ScriptCharaData/Chapter00/19/02_2_000:05D2 - Keep "chocolate sauce" together in 0633.
+- [ ] s:ScriptCharaData/Chapter00/12/01_0_000:070E - Check Servant capitalization across both 12/01 files.
+- [ ] s:ScriptCharaData/Chapter00/05/01_1_000:0C35 - Check mid-sentence capitals for common nouns across b019 and b022.
+- [ ] s:ScriptCharaData/Chapter00/05/01_1_000:134B - Avoid repeating "my teacher", also 2ACF.
+- [ ] s:ScriptCharaData/Chapter00/05/01_1_000:1BC9 - Localize the battle yell.
+- [ ] s:ScriptCharaData/Chapter00/05/01_1_000:2097 - Remove the repeated "right".
+- [ ] s:ScriptCharaData/Chapter00/12/01_0_000:076C - Keep the referent vague for the 0817 punchline.
+- [ ] s:ScriptCharaData/Chapter00/21/01_3_000:0032 - Masaru pants here and at 00AD.
+- [ ] s:ScriptCharaData/Chapter00/89/01_3_000:019D - More formal farewell here, 0222 and 02A9.

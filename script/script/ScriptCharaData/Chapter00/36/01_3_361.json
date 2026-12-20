@@ -7,11 +7,11 @@
    "offset": 9,
    "length": 26,
    "jp": "ん？　アレは逆パンダか…？",
-   "en": "",
+   "en": "Huh? Is that a Reverse Panda...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 20,
    "length": 32,
    "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}{xoff:11}Caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 65,
    "length": 34,
    "jp": "逆パンダってコスプレが好きなのか？",
-   "en": "",
+   "en": "Are Reverse Pandas into cosplay?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
    "kind": "msg"
   }

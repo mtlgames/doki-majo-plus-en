@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 44,
    "jp": "逆パンダの解説が書かれた{br}紙が貼られている。",
-   "en": "",
+   "en": "There's a sheet of paper posted here{br}with commentary on Reverse Pandas.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   }
