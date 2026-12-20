@@ -1,0 +1,6 @@
+# Skill Gotchas
+
+- `references/platform-nds.md`: NitroSDK `crt0` runs `do_autoload` (`0x02000A1C`) *before* zeroing static BSS (`[moduleParams+0x0C .. moduleParams+0x10)`). When adding a resident autoload block at `static_bss_end`, keep `moduleParams+0x10` unchanged and bump only `OS_GetInitArenaLo(OS_ARENA_MAIN)` so `crt0` does not wipe the newly autoloaded block.
+- `references/platform-nds.md`: `armips` v0.11.0 ARM mode expects pre-UAL syntax (`r10`/`r11`/`r12` instead of `sl`/`fp`/`ip`, `ldreqb`/`streqb`/`ldreqh` instead of `ldrbeq`/`strbeq`/`ldrheq`, `stmfd sp!`/`ldmfd sp!` and `mov r0, r0, lsr #1` instead of `lsr r0, r0, #1`), and lowercases symbol names in `-sym` output.
+- `references/pipeline.md`: `sheet.py --div 0` raises `ZeroDivisionError`; use `--div 1` for unscaled/zoomed single-tile crops.
+- `references/emulator-qa.md`: `emu.py` takes `--sav` (not `--save`) for battery save injection.

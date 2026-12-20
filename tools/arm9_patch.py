@@ -1,0 +1,218 @@
+"""arm9_patch.py: Assemble asm/hooks.asm and patch arm9.bin with Autoload Block #3 + hooks + relocated .rodata strings.
+
+Memory layout (docs/re/rom_map.md):
+  - Original arm9.bin: 0x02000000..0x0217C238 (len 0x17C238)
+    - Autoload data (ITCM 0x1520 + DTCM 0x60): 0x0217ACA0..0x0217C220
+    - Autoload table (2 entries x 12B):        0x0217C220..0x0217C238
+    - Static BSS zeroed by crt0:               0x0217ACA0..0x0220E2A0 (moduleParams+0x0C..+0x10)
+    - OS_GetInitArenaLo(OS_ARENA_MAIN):        literal at 0x02006030 = 0x0220E2A0
+  - Patched arm9.bin:
+    - Autoload Block #3 payload (hooks + relocated strings, 32-byte aligned) inserted at 0x0217C220,
+      copied by crt0 do_autoload to Main RAM 0x0220E2A0 (bss=0), with I/D cache flushed.
+    - 3-entry autoload table placed at 0x0217C220 + len(block3).
+    - moduleParams+0x00/+0x04 updated to new table; moduleParams+0x10 KEPT at 0x0220E2A0 so crt0
+      static-BSS zeroing stops right before Block #3.
+    - [0x02006030] bumped to 0x0220E2A0 + len(block3) to reserve Block #3 from the Main RAM heap.
+"""
+import struct
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ARMIPS = ROOT / "tools" / "armips" / "armips.exe"
+HOOKS_ASM = ROOT / "asm" / "hooks.asm"
+
+BASE = 0x02000000
+BLOCK3_RAM = 0x0220E2A0
+ORIG_ARM9_LEN = 0x17C238
+ORIG_AL_TABLE_OFF = 0x17C220
+MODULE_PARAMS_OFF = 0x0BA0
+ARENA_LO_LIT_OFF = 0x006030
+
+
+def _arm_b(src: int, dst: int, link: bool = False) -> bytes:
+    """Encode unconditional ARM B or BL from src to dst."""
+    delta = dst - (src + 8)
+    assert delta % 4 == 0, f"unaligned branch {src:#x} -> {dst:#x}"
+    imm = delta >> 2
+    assert -(1 << 23) <= imm < (1 << 23), f"branch out of range: {src:#x} -> {dst:#x}"
+    op = 0xEB000000 if link else 0xEA000000
+    return struct.pack("<I", op | (imm & 0x00FFFFFF))
+
+
+NOP = struct.pack("<I", 0xE1A00000)  # mov r0, r0
+
+
+def assemble_hooks() -> tuple[bytes, dict[str, int]]:
+    """Assemble asm/hooks.asm via armips and return (binary_bytes, symbol_map)."""
+    if not ARMIPS.is_file():
+        raise FileNotFoundError(f"missing armips at {ARMIPS}")
+    with tempfile.TemporaryDirectory(prefix="dokimajo_asm_") as td:
+        td_path = Path(td)
+        out_bin = td_path / "hooks.bin"
+        sym_file = td_path / "hooks.sym"
+        cmd = [
+            str(ARMIPS),
+            "-erroronwarning",
+            "-strequ", "OUT_BIN", str(out_bin),
+            "-sym", str(sym_file),
+            str(HOOKS_ASM),
+        ]
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+        if r.returncode != 0:
+            raise RuntimeError(f"armips failed:\n{r.stdout}\n{r.stderr}")
+        blob = out_bin.read_bytes()
+        syms = {}
+        for line in sym_file.read_text(encoding="utf-8").splitlines():
+            parts = line.strip().split()
+            if len(parts) == 2 and not parts[1].startswith("@@"):
+                syms[parts[1].lower()] = int(parts[0], 16)
+        return blob, syms
+
+
+def _patch_at(arm9: bytearray, orig: bytes, addr: int, expected_hex: str, new_bytes: bytes, label: str):
+    off = addr - BASE
+    exp = bytes.fromhex(expected_hex)
+    assert len(exp) == len(new_bytes), f"{label}: length mismatch {len(exp)} != {len(new_bytes)}"
+    actual = orig[off:off + len(exp)]
+    assert actual == exp, f"{label} @ {addr:#010x}: expected {expected_hex}, got {actual.hex()}"
+    arm9[off:off + len(new_bytes)] = new_bytes
+
+
+def patch_arm9(
+    orig_arm9: bytes,
+    relocated_strings: list[tuple[int, list[int], bytes]],
+    *,
+    dot_step: int = 4,
+) -> tuple[bytes, dict]:
+    """Patch arm9.bin with hooks + relocated .rodata strings in Autoload Block #3.
+
+    relocated_strings: list of (orig_addr, [ref_addrs...], encoded_bytes_without_nul)
+    Returns (new_arm9_bytes, metadata_dict).
+    """
+    assert len(orig_arm9) == ORIG_ARM9_LEN, f"unexpected arm9 len {len(orig_arm9):#x}"
+    al_start, al_end, al_data, bss_start, bss_end = struct.unpack_from("<5I", orig_arm9, MODULE_PARAMS_OFF)
+    assert (al_start, al_end, bss_end) == (0x0217C220, 0x0217C238, BLOCK3_RAM), \
+        f"unexpected moduleParams: {al_start:#x} {al_end:#x} {bss_end:#x}"
+    assert struct.unpack_from("<I", orig_arm9, ARENA_LO_LIT_OFF)[0] == BLOCK3_RAM
+
+    hooks_blob, syms = assemble_hooks()
+    required_syms = [
+        "hook_typewriter_char",
+        "hook_half_pixel_width",
+        "hook_sl_from_r0_r2",
+        "hook_init_dots_sb",
+        "hook_end",
+    ]
+    for s in required_syms:
+        assert s in syms, f"missing symbol {s} in asm/hooks.asm"
+    assert len(hooks_blob) == syms["hook_end"] - BLOCK3_RAM
+
+    # Build Autoload Block #3: [hooks_blob][relocated strings, 4-byte aligned]
+    block3 = bytearray(hooks_blob)
+    while len(block3) % 4:
+        block3.append(0)
+
+    arm9 = bytearray(orig_arm9[:ORIG_AL_TABLE_OFF])  # strip old 2-entry table; re-append 3-entry table at end
+    repointed = {}
+    for orig_addr, refs, payload in relocated_strings:
+        assert b"\x00" not in payload, f"embedded NUL in relocated string for {orig_addr:#010x}"
+        new_addr = BLOCK3_RAM + len(block3)
+        block3.extend(payload)
+        block3.append(0)
+        while len(block3) % 4:
+            block3.append(0)
+        for ref_addr in refs:
+            ref_off = ref_addr - BASE
+            cur_val = struct.unpack_from("<I", orig_arm9, ref_off)[0]
+            assert cur_val == orig_addr, \
+                f"ref {ref_addr:#010x} expected {orig_addr:#010x}, got {cur_val:#010x}"
+            struct.pack_into("<I", arm9, ref_off, new_addr)
+        repointed[orig_addr] = new_addr
+
+    # 32-byte align Block #3 for ARM9 cache line flushes
+    while len(block3) % 32:
+        block3.append(0)
+
+    # Apply code hooks (asserting exact original bytes before patching)
+    # 1. Dialogue typewriter 1-byte ASCII + pixel-width accumulator (0x02053FA0)
+    #    Plus inline-icon +12px (0x02053EB8/0x02053EC4) and x1 scale in incremental draw (0x0205422C)
+    #    and Novel wait-arrow X (0x02054558) since [sl+0x8CA/8CE/8D2] now hold exact pixel X!
+    _patch_at(arm9, orig_arm9, 0x02053FA0, "c728dae5",
+              _arm_b(0x02053FA0, syms["hook_typewriter_char"], link=False),
+              "typewriter")
+    _patch_at(arm9, orig_arm9, 0x02053EB8, "010081e2",
+              struct.pack("<I", 0xE281000C), "icon_px_d2")  # add r0, r1, #12
+    _patch_at(arm9, orig_arm9, 0x02053EC4, "010080e2",
+              struct.pack("<I", 0xE280000C), "icon_px_ce")  # add r0, r0, #12
+    _patch_at(arm9, orig_arm9, 0x0205422C, "0c00a0e3",
+              struct.pack("<I", 0xE3A00001), "novel_incr_x_scale")  # mov r0, #1
+    _patch_at(arm9, orig_arm9, 0x02054558, "0c00a0e3",
+              struct.pack("<I", 0xE3A00001), "novel_cursor_x_scale")  # mov r0, #1
+
+    # 3. Centered popup box half-width (0x02027E30..0x02027E38, 0x02027E44)
+    #    add r0, r4, #0x2c; bl hook_half_pixel_width; mov r1, r0
+    popup_patch = (
+        struct.pack("<I", 0xE284002C)  # add r0, r4, #0x2c
+        + _arm_b(0x02027E34, syms["hook_half_pixel_width"], link=True)
+        + struct.pack("<I", 0xE1A01000)  # mov r1, r0
+    )
+    _patch_at(arm9, orig_arm9, 0x02027E30, "6c1094e50c00a0e3910002e0", popup_patch, "popup_center_1")
+    _patch_at(arm9, orig_arm9, 0x02027E44, "2211a0e1", NOP, "popup_center_2")
+
+    # 4. Free Sweet reset prompt half-width + animated dot step (0x02153828..0x02153834, 0x0215393C)
+    sweet_patch = (
+        struct.pack("<I", 0xE28D0008)  # add r0, sp, #8
+        + _arm_b(0x0215382C, syms["hook_half_pixel_width"], link=True)
+        + struct.pack("<I", 0xE1A05000)  # mov r5, r0
+        + NOP
+    )
+    _patch_at(arm9, orig_arm9, 0x02153828, "a50f85e0c010a0e10600a0e3910005e0",
+              sweet_patch, "sweet_reset_center")
+    _patch_at(arm9, orig_arm9, 0x0215393C, "0ca08ae2",
+              struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "sweet_reset_dots_step")
+
+    # 5. Load / Save / Backup-Init animated dots X & step
+    _patch_at(arm9, orig_arm9, 0x0202338C, "92a0a0e3",
+              _arm_b(0x0202338C, syms["hook_sl_from_r0_r2"], link=True), "load_dots_x")
+    _patch_at(arm9, orig_arm9, 0x020233D8, "0ca08ae2",
+              struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "load_dots_step")
+    _patch_at(arm9, orig_arm9, 0x0202362C, "92a0a0e3",
+              _arm_b(0x0202362C, syms["hook_sl_from_r0_r2"], link=True), "save_dots_x")
+    _patch_at(arm9, orig_arm9, 0x02023678, "0ca08ae2",
+              struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "save_dots_step")
+    _patch_at(arm9, orig_arm9, 0x020284BC, "ce90a0e3",
+              _arm_b(0x020284BC, syms["hook_init_dots_sb"], link=True), "init_dots_x")
+    _patch_at(arm9, orig_arm9, 0x02028500, "0c9089e2",
+              struct.pack("<I", 0xE2899000 | (dot_step & 0xFF)), "init_dots_step")
+
+    # 6. FreeBattleMember list left margin (x=125 -> 118, shadow x=126 -> 119) for +7px width (90px total)
+    _patch_at(arm9, orig_arm9, 0x02085414, "7e00a0e3",
+              struct.pack("<I", 0xE3A00077), "fb_list_shadow_x")
+    _patch_at(arm9, orig_arm9, 0x02085430, "7d00a0e3",
+              struct.pack("<I", 0xE3A00076), "fb_list_text_x")
+
+    # Append Block #3 payload, then the updated 3-entry autoload table
+    new_table_off = ORIG_AL_TABLE_OFF + len(block3)
+    orig_entries = orig_arm9[ORIG_AL_TABLE_OFF:ORIG_AL_TABLE_OFF + 24]
+    entry3 = struct.pack("<3I", BLOCK3_RAM, len(block3), 0)
+    arm9.extend(block3)
+    arm9.extend(orig_entries)
+    arm9.extend(entry3)
+
+    # Update moduleParams autoload_list_start/end (keep bss_end = BLOCK3_RAM!)
+    struct.pack_into("<2I", arm9, MODULE_PARAMS_OFF, BASE + new_table_off, BASE + new_table_off + 36)
+    # Bump OS_GetInitArenaLo(OS_ARENA_MAIN) literal past Block #3
+    new_arena_lo = BLOCK3_RAM + len(block3)
+    struct.pack_into("<I", arm9, ARENA_LO_LIT_OFF, new_arena_lo)
+
+    meta = {
+        "hooks_len": len(hooks_blob),
+        "block3_ram": BLOCK3_RAM,
+        "block3_len": len(block3),
+        "new_arena_lo": new_arena_lo,
+        "repointed": repointed,
+        "syms": syms,
+    }
+    return bytes(arm9), meta

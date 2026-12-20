@@ -68,6 +68,8 @@ local function unlock_all()
     poke(0x0217EE07 + i, 1)
     poke(0x0217EE10 + i, (i < 3) and 1 or 0)
   end
+  -- Free Battle opponent unlock flags (slot_save + 0x3BC = 0x0217EDD4..0x0217EDE5, 18 bytes)
+  for a = 0x0217EDD4, 0x0217EDE5 do poke(a, 1) end
   -- Show Continue on MainTitle
   poke32(0x0217EF1C, 1)
 end
@@ -148,6 +150,7 @@ local SCENES = {
   boss_maria       = { proc = 7,  unlock = true, mem = { [0x0217EE02] = 1, [0x0217EE06] = 1 } },
   boss_pause       = { proc = 25, unlock = true, mem = { [0x0217EE06] = 0 }, route = "320 -;8 start;40 -;8 t16,16;40 -" },
   free_battle      = { proc = 25, unlock = true, mem = { [0x0217EE06] = 0 } },
+  free_battle_sel  = { proc = 4,  unlock = true, mem = { [0x0217EE02] = 0, [0x0217EF42] = 10, [0x0217EF43] = 9, [0x0217EF44] = 0 }, mem32 = { [0x0217EF84] = 1 } },
   survival         = { proc = 19, unlock = true },
   survival_rank    = { proc = 17, unlock = true },
   survival_titles  = { proc = 17, unlock = true, route = "180 -;8 r;60 -" },

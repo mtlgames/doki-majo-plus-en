@@ -1,0 +1,36 @@
+# Doki Majo Plus (NDS) measured text-box budgets (Phase 5 Width Gate).
+# Format: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# All boxes use proportional VWF (fonts/en_vwf_widths.tsv); wrap=px defers width lint to tools/check_boxes.py.
+# line_max = measured max pixels per line from zoomed cold-boot shots (work/qa/shots/boxes/).
+# Note: SetGalleryData.dat (130 entries) is verified non-displayed developer CG comments in CProcGallery (0x020BB090, 0x28B buffer) and excluded from visual box groups.
+script_msg	px	216	work/qa/shots/boxes/script_msg.png	max_lines=3 max_bytes=255 line_bytes=55; dialogue box x=19..235 (ruler measured)
+script_name	px	90	work/qa/shots/boxes/script_name.png	max_lines=1 max_bytes=31; custom nameplate centered x=23..113 + Backlog 0x20B buffer
+speaker_name	px	90	work/qa/shots/boxes/speaker_name.png	max_lines=1 max_bytes=31; CharaName.dat nameplate x=23..113 + Backlog 0x20B buffer
+script_choice	px	180	work/qa/shots/boxes/script_choice.png	max_lines=1 max_bytes=255; choice pill x=38..218 (concat buffer 0x230B across choices)
+script_novel	px	216	work/qa/shots/boxes/script_novel.png	max_lines=10 max_bytes=559; full-screen novel x=20..236 (CMsgWindow 0x230B buffer)
+menu_caption	px	1024	work/qa/shots/boxes/menu_caption.png	max_lines=1 max_bytes=512; AdvMove bottom scrolling marquee ticker y=178
+item_caption	px	186	work/qa/shots/boxes/item_caption.png	max_lines=4 max_bytes=512; Item menu bottom strip x=14..200 before BACK; uses {nl} + 1B01/02 colors
+book_bg_name	px	120	work/qa/shots/boxes/book_bg_name.png	max_lines=1 max_bytes=255; Book SCENE pill x=18..144
+chara_name	px	120	work/qa/shots/boxes/chara_name.png	max_lines=1 max_bytes=255; Book CHARACTER pill x=18..144
+chara_pose	px	120	work/qa/shots/boxes/chara_pose.png	max_lines=1 max_bytes=255; Book FACE PATTERN pill x=18..144
+chara_voice	px	120	work/qa/shots/boxes/chara_voice.png	max_lines=1 max_bytes=255; Book VOICE pill x=18..144
+extra_title	px	158	work/qa/shots/boxes/extra_title.png	max_lines=1 max_bytes=255; ExtraMode episode bar x=46..204
+free_battle_member	px	84	work/qa/shots/boxes/free_battle_member.png	max_lines=1 max_bytes=63; FreeBattle list x=118..208 (90px minus 6px for '+' in %s+)
+sweet_room_name	px	96	work/qa/shots/boxes/sweet_room_name.png	max_lines=1 max_bytes=63; FreeSweet confirm bubble 123px minus 'Visit ' prefix
+sweet_room_msg	px	186	work/qa/shots/boxes/sweet_room_msg.png	max_lines=1 max_bytes=255; FreeSweet bottom speech bubble x=14..200
+sweet_category	px	148	work/qa/shots/boxes/sweet_category.png	max_lines=1 max_bytes=255; Sweet dictionary centered ribbon header x=52..200
+sweet_word	px	212	work/qa/shots/boxes/sweet_word.png	max_lines=1 max_bytes=255; Sweet dictionary notebook line x=20..232
+arm9_yesno	px	60	work/qa/shots/boxes/arm9_yesno.png	max_lines=1 max_bytes=31; Yes/No pill buttons in Save/Load/Sweet/Gallery/Exit prompts
+arm9_save_slot_ch	px	52	work/qa/shots/boxes/arm9_save_slot_ch.png	max_lines=1 max_bytes=35; Save slot col 1/2 (Chapter/Day/End, 0x24B sprintf stack buf)
+arm9_save_slot_time	px	36	work/qa/shots/boxes/arm9_save_slot_time.png	max_lines=1 max_bytes=31; Save slot col 3 time-of-day x=154..190 before clear star
+arm9_save_slot_full	px	164	work/qa/shots/boxes/arm9_save_slot_full.png	max_lines=1 max_bytes=47; Save slot full-row label (Clear Data / Corrupted Data)
+arm9_dialog_bar	px	200	work/qa/shots/boxes/arm9_dialog_bar.png	max_lines=3 max_bytes=63; Save/Load/Backup/Reset/Exit full-width dark overlay strip (0x40B buf on reset)
+arm9_unlock_banner	px	230	work/qa/shots/boxes/arm9_unlock_banner.png	max_lines=1 max_bytes=63; Centered popup unlock banner (0x02027E68 Hook 3, 0x40B buf)
+arm9_extra_bubble	px	164	work/qa/shots/boxes/arm9_extra_bubble.png	max_lines=1 max_bytes=63; ExtraMode Lulu top speech bubble x=76..240
+arm9_gallery_bubble	px	200	work/qa/shots/boxes/arm9_gallery_bubble.png	max_lines=1 max_bytes=127; Gallery Lulu top speech bubble x=32..232
+arm9_fb_bubble	px	186	work/qa/shots/boxes/arm9_fb_bubble.png	max_lines=1 max_bytes=127; FreeBattle/FreeSweet bottom speech bubble x=18..204
+arm9_confirm_bubble	px	123	work/qa/shots/boxes/arm9_confirm_bubble.png	max_lines=1 max_bytes=63; FreeBattle/FreeSweet white confirm speech bubble x=117..240
+arm9_book_mode	px	114	work/qa/shots/boxes/arm9_book_mode.png	max_lines=1 max_bytes=63; Book MODE CHANGE pill x=26..140
+arm9_sweet_heroine	px	90	work/qa/shots/boxes/arm9_sweet_heroine.png	max_lines=1 max_bytes=24; FreeSweet reset heroine name prepended to prompt in 0x40B buf
+arm9_choice_hdr	px	90	work/qa/shots/boxes/arm9_choice_hdr.png	max_lines=1 max_bytes=31; Choice header ('Choices') in nameplate/backlog
+arm9_symbol	px	12	work/qa/shots/boxes/arm9_symbol.png	max_lines=1 max_bytes=4; Single digits 0-9, animated dot '.', clear star '*'

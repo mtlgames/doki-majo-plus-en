@@ -23,14 +23,23 @@ Addresses are for `rom/Doki Majo Plus (Japan).nds` (SHA-1 in `rom.sha1`).
   - `0x02054118`: Dialogue draw routine (draws 1 px drop shadow at `(x+1, y+1, col=4)` when `[r7+0x674] != 0`, then main text at `(x, y)` using `TagProcessor = 0x020542A4`).
   - `0x020541CC`: Line-by-line dialogue draw loop iterating `0 .. [sl+0x8c7]-1` over the `0x38`-byte line buffers at `[sl+0x697]`.
 
-## Required Engine Patches for English (Phase 5 Plan)
-1. **Dialogue typewriter 1-byte ASCII fix (`0x02053FA0..0x02053FE8`) — Verified needed:**
-   - Currently copies unconditionally `2` bytes (`mov r2, #2`) and advances both `line_buf_pos` (`[sl+0x8c8]`) and `src_pos` (`[sl+0x668]`) by `2`.
-   - Patch via a small hook in the Phase 5 resident autoload block (`0x0220E2A0+`): inspect lead byte `b = src[src_pos]`; if `(0x81 <= b <= 0x9F) || (0xE0 <= b <= 0xFC)`, copy/advance `2` bytes; else copy/advance `1` byte.
-2. **Check cursor / line-end indicator X calculation (`0x02054540..0x02054584`) — Verified suspect:**
-   - `0x0205455C` computes `x = char_count * 12 + x_offset` (`mov r0, #0xc; smlabb`). Verify in Phase 5 whether this places a blinking wait arrow or caret; if so, compute pixel width using the font's `CWDH` table (or `NNS_G2dTextCanvasGetTextWidth`).
-3. **Check backlog / novel text path (`0x020526B0..0x02053200`) — Verify in Phase 5:**
-   - `0x0205305C` is the sibling `TagProcessor` for backlog/novel display; verify whether its copy/wrap loop assumes 2-byte characters or handles 1-byte ASCII cleanly.
-4. **Proportional ASCII glyph tuning in `font.NFTR`:**
-   - Tune `0x0020..0x007E` bitmaps and `CWDH` (`left`, `glyphW`, `charW`) in `_Data/font/font.NFTR` using an open-licence pixel font (recorded in `docs/fonts.md`) so proportional English is crisp at 11 px line height with 1 px drop shadow.
-   - Because `font.NFTR` uses 1-byte ASCII natively, English saves ~45–50% of byte length relative to 2-byte Shift-JIS, easily staying under `CScriptMsg`'s 255-byte `u8` limit and `0x38`-byte line buffer limit.
+## Engine Patches Implemented for English (Phase 5, Verified In-Game)
+Assembled via `asm/hooks.asm` (`tools/armips/armips.exe`) and installed by `tools/arm9_patch.py` into **resident Autoload Block #3** at `0x0220E2A0` (`bss=0`, 32-byte aligned):
+- **Autoload / BSS ordering (Verified in `crt0` `0x020008A4..0x020008E8`):** `crt0` runs `do_autoload` (`0x02000A1C`) **before** zeroing `[moduleParams+0x0C .. moduleParams+0x10)` (`0x0217ACA0 .. 0x0220E2A0`). Therefore `moduleParams+0x10` MUST remain `0x0220E2A0`, while only `OS_GetInitArenaLo(OS_ARENA_MAIN)` literal `[0x02006030]` is bumped to `0x0220E2A0 + block3_len` to reserve Block #3 from the OS heap.
+1. **Dialogue typewriter 1-byte ASCII + proportional pixel-width accumulator (`0x02053FA0`, `hook_typewriter_char`):**
+   - Inspects unsigned lead byte: 2 bytes for Shift-JIS (`0x81..0x9F`, `0xE0..0xFC`), else 1 byte (advancing 2 consecutive printable ASCII `0x20..0x7E` bytes per tick so English types at Japanese visual speed and never gets cut off by timed cutscenes).
+   - Guards the `0x38`-byte per-line buffer (`[sl+0x8C8] + step <= 0x37`).
+   - Accumulates exact live `NNS_G2dFont` pixel width (`charW + hSpace` via `0x020D0A40`/`0x020D0A88`, plus `+12` for inline icons at `0x02053EB8`/`0x02053EC4`) into `[sl+0x8CE]` and `[sl+0x8D2]`.
+2. **Novel incremental draw & blinking wait-arrow X (`0x0205422C`, `0x02054558`):**
+   - Both originally multiplied `[sl+0x8CA]` / `[sl+0x8D2]` by `12` (`mov r0, #0xc`). Patched to `mov r0, #1` because those fields now accumulate exact pixel width, making both incremental Novel rendering (`talk_novel`) and the Novel blinking wait-arrow pixel-accurate.
+3. **Centered popup box (`0x02027E30`, `0x02027E44`) & Free Sweet reset prompt (`0x02153828`, `0x0215393C`):**
+   - Replaced hardcoded `(len * 12) / 4` and `(len / 2) * 6` centering math with `hook_half_pixel_width` calling `NNS_G2dFontCalcStringWidth` (`0x020D0AD4`) on the live main-screen font (`g_MainTextCanvas = 0x021802DC`).
+4. **Save / Load / Backup-Init animated dots (`0x0202338C`, `0x0202362C`, `0x020284BC` + step `0x0C -> 0x04`):**
+   - Computes dynamic dot start X from `x_start + pixel_width(str) + 1` (`hook_sl_from_r0_r2`, `hook_init_dots_sb`, preserving `cmp r8, #0` Z flag at `0x020284BC`).
+5. **Free Battle opponent list margin (`0x02085414`, `0x02085430`):**
+   - Shifted text X from `125` (`0x7D`) to `118` (`0x76`) inside the highlight pill (`x=115..208`), expanding usable width from 80 px to **90 px** so full opponent names + `+` fit without abbreviation.
+6. **Proportional ASCII VWF in `_Data/font/font.NFTR` (`tools/font_nftr.py`, `fonts/en_vwf.png`, `fonts/en_vwf_widths.tsv`):**
+   - Custom MIT-licensed 12×11 1bpp proportional pixel font (baseline `y=8`, 8 px cap height, 6 px x-height, 2 px descenders, `left=1`, `charW = glyphW + 1` for 1 px inter-letter gap + drop shadow) patched into glyphs `0..94` (`0x20..0x7E`), verified via full 95-glyph torture sheet (`work/qa/torture/viewer_sheet.png`).
+7. **Backlog / choice / buffer limits (Verified in Phase 5):**
+   - Backlog speaker name buffer (`0x02052604`) is **`0x20` bytes** (`max 31 B + NUL`); Backlog text buffer (`0x02052614`) is `0x230` bytes.
+   - All 31 measured visual text-box budgets are recorded in `docs/boxes.tsv` with zoomed cold-boot proof shots in `work/qa/shots/boxes/` and enforced by `tools/check_boxes.py`.

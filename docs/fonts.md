@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/en_vwf.png` | Drawn for this project (`tools/font_nftr.py`) | MIT (same as repo) | yes | Proportional English VWF (`0x20..0x7E`) in `_Data/font/font.NFTR` | 12×11 1bpp glyphs + `CWDH` metrics |

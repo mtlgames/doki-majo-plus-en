@@ -129,7 +129,7 @@ L.on_frame(function(n)
     if total > 0 and pos >= total then
       state = "settle"
       state_frames = 0
-    elseif state_frames >= 120 then
+    elseif state_frames >= 360 then
       state = "settle"
       state_frames = 0
     end
