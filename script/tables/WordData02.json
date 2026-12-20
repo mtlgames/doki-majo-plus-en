@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 6,
    "jp": "れんげ",
-   "en": "",
+   "en": "Renge",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 flags=0101 trailer=01f401 asr_readings=1"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 22,
    "length": 10,
    "jp": "小田れんげ",
-   "en": "",
+   "en": "Renge Oda",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 flags=0101 trailer=01f501 asr_readings=1"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 50,
    "length": 8,
    "jp": "ゲーオタ",
-   "en": "",
+   "en": "Game Otaku",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 flags=0101 trailer=01f601 asr_readings=3"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 92,
    "length": 4,
    "jp": "うに",
-   "en": "",
+   "en": "Uni",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 flags=0101 trailer=01f701 asr_readings=3"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 122,
    "length": 6,
    "jp": "アテナ",
-   "en": "",
+   "en": "Athena",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 flags=0101 trailer=01f801 asr_readings=1"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 142,
    "length": 8,
    "jp": "ネオジオ",
-   "en": "",
+   "en": "Neo Geo",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5 flags=0101 trailer=01f901 asr_readings=1"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 166,
    "length": 10,
    "jp": "かわいいな",
-   "en": "",
+   "en": "You're cute.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=6 flags=0202 trailer=01fa01 asr_readings=2"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 205,
    "length": 18,
    "jp": "ずっと一緒にいたい",
-   "en": "",
+   "en": "I want to be with you forever",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=7 flags=0202 trailer=01fb01 asr_readings=3"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 303,
    "length": 18,
    "jp": "オレのこと好きか？",
-   "en": "",
+   "en": "Do you like me?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=8 flags=0202 trailer=01fc01 asr_readings=3"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 375,
    "length": 16,
    "jp": "デートしようぜ！",
-   "en": "",
+   "en": "Let's go on a date!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=9 flags=0202 trailer=01fd01 asr_readings=9"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 521,
    "length": 16,
    "jp": "オレじゃダメか？",
-   "en": "",
+   "en": "Am I no good?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=10 flags=0202 trailer=01fe01 asr_readings=2"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 572,
    "length": 6,
    "jp": "好きだ",
-   "en": "",
+   "en": "I like you",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=11 flags=0302 trailer=01ff01 asr_readings=2"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 597,
    "length": 8,
    "jp": "愛してる",
-   "en": "",
+   "en": "I love you",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=12 flags=0302 trailer=010002 asr_readings=1"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 623,
    "length": 14,
    "jp": "結婚してくれ！",
-   "en": "",
+   "en": "Marry me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=13 flags=0302 trailer=010102 asr_readings=4"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 706,
    "length": 10,
    "jp": "キスしよう",
-   "en": "",
+   "en": "Let's kiss.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=14 flags=0302 trailer=010202 asr_readings=3"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 756,
    "length": 24,
    "jp": "お兄ちゃんと呼んでくれ！",
-   "en": "",
+   "en": "Call me Big Brother!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=15 flags=0402 trailer=010302 asr_readings=6"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 925,
    "length": 16,
    "jp": "ののしってくれ！",
-   "en": "",
+   "en": "Insult me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=16 flags=0402 trailer=010502 asr_readings=1"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 963,
    "length": 26,
    "jp": "スティックにぎってみるか？",
-   "en": "",
+   "en": "Wanna grip the stick?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=17 flags=0402 trailer=010602 asr_readings=2"
   },
   {
@@ -223,11 +223,11 @@
    "offset": 1044,
    "length": 14,
    "jp": "ちいさいんだな",
-   "en": "",
+   "en": "You're so small.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=18 flags=0402 trailer=010702 asr_readings=4"
   },
   {
@@ -235,11 +235,11 @@
    "offset": 1117,
    "length": 24,
    "jp": "どのゲームが好きなんだ？",
-   "en": "",
+   "en": "What games do you like?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=19 flags=0502 trailer=010802 asr_readings=3"
   },
   {
@@ -247,11 +247,11 @@
    "offset": 1217,
    "length": 20,
    "jp": "１６連射できるのか？",
-   "en": "",
+   "en": "Can you rapid-fire 16?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=20 flags=0502 trailer=010902 asr_readings=2"
   },
   {
@@ -259,11 +259,11 @@
    "offset": 1302,
    "length": 16,
    "jp": "勉強できるのか？",
-   "en": "",
+   "en": "Can you study?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=21 flags=0502 trailer=010a02 asr_readings=3"
   },
   {
@@ -271,11 +271,11 @@
    "offset": 1388,
    "length": 18,
    "jp": "ねおぽけくんって？",
-   "en": "",
+   "en": "What about NeoPoke-kun?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=22 flags=0502 trailer=010b02 asr_readings=2"
   },
   {
@@ -283,11 +283,11 @@
    "offset": 1447,
    "length": 24,
    "jp": "ゲーム戦士にオレはなる！",
-   "en": "",
+   "en": "I'll be a game warrior!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=23 flags=0502 trailer=010c02 asr_readings=3"
   },
   {
@@ -295,11 +295,11 @@
    "offset": 1553,
    "length": 24,
    "jp": "お姉ちゃんと呼んでくれ！",
-   "en": "",
+   "en": "Call me Big Sister!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=24 flags=0502 trailer=010402 asr_readings=6"
   }
  ]

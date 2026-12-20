@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 8,
    "jp": "共通辞書",
-   "en": "",
+   "en": "Common Dictionary",
    "max": 255,
    "box": "sweet_category",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 11,
    "length": 8,
    "jp": "呼びかけ",
-   "en": "",
+   "en": "Calling Out",
    "max": 255,
    "box": "sweet_category",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 20,
    "length": 16,
    "jp": "届け、オレの思い",
-   "en": "",
+   "en": "Reach Her, My Feelings!",
    "max": 255,
    "box": "sweet_category",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 37,
    "length": 12,
    "jp": "伝えたい言葉",
-   "en": "",
+   "en": "Words I Want to Tell Her",
    "max": 255,
    "box": "sweet_category",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 50,
    "length": 16,
    "jp": "抑えられない衝動",
-   "en": "",
+   "en": "Uncontrollable Urges",
    "max": 255,
    "box": "sweet_category",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 67,
    "length": 20,
    "jp": "きあらに言いたいこと",
-   "en": "",
+   "en": "Things to Tell Kiara",
    "max": 255,
    "box": "sweet_category",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5"
   }
  ]

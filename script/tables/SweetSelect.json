@@ -7,11 +7,11 @@
    "offset": 16,
    "length": 10,
    "jp": "まほの部屋",
-   "en": "",
+   "en": "Maho's Room",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=0 meta=0101ae001700ae001700ae001700"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 28,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=0 msg=0"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 47,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=0 msg=1"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 84,
    "length": 10,
    "jp": "マリアの家",
-   "en": "",
+   "en": "Maria's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=1 meta=0103d8002700d2002300d0002100"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 96,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=1 msg=0"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 115,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=1 msg=1"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 152,
    "length": 10,
    "jp": "れんげの家",
-   "en": "",
+   "en": "Renge's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=2 meta=0104ee005100e9004600e9003c00"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 164,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=2 msg=0"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 183,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=2 msg=1"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 220,
    "length": 10,
    "jp": "あやめの家",
-   "en": "",
+   "en": "Ayame's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=3 meta=0105d8007b00e0006e00ea006400"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 232,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=3 msg=0"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 251,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=3 msg=1"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 288,
    "length": 10,
    "jp": "ゆーまの家",
-   "en": "",
+   "en": "Yuma's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=4 meta=0106ae008b00c2008600d1008100"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 300,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=4 msg=0"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 319,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=4 msg=1"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 356,
    "length": 12,
    "jp": "イブ先生の家",
-   "en": "",
+   "en": "Eve-sensei's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=5 meta=010884007b009a008600ae008b00"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 370,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=5 msg=0"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 389,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=5 msg=1"
   },
   {
@@ -223,11 +223,11 @@
    "offset": 426,
    "length": 10,
    "jp": "メリーの家",
-   "en": "",
+   "en": "Merry's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=6 meta=01076d0051007c006e008b008100"
   },
   {
@@ -235,11 +235,11 @@
    "offset": 438,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=6 msg=0"
   },
   {
@@ -247,11 +247,11 @@
    "offset": 457,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=6 msg=1"
   },
   {
@@ -259,11 +259,11 @@
    "offset": 494,
    "length": 12,
    "jp": "司書さんの家",
-   "en": "",
+   "en": "At Librarian-san's",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=7 meta=0109840027007200460072006400"
   },
   {
@@ -271,11 +271,11 @@
    "offset": 508,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=7 msg=0"
   },
   {
@@ -283,11 +283,11 @@
    "offset": 527,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=7 msg=1"
   },
   {
@@ -295,11 +295,11 @@
    "offset": 564,
    "length": 10,
    "jp": "きあらの家",
-   "en": "",
+   "en": "Kiara's House",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=8 meta=000affffffff8a00230072003c00"
   },
   {
@@ -307,11 +307,11 @@
    "offset": 576,
    "length": 18,
    "jp": "どうしようかな…？",
-   "en": "",
+   "en": "What should I do...?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=8 msg=0"
   },
   {
@@ -319,11 +319,11 @@
    "offset": 595,
    "length": 22,
    "jp": "今なにしてるんだろう？",
-   "en": "",
+   "en": "What is she doing now?",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=8 msg=1"
   },
   {
@@ -331,11 +331,11 @@
    "offset": 632,
    "length": 12,
    "jp": "ルルの部屋？",
-   "en": "",
+   "en": "Lulu's Room?",
    "max": 255,
    "box": "sweet_room_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=9 meta=0000ffffffff8a0023008c002100"
   },
   {
@@ -343,11 +343,11 @@
    "offset": 646,
    "length": 10,
    "jp": "ったく…。",
-   "en": "",
+   "en": "Sheesh...",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=9 msg=0"
   },
   {
@@ -355,11 +355,11 @@
    "offset": 657,
    "length": 22,
    "jp": "オレの部屋だっつーの！",
-   "en": "",
+   "en": "I told you, it's my room!",
    "max": 255,
    "box": "sweet_room_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "room=9 msg=1"
   }
  ]

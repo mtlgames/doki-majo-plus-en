@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 84,
    "jp": "{c_def}スターラディッシュのカセット{br}{nl}レアなスターラディッシュの{nl}ゴールデンカセットだ！！",
-   "en": "",
+   "en": "{c_def}Star Radish Cassette{br}{nl}A rare Star Radish{nl}golden cassette!!",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=5"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 104,
    "length": 49,
    "jp": "{c_def}ＦＣ版『サイコソルジャー』{br}{nl}歌うビデオゲーム。",
-   "en": "",
+   "en": "{c_def}FC 'Psycho Soldier'{br}{nl}A singing video game.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 item_id=0"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 161,
    "length": 74,
    "jp": "{c_def}『ボク、ねおぽけくんだニョ』{br}{nl}…謎の生物のぬいぐるみだ。{nl}妙に生暖かい。",
-   "en": "",
+   "en": "{c_def}'I'm NeoPoke-kun, nyo!'{br}{nl}...a plush of some{nl}mysterious creature.{nl}Strangely lukewarm.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 item_id=0"
   }
  ]

@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 4,
    "jp": "司書",
-   "en": "",
+   "en": "Librarian",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 flags=0101 trailer=01f401 asr_readings=1"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 20,
    "length": 8,
    "jp": "司書さん",
-   "en": "",
+   "en": "Librarian-san",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 flags=0101 trailer=01f501 asr_readings=1"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 46,
    "length": 8,
    "jp": "本屋さん",
-   "en": "",
+   "en": "Bookseller-san",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 flags=0101 trailer=01f601 asr_readings=2"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 79,
    "length": 10,
    "jp": "ヒステリー",
-   "en": "",
+   "en": "Hysteria",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 flags=0002 trailer=01f701 asr_readings=2"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 118,
    "length": 6,
    "jp": "無愛想",
-   "en": "",
+   "en": "Unfriendly",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 flags=0101 trailer=01f801 asr_readings=4"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 171,
    "length": 10,
    "jp": "かわいいな",
-   "en": "",
+   "en": "You're cute.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5 flags=0202 trailer=01f901 asr_readings=2"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 206,
    "length": 18,
    "jp": "ずっと一緒にいたい",
-   "en": "",
+   "en": "I want to be with you forever",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=6 flags=0202 trailer=01fa01 asr_readings=3"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 304,
    "length": 18,
    "jp": "オレのこと好きか？",
-   "en": "",
+   "en": "Do you like me?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=7 flags=0202 trailer=01fb01 asr_readings=3"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 376,
    "length": 16,
    "jp": "デートしようぜ！",
-   "en": "",
+   "en": "Let's go on a date!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=8 flags=0202 trailer=01fc01 asr_readings=9"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 516,
    "length": 6,
    "jp": "好きだ",
-   "en": "",
+   "en": "I like you",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=9 flags=0302 trailer=01fd01 asr_readings=2"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 541,
    "length": 8,
    "jp": "愛してる",
-   "en": "",
+   "en": "I love you",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=10 flags=0302 trailer=01fe01 asr_readings=1"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 567,
    "length": 14,
    "jp": "結婚してくれ！",
-   "en": "",
+   "en": "Marry me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=11 flags=0302 trailer=01ff01 asr_readings=1"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 601,
    "length": 10,
    "jp": "キスしよう",
-   "en": "",
+   "en": "Let's kiss.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=12 flags=0302 trailer=010002 asr_readings=3"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 651,
    "length": 12,
    "jp": "踏んでくれ！",
-   "en": "",
+   "en": "Step on me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=13 flags=0402 trailer=010102 asr_readings=1"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 681,
    "length": 24,
    "jp": "お兄ちゃんと呼んでくれ！",
-   "en": "",
+   "en": "Call me Big Brother!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=14 flags=0402 trailer=010202 asr_readings=4"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 800,
    "length": 24,
    "jp": "お姉ちゃんと呼んでくれ！",
-   "en": "",
+   "en": "Call me Big Sister!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=15 flags=0502 trailer=010302 asr_readings=6"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 975,
    "length": 16,
    "jp": "ののしってくれ！",
-   "en": "",
+   "en": "Insult me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=16 flags=0402 trailer=010402 asr_readings=1"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 1013,
    "length": 14,
    "jp": "にぎってくれ！",
-   "en": "",
+   "en": "Squeeze me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=17 flags=0402 trailer=010502 asr_readings=1"
   },
   {
@@ -223,11 +223,11 @@
    "offset": 1047,
    "length": 12,
    "jp": "怒りっぽいぞ",
-   "en": "",
+   "en": "You're short-tempered.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=18 flags=0502 trailer=010602 asr_readings=2"
   },
   {
@@ -235,11 +235,11 @@
    "offset": 1094,
    "length": 14,
    "jp": "スタイルいいな",
-   "en": "",
+   "en": "Great figure.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=19 flags=0502 trailer=010702 asr_readings=2"
   },
   {
@@ -247,11 +247,11 @@
    "offset": 1145,
    "length": 12,
    "jp": "努力家だよな",
-   "en": "",
+   "en": "You're such a hard worker.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=20 flags=0502 trailer=010802 asr_readings=2"
   },
   {
@@ -259,11 +259,11 @@
    "offset": 1196,
    "length": 18,
    "jp": "怒った顔もステキだ",
-   "en": "",
+   "en": "Even your angry face is lovely.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=21 flags=0502 trailer=010902 asr_readings=2"
   },
   {
@@ -271,11 +271,11 @@
    "offset": 1265,
    "length": 22,
    "jp": "笑ってればかわいいのに",
-   "en": "",
+   "en": "You'd be cute if you smiled.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=22 flags=0502 trailer=010a02 asr_readings=6"
   }
  ]

@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 92,
    "jp": "{c_def}メリーの証拠写真その１{br}{nl}きぐるみでプールに入っていたのに{nl}この写真では足元が濡れていない。",
-   "en": "",
+   "en": "{c_def}Merry's Evidence Photo 1{br}{nl}She went in the pool{nl}wearing her mascot costume, yet{nl}her feet aren't wet in this photo.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 112,
    "length": 94,
    "jp": "{c_def}メリーの証拠写真その２{br}{nl}盛大にきつねうどんを食べていたのに{nl}うどんつゆが全く付着していない。",
-   "en": "",
+   "en": "{c_def}Merry's Evidence Photo 2{br}{nl}She ate heaps of kitsune{nl}udon, yet not a drop of broth{nl}stuck to her at all.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 item_id=0"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 214,
    "length": 74,
    "jp": "{c_def}きぐるみの一部{br}{nl}メリーのきぐるみの一部。{nl}さぞかしモフモフなことだろう。",
-   "en": "",
+   "en": "{c_def}Part of a Mascot Costume{br}{nl}Part of Merry's mascot costume.{nl}It must be so fluffy.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 item_id=9"
   }
  ]

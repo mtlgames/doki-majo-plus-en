@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 78,
    "jp": "{c_def}赤井まほ母の写真{br}{nl}赤井まほの荷物から見つけた写真。{nl}恐らくは母親の姿だろう。",
-   "en": "",
+   "en": "{c_def}Maho Akai's Mother's Photo{br}{nl}Found in Maho Akai's belongings.{nl}Probably her mother.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 98,
    "length": 72,
    "jp": "{c_def}赤井まほの写真{br}{nl}赤井まほがうれしそうに{nl}ネコにえさをあげている様子だ。",
-   "en": "",
+   "en": "{c_def}Photo of Maho Akai{br}{nl}Maho happily feeding a cat.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 item_id=0"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 178,
    "length": 82,
    "jp": "{c_def}体育倉庫のカギ{br}{nl}職員室から借りてきたカギ。これで{nl}いつでも体育倉庫に侵入できる。",
-   "en": "",
+   "en": "{c_def}Gym Storage Key{br}{nl}Borrowed from the Staff Room. Now{nl}I can enter the Gym Storage anytime.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 item_id=2"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 268,
    "length": 64,
    "jp": "{c_def}体育倉庫内の写真{br}{nl}体育倉庫内を撮影した写真。{nl}いわゆる密室だ。",
-   "en": "",
+   "en": "{c_def}Gym Storage Interior Photo{br}{nl}A photo taken inside the Gym Storage.{nl}A so-called locked room.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 item_id=0"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 340,
    "length": 82,
    "jp": "{c_def}子供魔女？の写真{br}{nl}魔女かどうかわからないけれど{nl}ルルがそう言い張った子供の写真。",
-   "en": "",
+   "en": "{c_def}Possible Child Witch Photo{br}{nl}Not sure she's a witch, but{nl}Lulu insists this child in{nl}the photo is one.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 item_id=0"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 430,
    "length": 52,
    "jp": "{c_def}ルルの証言{br}{nl}体育倉庫の裏は{nl}人通りが少ないようだ。",
-   "en": "",
+   "en": "{c_def}Lulu's Testimony{br}{nl}The back of the Gym Storage{nl}sees little foot traffic,{nl}apparently.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5 item_id=1"
   }
  ]

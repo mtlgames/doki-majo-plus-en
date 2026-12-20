@@ -26,6 +26,15 @@ def _json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _assert_doc_matches(doc_entries, fresh_entries):
+    """Stored JSON must equal a fresh extraction on every field except en/status, which translation
+    fills in (en non-empty <=> status done; batches.py merge maintains that invariant)."""
+    strip = lambda es: [{k: v for k, v in e.items() if k not in ("en", "status")} for e in es]  # noqa: E731
+    assert strip(doc_entries) == strip(fresh_entries)
+    for e in doc_entries:
+        assert e["status"] == ("done" if e["en"] else "untranslated"), e["id"]
+
+
 def test_table_codecs_roundtrip_ascii():
     jp = Table.load(ROOT / "tbl" / "jp.tbl")
     en = Table.load(ROOT / "tbl" / "en.tbl")
@@ -66,7 +75,7 @@ def test_tables_roundtrip_and_coverage(env):
         # Extracted JSON matches fresh extraction and is never empty.
         doc = _json(extract.target_path_for_table(path))
         assert doc["source"] == path
-        assert doc["entries"] == entries
+        _assert_doc_matches(doc["entries"], entries)
     assert got == exp
     assert len(table_docs) == 40
 
@@ -110,7 +119,7 @@ def test_scripts_roundtrip_and_coverage(env):
         assert not extract.KANA_RUN.search(bytes(pieces)), f"kana left outside text spans in {path}"
         doc = _json(extract.target_path_for_script(path))
         assert doc["source"] == path
-        assert doc["entries"] == entries
+        _assert_doc_matches(doc["entries"], entries)
     assert total_spans == 69218
     assert kinds == {"msg": 62956, "custom_name": 2239, "choice": 3253, "novel": 588, "msg_ex": 182}
 
@@ -149,7 +158,7 @@ def test_arm9_coverage_and_roundtrip(env):
         assert e["id"] == f"a:{e['offset'] + extract.BASE:08X}"
         assert e["refs"]
     doc = _json(extract.target_path_for_arm9())
-    assert doc["entries"] == entries
+    _assert_doc_matches(doc["entries"], entries)
 
 
 def test_no_unaccounted_text_file_in_nitrofs(env):

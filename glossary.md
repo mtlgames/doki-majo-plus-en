@@ -19,6 +19,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   {icon1}/{icon2}, {xoff:XX} and {var:XXXX} are copied exactly and in order; {c_*} colour codes and
   {spd:XX} speed codes may be placed freely or dropped (tools/batches.py enforces this).
 - Honorifics after a name are hyphenated: -san, -chan, -kun, -sama, -sensei (Maho-sama, Eve-sensei).
+- Book pose/voice label conventions (labels only; in dialogue translate naturally): 微笑 Small Smile,
+  悲しい Sad, 超悲しい Very Sad, 不安 Worried, 不満 Displeased, ちょっと不満 Slightly Displeased,
+  恥ずかしい Embarrassed, 呆れ/呆れる Exasperated, 超呆れ Very Exasperated, 疑問 Puzzled,
+  まかせろ Trust Me, 普通その２ Normal 2, ﾊﾟｰｶｰ Hoodie, ｺﾞｽﾛﾘ Gothic (Lolita dropped only where the
+  120px box forces it, flagged LONG), ｽｸｰﾙ水着 School Swimsuit, 子供姿 Child Form, 天使姿 Angel Form,
+  狼 Wolf, ﾏﾝﾄ Cape, 巫女御祓い棒 Miko Rod, 巫女ほうき Miko Broom, ジト目 Half-Lidded Eyes,
+  タイトルコール Title Call.
 - <voice notes per character, or point to docs/style-reference.md>
 
 ## Characters
@@ -83,7 +90,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 矢雅ミケ | Mike Yaga | | surname reading provisional | |
 | 購買部員 | Shop Clerk | | school shop staff title | |
 | 店員 | Clerk | | generic shop staff | |
-| 担任の先生 | Homeroom Teacher | | title | |
+| 担任の先生 | Homeroom Teacher / Class Teacher | | title; 90px speaker_name box cannot hold "Homeroom Teacher" (93px), Class Teacher used there | |
 | みず先生 | Mizu-sensei | | | |
 | イブ先生 | Eve-sensei | | address form | |
 | パティシエル | Patissier | | title | |
@@ -138,7 +145,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ねこ | Cat | | | |
 | こねこ | Kitten | | | |
 | 子ネコ | Kitten | | | |
-| 校内放送 | School Announcement | | speaker label | |
+| 校内放送 | School Broadcast | | speaker label | School Announcement |
 | 男子生徒 | Male Student | | | |
 | 女子生徒 | Female Student | | | |
 | 兵士１ | Soldier 1 | | | |
@@ -176,6 +183,24 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 桃イエロー | Peach Yellow | | fairy-tale character | |
 | 桃ピンク | Peach Pink | | fairy-tale character | |
 | 金太郎 | Kintaro | | fairy-tale character | |
+| サマンサ | Samantha | | name (Sweet dictionary) | |
+| アテナ | Athena | | goddess name | |
+| ナビ天使 | Navigator Angel | | role nameplate | |
+| 大天使 | Archangel | | 大天使様 -> Archangel-sama via honorific rule | |
+| プルマージュ | Purumaju | | superior angel name (plumage pun) | |
+| 真ルル | True Lulu | | true-form nameplate | |
+| 狼男 | Werewolf | | Yuma nickname / generic | |
+| 女王様 | My Queen | | address form | |
+| きあらたん | Kiara-tan | | cutesy address form | |
+| ルルたん | Lulu-tan | | cutesy address form | |
+| 巫女さん | Miko-san | | address form | |
+| メイドさん | Maid-san | | address form | |
+| 本屋さん | Bookseller-san | | address form for the Librarian | |
+| あやめいど | Ayame Maid | | role pun word (Sweet dictionary); distinct from あやメイド Maid Ayame | |
+| ミルキー天使 | Milky Angel | | role name | |
+| オヤジ天使 | Old-Man Angel | | role name | |
+| 駄天使 | Useless Angel | | role name | |
+| 委員長 | Class Rep | | school role | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -224,6 +249,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 展望台 | Observation Deck | | | |
 | 天使界 | Angel World | | | |
 | 学校 | School | | | |
+| 購買部 | School Shop | | differs from 購買部員 Shop Clerk (person) | |
+| 岩場 | Rocky Area | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -257,6 +284,21 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ナニコン | Nanicon | | parody console name, provisional | |
 | サイコソルジャー | Psycho Soldier | | SNK game title | |
 | メタルスラッグ | Metal Slug | | SNK game title | |
+| うに | Uni | | Sweet dictionary entry; sea-urchin vs name unresolved (UNSURE) | |
+| うにー | Unii | | pose/exclamation form | |
+| きぐるみ | Costume | | mascot costume | |
+| マイハニー | My Honey | | term of address | |
+| 男嫌い | Man-hater / man hater | | | |
+| 魔女神判 | Witch Judgment | | the witch-identifying rite | |
+| 天使剣 | Angel Sword | | skill/item name | |
+| エンゼルペーパー | Angel Paper | | item name | |
+| イブローニュ | Iburonyu | | sparkling-water place/item name (Ebina pun?) | |
+| ウェイター | Waiter | | | |
+| 愚民 | foolish commoner | | insult register; plural in EN still contains the form | |
+| ちょい悪 | slightly bad / slightly-bad | | Akuji's self-image gag (ちょい悪オレ) | |
+| 究極の善人 | ultimate good person | | | |
+| ウンジャロ | Unjaro | | Extra episode title word, provisional | |
+| ラディッシュ | Radish | | | |
 
 ## Decisions from earlier batches
 - <batch> <JP> -> <EN> (reason)

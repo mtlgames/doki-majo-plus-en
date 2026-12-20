@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 12,
    "jp": "ネオねおぽけ",
-   "en": "",
+   "en": "Neo Neopoke",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 15,
    "length": 8,
    "jp": "赤井まほ",
-   "en": "",
+   "en": "Maho Akai",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 24,
    "length": 10,
    "jp": "安倍マリア",
-   "en": "",
+   "en": "Maria Abe",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 35,
    "length": 10,
    "jp": "小田れんげ",
-   "en": "",
+   "en": "Renge Oda",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 46,
    "length": 10,
    "jp": "御堂あやめ",
-   "en": "",
+   "en": "Ayame Mido",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 57,
    "length": 10,
    "jp": "望月ゆーま",
-   "en": "",
+   "en": "Yuma Mochizuki",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 68,
    "length": 8,
    "jp": "聖夜イブ",
-   "en": "",
+   "en": "Eve Seiya",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=6"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 77,
    "length": 10,
    "jp": "綿引メリー",
-   "en": "",
+   "en": "Merry Watabiki",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=7"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 88,
    "length": 10,
    "jp": "聖夜ノエル",
-   "en": "",
+   "en": "Noel Seiya",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=8"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 99,
    "length": 10,
    "jp": "夏南きあら",
-   "en": "",
+   "en": "Kiara Kanami",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=9"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 110,
    "length": 12,
    "jp": "ねおぽけＨＫ",
-   "en": "",
+   "en": "Neopoke HK",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=10"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 123,
    "length": 12,
    "jp": "ねおぽけＨＳ",
-   "en": "",
+   "en": "Neopoke HS",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=11"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 136,
    "length": 12,
    "jp": "ねおぽけＴＫ",
-   "en": "",
+   "en": "Neopoke TK",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=12"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 149,
    "length": 12,
    "jp": "ねおぽけＦＮ",
-   "en": "",
+   "en": "Neopoke FN",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=13"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 162,
    "length": 12,
    "jp": "ねおぽけＮＲ",
-   "en": "",
+   "en": "Neopoke NR",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=14"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 175,
    "length": 12,
    "jp": "ねおぽけＲＮ",
-   "en": "",
+   "en": "Neopoke RN",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=15"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 188,
    "length": 12,
    "jp": "ねおぽけＳＨ",
-   "en": "",
+   "en": "Neopoke SH",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=16"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 201,
    "length": 12,
    "jp": "ねおぽけＳＫ",
-   "en": "",
+   "en": "Neopoke SK",
    "max": 255,
    "box": "free_battle_member",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=17"
   }
  ]

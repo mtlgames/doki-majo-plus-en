@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 53,
    "jp": "{c_def}ＵＭＡの新聞記事{br}{nl}新聞にごく小さく載っている記事。",
-   "en": "",
+   "en": "{c_def}UMA Newspaper Article{br}{nl}A newspaper article in{nl}very small print.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=1"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 73,
    "length": 58,
    "jp": "{c_def}ゆーまの生徒手帳{br}{nl}生徒手帳の写真でさえも{nl}パジャマか…。",
-   "en": "",
+   "en": "{c_def}Yuma's Student ID{br}{nl}Even the photo on her{nl}student ID shows pajamas...",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 item_id=7"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 139,
    "length": 58,
    "jp": "{c_def}使い古しの包帯{br}{nl}少し血の痕が付いた包帯。{nl}もしかして…。",
-   "en": "",
+   "en": "{c_def}Used Bandage{br}{nl}A bandage with a bit of{nl}blood on it. Could it be...?",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 item_id=8"
   }
  ]

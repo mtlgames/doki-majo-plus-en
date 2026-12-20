@@ -7,11 +7,11 @@
    "offset": 3,
    "length": 68,
    "jp": "タッチ方式と魔女チェックモードでのキャラクター表示方法を設定します。",
-   "en": "",
+   "en": "Configure touch controls and how characters are displayed in Witch Check mode.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 73,
    "length": 26,
    "jp": "各種音量の設定を行います。",
-   "en": "",
+   "en": "Configure the various volume settings.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1"
   }
  ]

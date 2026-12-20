@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 9,
    "jp": "3-A前廊下",
-   "en": "",
+   "en": "3-A Front Corridor",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 meta=000100"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 15,
    "length": 7,
    "jp": "3-A教室",
-   "en": "",
+   "en": "3-A Classroom",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 meta=000000"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 26,
    "length": 9,
    "jp": "2-D前廊下",
-   "en": "",
+   "en": "2-D Front Corridor",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 meta=000101"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 39,
    "length": 7,
    "jp": "2-D教室",
-   "en": "",
+   "en": "2-D Classroom",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 meta=000001"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 50,
    "length": 9,
    "jp": "1-C前廊下",
-   "en": "",
+   "en": "1-C Front Corridor",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 meta=000102"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 63,
    "length": 7,
    "jp": "1-C教室",
-   "en": "",
+   "en": "1-C Classroom",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5 meta=000002"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 74,
    "length": 8,
    "jp": "汎用廊下",
-   "en": "",
+   "en": "General Corridor",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=6 meta=00010b"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 86,
    "length": 6,
    "jp": "職員室",
-   "en": "",
+   "en": "Staff Room",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=7 meta=000003"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 96,
    "length": 6,
    "jp": "図書室",
-   "en": "",
+   "en": "Library",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=8 meta=000004"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 106,
    "length": 6,
    "jp": "理科室",
-   "en": "",
+   "en": "Science Room",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=9 meta=000005"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 116,
    "length": 8,
    "jp": "視聴覚室",
-   "en": "",
+   "en": "Audio-Visual Room",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=10 meta=000006"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 128,
    "length": 6,
    "jp": "音楽室",
-   "en": "",
+   "en": "Music Room",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=11 meta=000007"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 138,
    "length": 12,
    "jp": "保健室前廊下",
-   "en": "",
+   "en": "Nurse's Office Corridor",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=12 meta=00010a"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 154,
    "length": 6,
    "jp": "保健室",
-   "en": "",
+   "en": "Nurse's Office",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=13 meta=000008"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 164,
    "length": 14,
    "jp": "女子更衣室前１",
-   "en": "",
+   "en": "Changing Room Front 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=14 meta=000108"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 182,
    "length": 14,
    "jp": "女子更衣室前２",
-   "en": "",
+   "en": "Changing Room Front 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=15 meta=000109"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 200,
    "length": 12,
    "jp": "女子更衣室１",
-   "en": "",
+   "en": "Girls' Changing Room 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=16 meta=00000a"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 216,
    "length": 12,
    "jp": "女子更衣室２",
-   "en": "",
+   "en": "Girls' Changing Room 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=17 meta=01000e"
   },
   {
@@ -223,11 +223,11 @@
    "offset": 232,
    "length": 8,
    "jp": "昇降口１",
-   "en": "",
+   "en": "Entrance Hall 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=18 meta=000103"
   },
   {
@@ -235,11 +235,11 @@
    "offset": 244,
    "length": 8,
    "jp": "昇降口２",
-   "en": "",
+   "en": "Entrance Hall 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=19 meta=010007"
   },
   {
@@ -247,11 +247,11 @@
    "offset": 256,
    "length": 4,
    "jp": "階段",
-   "en": "",
+   "en": "Stairs",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=20 meta=000105"
   },
   {
@@ -259,11 +259,11 @@
    "offset": 264,
    "length": 4,
    "jp": "中庭",
-   "en": "",
+   "en": "Courtyard",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=21 meta=000107"
   },
   {
@@ -271,11 +271,11 @@
    "offset": 272,
    "length": 10,
    "jp": "渡り廊下１",
-   "en": "",
+   "en": "Connecting Corridor 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=22 meta=000106"
   },
   {
@@ -283,11 +283,11 @@
    "offset": 286,
    "length": 10,
    "jp": "渡り廊下２",
-   "en": "",
+   "en": "Connecting Corridor 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=23 meta=010008"
   },
   {
@@ -295,11 +295,11 @@
    "offset": 300,
    "length": 12,
    "jp": "グラウンド１",
-   "en": "",
+   "en": "Grounds 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=24 meta=000200"
   },
   {
@@ -307,11 +307,11 @@
    "offset": 316,
    "length": 12,
    "jp": "グラウンド２",
-   "en": "",
+   "en": "Grounds 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=25 meta=010004"
   },
   {
@@ -319,11 +319,11 @@
    "offset": 332,
    "length": 12,
    "jp": "体育倉庫前１",
-   "en": "",
+   "en": "Gym Storage Front 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=26 meta=000202"
   },
   {
@@ -331,11 +331,11 @@
    "offset": 348,
    "length": 12,
    "jp": "体育倉庫前２",
-   "en": "",
+   "en": "Gym Storage Front 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=27 meta=01000f"
   },
   {
@@ -343,11 +343,11 @@
    "offset": 364,
    "length": 8,
    "jp": "体育倉庫",
-   "en": "",
+   "en": "Gym Storage",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=28 meta=000203"
   },
   {
@@ -355,11 +355,11 @@
    "offset": 376,
    "length": 6,
    "jp": "体育館",
-   "en": "",
+   "en": "Gymnasium",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=29 meta=000201"
   },
   {
@@ -367,11 +367,11 @@
    "offset": 386,
    "length": 6,
    "jp": "プール",
-   "en": "",
+   "en": "Pool",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=30 meta=000204"
   },
   {
@@ -379,11 +379,11 @@
    "offset": 396,
    "length": 6,
    "jp": "屋上１",
-   "en": "",
+   "en": "Rooftop 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=31 meta=000205"
   },
   {
@@ -391,11 +391,11 @@
    "offset": 406,
    "length": 6,
    "jp": "屋上２",
-   "en": "",
+   "en": "Rooftop 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=32 meta=000206"
   },
   {
@@ -403,11 +403,11 @@
    "offset": 416,
    "length": 6,
    "jp": "屋上３",
-   "en": "",
+   "en": "Rooftop 3",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=33 meta=010002"
   },
   {
@@ -415,11 +415,11 @@
    "offset": 426,
    "length": 6,
    "jp": "屋上４",
-   "en": "",
+   "en": "Rooftop 4",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=34 meta=010003"
   },
   {
@@ -427,11 +427,11 @@
    "offset": 436,
    "length": 8,
    "jp": "時計塔前",
-   "en": "",
+   "en": "Clock Tower Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=35 meta=000208"
   },
   {
@@ -439,11 +439,11 @@
    "offset": 448,
    "length": 4,
    "jp": "食堂",
-   "en": "",
+   "en": "Cafeteria",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=36 meta=000209"
   },
   {
@@ -451,11 +451,11 @@
    "offset": 456,
    "length": 6,
    "jp": "購買部",
-   "en": "",
+   "en": "School Shop",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=37 meta=00020a"
   },
   {
@@ -463,11 +463,11 @@
    "offset": 466,
    "length": 16,
    "jp": "校舎エントランス",
-   "en": "",
+   "en": "School Building Entrance",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=38 meta=00020b"
   },
   {
@@ -475,11 +475,11 @@
    "offset": 486,
    "length": 6,
    "jp": "噴水前",
-   "en": "",
+   "en": "Fountain Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=39 meta=00020c"
   },
   {
@@ -487,11 +487,11 @@
    "offset": 496,
    "length": 8,
    "jp": "校門前１",
-   "en": "",
+   "en": "School Gate Front 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=40 meta=000207"
   },
   {
@@ -499,11 +499,11 @@
    "offset": 508,
    "length": 8,
    "jp": "校門前２",
-   "en": "",
+   "en": "School Gate Front 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=41 meta=00020d"
   },
   {
@@ -511,11 +511,11 @@
    "offset": 520,
    "length": 8,
    "jp": "校門前３",
-   "en": "",
+   "en": "School Gate Front 3",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=42 meta=00020e"
   },
   {
@@ -523,11 +523,11 @@
    "offset": 532,
    "length": 8,
    "jp": "校門前４",
-   "en": "",
+   "en": "School Gate Front 4",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=43 meta=010010"
   },
   {
@@ -535,11 +535,11 @@
    "offset": 544,
    "length": 8,
    "jp": "通学路１",
-   "en": "",
+   "en": "School Route 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=44 meta=000300"
   },
   {
@@ -547,11 +547,11 @@
    "offset": 556,
    "length": 8,
    "jp": "通学路２",
-   "en": "",
+   "en": "School Route 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=45 meta=010005"
   },
   {
@@ -559,11 +559,11 @@
    "offset": 568,
    "length": 8,
    "jp": "神社境内",
-   "en": "",
+   "en": "Shrine Grounds",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=46 meta=000301"
   },
   {
@@ -571,11 +571,11 @@
    "offset": 580,
    "length": 8,
    "jp": "商店街１",
-   "en": "",
+   "en": "Shopping Street 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=47 meta=000302"
   },
   {
@@ -583,11 +583,11 @@
    "offset": 592,
    "length": 8,
    "jp": "商店街２",
-   "en": "",
+   "en": "Shopping Street 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=48 meta=01000a"
   },
   {
@@ -595,11 +595,11 @@
    "offset": 604,
    "length": 8,
    "jp": "路地裏１",
-   "en": "",
+   "en": "Alley 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=49 meta=010009"
   },
   {
@@ -607,11 +607,11 @@
    "offset": 616,
    "length": 8,
    "jp": "路地裏２",
-   "en": "",
+   "en": "Alley 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=50 meta=000303"
   },
   {
@@ -619,11 +619,11 @@
    "offset": 628,
    "length": 12,
    "jp": "オフィス街１",
-   "en": "",
+   "en": "Office District 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=51 meta=000304"
   },
   {
@@ -631,11 +631,11 @@
    "offset": 644,
    "length": 12,
    "jp": "オフィス街２",
-   "en": "",
+   "en": "Office District 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=52 meta=01000b"
   },
   {
@@ -643,11 +643,11 @@
    "offset": 660,
    "length": 6,
    "jp": "喫茶店",
-   "en": "",
+   "en": "Cafe",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=53 meta=000305"
   },
   {
@@ -655,11 +655,11 @@
    "offset": 670,
    "length": 10,
    "jp": "メイド喫茶",
-   "en": "",
+   "en": "Maid Cafe",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=54 meta=000306"
   },
   {
@@ -667,11 +667,11 @@
    "offset": 684,
    "length": 14,
    "jp": "ゲームセンター",
-   "en": "",
+   "en": "Arcade",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=55 meta=000307"
   },
   {
@@ -679,11 +679,11 @@
    "offset": 702,
    "length": 12,
    "jp": "アクジの家１",
-   "en": "",
+   "en": "Akuji's House 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=56 meta=000500"
   },
   {
@@ -691,11 +691,11 @@
    "offset": 718,
    "length": 12,
    "jp": "アクジの家２",
-   "en": "",
+   "en": "Akuji's House 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=57 meta=010013"
   },
   {
@@ -703,11 +703,11 @@
    "offset": 734,
    "length": 8,
    "jp": "まほの家",
-   "en": "",
+   "en": "Maho's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=58 meta=000501"
   },
   {
@@ -715,11 +715,11 @@
    "offset": 746,
    "length": 10,
    "jp": "まほの部屋",
-   "en": "",
+   "en": "Maho's Room",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=59 meta=000502"
   },
   {
@@ -727,11 +727,11 @@
    "offset": 760,
    "length": 10,
    "jp": "マリアの家",
-   "en": "",
+   "en": "Maria's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=60 meta=000503"
   },
   {
@@ -739,11 +739,11 @@
    "offset": 774,
    "length": 10,
    "jp": "れんげの家",
-   "en": "",
+   "en": "Renge's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=61 meta=000504"
   },
   {
@@ -751,11 +751,11 @@
    "offset": 788,
    "length": 10,
    "jp": "あやめの家",
-   "en": "",
+   "en": "Ayame's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=62 meta=000505"
   },
   {
@@ -763,11 +763,11 @@
    "offset": 802,
    "length": 10,
    "jp": "ゆーまの家",
-   "en": "",
+   "en": "Yuma's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=63 meta=000506"
   },
   {
@@ -775,11 +775,11 @@
    "offset": 816,
    "length": 10,
    "jp": "メリーの家",
-   "en": "",
+   "en": "Merry's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=64 meta=000507"
   },
   {
@@ -787,11 +787,11 @@
    "offset": 830,
    "length": 8,
    "jp": "イブの家",
-   "en": "",
+   "en": "Eve's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=65 meta=000508"
   },
   {
@@ -799,11 +799,11 @@
    "offset": 842,
    "length": 10,
    "jp": "ノエルの家",
-   "en": "",
+   "en": "Noel's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=66 meta=000509"
   },
   {
@@ -811,11 +811,11 @@
    "offset": 856,
    "length": 10,
    "jp": "きあらの家",
-   "en": "",
+   "en": "Kiara's House",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=67 meta=00050a"
   },
   {
@@ -823,11 +823,11 @@
    "offset": 870,
    "length": 6,
    "jp": "遊園地",
-   "en": "",
+   "en": "Amusement Park",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=68 meta=010500"
   },
   {
@@ -835,11 +835,11 @@
    "offset": 880,
    "length": 6,
    "jp": "動物園",
-   "en": "",
+   "en": "Zoo",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=69 meta=010501"
   },
   {
@@ -847,11 +847,11 @@
    "offset": 890,
    "length": 4,
    "jp": "公園",
-   "en": "",
+   "en": "Park",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=70 meta=010502"
   },
   {
@@ -859,11 +859,11 @@
    "offset": 898,
    "length": 6,
    "jp": "水族館",
-   "en": "",
+   "en": "Aquarium",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=71 meta=010503"
   },
   {
@@ -871,11 +871,11 @@
    "offset": 908,
    "length": 6,
    "jp": "ビーチ",
-   "en": "",
+   "en": "Beach",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=72 meta=000403"
   },
   {
@@ -883,11 +883,11 @@
    "offset": 918,
    "length": 8,
    "jp": "ロッジ前",
-   "en": "",
+   "en": "Lodge Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=73 meta=000404"
   },
   {
@@ -895,11 +895,11 @@
    "offset": 930,
    "length": 10,
    "jp": "ロッジ内１",
-   "en": "",
+   "en": "Lodge Interior 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=74 meta=000405"
   },
   {
@@ -907,11 +907,11 @@
    "offset": 944,
    "length": 10,
    "jp": "ロッジ内２",
-   "en": "",
+   "en": "Lodge Interior 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=75 meta=010014"
   },
   {
@@ -919,11 +919,11 @@
    "offset": 958,
    "length": 14,
    "jp": "ロッジへ続く道",
-   "en": "",
+   "en": "Path to the Lodge",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=76 meta=000406"
   },
   {
@@ -931,11 +931,11 @@
    "offset": 976,
    "length": 4,
    "jp": "岩場",
-   "en": "",
+   "en": "Rocky Area",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=77 meta=000407"
   },
   {
@@ -943,11 +943,11 @@
    "offset": 984,
    "length": 6,
    "jp": "洞窟前",
-   "en": "",
+   "en": "Cave Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=78 meta=000408"
   },
   {
@@ -955,11 +955,11 @@
    "offset": 994,
    "length": 6,
    "jp": "洞窟内",
-   "en": "",
+   "en": "Cave Interior",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=79 meta=000409"
   },
   {
@@ -967,11 +967,11 @@
    "offset": 1004,
    "length": 6,
    "jp": "祭壇前",
-   "en": "",
+   "en": "Altar Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=80 meta=00040a"
   },
   {
@@ -979,11 +979,11 @@
    "offset": 1014,
    "length": 6,
    "jp": "祭壇内",
-   "en": "",
+   "en": "Altar Interior",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=81 meta=00040b"
   },
   {
@@ -991,11 +991,11 @@
    "offset": 1024,
    "length": 6,
    "jp": "灯台前",
-   "en": "",
+   "en": "Lighthouse Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=82 meta=00040c"
   },
   {
@@ -1003,11 +1003,11 @@
    "offset": 1034,
    "length": 8,
    "jp": "灯台内部",
-   "en": "",
+   "en": "Lighthouse Interior",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=83 meta=00040d"
   },
   {
@@ -1015,11 +1015,11 @@
    "offset": 1046,
    "length": 10,
    "jp": "灯台通路１",
-   "en": "",
+   "en": "Lighthouse Passage 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=84 meta=00040e"
   },
   {
@@ -1027,11 +1027,11 @@
    "offset": 1060,
    "length": 10,
    "jp": "灯台通路２",
-   "en": "",
+   "en": "Lighthouse Passage 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=85 meta=00040f"
   },
   {
@@ -1039,11 +1039,11 @@
    "offset": 1074,
    "length": 10,
    "jp": "灯台階段前",
-   "en": "",
+   "en": "Lighthouse Stairs Front",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=86 meta=000410"
   },
   {
@@ -1051,11 +1051,11 @@
    "offset": 1088,
    "length": 12,
    "jp": "展望台アップ",
-   "en": "",
+   "en": "Observation Deck Close",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=87 meta=000411"
   },
   {
@@ -1063,11 +1063,11 @@
    "offset": 1104,
    "length": 8,
    "jp": "展望台１",
-   "en": "",
+   "en": "Observation Deck 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=88 meta=000412"
   },
   {
@@ -1075,11 +1075,11 @@
    "offset": 1116,
    "length": 8,
    "jp": "展望台２",
-   "en": "",
+   "en": "Observation Deck 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=89 meta=000413"
   },
   {
@@ -1087,11 +1087,11 @@
    "offset": 1128,
    "length": 8,
    "jp": "天使界１",
-   "en": "",
+   "en": "Angel World 1",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=90 meta=000400"
   },
   {
@@ -1099,11 +1099,11 @@
    "offset": 1140,
    "length": 8,
    "jp": "天使界２",
-   "en": "",
+   "en": "Angel World 2",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=91 meta=000401"
   },
   {
@@ -1111,11 +1111,11 @@
    "offset": 1152,
    "length": 16,
    "jp": "天使界化した屋上",
-   "en": "",
+   "en": "Angel World Rooftop",
    "max": 255,
    "box": "book_bg_name",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=92 meta=000402"
   }
  ]

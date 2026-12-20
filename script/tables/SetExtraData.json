@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 18,
    "jp": "どきどき漫女神判！",
-   "en": "",
+   "en": "Doki-Doki Manga Girl Judgment!",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 meta=6300000c0000000000"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 30,
    "length": 24,
    "jp": "大当たり！　巨大マグロ缶",
-   "en": "",
+   "en": "Big Win! Giant Tuna Can",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 meta=630000000000000001"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 64,
    "length": 12,
    "jp": "ちよの珍回答",
-   "en": "",
+   "en": "Chiyo's Bizarre Answer",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 meta=630000040000000001"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 86,
    "length": 16,
    "jp": "マッチ売りの……",
-   "en": "",
+   "en": "The Match Seller...",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 meta=630000020000000001"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 112,
    "length": 20,
    "jp": "お部屋にお邪魔します",
-   "en": "",
+   "en": "Excuse Me for Intruding",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 meta=630000060000000001"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 142,
    "length": 20,
    "jp": "きあらとまほと海水浴",
-   "en": "",
+   "en": "Kiara and Maho at the Beach",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5 meta=6300000d0000000001"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 172,
    "length": 10,
    "jp": "みんな妹化",
-   "en": "",
+   "en": "Everyone Turned Little Sister",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=6 meta=630000080000000001"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 192,
    "length": 12,
    "jp": "みんなと花火",
-   "en": "",
+   "en": "Fireworks with Everyone",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=7 meta=630000010000000001"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 214,
    "length": 18,
    "jp": "七不思議リターンズ",
-   "en": "",
+   "en": "Seven Mysteries Returns",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=8 meta=630000070000000001"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 242,
    "length": 22,
    "jp": "エンカウント率１００％",
-   "en": "",
+   "en": "Encounter Rate 100%",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=9 meta=630000100000000001"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 274,
    "length": 18,
    "jp": "にゃんとパラダイス",
-   "en": "",
+   "en": "Meow Paradise",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=10 meta=630000110000000001"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 302,
    "length": 22,
    "jp": "新説サクラ姫と８つの桃",
-   "en": "",
+   "en": "New Princess Sakura, 8 Peaches",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=11 meta=130000030000000001"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 334,
    "length": 12,
    "jp": "間違えた選定",
-   "en": "",
+   "en": "The Wrong Selection",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=12 meta=630000120000000001"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 356,
    "length": 18,
    "jp": "あやめとウンジャロ",
-   "en": "",
+   "en": "Ayame and Unjaro",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=13 meta=6300000b0000000001"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 384,
    "length": 14,
    "jp": "パンダの挑戦２",
-   "en": "",
+   "en": "Panda's Challenge 2",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=14 meta=630000050000000001"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 408,
    "length": 16,
    "jp": "もしもれんげが…",
-   "en": "",
+   "en": "What If Renge...?",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=15 meta=630000090000000001"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 434,
    "length": 14,
    "jp": "ゆかりとデート",
-   "en": "",
+   "en": "A Date with Yukari",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=16 meta=6300000f0000000000"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 458,
    "length": 18,
    "jp": "ときどき司書神判！",
-   "en": "",
+   "en": "Toki-Doki Librarian Judgment!",
    "max": 255,
    "box": "extra_title",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=17 meta=630000130000000000"
   }
  ]

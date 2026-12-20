@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 62,
    "jp": "{c_def}サクラ姫と８つの桃{br}{nl}幼い少女が好みそうな{nl}かわいらしい絵本。",
-   "en": "",
+   "en": "{c_def}Princess Sakura & 8 Peaches{br}{nl}A cute picture book a young{nl}girl would probably love.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 82,
    "length": 62,
    "jp": "{c_def}あやめの趣味？{br}{nl}どうやら、かわいらしいものが{nl}好きなようだ。",
-   "en": "",
+   "en": "{c_def}Ayame's Hobby?{br}{nl}Apparently, she likes{nl}cute things.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 item_id=1"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 152,
    "length": 64,
    "jp": "{c_def}ルル{br}{nl}浄化されかけたルル様…。{nl}やはり天使ではないのだろうか？",
-   "en": "",
+   "en": "{c_def}Lulu{br}{nl}Lulu-sama, nearly purified...{nl}Is she really not an angel?",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 item_id=0"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 224,
    "length": 53,
    "jp": "{c_def}あやめのスタンプカード{br}{nl}これで常連街道まっしぐら！",
-   "en": "",
+   "en": "{c_def}Ayame's Stamp Card{br}{nl}Now she's charging down{nl}Regulars' Road!",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 item_id=6"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 285,
    "length": 64,
    "jp": "{c_def}メイドさんの写真{br}{nl}ターゲットの{nl}変わり果てた姿が映っている…。",
-   "en": "",
+   "en": "{c_def}Photo of the Maid{br}{nl}The target's utterly{nl}transformed appearance...",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 item_id=0"
   }
  ]

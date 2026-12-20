@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 56,
    "jp": "{c_def}お札{br}{nl}購買部で購入したお札。{nl}近頃はやっているらしい。",
-   "en": "",
+   "en": "{c_def}Paper Talisman{br}{nl}Bought at the school shop.{nl}Apparently popular lately.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=3"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 76,
    "length": 78,
    "jp": "{c_def}魔法陣の写真{br}{nl}オレの机に描かれていた魔法陣。{nl}誰が何の目的でこんなことを…？",
-   "en": "",
+   "en": "{c_def}Photo of a Magic Circle{br}{nl}The magic circle drawn on my desk.{nl}Who did this, and why...?",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 item_id=0"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 162,
    "length": 86,
    "jp": "{c_def}月間ヌゥー増刊・魔法陣特集号{br}{nl}似たような魔法陣ばかりが２３４Ｐ。{nl}…需要はあるのか？",
-   "en": "",
+   "en": "{c_def}Monthly Nuu: Magic Circles Special{br}{nl}234 pages of nothing but{nl}near-identical magic circles.{nl}...Is there demand for this?",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 item_id=4"
   }
  ]

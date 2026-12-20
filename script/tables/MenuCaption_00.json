@@ -7,11 +7,11 @@
    "offset": 3,
    "length": 34,
    "jp": "これまでの進行状況をセーブします。",
-   "en": "",
+   "en": "Save your progress so far.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 39,
    "length": 36,
    "jp": "保存している進行状況をロードします。",
-   "en": "",
+   "en": "Load your saved progress.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 77,
    "length": 30,
    "jp": "逆パンダの捕獲数を表示します。",
-   "en": "",
+   "en": "Display your Reverse Panda capture count.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 109,
    "length": 40,
    "jp": "これまでに取得した証拠一覧を表示します。",
-   "en": "",
+   "en": "Display a list of evidence obtained so far.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 151,
    "length": 54,
    "jp": "探索時のタッチ方法やサウンド音量などの設定を行います。",
-   "en": "",
+   "en": "Configure touch controls for exploration, sound volume, and more.",
    "max": 65535,
    "box": "menu_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4"
   }
  ]

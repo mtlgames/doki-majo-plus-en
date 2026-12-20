@@ -7,11 +7,11 @@
    "offset": 2,
    "length": 6,
    "jp": "あやめ",
-   "en": "",
+   "en": "Ayame",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 flags=0101 trailer=01f401 asr_readings=1"
   },
   {
@@ -19,11 +19,11 @@
    "offset": 22,
    "length": 10,
    "jp": "御堂あやめ",
-   "en": "",
+   "en": "Ayame Mido",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=1 flags=0101 trailer=01f501 asr_readings=3"
   },
   {
@@ -31,11 +31,11 @@
    "offset": 78,
    "length": 10,
    "jp": "あやめいど",
-   "en": "",
+   "en": "Ayame Maid",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=2 flags=0101 trailer=01f601 asr_readings=3"
   },
   {
@@ -43,11 +43,11 @@
    "offset": 128,
    "length": 8,
    "jp": "巫女さん",
-   "en": "",
+   "en": "Miko-san",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=3 flags=0101 trailer=01f701 asr_readings=1"
   },
   {
@@ -55,11 +55,11 @@
    "offset": 152,
    "length": 10,
    "jp": "メイドさん",
-   "en": "",
+   "en": "Maid-san",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=4 flags=0101 trailer=01f801 asr_readings=3"
   },
   {
@@ -67,11 +67,11 @@
    "offset": 202,
    "length": 8,
    "jp": "あやめ様",
-   "en": "",
+   "en": "Ayame-sama",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=5 flags=0101 trailer=01f901 asr_readings=1"
   },
   {
@@ -79,11 +79,11 @@
    "offset": 228,
    "length": 14,
    "jp": "お持ち帰りぃ！",
-   "en": "",
+   "en": "Take me home!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=6 flags=0101 trailer=01fa01 asr_readings=4"
   },
   {
@@ -91,11 +91,11 @@
    "offset": 307,
    "length": 14,
    "jp": "お前はオレの嫁",
-   "en": "",
+   "en": "You're my wife!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=7 flags=0101 trailer=01fb01 asr_readings=2"
   },
   {
@@ -103,11 +103,11 @@
    "offset": 358,
    "length": 4,
    "jp": "クロ",
-   "en": "",
+   "en": "Kuro",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=8 flags=0002 trailer=01fc01 asr_readings=1"
   },
   {
@@ -115,11 +115,11 @@
    "offset": 374,
    "length": 10,
    "jp": "かわいいな",
-   "en": "",
+   "en": "You're cute.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=9 flags=0202 trailer=01fd01 asr_readings=2"
   },
   {
@@ -127,11 +127,11 @@
    "offset": 413,
    "length": 18,
    "jp": "ずっと一緒にいたい",
-   "en": "",
+   "en": "I want to be with you forever",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=10 flags=0202 trailer=01fe01 asr_readings=3"
   },
   {
@@ -139,11 +139,11 @@
    "offset": 511,
    "length": 18,
    "jp": "オレのこと好きか？",
-   "en": "",
+   "en": "Do you like me?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=11 flags=0202 trailer=01ff01 asr_readings=3"
   },
   {
@@ -151,11 +151,11 @@
    "offset": 583,
    "length": 16,
    "jp": "デートしようぜ！",
-   "en": "",
+   "en": "Let's go on a date!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=12 flags=0202 trailer=010002 asr_readings=9"
   },
   {
@@ -163,11 +163,11 @@
    "offset": 723,
    "length": 24,
    "jp": "オレにも優しくしてくれ！",
-   "en": "",
+   "en": "Be kind to me too!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=13 flags=0202 trailer=010102 asr_readings=2"
   },
   {
@@ -175,11 +175,11 @@
    "offset": 800,
    "length": 6,
    "jp": "好きだ",
-   "en": "",
+   "en": "I like you",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=14 flags=0302 trailer=010202 asr_readings=2"
   },
   {
@@ -187,11 +187,11 @@
    "offset": 825,
    "length": 8,
    "jp": "愛してる",
-   "en": "",
+   "en": "I love you",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=15 flags=0302 trailer=010302 asr_readings=1"
   },
   {
@@ -199,11 +199,11 @@
    "offset": 851,
    "length": 14,
    "jp": "結婚してくれ！",
-   "en": "",
+   "en": "Marry me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=16 flags=0302 trailer=010402 asr_readings=5"
   },
   {
@@ -211,11 +211,11 @@
    "offset": 947,
    "length": 10,
    "jp": "キスしよう",
-   "en": "",
+   "en": "Let's kiss.",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=17 flags=0302 trailer=010502 asr_readings=3"
   },
   {
@@ -223,11 +223,11 @@
    "offset": 997,
    "length": 26,
    "jp": "オレのメイドになってくれ！",
-   "en": "",
+   "en": "Be my maid!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=18 flags=0402 trailer=010602 asr_readings=6"
   },
   {
@@ -235,11 +235,11 @@
    "offset": 1168,
    "length": 24,
    "jp": "お兄ちゃんと呼んでくれ！",
-   "en": "",
+   "en": "Call me Big Brother!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=19 flags=0402 trailer=010702 asr_readings=3"
   },
   {
@@ -247,11 +247,11 @@
    "offset": 1272,
    "length": 24,
    "jp": "お姉ちゃんと呼んでくれ！",
-   "en": "",
+   "en": "Call me Big Sister!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=20 flags=0502 trailer=010802 asr_readings=3"
   },
   {
@@ -259,11 +259,11 @@
    "offset": 1378,
    "length": 22,
    "jp": "ご主人様と呼んでくれ！",
-   "en": "",
+   "en": "Call me Master!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=21 flags=0402 trailer=010902 asr_readings=2"
   },
   {
@@ -271,11 +271,11 @@
    "offset": 1455,
    "length": 16,
    "jp": "ののしってくれ！",
-   "en": "",
+   "en": "Insult me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=22 flags=0402 trailer=010a02 asr_readings=1"
   },
   {
@@ -283,11 +283,11 @@
    "offset": 1493,
    "length": 16,
    "jp": "ご奉仕してくれ！",
-   "en": "",
+   "en": "Serve me!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=23 flags=0402 trailer=010b02 asr_readings=6"
   },
   {
@@ -295,11 +295,11 @@
    "offset": 1606,
    "length": 20,
    "jp": "巫女服になってくれ！",
-   "en": "",
+   "en": "Wear a miko outfit!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=24 flags=0502 trailer=010c02 asr_readings=2"
   },
   {
@@ -307,11 +307,11 @@
    "offset": 1671,
    "length": 22,
    "jp": "メイド服になってくれ！",
-   "en": "",
+   "en": "Wear a maid outfit!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=25 flags=0502 trailer=010d02 asr_readings=6"
   },
   {
@@ -319,11 +319,11 @@
    "offset": 1826,
    "length": 18,
    "jp": "水着になってくれ！",
-   "en": "",
+   "en": "Wear a swimsuit!",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=26 flags=0502 trailer=010e02 asr_readings=2"
   },
   {
@@ -331,11 +331,11 @@
    "offset": 1885,
    "length": 22,
    "jp": "かわいいものは好きか？",
-   "en": "",
+   "en": "Do you like cute things?",
    "max": 255,
    "box": "sweet_word",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=27 flags=0502 trailer=010f02 asr_readings=4"
   }
  ]

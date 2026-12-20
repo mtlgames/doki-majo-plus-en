@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 33,
    "jp": "{c_def}８話用アイテム{br}{nl}アイテム説明文",
-   "en": "",
+   "en": "{c_def}Episode 8 Item{br}{nl}Item description.",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=0"
   }
  ]

@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 78,
    "jp": "{c_def}イブ先生の魔法{br}{nl}イブ先生の不思議な力によって{nl}みんなが正気に戻ったけれど…。",
-   "en": "",
+   "en": "{c_def}Eve-sensei's Magic{br}{nl}By Eve-sensei's mysterious{nl}power, everyone came back to{nl}their senses, but...",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "entry=0 item_id=0"
   }
  ]
