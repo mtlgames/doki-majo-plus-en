@@ -15,7 +15,7 @@ import struct
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -501,6 +501,55 @@ def build_g7(tsv, files):
     return map_labels(tsv, files, 3, labels)
 
 
+
+def build_g8(tsv, files):
+    """AdvMap area names baked into the winged upper-screen backdrops."""
+    outputs = []
+    font = load_font()
+    for area, text in tsv.items():
+        name = f"AreaBg{area}_00_s"
+        path = "_Data/AdvMove/MainBack/" + name
+        # These 8bpp maps have no flipped or shared tiles.
+        screen = files.read(path + ".NSCR")
+        if struct.unpack_from("<768H", screen, 36) != tuple(range(768)):
+            raise ValueError(f"{name}: expected a direct 32x24 tile map")
+        info = parse_ncgr(files.read(path + ".NCGR"))
+        palette = parse_nclr(files.read(path + ".NCLR"))
+        im = indices_to_image(info["w"], info["h"], info["bpp"], info["linear"], info["pixels"], palette)
+
+        def color(r, g, b):
+            # Each painting has its own quantized palette. Skip transparent index 0.
+            return min(range(1, len(palette)), key=lambda i: sum(
+                (a - v) ** 2 for a, v in zip(palette[i], (r, g, b))))
+
+        dev = area == "00_06"
+        mask, w, h = text_mask(text, font, tracking=0, scale_x=2, scale_y=2)
+        if w > 168 or h > 22:
+            raise ValueError(f"{name}: {text!r} too large ({w}x{h})")
+        # A pointed enamel plate covers the baked-in characters and their glow.
+        # The development placeholder has a full-width caption and no wings.
+        cy = 94 if dev else 90
+        radius = 144 if dev else max(81, w // 2 + 17)
+        draw = ImageDraw.Draw(im)
+        navy, blue = color(24, 8, 72), color(40, 49, 143)
+        cyan, white = color(66, 231, 255), color(255, 255, 255)
+        for inset, ink in enumerate((navy, cyan, white, blue, navy)):
+            x, y = radius - inset, 19 - inset
+            for dy in range(-y, y + 1):
+                span = x - abs(dy) // 2
+                draw.line((128 - span, cy + dy, 127 + span, cy + dy), ink)
+        for x in (128 - radius + 10, 127 + radius - 10):
+            draw.polygon([(x, cy - 6), (x + 3, cy), (x, cy + 6), (x - 3, cy)], cyan)
+            draw.line((x - 3, cy, x + 3, cy), white)
+            draw.line((x, cy - 3, x, cy + 3), white)
+        pixels = im.load()
+        for ink, dx, dy in [(color(255, 99, 247), 1, 2), (white, 0, 0)]:
+            for x, y in mask:
+                pixels[128 - w // 2 + x + dx, cy - 1 - h // 2 + y + dy] = ink
+        outputs.append((path + ".NCGR", name + ".png", im))
+    return outputs
+
+
 def build_g9(tsv, files):
     src = "_Data/BackUp/OBJData/Interface_06_01_m.NCBR"
     style = dict(outline_idx=4, fill_idx=15, background_idx=14, scale_y=1.5)
@@ -526,6 +575,7 @@ GROUPS = {
     "g5": {"title": "G5 Map menu and clock", "build": build_g5},
     "g6": {"title": "G6 Options", "build": build_g6},
     "g7": {"title": "G7 Collectible tabs", "build": build_g7},
+    "g8": {"title": "G8 Map area names", "build": build_g8},
     "g9": {"title": "G9 Save and Load", "build": build_g9},
     "g12": {"title": "G12 Reverse Panda and Data", "build": build_g12},
 }

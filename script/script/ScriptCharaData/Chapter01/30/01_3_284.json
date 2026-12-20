@@ -7,11 +7,11 @@
    "offset": 10,
    "length": 32,
    "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}{xoff:11}I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=1 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 65,
    "length": 32,
    "jp": "オレを欺くには修行が足りないな。",
-   "en": "",
+   "en": "Takes a lot more practice to fool me.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=8 wflag=1 speaker_id=255",
    "kind": "msg"
   }

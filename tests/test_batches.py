@@ -67,6 +67,19 @@ def test_control_codes_and_honorifics():
     assert batches.problems({"jp": "お客様", "box": "script_msg"}, "Customers", terms) == []
 
 
+def test_whole_entry_glossary_keys(tmp_path, monkeypatch):
+    terms = batches.glossary()
+    label = {"jp": "声", "box": "script_msg"}
+    assert batches.problems(label, "Voice", terms) == []
+    assert any("Voice" in s for s in batches.problems(label, "Noise", terms))
+    choice = {"jp": "声をかけてみよう", "box": "script_msg"}
+    assert batches.problems(choice, "Go talk to her", terms) == []
+    monkeypatch.setattr(batches, "ROOT", tmp_path)
+    (tmp_path / "build").mkdir()
+    batches.write_terms("labels", [choice["jp"], label["jp"]], terms)
+    assert "声\tVoice\n" in (tmp_path / "build/terms_labels.txt").read_text(encoding="utf8")
+
+
 def test_refresh_terms_keeps_drafts_untouched(tmp_path, monkeypatch):
     monkeypatch.setattr(batches, "ROOT", tmp_path)
     monkeypatch.setattr(batches, "TL", tmp_path)

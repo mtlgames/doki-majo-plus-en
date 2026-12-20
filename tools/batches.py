@@ -280,6 +280,10 @@ def kind(char):
 
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
+    # An '=' glossary key is a whole entry (e.g. the Voice nameplate).
+    # Term sheets pass one entry per line, validation passes a single entry.
+    if term.startswith("="):
+        return any(line.strip() == term[1:] for line in jp.splitlines())
     jp = jp.replace(" / ", "")
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
@@ -406,8 +410,8 @@ def existing():
 
 
 def write_terms(name, japanese, terms):
-    jps = " ".join(TOKEN.sub("", text) for text in japanese)
-    lines = [f"{j}\t{ens[0]}\n" for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
+    jps = "\n".join(TOKEN.sub("", text) for text in japanese)
+    lines = [f"{j.removeprefix('=')}\t{ens[0]}\n" for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
     # Phrasing rules apply to every batch, even without a Japanese keyword.
     lines.extend(f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") + "\n"
                  for jpl, ens, avoid in terms if not jpl for a in avoid)

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 28,
    "jp": "白衣を着た理科の先生がいる。",
-   "en": "",
+   "en": "There's the science teacher in a{br}white lab coat.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 42,
    "length": 22,
    "jp": "あんな先生だったっけ？",
-   "en": "",
+   "en": "Did our teacher always look like that?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -39,6 +39,13 @@ Returned by `0x0206BF4C`; cleared in boot init `0x0206BE94`.
   - `0x0217EF42..0x0217EF44`: `SceneData/%02d_%02d/%02d.dat`; `0x0217EF45..0x0217EF46`: `AdvMove` field IDs.
   - `0x0217EF4C` (`u8`): Trial character ID; `0x0217EF4D` (`u8`): Sweet character ID; `0x0217EF54` (`u8`): `AdvMapMove` cursor area.
 
+## Map banners
+
+Use `--debugger --var AREA=N` with `adv_map` (0–5) or `adv_map_beach` (0–1), frame 960.
+At `0x0202D3A4` the game reads the cursor from `0x0217EF54` and falls back to the first open
+destination if the selected one is locked. The optional hook enables the requested destination
+in the live map records at `[r4 + 0x414] + N * 0x51C + 0x8C` before the check.
+
 ## Battle HP Cheat (`GOD=1`, Verified at `0x0207EFF0..0x0207F024`)
 - During `CProcBoss` (`7`), `CProcSurvivalMode` (`19`), or `CProcFreeBattle` (`25`), `bmgr = [g_CurrentProc + 0x10]`, active partner count = `[bmgr + 0x11]` (1..9), and partner HP array (`s16`) is at `bmgr + 0x40 + i*2` (max `100`).
 

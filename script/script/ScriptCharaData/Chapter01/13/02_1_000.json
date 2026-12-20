@@ -371,11 +371,11 @@
    "offset": 1280,
    "length": 88,
    "jp": "（まほのクラスメイトに{br}　変に思われたくないしな…。{br}　ここは気付いてないふりをするか）",
-   "en": "",
+   "en": "(Don't want Maho's classmates{br}thinking I'm some weirdo...{br}I'll pretend I didn't notice.)",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=116 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -384,11 +384,11 @@
    "offset": 1380,
    "length": 76,
    "jp": "（すまん、まほ！{br}　でも、オレはまほを応援してるぞ。{br}　がんばれよ、まほ！）",
-   "en": "",
+   "en": "(Sorry, Maho!{br}I'm rooting for you, though.{br}Go get 'em, Maho!)",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=120 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 10,
    "length": 16,
    "jp": "これは没収だぜ。",
-   "en": "",
+   "en": "I'm confiscating this.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
    "kind": "msg"
   }

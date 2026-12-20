@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 22,
    "jp": "屋上に逆パンダがいる。",
-   "en": "",
+   "en": "There's a Reverse Panda on the rooftop.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 36,
    "length": 28,
    "jp": "遠すぎて点にしか見えねぇよ。",
-   "en": "",
+   "en": "It's so far away, all I see is a dot.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

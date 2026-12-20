@@ -98,7 +98,7 @@
    "offset": 526,
    "length": 98,
    "jp": "魔女探しの仕上げです。{br}この腕輪を付け、魔女の心を乱すことで{br}{c_p6}魔女のしるし{c_def}が浮かび上がります！",
-   "en": "The finishing touch to the witch hunt!{br}Wear it, stir up a witch's heart,{br}and the {c_p6}witch's mark{c_def} surfaces!",
+   "en": "The final step in the witch hunt!{br}Put on this bracelet and stir up a{br}witch's heart to reveal her {c_p6}witch's mark{c_def}!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

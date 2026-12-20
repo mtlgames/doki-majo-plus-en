@@ -5,6 +5,7 @@
 --   options, each --var NAME=1: GOD (pin battle HP), NOENC (reserved), FAST (fast text, all unlocks/items)
 --   adv_map: --var TIME_SLOT=0 (morning), 1 (afternoon), 2 (after school), 3 (midnight).
 --   Capture frame 730 for the day banner and 1000 for the clock.
+--   adv_map: --debugger --var AREA=0..5 selects the banner. adv_map_beach accepts 0..1.
 --   adv_menu_data: --var KIMO=1 fills the 20 Kimo slots and opens their tab.
 --   scene_states.py regen also passes SCENE_FLAG/SCENE_VAL (RAM byte proving the scene is reached): logs
 --   "SCENE_OK <scene>" / "SCENE_FAIL <scene>" each time that check flips, and the last line must be SCENE_OK.
@@ -178,6 +179,18 @@ local SCENES = {
 }
 
 -- PROJECT 3: trigger the game's own clean CProc transition
+if (SCENE == "adv_map" or SCENE == "adv_map_beach") and AREA ~= nil then
+  local last = SCENE == "adv_map" and 5 or 1
+  assert(AREA >= 0 and AREA <= last and AREA % 1 == 0, "invalid AREA")
+  -- At map entry, locked destinations fall back to the first open area.
+  -- Enable the requested record just before the game reads its cursor.
+  L.on_exec(0x0202D3A4, function()
+    local records = peek32(memory.getregister("arm9.r4") + 0x414)
+    poke32(records + AREA * 0x51C + 0x8C, 1)
+    poke(0x0217EF54, AREA)
+  end)
+end
+
 local function trigger(sc)
   if sc.unlock then unlock_all() end
   if sc.items then fill_items() end

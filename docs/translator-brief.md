@@ -88,6 +88,11 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
     In tutorials, use gender-neutral terms for partners when Yuma is an option.
   - Use "and company" in full. Use "Demon World" in compounds such as 魔界生物.
     A shop's お客様 is a customer. Keep honorifics for names.
+  - Glossary keys starting with = apply to whole entries. The nameplate 声 is "Voice",
+    but 声をかける means to approach someone and speak to them. Keep the choice and
+    the following dialogue consistent. Don't add shouting.
+  - Lulu calls the Angel Scanner the "Toy Angel S-Can" in the gold and silver prize joke.
+    Keep "Angel Scan" for the actual readout. 金のエンゼ… cuts off "golden Ange...".
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and

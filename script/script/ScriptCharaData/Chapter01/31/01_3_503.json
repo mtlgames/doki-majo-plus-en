@@ -7,11 +7,11 @@
    "offset": 10,
    "length": 36,
    "jp": "って、本読んでたんじゃないのかよ…。",
-   "en": "",
+   "en": "Wait, weren't you reading a book...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
    "kind": "msg"
   }

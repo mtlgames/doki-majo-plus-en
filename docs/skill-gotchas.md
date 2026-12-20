@@ -6,3 +6,5 @@
 - `references/emulator-qa.md`: `emu.py` takes `--sav` (not `--save`) for battery save injection.
 - `references/platform-nds.md`: Nitro RAHC stores tile height before width. Test rectangular NCBR files, as a square pilot hides a transpose. Use the actual .dat UV limits for each button, including the 88px Free Sweet cell among 128px title labels.
 - `references/graphics.md`: A 1D Nitro sprite bank can have both tile dimensions set to 0xFFFF. Derive a whole-tile grid from the payload and apply the NCER mapping shift to each object's starting tile. A 32-tile-wide preview can have a partial last row.
+- `references/platform-nds.md` 8bpp backgrounds can use extended palettes. Read the high nibble of NSCR entries to choose a 256-color bank. The save previews use banks 1 through 14.
+- `references/graphics.md` For rectcover use the same BGR555 rounding on both images. The static survey and gfx.py disagree by one RGB level on many palette entries.

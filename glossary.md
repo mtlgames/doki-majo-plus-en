@@ -137,7 +137,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | あやメイド | Maid Ayame | | role pun nameplate | |
 | あぶら | Abura | | addressed as Abura-san | |
 | ？？？ | ??? | | unknown speaker | |
-| 声 | Voice | | speaker label | |
+| =声 | Voice | | The = prefix matches a whole entry only. Translate 声をかける as talk to someone or say hi. | |
 | 女の声 | Woman's Voice | | speaker label | |
 | みんな | Everyone | | speaker label | |
 | 少女 | Girl | | | |
@@ -241,6 +241,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 神社境内 | Shrine Grounds | | | |
 | 神社 | Shrine | | | |
 | 商店街 | Shopping Street | | | |
+| 住宅街 | Residential Area | | map banner | |
 | 路地裏 | Alley | | | |
 | オフィス街 | Office District | | | |
 | 喫茶店 | Cafe | | | |
@@ -319,7 +320,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 神判 | Divine Judgment | | Lulu's rite/game, distinct from 魔女神判 Witch Judgment | |
 | オカ研 | Occult Club | | | |
 | 天使長 | Chief Angel | | | |
-| エンゼ | Enze | | angel currency | |
+| エンゼ | Enze / golden Ange... | | Enze is angel currency. Use the alternative only for the interrupted line below. | |
+| 金のエンゼ… | golden Ange... | | Lulu cuts off "golden Angel" before correcting herself to 100% | |
 | 巫女 | Miko | | | |
 | ゲーム戦士 | Game Warrior | | | |
 | ナニメダル | Nani Medal | | | |
@@ -342,6 +344,21 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 大魔女 | Great Witch | | | |
 | トルカ | Tolka | | | |
 | ピポッドハンマー | Pippod Hammer | | pun name, provisional | |
+| ミノモン | Minomon | | Monster of Midday | |
+| 女体冒険家 | Explorer of the Female Form | | Lulu's self-appointed title | |
+| ジャンプ | Jump | | Navigator Angel technique | |
+| たかせやなりん | Takaseyanarin | | picture book author | |
+| すずむし７３ | Suzumushi 73 | | song credit | |
+| 腕輪 | bracelet | | | |
+| ネオジオ仮面 | Neo Geo Mask | | | |
+| ゲーマント | Game Cape | | | |
+| マジックシェルター | Magic Shelter | | | |
+| マジックミサイル | Magic Missile | | | |
+| エンゼル感知器 | Angel Scanner | | | |
+| エンゼル感 | Angel Scan | | short form | |
+| ナニマガ | NaniMag | | | |
+| ナニコンゲームマガジン | Nanicon Game Magazine | | | |
+| ニセテク | Bogus Tricks | | fake game cheats | |
 | エンゼル３分カメラ | Angel 3-Minute Camera | | | |
 | オカルト委員長 | Occult Class Rep | | | |
 | 覚醒ゲージ | Awakening Gauge | | battle tutorial | |

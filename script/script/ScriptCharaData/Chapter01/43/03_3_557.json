@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 16,
    "jp": "ブランコがある。",
-   "en": "",
+   "en": "There's a swing here.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 30,
    "length": 40,
    "jp": "オレは重量オーバーで{br}乗れそうにないな。",
-   "en": "",
+   "en": "Guess I'm over the weight limit.{br}No ride for me.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

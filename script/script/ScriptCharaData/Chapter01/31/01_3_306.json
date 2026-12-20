@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 28,
    "jp": "逆パンダが窓枠に座っている。",
-   "en": "",
+   "en": "A Reverse Panda is sitting on{br}the windowsill.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 42,
    "length": 30,
    "jp": "よくそんなところに座れるな…。",
-   "en": "",
+   "en": "How can you sit up there...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -124,6 +124,28 @@ def test_map_cells_round_trip_and_keep_nontext_objects():
             bank.insert(i, original)
 
 
+def test_area_banners_preserve_backdrops_and_cover_japanese():
+    files = _files()
+    outputs = gfx.build_g8(gfx.read_tsv("g8"), files)
+    assert len(outputs) == 9
+    for src, name, edited in outputs:
+        info = gfx.parse_ncgr(files.read(src))
+        palette = gfx.parse_nclr(files.read(src[:-4] + "NCLR"))
+        original = gfx.indices_to_image(256, 192, 8, False, info["pixels"], palette)
+        assert original.getpalette() == edited.getpalette()
+        placeholder = name == "AreaBg00_06_00_s.png"
+        box = (0, 70, 256, 118) if placeholder else (28, 70, 228, 111)
+        restored = edited.copy()
+        restored.paste(original.crop(box), box)
+        assert restored.tobytes() == original.tobytes()
+        if not placeholder:
+            # The original pink outlines are unique to the Japanese lettering.
+            pink = {i for i, (r, g, b) in enumerate(palette) if r >= 240 and g < 190 and b > 200}
+            points = [i for i, c in enumerate(original.tobytes()) if c in pink]
+            assert points
+            assert all(abs(i % 256 - 127.5) + abs(i // 256 - 90) // 2 < 81 for i in points)
+
+
 def test_g3_manifest_and_outputs_fit():
     files = _files()
     tsv = gfx.read_tsv("g3")
