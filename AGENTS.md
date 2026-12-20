@@ -6,7 +6,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/dokimajo_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dokimajo_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dokimajo_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dokimajo_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1100 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Debug QA: `python -X utf8 tools/debug/check_debug.py` (regenerates all 62 scene states in `work/states/`, boot-checks edited `.dsv` saves via `tools/debug/save.py`, verifies `tools/debug/view_strings.py`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

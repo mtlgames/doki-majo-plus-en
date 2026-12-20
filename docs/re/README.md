@@ -16,3 +16,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | Shift-JIS encoding, all 3,104 script files & 210 opcodes, all 11 non-script `.dat` tables, ARM9 `.rodata` strings, `0x1B` control codes, buffer limits | verified |
 | [font.md](font.md) | `_Data/font/font.NFTR` (12×11 1bpp, native ASCII CMAP/CWDH), live `DrawText`/`NNS_G2dTextCanvas` pipeline, Phase 5 typewriter hook plan | verified |
 | [graphics.md](graphics.md) | Complete NitroFS 2D graphics-text survey (34 translatable groups + confirmed English/keep-JP assets, split NCGR note) | verified (Event/Normal BG CGs sampled) |
+| [debug_engine.md](debug_engine.md) | 34 `CProc` IDs & `0x02062960` dispatcher, `g_GameData` (`0x0217E550`), Battle HP cheat, `CScriptMsg` string-viewer hook, save layout pointer | verified |
