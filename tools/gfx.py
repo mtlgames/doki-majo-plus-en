@@ -441,7 +441,7 @@ def cmd_build(groups):
             p = outdir / name
             im.save(p)
             manifest.append(f"{src}\t{name}")
-        (outdir / "manifest.tsv").write_text("\n".join(manifest) + "\n", encoding="utf-8")
+        (outdir / "manifest.tsv").write_text("\n".join(manifest) + "\n", encoding="utf-8", newline="\n")
         print(f"{g}: wrote {len(outputs)} image(s) to {outdir.relative_to(ROOT)}")
 
 
