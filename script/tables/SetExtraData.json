@@ -55,7 +55,7 @@
    "offset": 112,
    "length": 20,
    "jp": "お部屋にお邪魔します",
-   "en": "Excuse Me for Intruding",
+   "en": "Visiting Your Room",
    "max": 255,
    "box": "extra_title",
    "speaker": "",

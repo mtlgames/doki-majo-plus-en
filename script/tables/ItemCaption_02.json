@@ -7,7 +7,7 @@
    "offset": 12,
    "length": 84,
    "jp": "{c_def}スターラディッシュのカセット{br}{nl}レアなスターラディッシュの{nl}ゴールデンカセットだ！！",
-   "en": "{c_def}Star Radish Cassette{br}{nl}A rare Star Radish{nl}golden cassette!!",
+   "en": "{c_def}Star Radish Cartridge{br}{nl}A rare Star Radish{nl}gold cartridge!!",
    "max": 65535,
    "box": "item_caption",
    "speaker": "",

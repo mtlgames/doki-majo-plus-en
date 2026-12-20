@@ -11,7 +11,8 @@ controller against the brief; per-batch reviewer pass pending). Match these devi
 | Maria (マリア) | sharp, brisk: direct accusations, challenges (〜よね/断言口調) | clipped challenges, "I'll say it straight out!" directness, no softening |
 | Archangel (大天使) | calm formal politeness, giggles/coughs, soft-spoken menace | unhurried formal English, gentle pacing ("Ten years, twenty years..."), menace by calm |
 | Kiara (きあら) | quiet devotion, ellipses, reverent address (まほ様…) | hushed reverent English, short breathy lines, title address kept |
-| Renge / Ayame / Yuma / Merry / Eve / Noel | <fill per character from their first chapter files; record sex from descriptions, not speech style> | <fill> |
+| Yuma (ゆーま) | MALE (ボク/オレ, 狼男 nickname); Akuji-panic gag partner (オレはノーマルだ！) | boyish casual English, never she/her; keep the straight/normal panic joke at full strength |
+| Renge / Ayame / Merry / Eve / Noel | <fill per character from their first chapter files; record sex from descriptions, not speech style> | <fill> |
 | Librarian (司書) | <fill> | <fill> |
 | Narration / labels (ナレーション, 声, 効果音) | plain exposition; SFX lines are sounds, not speech | plain narration; SFX as *word!* with asterisks |
 

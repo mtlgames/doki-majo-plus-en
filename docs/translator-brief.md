@@ -58,8 +58,29 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
 - Tables wave: pose labels stay short and parallel (普通 Normal, 笑顔 Smile, 超笑顔 Big Smile, 怒り Angry,
   超怒り Very Angry, 水着 Swimsuit:..., ﾒｲﾄﾞ: Maid:...); voice titles pattern-match (魔法バトル01 ->
   Magic Battle 01, 会話01 -> Conversation 01); speaker_name/chara_name rows use the glossary name exactly.
-- Known traps: curly quotes and any non-ASCII are unencodable; the speaker column is JP context, not output;
-  `{br}` inside item_caption is NOT a line break (use `{nl}`); a stub last line fails the check.
+- Known traps (from pilot/wave-0 reviews - do not repeat):
+  - Curly quotes and any non-ASCII are unencodable; the speaker column is JP context, not output;
+    `{br}` inside item_caption is NOT a line break (use `{nl}`); a stub last line fails the check.
+  - ARM9 `{nl}`/`%s` fragments render concatenated with neighbouring strings: write fragments that
+    read as one sentence when joined ("Against %s:" + "Shall we fight--?", "Visit %s:" + "Head on
+    over?"), never "%s &" for JP と or "To %s" for に. Progress strings (Loading/Saving/Initializing)
+    take NO baked "...": the dots are separate animated strings.
+  - Blank-speaker lines: check the entry `notes` in script/*.json (`wflag`, `speaker_id`) - wflag=1
+    lines with casual masculine endings are Akuji even between Maho/Lulu lines; wflag=3 is Maho.
+  - Name order D1 applies inside dialogue too: 夏南（かなん）…きあら -> "Kiara... Kanan...", never
+    surname-first. Read furigana in JP (（かなん）) before romanising a surname.
+  - Reply polarity: いいよ can be a casual refusal ("Nah, don't bother") - check the previous line.
+  - Echo callbacks must reuse the exact words said earlier ("'I knew it'?" after "I knew it.").
+  - SFX/onomatopoeia lines take asterisks: *Beep, beep, beep...*, *Squeeze...* (glossary ruling).
+  - Lulu's drawl is `--` with no trailing `.`/`,` after it (`--!`, `--?` fine); Akuji never drawls.
+  - Yuma Mochizuki is male: never she/her for 望月ゆーま (Sweet DicData categories are pronoun-free:
+    "Let My Feelings Reach You!", "Words I Want to Say").
+  - False friends: カセット in Famicom context = cartridge; ノーマル (オレはノーマルだ！) = "I'm straight!";
+    1６連射 = "16 shots a second"; 勉強ができる = "good at studying"; ぱふぱふ = "Give me a puff-puff!";
+    にぎってくれ！ (objectless) = "Give it a squeeze!".
+  - Pose labels use the glossary conventions exactly (微笑 Small Smile, 不安 Worried, 呆れ Exasperated)
+    and the no-space colon form (Swimsuit:Small Smile) everywhere - no drift between characters.
+  - ちょい悪 reads "a slightly-bad guy" (about a person), never "a slightly-bad breakfast" (spoiled food).
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and

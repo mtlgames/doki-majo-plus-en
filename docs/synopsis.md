@@ -18,9 +18,12 @@ chapters (chapter title cards 1-9), with extra episodes in Extra Mode.
 - 西村アクジ Akuji Nishimura - protagonist, first-person オレ in narration; rough, exasperated teen voice.
 - 天使ルル Angel Lulu (ルル様) - the angel who contracts Akuji; prim, formal, drawling ですよー endings.
 - 赤井まほ Maho Akai, 安倍マリア Maria Abe, 小田れんげ Renge Oda, 御堂あやめ Ayame Mido,
-  望月ゆーま Yuma Mochizuki, 綿引メリー Merry Watabiki, 聖夜イブ Eve Seiya (the girls' teacher,
-  イブ先生), 聖夜ノエル Noel Seiya, 夏南きあら Kiara Kanami - the heroine/witch-candidate cast
+  綿引メリー Merry Watabiki, 聖夜イブ Eve Seiya (the girls' teacher, イブ先生),
+  聖夜ノエル Noel Seiya, 夏南きあら Kiara Kanan - the heroine/witch-candidate cast
   (Book/CharaList order 2-10). Sweet Chara00-09 map to this order plus the Librarian.
+- 望月ゆーま Yuma Mochizuki - MALE (ボク/オレ speech, 狼男 "werewolf" nickname), in the same
+  CharaList order (6) between Ayame and Merry; Sweet Chara04 is his. Never she/her (reviewer-verified
+  from script evidence); Akuji's panic gag about liking him grounds オレはノーマルだ！ -> "I'm straight!".
 - 司書 the Librarian - title character of the Sweet dictionary/book scenes (司書さん).
 - 黒アクジ / 白アクジ / 小アクジ Black/White/Little Akuji, 悪魔クロ Demon Kuro, 神洲セイジ Seiji,
   マシーナ Mashina, お面 Mask - story cast whose roles/sex must be read from their script files before

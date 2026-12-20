@@ -46,7 +46,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | れんげ | Renge | | | |
 | 御堂あやめ | Ayame Mido | | | |
 | あやめ | Ayame | | | |
-| 望月ゆーま | Yuma Mochizuki | | | Yuuma |
+| 望月ゆーま | Yuma Mochizuki | | male (ボク/オレ speech; reviewer-verified) - never she/her | Yuuma |
 | ゆーま | Yuma | | | Yuuma |
 | 綿引メリー | Merry Watabiki | | | Mary |
 | メリー | Merry | | | Mary |
@@ -54,7 +54,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | イブ | Eve | | | |
 | 聖夜ノエル | Noel Seiya | | | |
 | ノエル | Noel | | | |
-| 夏南きあら | Kiara Kanami | | | |
+| 夏南きあら | Kiara Kanan | | surname reading かなん confirmed by furigana in script (Chapter01 0D3F) | Kanami |
 | きあら | Kiara | | | |
 | 司書 | Librarian | | title, not a personal name | |
 | 代千ちよ | Chiyo Daichisen | | surname reading provisional | |
@@ -75,7 +75,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | なみ＆なぎ | Nami & Nagi | | twin pair nameplate | |
 | 渚烈火 | Rekka Nagisa | | surname reading provisional | |
 | 理澄ねおん | Neon Risu | | surname reading provisional | |
-| 桜ひめき | Himaki Sakura | | given-name reading provisional | |
+| 桜ひめき | Himeki Sakura | | kana ひめき read literally (reviewer correction) | Himaki |
 | 聖花ころん | Koron Seika | | surname reading provisional | |
 | 羽織くれは | Kureha Haori | | surname reading provisional | |
 | 山田喜一郎 | Kiichiro Yamada | | | |
