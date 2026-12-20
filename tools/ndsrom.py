@@ -6,7 +6,9 @@ byte-exact against a retail dump; save() undoes it:
   - it trims the image to the used size, a cart is 0xFF-padded to its full size;
   - it zero-pads the last file to 0x20 and rounds header 0x80 (used size) up, where a retail ROM with no
     signature (0xFF there) ends at the last file's unaligned end. Header 0x80 and its CRC must still follow an
-    edit (trimmers cut at 0x80), so they are recomputed, not copied.
+    edit (trimmers cut at 0x80), so they are recomputed, not copied;
+  - zero-length files share a FAT offset (start == end) and ndspy loses them in its sortedFileIds
+    duplicate-key map, so it appends them at the end of the image. Their original FAT entry is kept.
 """
 import struct
 import sys
@@ -18,10 +20,16 @@ from ndspy import _common
 def save(rom, orig):
 	out = bytearray(rom.save())
 	out[0x1000:0x1004] = orig[0x1000:0x1004]
+	fat, size = struct.unpack_from("<II", out, 0x48)
+	fat_o = struct.unpack_from("<I", orig, 0x48)[0]
+	for i in range(size // 8):
+		o_start, o_end = struct.unpack_from("<II", orig, fat_o + 8 * i)
+		n_start, n_end = struct.unpack_from("<II", out, fat + 8 * i)
+		if o_start == o_end and n_start == n_end:  # still empty: keep the retail entry
+			out[fat + 8 * i:fat + 8 * i + 8] = orig[fat_o + 8 * i:fat_o + 8 * i + 8]
 	used = struct.unpack_from("<I", orig, 0x80)[0]
 	if set(orig[used:used + 0x88]) <= {0xFF}:  # no signature: shortcut, a signed (download play) ROM keeps ndspy's layout
-		fat, size = struct.unpack_from("<II", out, 0x48)
-		end = max(struct.unpack_from("<%dI" % (size // 4), out, fat)[1::2], default=used)
+		end = max(struct.unpack_from("<II", out, fat + 8 * i)[1] for i in range(size // 8)) if size else used
 		del out[end:]
 		struct.pack_into("<I", out, 0x80, end)
 		struct.pack_into("<H", out, 0x15E, _common.crc16(out[:0x15E]))

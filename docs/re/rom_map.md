@@ -24,15 +24,12 @@ Addresses are for `rom/Doki Majo Plus (Japan).nds` (SHA-1 in `rom.sha1`).
   - **Scripts, data tables, fonts, and 2D graphics are all uncompressed** loose NitroFS files (`.dat`, `.NFTR`, `.NCGR`, `.NCBR`, `.NCLR`, `.NSCR`, `.NCER`, `.NANR`, `.fmf`, `.bin`, `.txt`).
   - Only audio uses compressed formats: CRI ADX (`.adx`, 34 files, 97.03 MiB), CRI AHX (`.ahx`, 1,533 files, 54.95 MiB), and Nitro SDAT (`_Data/Sound/sound_data.sdat`, 1.58 MiB).
 
-## Identity Rebuild Note (for Phase 3)
-- **Verified (byte diff of `ndsrom.save()` vs original ROM):**
-  - `tools/ndsrom.py` currently differs from the original dump at only 6 tiny spans:
-    - `0x80..0x82` (`used_rom_size`: `0x0EE99628` vs `0x0EE99800`) and `0x15E..0x160` (header CRC16).
-    - `0x1E3151..0x1E3158` and `0x1E3181..0x1E3188` inside FAT (`0x1E2600..0x1FB4A0`).
-  - **Root cause:** Two **zero-byte files** exist in NitroFS:
-    - `fileID=362`: `_Data/ASRData/Lang/JPLarge/phn.bin` (0 bytes, original FAT offset `0x09C2D2xx`)
-    - `fileID=368`: `_Data/ASRData/Lang/JPSmall/phn.bin` (0 bytes, original FAT offset `0x09C3E6xx`)
-  - `ndspy` places empty files at the end of the image (`0x0EE99800`), bumping `used_rom_size` and changing those two FAT entries. Preserving original offsets for 0-byte files in Phase 3 will make the identity build 100% byte-identical.
+## Identity Rebuild Note (Phase 3, done)
+- **Verified (pytest `tests/test_identity.py`):** `tools/ndsrom.py` save restores the original FAT entries of still-empty files and sets `used_rom_size` (`0x80`) to the last file end. Rebuilding with no edits gives a byte-identical `build/dokimajo_en.nds`.
+  - **Root cause (fixed):** Two **zero-byte files** exist in NitroFS:
+    - `fileID=362`: `_Data/ASRData/Lang/JPLarge/phn.bin` (0 bytes, original FAT offset `0x09C2D200`)
+    - `fileID=368`: `_Data/ASRData/Lang/JPSmall/phn.bin` (0 bytes, original FAT offset `0x09C3E600`)
+  - `ndspy` appends empty files at the end of the image (`0x0EE99800`) because its `offset2Id` map drops duplicate start offsets, bumping `used_rom_size` and changing those two FAT entries.
 
 ## ARM9 Memory Map and Free Space
 - **Verified (`moduleParams` at `0x02000BA0` + xref scan):**
