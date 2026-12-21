@@ -65,9 +65,9 @@ def make_dialogue_tsv(out_tsv, rom_path, ids):
                 raise ValueError(f"{key} is not translated dialogue")
             if raw != table.encode(entry["en"]):
                 raise ValueError(f"{key} differs from the build, rebuild before QA")
-            speaker = span.get("speaker_id", 255)
+            speaker = span["window_flag"] - 1
             name = names[cmd] if span.get("has_custom_name") else ""
-            rows[key] = f"{key}\t{speaker if speaker < 103 else -1}\t{raw.hex()}\t{name}\n"
+            rows[key] = f"{key}\t{speaker}\t{raw.hex()}\t{name}\t{span['speaker_id']}\n"
     if wanted - rows.keys():
         raise ValueError(f"missing dialogue: {sorted(wanted - rows.keys())}")
     out_tsv.write_text("".join(rows[key] for key in ids), encoding="utf8", newline="\n")

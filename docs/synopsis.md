@@ -137,7 +137,14 @@ group cheers her on, echo the promise Akuji made in the prologue.
 
 ## Chapter 9
 scripts: script/Logue/Chapter09/*.json script/ScriptSceneData/Chapter09/**/*.json script/ScriptCharaData/Chapter09/**/*.json
-Finale scripts live under ScriptCharaData/Chapter09 (no Logue/SceneData Chapter09 dirs exist);
-ScriptSceneData/Chapter08 is placed with Chapter 8 above - verify against the warp scene list
-(tools/debug/scenes.tsv) and move the glob if the story pass shows it belongs here.
-<fill from script>
+These are separate Extra Episodes and a manual. The beach finale and alternate endings
+are in Chapter08, including its 99 directory. The fourth metadata byte in SetExtraData
+selects a Chapter09 directory (hex 0D means directory 13). No Logue or SceneData files
+exist for Chapter09. The stories need not follow one another chronologically.
+
+The giant tuna can party is in 00. Lulu's alternative match-seller stories in 02 share
+an opening and diverge according to the chosen character. Princess Sakura and the peaches
+in 03 form a story within a story. Chiyo's answers in 04 depend on deliberate mishearings.
+Directories 05 and 07 contain the panda game and the school mysteries. In 08 the cast take
+on different little-sister roles. Directory 14 has alternate responses and 50 contains
+page controls for the manual.

@@ -85,6 +85,12 @@ def test_scripts_roundtrip_and_coverage(env):
     speaker_names = extract.parse_chara_names(rom, fmap, tbl)
     script_docs = extract.extract_scripts(rom, fmap, tbl, speaker_names)
     assert len(script_docs) == 3104
+    # These nameplates differ from the second header byte. Custom names take precedence.
+    speakers = {e["id"]: e["speaker"] for _, entries in script_docs for e in entries if e.get("speaker")}
+    assert speakers["s:ScriptCharaData/Chapter09/08/00_0_000:2BF0"] == "夏南きあら"
+    assert speakers["s:ScriptCharaData/Chapter09/15/00_0_000:051A"] == "紫仔ゆかり"
+    assert speakers["s:ScriptCharaData/Chapter04/23/01_2_000:0B58"] == "小田れんげ"
+    assert speakers["s:ScriptCharaData/Chapter09/17/00_0_000:012D"] == "？？？"
     kinds = {}
     total_spans = 0
     for path, entries in script_docs:

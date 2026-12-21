@@ -556,7 +556,7 @@
    "en": "Renge, do the Oda family proud.{br}Master your studies, cooking,{br}sewing and manners. Be a fine wife.",
    "max": 255,
    "box": "script_msg",
-   "speaker": "安倍マリア",
+   "speaker": "小田れんげ",
    "status": "done",
    "notes": "sub=None cmd=187 wflag=5 speaker_id=3",
    "kind": "msg"

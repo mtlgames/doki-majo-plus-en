@@ -677,3 +677,99 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] `s:ScriptCharaData/Chapter08/99/00_0_021:0E3E` - 「ア・ク・ジ・セ・ン・パ・イ♪」 - The final affectionate name and honorific lose their connecting hyphen. -
 - [ ] `s:ScriptCharaData/Chapter08/99/00_0_022:0684` - 「真剣に好きだと伝える日」 - “Tell her in earnest” sounds unusually formal for Akuji's internal voice. -
 - [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:02DF` - 「大変です～！きてください～！」 - Both of Maho's drawn-out, polite cries become short commands. -
+
+## Batch reviews w16a, w16b, w16c
+
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:0BC2` - 「あたしではさすがにどうにもできないな」 “I'm afraid even I can't” makes Ayame unnecessarily genteel. - “H-hmm... I get the gist of it. But even I can't do anything about this...”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:10FD` - 「かなり丈夫に作られてるようで」 “Very sturdily made” sounds stiff for Yuma. - “Let's see... It's built pretty tough. I might have trouble with this one.”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:2279` - 「これでも上手なのよ？」 Eve's teasing question becomes a flat declaration. - “I'm actually rather good at this, you know?”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:2684` - 「くすっ」 “Tee hee” sounds unusually girlish for the Librarian's restrained amusement. - “Heh. Well, if you insist. Very well. Watch from over there.”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:29B9` - 「発想の転換でちよ」 “Think different” reads like an advertising slogan. - “Try a new approach with Chiyo”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:29F4` - 「発想の転換でちよちゃんだ！」 Same awkward phrasing in the corresponding dialogue. - “Okay, time for a new approach. Let's try Chiyo-chan!”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:3101` - 「その手にもった、あやしいキノコを持って、帰れ」 “Take those shady-looking mushrooms in your hands” sounds like an instruction to pick them up. She's already holding them. - “Go home. Take those suspicious-looking mushrooms you're holding and go home. Now.”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:3721` - 「こいつに頼んでどうにかなるか」 “Asking her's gonna” is visually awkward. - “No clue if she'll be any help, but... Let's call Renge.”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:3BDA` - 「くすっ。そういうこと」 Noel's confident little chuckle becomes a girlish “Tee hee.” - “Heh. I see. With my powers, that's a simple matter.”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:3CC9` - 「くすっ。どうかしら？」 Same overly cute laugh for Noel. - “Heh. Well? How's that?”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:403E` - 「くすっ。そういうことなら」 Same register issue as Noel prepares to demonstrate her authority. - “Heh. In that case, shall I show you the power of a Seraph?”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:444C` - 「アイヤー。それは無理アル」 “Impossible, no” is awkward even within the Shop Clerk's established speech pattern. - “Aiyah! No can do! Probably somewhere in the Indian Ocean by now, yes?”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:4928` - 「ゲイドに住んでいるイオス星人の棺」 The repeated “of” constructions make Minami's explanation cumbersome. - “This coffin belongs to the Iosians, who live on {c_p6}Geid{c_def}, a star in Eridanus 200,000 light-years away.”
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:4C4F` - 「マジックミサイル～～！」 Maho's prolonged spell call loses its drawn-out delivery. - “Magic Missile--!!”
+- [ ] `s:ScriptCharaData/Chapter09/01/00_0_000:0835` - 「色々と手間取っちゃって」 The interruption after “getti” looks like an accidental truncation. - `{c_p1}"Sorry, Lulu-chin. It's been ages since I wore a yukata, so it took me a while to get it on{icon1}{icon2} Eek!?"`
+- [ ] `s:ScriptCharaData/Chapter09/01/00_0_000:1791` - 「これは愚民の趣味なのですか？」 “Is this your taste” sounds translated and weakens Lulu's insinuation. - `{c_p1}{br}"...By the way, Servant. Is this what you're into, you foolish commoner?"`
+- [ ] `s:ScriptCharaData/Chapter09/01/00_0_000:1958` - 「あきれ果てていると」 Akuji is thoroughly exasperated. “Losing all hope” introduces a different emotional reaction. - `{c_p1}{br}That's a bit more than careless... Just as I was getting thoroughly fed up, I heard something completely out of place.`
+- [ ] `s:ScriptCharaData/Chapter09/01/00_0_000:19DA` - 「早く花火をやるのですよー」「見えないのですよー」 Both of Renge's drawn-out complaints become ordinary exclamations. - `{c_p1}"Unii! Hurry up and set off the fireworks alreaaady! It's too dark to see my Neo Geo Pocket screen!"`
+- [ ] `s:ScriptCharaData/Chapter09/01/00_0_000:255F` - 「画面が見えないのですよー」 Preserve the whining delivery of Renge's repeated complaint. - `{c_p1}"Unii... I still can't see the screeeen!"`
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_000:01ED` - 「忘れるなよ！！」 Lulu has apparently already forgotten. “Don't forget!!” sounds like a prospective reminder. - “How could you forget!?”
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_001:02F7` - 「揃って年を越せない」 The emphasis on the family making it through New Year's together is lost. - “The girl's family was so poor that unless she sold them all, they couldn't see in the new year together.”
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_001:0AF1` - 「これを使っちゃったら…もう…」 The translation moves the negative verb into Maho's dialogue, leaving the narrator's following entry awkwardly stranded. - “If I use these... then...”
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_001:0B23` - 「家には帰れない…」 The narrator's standalone “Go home...” can sound imperative after the speaker change. Restore the complete thought here. - “She could never go home... As the girl hesitated at the thought{icon1}{icon0}”
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_001:0BF2` - 「ううん、そんなことよりも…！」 “No, more importantly” sounds analytical for a frightened girl discovering a freezing kitten. - “...A kitty...? What are you doing out here...? ...Oh, never mind that...!”
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_002:082F` - 「この世の不思議なものたち」 “All you mysterious things of the world” is a cumbersome literal rendering of Maria's dramatic challenge. - “Hehehehehe. Mysteries of the world{icon1}{icon0}”
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_004:0DDA` - 「ルルカル」 - “Lurukaru” inconsistently romanizes Lulu's name within her incantation.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_004:0F69` - 「接客術」 - “Customer service tips” has unnecessary capitalization, and the millionaire boast becomes a guarantee.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_004:1005` - 「って、違います！！」 - “Wait, wrong!!” sounds mechanically translated.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_004:10B1`, `s:ScriptCharaData/Chapter09/02/00_0_004:10D2`, `s:ScriptCharaData/Chapter09/02/00_0_004:11E6`, `s:ScriptCharaData/Chapter09/02/00_0_004:1216` - 「客」 - Capitalized “Customer” is appropriate for a speaker label but conspicuous as an ordinary noun in dialogue.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_004:1356` - 「口調が戻っている」 - “Slipping back into your old speech” is awkward.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_005:00BA` - 「手取り足取り腰取り」 - The literal sequence of prepositions makes Lulu's escalation sound cumbersome.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_006:01AA` - 「いや、普通はいないだろ」 - Akuji questions the existence of such a girl in the stock fairy-tale opening. “That's not exactly normal” weakens his sarcastic interruption.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_006:0609` - 「僕ちん」 - The speaker's affected, childish self-reference disappears, although the recurring “y'know” survives.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_008:03FE` - 「……………ふぅ。」 - Nine consecutive periods are inconsistent with the punctuation convention elsewhere.
+- [ ] `s:ScriptCharaData/Chapter09/02/00_0_008:04D9`, `s:ScriptCharaData/Chapter09/02/00_0_008:0531` - 「少女」 - Capitalized “Girl” is especially distracting in Kiara's direct dialogue.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:02FF` - 「すももはサクラ属なんですよ！」 - English readers may miss the connection between Sakura and cherry, leaving the deliberately irrelevant plum explanation harder to follow.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:0F9E` - 「ば、化け物だぁぁぁぁぁ！！」 - Citizen B's prolonged scream is reduced to an ordinary exclamation.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:2391`, `s:ScriptCharaData/Chapter09/03/00_0_002:23D9` - 「お腹の中とかなー」「とかなーとかなー！」 - “Say! Say!” makes Peach Green's echo sound like an unrelated interjection.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:3263` - 「あとで後悔するがいいわ！」 places the future emphasis on regretting the insult. The placement of “later” makes the English slightly awkward.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:33F7` - 「今日も私の糧となりなさ」 is an interrupted imperious command to become her food. “Tonight's meal shall be” loses the direct address and sounds like a menu announcement.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:492E` - 「なにをそんなに驚いているんだ？」 is Ayame's straightforward challenge. “What's startled you so?” sounds unnecessarily period-piece.
+- [ ] `s:ScriptCharaData/Chapter09/03/00_0_002:4AC8` - 「す、すまない！」 is a startled apology. “M-my apologies!” makes Ayame sound overly ceremonious in this exchange.
+- [ ] `s:ScriptCharaData/Chapter09/04/00_0_000:0293` - 「だめですよーーぉ！！！」 stretches a vowel in Chiyo's protest. “Peekinggg” stretches an awkward final consonant.
+- [ ] `s:ScriptCharaData/Chapter09/04/00_0_000:07B7` - 「ぎゅうどんよりオムライスが好き！」 means Chiyo prefers omelet rice to a beef bowl. “An omelet rice bowl” sounds slightly contrived for the pun.
+- [ ] `s:ScriptCharaData/Chapter09/05/00_0_000:0276` - 「なにに挑戦するのかまったくわからず」 questions what the game's supposed challenge actually was. “WHAT you were challenging” is a calque.
+- [ ] `s:ScriptCharaData/Chapter09/05/00_0_000:0915` - 「黒歴史としてなかったことにされた」 means everyone subsequently disowned the game as an embarrassing episode. “History everyone pretends never was” reads awkwardly.
+- [ ] `s:ScriptCharaData/Chapter09/06/00_0_000:08A0` - 「その強い想い」 refers to Ayame's determination to win the prize. “That big heart of yours” suggests generosity.
+- [ ] `s:ScriptCharaData/Chapter09/06/00_0_000:08F7` - 「想いが強くても金銭的な問題は解決できない」 continues the determination joke. “The biggest heart” carries the same ambiguity.
+
+## Batch reviews w17a, w17b, w17c
+
+- [ ] `s:ScriptCharaData/Chapter09/06/00_0_000:0FCD` - 礼といってはなんだが - “It's little enough by way of thanks” sounds unusually literary even for Ayame.
+- [ ] `s:ScriptCharaData/Chapter09/06/00_0_000:1BD1` - まほと一緒にぬいぐるみで遊んでこいよ - The consecutive “with the stuffed animals with Maho” is awkward.
+- [ ] `s:ScriptCharaData/Chapter09/07/00_0_000:07F7` - 何のことだかはさっぱりわからないけど - “I hadn't the faintest idea” sounds rather genteel for Akuji's internal narration.
+- [ ] `s:ScriptCharaData/Chapter09/07/00_0_000:0C10` - 部屋中心の４つ - “The four room-based ones” sounds mechanical and makes the inclusion of the Rooftop particularly awkward.
+- [ ] `s:ScriptCharaData/Chapter09/07/00_0_000:1CE7` - まほが…教えてあげましょうか？ - An explicit instance of Maho's characteristic third-person self-reference disappears.
+- [ ] `s:ScriptCharaData/Chapter09/07/00_0_000:3AB3` - そこは開けてはいけない場所だ - “There was one place I was never supposed to open” is awkward and weakens the connection to the location Akuji has just thought of.
+- [ ] `s:ScriptCharaData/Chapter09/07/00_0_000:5795` - 態度を見ればなんとなくわかる - The narration briefly switches from past to present amid surrounding past-tense thoughts.
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:0423` - よかったぁ！ - The delighted, drawn-out response becomes a comparatively restrained “What a relief!”
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:1090` - 楽しみに待ってますねぇ！ - Merry's sweet drawl disappears from this farewell.
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:14DE` - ボクはお兄さんの弟ですよ？忘れちゃったんですか？ - “Remember? Did you forget?” unnecessarily repeats the same question.
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:1B61` - せっかくのお客 - “Customer” is a common noun here and should be lowercase.
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:1E73` - 兄妹のよしみで２割増し - Explicitly identifying the pair as siblings would sharpen the reveal that the seller is affected too, especially since “Big Brother” is already her ordinary address.
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:213B` - 「冗談でした～」 carries Chiyo's teasing drawl. - “Hee hee, just kiiidding!”
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:236C` - 「帰って寝る」 explicitly mentions going home to sleep, foreshadowing the dream reveal. “Call it a day” is less specific. - “Well, guess I'll head home and hit the sack.”
+- [ ] `s:ScriptCharaData/Chapter09/08/00_0_000:283D` - 「本気でお前に付き合ってやらなきゃ失礼だな」 expresses Akuji's renewed determination. “Doing you a disservice” sounds overly formal for him. - “Then I'd better give you everything I've got!! I owe you that much!”
+- [ ] `s:ScriptCharaData/Chapter09/09/00_0_000:00F2` - 「ドラマの登場人物の口調」 explains Lulu's imitation. The English stacks too many clauses before “speaks.” - “Lulu-sama is hooked on a new drama! This is how one of the characters speaks!”
+- [ ] `s:ScriptCharaData/Chapter09/09/00_0_000:0854` - 「もう少し頑張ってみるかな…？」 is Akuji deliberating privately. “Wanna give it another shot?” sounds directed at someone else. - “Well... should I give it another shot...?”
+- [ ] `s:ScriptCharaData/Chapter09/09/00_0_000:1AA5` - 「ちょい悪であるオレのポリシー」 refers to Akuji's personal code. “My policy as a slightly bad guy” reads like a calque. - “Yeah, a slightly bad guy's gotta have a code.”
+- [ ] `s:ScriptCharaData/Chapter09/13/00_0_000:011E` - 「これだからお前は…」 trails off in disapproval. “This is why I can't stand you” adds an explicit declaration of dislike. - “Spoiling Maho-sama's fun like that... Honestly, you...”
+- [ ] `s:ScriptCharaData/Chapter09/13/00_0_000:08CB` - 「しっかりぬらないと」 concerns the sunscreen Maho herself is applying. “You have to rub it in” risks assigning the action to Kiara. - “Maho has to rub it in properly or you'll get a funny tan!”
+- [ ] `s:ScriptCharaData/Chapter09/14/00_0_002:06AB` - 「だ…ダメですか…？」 is a timid request for reassurance. “C-Can't you...?” sounds more insistent. - “Um... Please... hold me tight... W-Would that be okay...?”
+- [ ] `s:ScriptCharaData/Chapter09/14/00_0_004:0287` - 「もっと僕を見てください」 asks for more attention. “Look at me more” sounds literal. - “P-Please pay more attention to me... Why...? B-Because I want you all to myself...”
+- [ ] `s:ScriptCharaData/Chapter09/14/00_0_005:000C` - 「司書さんのはないのか」 means there is no recording of the Librarian. “Nothing of Librarian-san” is awkward. - “Wait, huh? No clip of Librarian-san...? That's a shame...”
+- [ ] `s:ScriptCharaData/Chapter09/14/00_0_009:001E` - 「キミ…？　どうしたんだ？」 is Ayame addressing someone she knows. “You there...” sounds like she's calling out to a stranger. -
+- [ ] `s:ScriptCharaData/Chapter09/14/00_0_012:0236` - 「おにいちゃん、だいすきー！」 is an exaggeratedly adorable declaration in Lulu's list of stock lines. Restore the elongated delivery. -
+- [ ] `s:ScriptCharaData/Chapter09/15/00_0_000:0661` - 「甘いもの苦手だったっけ？」 asks whether she's forgotten his general dislike of sweets. “Did you not like sweets?” sounds unnecessarily stiff. -
+- [ ] `s:ScriptCharaData/Chapter09/15/00_0_000:07B1` - 「期待しちゃうんだから」 is a playful warning that she's setting her expectations high. “I'm gonna have high hopes” reads awkwardly. -
+- [ ] `s:ScriptCharaData/Chapter09/15/00_0_000:0C23` - 「どこからまわる？」 asks where to start touring the park. “What should we take for a spin first?” is strained with the haunted house among the options. Preserve the setup for the Ferris wheel pun at `0E8B`. -
+- [ ] `s:ScriptCharaData/Chapter09/16/00_0_000:0EF2` - 「司書さんの名誉のために見なかったことにしておこう」 has Akuji deciding to protect her reputation. “For Librarian-san's reputation, I saw nothing” is a stiff construction. -
+- [ ] `s:ScriptCharaData/Chapter09/17/00_0_000:054C` - 「好きか嫌いかといえば」 is an evasive qualification. “If I had to pick between like and dislike” sounds translated. -
+- [ ] `s:ScriptCharaData/Chapter09/17/00_0_000:0BF1` - 「こんな姿ですけど、ボ、ボクじゃダメですか！」 is Yuma nervously offering himself as an alternative. “Even looking like this...” is an awkward opening. -
+- [ ] `s:ScriptCharaData/Chapter09/17/00_0_000:1AC5` - 「お前はお前だしどっちでもいいよ」 carries a casually reassuring sentiment. The separate “I don't care” risks sounding dismissive. -
+- [ ] `s:ScriptCharaData/Chapter09/19/00_0_002:0036` - 「危な」 is Akuji's startled reaction to narrowly dodging a book. “Look ou” sounds like a warning directed at someone else. -
+- [ ] s:ScriptCharaData/Chapter09/08/00_0_000:283D - Akuji resolves to give Renge his best - "I'd be doing you a disservice" sounds unusually formal during their arcade showdown. - "Then I owe it to you to go all out!!"
+- [ ] s:ScriptCharaData/Chapter09/03/00_0_002:157C - Peach Green echoes Peach Purple's sentence ending - "Right, right!" weakens Green's running habit of repeating the preceding speaker's exact words. - "Isn't it! Isn't it!"
+- [ ] s:ScriptCharaData/Chapter09/13/00_0_000:011E - Kiara reproaches Akuji for spoiling Maho's fun - "This is why I can't stand you" makes her unfinished complaint more openly hostile than the Japanese. - "Spoiling Maho-sama's fun like that...{br}That's the trouble with you..."
+- [ ] s:ScriptCharaData/Chapter09/02/00_0_001:0B23 - The girl hesitates because she cannot return home - The capitalized "Go home..." reads like an instruction. Complete her preceding unfinished thought across the narration break. - "...go home. The girl hesitated{br}at the thought. Just then{icon1}{icon0}"
+- [ ] s:ScriptCharaData/Chapter09/03/00_0_002:10D7 - Peach Orange delivers his characteristic exasperated remark - "What a pain" misses the introduction of his recurring "Good grief" catchphrase. - "Whew... Good grief."
+- [ ] s:ScriptCharaData/Chapter09/03/00_0_002:18C7 - Peach Green echoes Peach Purple again - "We are! We are!" conveys agreement but misses Purple's actual sentence ending and the repetition gag. - "Y'know! Y'know!"
+- [ ] s:ScriptCharaData/Chapter09/03/00_0_002:4D24 - Akuji recalls damaging Ayame's Princess Sakura book - "Curry bread" weakens the callback to his "special curry bun" at s:ScriptCharaData/Chapter09/03/00_0_000:06A3. - "But didn't my curry bun mess{br}up your Princess Sakura book?"
+- [ ] s:ScriptCharaData/Chapter09/08/00_0_000:1E73 - The Shop Clerk reveals that she considers herself Akuji's sister - "My big brother" could still sound like her customary form of address. Explicitly identifying herself as his sister would sharpen the delayed reveal. - "Buy now and as your little sister,{br}I'll let you off with just a 20% markup!"
+- [ ] s:ScriptCharaData/Chapter09/17/00_0_000:1AC5 - Akuji accepts Kiara regardless of her form - The closing "I don't care" sounds dismissive during her rare moment of vulnerability, immediately before she asks him to accompany her. - "Nah. Either one's fine by me.{br}You're still you."

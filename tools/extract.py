@@ -486,8 +486,10 @@ def extract_scripts(rom, fmap, tbl, speaker_names):
                 speaker = ""
                 if sp.get("has_custom_name"):
                     speaker = custom_by_cmd.get((sp.get("sub_id"), sp.get("cmd")), "")
-                elif spk_id != 0xFF and spk_id < len(speaker_names):
-                    speaker = speaker_names[spk_id]
+                elif spk_id != 0xFF and 0 < sp["window_flag"] <= len(speaker_names):
+                    # Keep the existing sparse speaker metadata for default (FF)
+                    # rows. The name in the box comes from the first byte.
+                    speaker = speaker_names[sp["window_flag"] - 1]
                 notes = f"sub={sp.get('sub_id')} cmd={sp.get('cmd')} wflag={sp.get('window_flag')} speaker_id={spk_id}"
                 e = _entry(eid, off, ln, jp, "script_msg", 255, speaker=speaker, notes=notes, kind=kind)
             elif kind == "choice":

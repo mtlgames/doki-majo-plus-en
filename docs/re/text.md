@@ -43,7 +43,8 @@ Addresses are for `rom/Doki Majo Plus (Japan).nds` (SHA-1 in `rom.sha1`).
     - **11 opcodes** have dynamic/branching `Load()` methods:
       - `0x02 CScriptIf` (`0x02059D00`): `3B` + recursive `CScriptIfBox` (`u8 cnt`, `(cnt-1)` ops if `cnt>1`, `cnt × (u8 type: 0→nested CScriptIfBox, 1→7B CScriptIfChild)`).
       - **`0x03 CScriptMsg`** (`0x0205FBB4`) — **62,956 entries** + **2,239 custom names**:
-        - `u8 window_flag`, `u8 speaker_id` (`0xFF` = none, else index into `CharaName.dat`), `u8 has_custom_name`.
+        - `u8 window_flag`, `u8 speaker_id` (usually `0xFF`), `u8 has_custom_name`.
+        - The displayed name comes from `CharaName.dat[window_flag - 1]` for nonzero flags unless a custom name overrides it. Preserve both header bytes. For example, Chapter09/08/00_0_000 at 2BF0 has bytes 77 and 0 (decimal) and shows Kiara Kanan. See [debug engine](debug_engine.md) and the captures in `work/qa/wave17/nameplates/`.
         - If `has_custom_name == 1`: `u8 name_len` + `name_len` bytes SJIS.
         - `u8 text_len` + `text_len` bytes SJIS. (**Max 255 bytes!**)
       - **`0x3A CScriptChoice`** (`0x020584B8`) — **3,253 choice strings**:

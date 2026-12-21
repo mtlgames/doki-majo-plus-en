@@ -527,6 +527,24 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 怒号層圏 | Victory Road | | | |
 | シャキシャキさん | Crunchy-san | | soda ice pop | |
 | ア・ク・ジ・ョ・さ・ま | A-ku-jo-sa-ma | | Kiara's pun on wicked lady | |
+| 男の娘 | girly boy | | Lulu's match-seller parody | |
+| 聖夜戦争 | Seiya War | | Christmas Eve and the sisters' surname | |
+| 桃ブルー | Peach Blue | | | |
+| 新説サクラ姫と８つの桃 | Princess Sakura and the Eight Peaches Retold / New Princess Sakura, 8 Peaches | | second form in the Extra Episode list | |
+| アクパンダ | Akupanda | | Akuji's Reverse Panda form | |
+| マッチ売りの…… | The Little Match... / The Match Seller... | | second form in the Extra Episode list | |
+| にーにー | Bro-Bro | | little sister nickname | |
+| にーたん | Bro-tan | | Renge's nickname for her brother | |
+| ファファ | Fafa | | | |
+| ウサシューズ１号２号 | Bunny Shoes No. 1 and No. 2 | | | |
+| クローディア＝リバルディア | Claudia Rivaldia | | | |
+| レンゲーム王国 | Kingdom of Rengame / Rengame | | Rengame when used in the princess's title | |
+| とき裸女 | Toki Majo Uncovered | | Mike's short title | |
+| ときどき裸女頻繁 | Toki Doki! Occasional Nudity, Frequent Judgment | | Mike's full title | |
+| ネコ助 | Nekosuke | | | |
+| ティンクル | Twinkle | | | |
+| ピュアちゃん | Pure-chan | | | |
+| 幼天使 | little Angel | | | |
 
 ## Decisions from earlier batches
 - b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.

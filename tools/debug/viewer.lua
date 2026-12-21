@@ -54,6 +54,7 @@ for line in io.lines(VIEW_FILE) do
         spk = tonumber(cols[2]) or -1,
         hex = cols[3],
         name_hex = (cols[4] and cols[4] ~= "") and cols[4] or nil,
+        extra = tonumber(cols[5]),
       }
     end
   end
@@ -114,6 +115,12 @@ L.on_exec(MSG_EXEC_PC, function()
     poke32(node + 0x18, 0)
   end
 
+  -- ID-based captures also carry the original two message header bytes.
+  -- The second byte does not select the displayed nameplate.
+  if cur_entry.extra then
+    poke(node + 0x14, spk + 1)
+    poke(node + 0x15, cur_entry.extra)
+  end
   L.log("TEXT " .. cur_entry.id)
   state = "typing"
   state_frames = 0

@@ -24,5 +24,9 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor (deferred to the polish pass)
 Each: `id - JP gist - problem - suggested EN`.
+When a severity has no findings, write only `None.` beneath its heading. The verdict tool
+counts every other line in that section as a finding. Put any explanation, including confirmation
+that earlier issues have been resolved, below the assessment.
 ### Assessment
-`ok` (no Critical/Important) | `issue` - one sentence why.
+Write `ok` (no Critical/Important) or `issue` on its own line, then give your reason and the
+number of entries read through END.
