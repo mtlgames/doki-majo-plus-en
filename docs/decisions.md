@@ -15,3 +15,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-20 | Existing saves / savestates | user's saves, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-20 | Review agent for independent reviews | this agent, another | antigravity:gemini-4-neon-high (set by the run harness; wins over any other setting). |
 | D9 | 2026-12-21 | Review agent for this run | Antigravity, Codex | The harness specifies Codex and overrides D8. Keep the existing Codex reviews of b036–b056. Future runs follow their harness setting. |
+| D10 | 2026-12-22 | Publish v1.0 | release only, release + make repo public, hold | Published the GitHub release v1.0 with `release/DokiMajoPlus_EN_v1.0.zip`, made `mtlgames/doki-majo-plus-en` public, and set the description to the real game title. Owner gave the go-ahead in chat. |
