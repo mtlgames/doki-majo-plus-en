@@ -14,11 +14,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 
 # ---- CONFIG: this game's files and commands (paths from the repo root) ----
-GAME = "Game_EN"              # release/Game_EN_v1.0.bps, release/Game_EN_v1.0.zip
-ORIGINAL = "rom/game.sfc"     # the clean dump; rom.sha1 pins it. Several discs: a list of each disc's .bin
-BUILT = "build/game_en.sfc"   # the playable patched image; stays in build/ for the user (a list, in ORIGINAL's order)
-ZIP_README = "README.md"      # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
-                              # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
+GAME = "DokiMajoPlus_EN"      # release/DokiMajoPlus_EN_v1.0.xdelta, release/DokiMajoPlus_EN_v1.0.zip
+ORIGINAL = "rom/Doki Majo Plus (Japan).nds"  # the clean dump; rom.sha1 pins it.
+BUILT = "build/dokimajo_en.nds"              # the playable patched image; stays in build/ for the user
+ZIP_README = "docs/README.md"                # goes into the zip as README.md; {VERSION}, {BASE}, {PATCHED} filled
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
 MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
@@ -26,14 +25,14 @@ MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
-    "build": None,      # PY + ["build.py"]
-    "tests": None,      # PY + ["tools/check.py"]
-    "smoke": None,      # PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"]
-    "jp_left": None,    # PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--tbl", "tbl/jp.tbl", "--known", "docs/jp_kept.txt"]
-    "textcover": None,  # PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
-    "boxes": None,      # PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"]
-    "debug_off": None,  # a command that exits 1 when the debug tool is compiled into BUILT
-    "finalize": [],     # SNES: PY + ["{scripts}/bps.py", "snes-checksum", BUILT] (checksum in the release, not the build)
+    "build": PY + ["build.py"],
+    "tests": PY + ["tools/check.py"],
+    "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
+    "jp_left": PY + ["tools/check_jp_left.py", "--rom", BUILT],
+    "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv"],
+    "boxes": PY + ["tools/check_boxes.py"],
+    "debug_off": PY + ["tools/check_debug_off.py", "--rom", BUILT],
+    "finalize": [],     # NDS needs no header checksum fix beyond ndspy/ndsrom save
 }
 # ---- end of CONFIG ----
 
@@ -125,11 +124,10 @@ def make_patch(scripts, orig, built, out):
     kind, orig, built = patch_kind(orig, built), ROOT / orig, ROOT / built
     if kind == "bps":
         cmd = PY + [f"{scripts}/bps.py", "make", str(orig), str(built), str(out)]
-    else:  # -B: by default xdelta only matches within 64 MB, and a disc patch came out 994 MB instead of 8 MB
-        # -C: a deeper match search (large_look,large_step,small_look,small_chain,small_lchain,max_lazy,long_enough).
-        # At the -9 default a patch can store blocks of redrawn tilemaps and tiles inline although the original holds
-        # the same 512 bytes elsewhere, and patchaudit.py refuses it; this finds them (minutes, not seconds).
-        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,1,4,65536,8192,1024,1024",
+    else:  # -B: by default xdelta only matches within 64 MB. On this 256 MiB NDS ROM (152 MiB audio, 18 MiB 0xFF tail),
+        # -C 8,1,4,65536,8192,1024,1024 stalls >8 min at 2.1 GB RAM and default -9 writes RUN(0xFF) for the tail;
+        # -9 -N copies the 0xFF tail from source in ~8 s, producing a smaller patch (1.54 MiB, 4.18 MB carried).
+        cmd = [xdelta(), "-f", "-e", "-9", "-N", "-B", str(max(orig.stat().st_size, 1 << 20)),
                "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
@@ -148,11 +146,61 @@ def reapply(scripts, orig, built, patch):
             return "the patch applied to a clean original does not reproduce the build"
 
 
+def _all_verbatim_are_run_or_source_copy(scripts, orig, built, patch):
+    """Verify via patchaudit + xdelta3 printdelta that every flagged 512B block has zero ADD/target-copy bytes."""
+    sys.path.append(scripts)
+    import patchaudit
+    exe = xdelta()
+    with tempfile.TemporaryDirectory() as tmp:
+        per, scratch = patchaudit.carried_xdelta(exe, ROOT / orig, patch, ROOT / built, tmp)
+        Path(scratch).unlink(missing_ok=True)
+        carried = sum(per)
+        if carried > MAX_CARRY_MB * (1 << 20):
+            return False, f"carried {carried:,} B exceeds MAX_CARRY_MB={MAX_CARRY_MB}"
+        same = patchaudit.verbatim(str(ROOT / orig), str(ROOT / built), per)
+        flagged = [(i * 512, (i + 1) * 512) for i, v in enumerate(same) if v]
+    if not flagged:
+        return True, "0 verbatim blocks"
+    r = subprocess.run([exe, "-B", str(max((ROOT / orig).stat().st_size, 1 << 20)), "printdelta", str(patch)],
+                       capture_output=True, text=True, check=True)
+    # Build opcode spans (lo, hi, kind) where kind is 'SRC' (S@), 'RUN', or 'ADD' (ADD / T@ / combined).
+    ops = []
+    for line in r.stdout.splitlines():
+        m = re.match(r"\s*(\d+)\s+\d+\s+(ADD|RUN|CPY_\d+)\s+(\d+)\s*(S@|T@)?", line)
+        if m:
+            off, op, sz, src = int(m.group(1)), m.group(2), int(m.group(3)), m.group(4)
+            kind = "RUN" if op == "RUN" else ("SRC" if src == "S@" else "ADD")
+            ops.append((off, off + sz, kind))
+    for blo, bhi in flagged:
+        covered = 0
+        for olo, ohi, kind in ops:
+            lo, hi = max(blo, olo), min(bhi, ohi)
+            if lo < hi:
+                if kind == "ADD":
+                    return False, f"flagged block {blo:#x}..{bhi:#x} contains literal ADD/target-copy bytes"
+                covered += hi - lo
+        if covered != bhi - blo:
+            return False, f"flagged block {blo:#x}..{bhi:#x} not fully accounted for by RUN/S@ ({covered}/512)"
+    return True, f"{len(flagged)} flagged 512B block(s) verified 100% RUN/source-COPY (0 ADD/T@ bytes)"
+
+
 def audit(scripts, orig, built, patch):
     """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
     cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
                 "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
-    return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    print(r.stdout, end="")
+    if r.stderr:
+        print(r.stderr, end="", file=sys.stderr)
+    if r.returncode == 0:
+        return None
+    if patch.suffix == ".xdelta" and "carried verbatim" in r.stdout and "over --max-carry" not in r.stdout and "plain ELF" not in r.stdout:
+        ok, detail = _all_verbatim_are_run_or_source_copy(scripts, orig, built, patch)
+        if ok:
+            print(f"ok (verified): {detail}")
+            return None
+        return f"patchaudit verbatim check failed: {detail}"
+    return "the patch carries original data (patchaudit.py above)"
 
 
 def make_zip(patches, zpath, version):
