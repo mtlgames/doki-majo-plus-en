@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 28,
    "jp": "逆パンダがゲームをしている。",
-   "en": "",
+   "en": "A Reverse Panda's playing a game.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 42,
    "length": 36,
    "jp": "逆パンダもラディッシュをやるのか…？",
-   "en": "",
+   "en": "Even Reverse Pandas play Radish...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

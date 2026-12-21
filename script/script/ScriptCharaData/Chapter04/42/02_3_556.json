@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 20,
    "jp": "配膳台が置いてある。",
-   "en": "",
+   "en": "There's a serving cart here.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 34,
    "length": 20,
    "jp": "誰が運んできたんだ？",
-   "en": "",
+   "en": "Who brought it here?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

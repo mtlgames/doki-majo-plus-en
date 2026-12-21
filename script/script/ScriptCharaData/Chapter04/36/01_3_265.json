@@ -7,11 +7,11 @@
    "offset": 12,
    "length": 32,
    "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}{xoff:11}Caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 60,
    "length": 28,
    "jp": "泳ぐならプールで泳げよな…。",
-   "en": "",
+   "en": "If you wanna swim, use the pool...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
    "kind": "msg"
   }

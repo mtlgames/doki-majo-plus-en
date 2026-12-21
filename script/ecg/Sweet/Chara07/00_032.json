@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_032.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_032:009D",
+   "offset": 157,
+   "length": 12,
+   "jp": "シンプルなテーブルだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_032:00D1",
+   "offset": 209,
+   "length": 20,
+   "jp": "もしかしてシンプルなモノがすきなのか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=20 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_032:0161",
+   "offset": 353,
+   "length": 10,
+   "jp": "わかりきってるだろ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=36 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_032:033F",
+   "offset": 831,
+   "length": 4,
+   "jp": "はぁ！？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=86 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_032:0346",
+   "offset": 838,
+   "length": 5,
+   "jp": "キレた…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=87 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_032:05B4",
+   "offset": 1460,
+   "length": 10,
+   "jp": "かいてんしないのか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=156 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

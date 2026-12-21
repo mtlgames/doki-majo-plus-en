@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_040.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_040:006D",
+   "offset": 109,
+   "length": 17,
+   "jp": "でもそらいろだとアレみたいだよな？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=11 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_040:063D",
+   "offset": 1597,
+   "length": 20,
+   "jp": "こんかいはこれくらいにしておいてやるよ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=129 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_040:06F1",
+   "offset": 1777,
+   "length": 16,
+   "jp": "グリーンかレッドかはいわないぜ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=145 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_040:074C",
+   "offset": 1868,
+   "length": 5,
+   "jp": "あまもり？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=153 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_040:0873",
+   "offset": 2163,
+   "length": 13,
+   "jp": "あれはなんだったんだろう…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=181 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

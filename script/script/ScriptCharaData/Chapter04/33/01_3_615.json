@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 26,
    "jp": "逆パンダ愛用のつるはしだ。",
-   "en": "",
+   "en": "It's the Reverse Panda's trusty{br}pickaxe.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   }

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_033.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_033:0137",
+   "offset": 311,
+   "length": 6,
+   "jp": "やっぱりか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=33 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:01B1",
+   "offset": 433,
+   "length": 10,
+   "jp": "だってすきなんだもん",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=51 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:02DD",
+   "offset": 733,
+   "length": 16,
+   "jp": "たんじょうびといったらケーキだな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=84 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:035C",
+   "offset": 860,
+   "length": 10,
+   "jp": "あんなにはしゃいで…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=94 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:043D",
+   "offset": 1085,
+   "length": 13,
+   "jp": "なんかいもやってられるか！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=119 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:0492",
+   "offset": 1170,
+   "length": 15,
+   "jp": "っていうかいっしゅうかんまえ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=134 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:056D",
+   "offset": 1389,
+   "length": 7,
+   "jp": "やれやれだぜ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=150 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:064F",
+   "offset": 1615,
+   "length": 8,
+   "jp": "はしゃぎすぎだろ",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=167 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_033:073F",
+   "offset": 1855,
+   "length": 6,
+   "jp": "ノレンダー！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=205 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

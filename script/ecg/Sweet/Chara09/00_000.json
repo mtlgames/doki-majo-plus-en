@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_000:00C3",
+   "offset": 195,
+   "length": 12,
+   "jp": "ルールルル…ルールルル…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=50 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_000:00D6",
+   "offset": 214,
+   "length": 18,
+   "jp": "ルールル…ルルル…ルールル…ルルル…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_000:00EF",
+   "offset": 239,
+   "length": 9,
+   "jp": "ちょうしくるうな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=56 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_000:00FF",
+   "offset": 255,
+   "length": 10,
+   "jp": "かわいいじゃないか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=59 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -7,11 +7,11 @@
    "offset": 19,
    "length": 26,
    "jp": "魂って掴めるもんなんだな。",
-   "en": "",
+   "en": "So you CAN grab hold of a soul.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
    "kind": "msg"
   }

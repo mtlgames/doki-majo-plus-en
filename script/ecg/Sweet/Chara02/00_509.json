@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_509.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_509:0221",
+   "offset": 545,
+   "length": 17,
+   "jp": "りゆうはどうあれ…いけるのならな！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_509:0332",
+   "offset": 818,
+   "length": 9,
+   "jp": "ぜんはいそげだな！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=88 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_509:0437",
+   "offset": 1079,
+   "length": 11,
+   "jp": "ったく…しかたねぇな！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=121 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_509:0554",
+   "offset": 1364,
+   "length": 10,
+   "jp": "よし！いくとするか！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=156 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_509:0615",
+   "offset": 1557,
+   "length": 10,
+   "jp": "よし！いくとするか！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=182 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 28,
    "jp": "どう見てもこれがペンだよな。",
-   "en": "",
+   "en": "That's gotta be the pen.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   }

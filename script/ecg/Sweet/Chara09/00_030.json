@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_030.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_030:0131",
+   "offset": 305,
+   "length": 13,
+   "jp": "じゃあなんできいたんだよ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=39 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:01CD",
+   "offset": 461,
+   "length": 9,
+   "jp": "……ほめられてる？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=58 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:024C",
+   "offset": 588,
+   "length": 12,
+   "jp": "ほとんどオヤジのだしな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=73 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:06CC",
+   "offset": 1740,
+   "length": 7,
+   "jp": "オレのバイブル",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=216 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:0742",
+   "offset": 1858,
+   "length": 12,
+   "jp": "よまれたこんせきはない…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=225 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:0755",
+   "offset": 1877,
+   "length": 11,
+   "jp": "どうみてもグラビアです",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=228 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:0794",
+   "offset": 1940,
+   "length": 11,
+   "jp": "ってだれがおいたんだ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=232 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:07CD",
+   "offset": 1997,
+   "length": 10,
+   "jp": "みんなもやったよな？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=240 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_030:08B0",
+   "offset": 2224,
+   "length": 10,
+   "jp": "けんとうもつかない…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=253 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

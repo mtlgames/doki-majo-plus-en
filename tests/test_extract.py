@@ -124,6 +124,31 @@ def test_scripts_roundtrip_and_coverage(env):
     assert kinds == {"msg": 62956, "custom_name": 2239, "choice": 3253, "novel": 588, "msg_ex": 182}
 
 
+def test_ecg_roundtrip_and_repack(env):
+    import insert
+    import sweet_ecg
+
+    rom, _, fmap, _ = env
+    documents = dict(extract.extract_ecg(rom, fmap))
+    assert set((extract.SCRIPT_DIR / "ecg").rglob("*.json")) == set(documents)
+    assert len(documents) == 218
+    assert sum(len(doc["entries"]) for doc in documents.values()) == sweet_ecg.COUNT
+    for path, doc in documents.items():
+        _assert_doc_matches(_json(path)["entries"], doc["entries"])
+        src = doc["source"]
+        original = bytes(rom.files[fmap[src]])
+        phrases = {e["offset"]: bytes(sweet_ecg.JP_IDS[c] for c in e["jp"]) for e in doc["entries"]}
+        assert insert.repack_script_file(src, original, phrases) == original
+        # Changing lengths must preserve every neighbouring instruction.
+        replacement = sweet_ecg.encode("What's Maho up to?")
+        edited = insert.repack_script_file(src, original, dict.fromkeys(phrases, replacement))
+        spans = scriptfmt.parse_file(src, edited, include_ecg=True)
+        offsets = [s["offset"] for s in spans if s["kind"] == "sweet_ecg"]
+        restore = dict(zip(offsets, phrases.values(), strict=True))
+        assert all(edited[pos:pos+len(replacement)] == replacement for pos in offsets)
+        assert insert.repack_script_file(src, edited, restore) == original
+
+
 def test_arm9_coverage_and_roundtrip(env):
     rom, raw, fmap, tbl = env
     arm9 = bytes(rom.arm9)

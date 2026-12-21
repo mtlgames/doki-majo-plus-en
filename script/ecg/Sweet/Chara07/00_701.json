@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_701.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_701:0688",
+   "offset": 1672,
+   "length": 7,
+   "jp": "なごりおしい…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=151 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_701:070C",
+   "offset": 1804,
+   "length": 5,
+   "jp": "もちろん！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=159 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_701:0714",
+   "offset": 1812,
+   "length": 9,
+   "jp": "あたりまえだぜ！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=160 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

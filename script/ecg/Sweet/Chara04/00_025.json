@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_025.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_025:0081",
+   "offset": 129,
+   "length": 9,
+   "jp": "ふんいきがいいよな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_025:00AA",
+   "offset": 170,
+   "length": 14,
+   "jp": "オレがしょうめいのかわりに！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=20 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_025:00BB",
+   "offset": 187,
+   "length": 10,
+   "jp": "オレもてらしたい！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=21 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_025:00F3",
+   "offset": 243,
+   "length": 13,
+   "jp": "オレのいえにはあわないな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=27 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_025:0145",
+   "offset": 325,
+   "length": 17,
+   "jp": "コレがおちるとかシャレにならねぇ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=38 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_025:020C",
+   "offset": 524,
+   "length": 14,
+   "jp": "そうじがめんどくさそうだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=54 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

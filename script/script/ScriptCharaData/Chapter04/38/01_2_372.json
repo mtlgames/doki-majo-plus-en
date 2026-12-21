@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 48,
    "jp": "もしかして、{br}この逆パンダが車の持ち主なのか…？",
-   "en": "",
+   "en": "Wait, does this Reverse Panda{br}own the car...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   }

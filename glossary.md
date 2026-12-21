@@ -103,7 +103,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ライ太 | Raita | | | |
 | ペロケ | Peroke | | provisional | |
 | ペン | Pen | | creature | |
-| ジョー | Joe | | | |
+| =ジョー | Joe | | Standalone name. Exclude phonetic spellings such as 立場ジョー and ジョーダン. | |
 | ハヤブサ | Hayabusa | | | |
 | ゲンブ | Genbu | | black tortoise creature | |
 | 幻妖斎 | Genyosai | | provisional | |
@@ -140,7 +140,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ？？？ | ??? | | unknown speaker | |
 | =声 | Voice | | The = prefix matches a whole entry only. Translate 声をかける as talk to someone or say hi. | |
 | 女の声 | Woman's Voice | | speaker label | |
-| みんな | Everyone | | speaker label | |
+| =みんな | Everyone | | speaker label | |
 | 少女 | Girl | | | |
 | 少年 | Boy | | | |
 | ねこ | Cat | | | |
@@ -170,7 +170,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | カラス | Crow | | | |
 | ナマケモノ | Sloth | | | |
 | =花 | Flower | | speaker label | |
-| 男 | Man | | speaker label | |
+| =男 | Man | | speaker label | |
 | 客 | Customer / visitor | | Customer for the speaker label, visitor when calling on someone | |
 | 客さん | visitor / customer | | Common noun in お客さん, not a personal name | |
 | 客様 | customer / guest | | Polite common noun in お客様 | |
@@ -344,7 +344,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 燃えスタ | MoeSta | | provisional baseball game parody | |
 | サイコソルジャー | Psycho Soldier | | SNK game title | |
 | メタルスラッグ | Metal Slug | | SNK game title | |
-| うに | Uni | | Sweet dictionary entry; sea-urchin vs name unresolved (UNSURE) | |
+| =うに | Uni | | Sweet dictionary entry only. Do not match the end of verbs in phrases like 言うに. | |
 | うにー | Unii | | pose/exclamation form | |
 | きぐるみ | Costume | | mascot costume | |
 | マイハニー | My Honey | | term of address | |
@@ -454,6 +454,32 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | そもさん！！ | Riddle me this!! | | | |
 | 説破！！ | Objection!! | | | |
 | ドキュッチョ | punkwad | | | |
+| ミルクックマ | Milkukkuma | | bear promotion and lunch box | |
+| クマ太郎 | Kumataro | | | |
+| ツンデレラ | Tsunderella | | tsundere Cinderella | |
+| ジョナサン | Jonathan | | | |
+| お悩みブレイカーアクジ | Akuji the Worry Breaker | | | |
+| ネオねおぽけ | Neo Neopoke | | battle opponent | |
+| 契約印 | contract seal | | | |
+| 転移魔法 | teleportation magic | | | |
+| ちょい悪さん | Slightly Bad-san | | | |
+| ルーフィル | Lufil | | provisional | |
+| 神主さん | Priest-san | | | |
+| レゲーハード超マニアッククイズ | Hardcore Retro Hardware Quiz | | | |
+| とき裸女 | Toki Majo Uncovered | | title parody, keep the double meaning | |
+| ジャンケンヒーロー | Janken Hero | | | |
+| ポケットラブ | Pocket Love | | | |
+| 緑山 | Midoriyama | | | |
+| 狼族 | wolf clan | | | |
+| ルルアタック | Lulu Attack | | partner skill | |
+| サバ缶ドロップ | Canned Mackerel Drop | | partner skill | |
+| サイコリフレクター | Psycho Reflector | | partner skill | |
+| サイコボール | Psycho Ball | | partner skill | |
+| 覚醒ゲージ | Awakening Gauge | | tutorial diagram says Awakening | |
+| パンダ部 | Panda Club | | recruitment poster | |
+| リプロデュース | Reproduce | | | |
+| モツ五郎さん | Motsugoro-san | | | |
+| うさぎのぴょこ吉 | Pyokokichi the Rabbit | | | |
 
 ## Decisions from earlier batches
 - b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.

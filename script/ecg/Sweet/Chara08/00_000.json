@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_000:00BD",
+   "offset": 189,
+   "length": 14,
+   "jp": "せいかつかんのないへやだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=48 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_000:00D2",
+   "offset": 210,
+   "length": 8,
+   "jp": "………トマト……",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=51 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_000:00E1",
+   "offset": 225,
+   "length": 13,
+   "jp": "なにかがおかしいきがする…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=54 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

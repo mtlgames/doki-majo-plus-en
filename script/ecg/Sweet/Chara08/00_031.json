@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_031.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_031:009A",
+   "offset": 154,
+   "length": 7,
+   "jp": "が…がんばれ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=19 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_031:0200",
+   "offset": 512,
+   "length": 8,
+   "jp": "ふつうにへこむ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_031:02C3",
+   "offset": 707,
+   "length": 12,
+   "jp": "くるりくるくるくるるるる",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=81 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_031:0391",
+   "offset": 913,
+   "length": 15,
+   "jp": "だからってなぐらなくってもーー",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=114 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_031:042B",
+   "offset": 1067,
+   "length": 4,
+   "jp": "ざんねん",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=136 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_021:0083",
+   "offset": 131,
+   "length": 16,
+   "jp": "ししょさん…キレイずきなんだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_021:00B9",
+   "offset": 185,
+   "length": 11,
+   "jp": "おちつくいろあいだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=20 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_021:00C7",
+   "offset": 199,
+   "length": 8,
+   "jp": "やすらげるなぁ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=21 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_021:01B1",
+   "offset": 433,
+   "length": 15,
+   "jp": "ししょさんもきにいってるのか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=44 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

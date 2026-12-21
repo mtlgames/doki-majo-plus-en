@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_522.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_522:012C",
+   "offset": 300,
+   "length": 7,
+   "jp": "にあいすぎて…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=36 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:0136",
+   "offset": 310,
+   "length": 5,
+   "jp": "ハァハァ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=37 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:0180",
+   "offset": 384,
+   "length": 15,
+   "jp": "そのままでいい！といいたいが…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=42 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_522:0192",
+   "offset": 402,
+   "length": 10,
+   "jp": "いまはガマンしよう…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=43 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

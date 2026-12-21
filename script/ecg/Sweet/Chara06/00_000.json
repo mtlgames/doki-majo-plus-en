@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_000:00BD",
+   "offset": 189,
+   "length": 9,
+   "jp": "いいかおりがする…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=48 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_000:00CD",
+   "offset": 205,
+   "length": 13,
+   "jp": "なんておしゃれさんなんだ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=51 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_000:00E1",
+   "offset": 225,
+   "length": 18,
+   "jp": "イブせんせいのウチに…キターーーッ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=54 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

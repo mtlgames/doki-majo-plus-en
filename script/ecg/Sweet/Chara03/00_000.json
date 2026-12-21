@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_000:00C5",
+   "offset": 197,
+   "length": 14,
+   "jp": "あやめはなにをしてるかな…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=50 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_000:00DA",
+   "offset": 218,
+   "length": 13,
+   "jp": "なんだかきんちょうするな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_000:00EE",
+   "offset": 238,
+   "length": 11,
+   "jp": "あやめのにおいがする…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=56 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -351,6 +351,72 @@ def draw_word(im: Image.Image, text: str, box: tuple, style: dict, font: dict):
 
 # ---------------------------------------------------------------- group definitions
 
+def chapter_objects(data, cell):
+    """Read the linear 4bpp objects making up a title or its white flash."""
+    from gfx_oam import SIZES
+    count, flags, offset, mapping = struct.unpack_from("<HHII", data, 24)
+    if data[:4] != b"RECN" or count != 4:
+        raise ValueError("expected four chapter cells")
+    stride = 16 if flags & 1 else 8
+    table = 24 + offset
+    n, _, rel = struct.unpack_from("<HHI", data, table + stride * cell)
+    pos = table + stride * count + rel
+    for a, b, c in struct.iter_unpack("<HHH", data[pos:pos + 6*n]):
+        if a & 0x2100 or b & 0x3000 or c >> 12 != cell % 2:
+            raise ValueError("unexpected chapter object mode")
+        yield ((b + 256) % 512 - 256, (a + 128) % 256 - 128,
+               *SIZES[a >> 14][b >> 14], ((c & 1023) << mapping) * 8)
+
+
+def chapter_lettering(label, width, height, outline, font, heading):
+    im = Image.new("P", (width, height))
+    lines = label.split("|")
+    step = height // len(lines)
+    for i, text in enumerate(lines):
+        # Keep a white keyline outside the original bright pink border.
+        size = text_mask(text, font, tracking=1)[1]
+        sx = min(2 if heading else 2.5, (width - 9) / size)
+        mask, w, h = text_mask(text, font, tracking=1, scale_x=sx, scale_y=2.75, bold=True)
+        if w + 6 > width or h + 6 > step or sx < 1.15:
+            raise ValueError(f"chapter title overflow: {text}")
+        x0 = (width - w) // 2
+        y0 = i * step + (step - h) // 2
+        for radius, color in ((3, 15), (2, outline), (0, 15)):
+            for x, y in dilate(mask, radius) if radius else mask:
+                im.putpixel((x0 + x, y0 + y), color)
+    return im
+
+
+def build_g2(tsv, files):
+    font = load_font()
+    outputs = []
+    for i in range(9):
+        base = f"_Data/ChapterTitle/ChapterTitleObject_01_{i:02d}."
+        data = files.read(base + "NCER")
+        palette = parse_nclr(files.read(base + "NCLR"))
+        entry = draw_atlas(base + "NCBR", tsv, files, [])[0]
+        atlas = entry[2]
+        heading = tsv["final"] if i == 8 else f"{tsv['chapter']} {i + 1}"
+        for cell, text in ((0, heading), (2, tsv[f"{i:02d}"])):
+            # The flash omits the extra non-letter sprites attached to
+            # the first name card. Use only objects common to both cells.
+            objects = list(chapter_objects(data, cell + 1))
+            normal = list(chapter_objects(data, cell))
+            if objects != normal[:len(objects)]:
+                raise ValueError("chapter animation uses different graphics")
+            width = -2 * min(obj[0] for obj in objects)
+            height = -2 * min(obj[1] for obj in objects)
+            if sum(w*h for x, y, w, h, row in objects) != width * height:
+                raise ValueError("irregular chapter label")
+            im = chapter_lettering(text, width, height, palette.index((255, 90, 222)), font, cell == 0)
+            for x, y, w, h, row in objects:
+                left, top = x + width // 2, y + height // 2
+                raw = im.crop((left, top, left+w, top+h)).tobytes()
+                atlas.paste(Image.frombytes("P", (8, w*h//8), raw), (0, row))
+        outputs.append(entry)
+    return outputs
+
+
 def build_g3(tsv: dict, files: RomFiles):
     """G3: Game Over buttons (`Interface_05_01_m.NCBR`, linear 4bpp 256x256).
 
@@ -685,6 +751,32 @@ def build_g16(tsv, files):
     return [(src, Path(src).stem + ".png", bank.atlas)]
 
 
+def build_g17(tsv, files):
+    import sweet_ecg
+    src, bank = sprite_bank(files, "_Data/Sweet/ECGImg/Interface_11_01_01_s")
+    if {i for i, (_, tiles) in enumerate(bank.cells) if not tiles} != sweet_ecg.EMPTY:
+        raise ValueError("unexpected empty ECG cells")
+    if sorted(" " + "".join(tsv.values())) != sorted(sweet_ecg.EN_IDS):
+        raise ValueError("the ECG font must cover printable ASCII")
+    font = load_font()
+    bank.atlas.paste(0, (0, 0, *bank.atlas.size))
+    for ch, i in sweet_ecg.EN_IDS.items():
+        if ch == " ":
+            continue
+        im = bank.extract(i)
+        # A common baseline keeps apostrophes high and periods low.
+        mask, width, height = text_mask(ch, font, scale_x=1.5, scale_y=1.25)
+        x0 = (16 - width) // 2
+        y0 = 1 + round(min(y for x, y in font[ch][0]) * 1.25)
+        if x0 < 1 or y0 + height > 15:
+            raise ValueError(f"ECG glyph overflow: {ch}")
+        for points, ink in ((dilate(mask, 1), 7), (mask, 15)):
+            for x, y in points:
+                im.putpixel((x0 + x, y0 + y), ink)
+        bank.insert(i, im)
+    return [(src, Path(src).stem + ".png", bank.atlas)]
+
+
 def build_g18(tsv, files):
     return draw_atlas("_Data/Trial/TrialItem/Interface_01_00_m.NCBR", tsv, files, [
         ("items", (42, 6, 56, 16), dict(background_idx=109, outline_idx=13,
@@ -864,6 +956,320 @@ def build_g23(tsv, files):
     return outputs
 
 
+def rank_badge(im, label, box, fill, outline, font):
+    x, y, width, height = box
+    lines = label.split("|")
+    step = height // len(lines)
+    for i, line in enumerate(lines):
+        draw_word(im, line, (x, y + i * step, width, step),
+                  dict(fill_idx=fill, outline_idx=outline, tracking=0), font)
+
+
+def title_list(files, text, font):
+    """Only the header tiles are unique. Leave the repeated rows and NSCR intact."""
+    stem = "_Data/SurvivalRank/Sub/Interface_07_00_01_s."
+    src = stem + "NCGR"
+    info = parse_ncgr(files.read(src))
+    palette = parse_nclr(files.read(stem + "NCLR"))
+    atlas = indices_to_image(info["w"], info["h"], 8, False, info["pixels"], palette)
+    tilemap = struct.unpack_from("<768H", files.read(stem + "NSCR"), 36)
+    # Reconstruct the gingham paper under the glyphs, including five
+    # antialiased pixels which extend into the fourth tile row.
+    label = Image.new("P", (64, 20))
+    draw_word(label, text, (0, 0, 64, 20),
+              dict(fill_idx=255, outline_idx=170, tracking=1, scale_y=1.5), font)
+    for y in range(6, 25):
+        for x in range(96, 160):
+            if y == 24 and x not in (119, 120, 121, 122, 143):
+                continue
+            t = tilemap[32 * (y // 8) + x // 8]
+            if t >= 1024 or sum((entry & 1023) == t for entry in tilemap) != 1:
+                raise ValueError("expected a private, unflipped title tile")
+            paper = 253 if (x < 128) == (y < 16) else 251
+            color = label.getpixel((x - 96, y - 5)) or paper
+            atlas.putpixel((t % 32 * 8 + x % 8, t // 32 * 8 + y % 8), color)
+    return src, Path(src).stem + ".png", atlas
+
+
+def build_g24(tsv, files):
+    font = load_font()
+    outputs = draw_atlas("_Data/SurvivalRank/Main/Interface_07_03_00_m.NCBR", tsv, files, [
+        ("survival", (4, 6, 64, 15), dict(background_idx=14, fill_idx=15, outline_idx=4, scale_y=1.5)),
+    ])
+    outputs.append(title_list(files, tsv["list"], font))
+    base = "_Data/SurvivalRank/Sub/Interface_07_01_00_s"
+    src, bank = sprite_bank(files, base)
+    for i in (15, 18, 30, 31, 32, 33, 34):
+        im = bank.extract(i)
+        if i < 30:
+            rank_badge(im, tsv["wins" if i == 15 else "title"], (0, 0, *im.size),
+                       255, 163 if i == 15 else 162, font)
+        else:
+            # The five scores have different background colours.
+            draw_word(im, tsv["wins"], (132, 5, 15, 16),
+                      dict(background_idx=im.getpixel((130, 6)), fill_idx=255,
+                           outline_idx=163, tracking=0), font)
+        bank.insert(i, im)
+    outputs.append((src, Path(src).stem + ".png", bank.atlas))
+
+    src, bank = sprite_bank(files, "_Data/SurvivalRank/Sub/Interface_07_01_01_s", base)
+    for i in range(25):
+        im = bank.extract(i)
+        im.paste(0, (0, 0, *im.size))
+        # NCER origins are (-44,-8), except the two-line badge (-36,-13).
+        # Center on the origin even where the blank outer tiles were omitted.
+        label = tsv[f"{i:02d}"]
+        width = text_mask(label, font, tracking=0)[1] + 2
+        if width > min(im.width, 80):
+            raise ValueError(f"Survival badge too wide: {label}")
+        cx, cy = (36, 13) if i == 3 else (44, 8)
+        x = max(0, min(cx - width // 2, im.width - width))
+        rank_badge(im, label, (x, cy - 8, width, 16), 255, 162, font)
+        bank.insert(i, im)
+    outputs.append((src, Path(src).stem + ".png", bank.atlas))
+    return outputs
+
+
+def build_g25(tsv, files):
+    outputs = []
+    font = load_font()
+    for i in range(18):
+        # Draw across the seam once, then encode each half in its own
+        # palette. The white flash is a separate 4bpp silhouette.
+        label = Image.new("P", (256, 32))
+        draw_word(label, "VS " + tsv[f"{i:02d}"], (0, 0, 256, 32),
+                  dict(fill_idx=2, outline_idx=1, outline=2, tracking=0,
+                       scale_x=2, scale_y=2.5, bold=True), font)
+        line = (132, 115, 255) if 8 <= i < 16 else (239, 82, 197)
+        for j in range(3):
+            src = f"_Data/Boss/BattleDirectMsg/BossVs_01_{i:02d}_{j:02d}_m.NCBR"
+            info = parse_ncgr(files.read(src))
+            palette = parse_nclr(files.read(src[:-4] + "NCLR"))
+            im = indices_to_image(info["w"], info["h"], info["bpp"], True, info["pixels"], palette)
+            if j == 2:
+                white = palette.index((255, 255, 255))
+                part = label.point([0, white, white] + [0] * 253)
+            else:
+                part = label.crop((128 * j, 0, 128 * (j + 1), 32))
+                part = part.point([0, palette.index(line), 255] + [0] * 253)
+            im.paste(part, (0, 192, im.width, 224))
+            outputs.append((src, Path(src).stem + ".png", im))
+    return outputs
+
+
+def build_g26(tsv, files):
+    base = "_Data/Boss/BossDirect/Interface_04_01_"
+    outputs = draw_atlas(base + "00_m.NCBR", tsv, files, [
+        ("wins", (184, 0, 48, 16), dict(fill_idx=15, outline_idx=1, scale_x=2, scale_y=1.25)),
+    ])
+    font = load_font()
+    for n, start, count, terms in ((1, 0, 25, read_tsv("g24")), (2, 25, 8, tsv)):
+        src = base + f"{n:02d}_m.NCBR"
+        _, name, im = draw_atlas(src, terms, files, [])[0]
+        cells = files.read(src[:-4] + "dat")
+        if cells[0] != count:
+            raise ValueError(f"unexpected number of rank cells in {src}")
+        for i in range(count):
+            x, y, right, bottom = struct.unpack_from("4B", cells, 1 + 5 * i)
+            rank_badge(im, terms[f"{start+i:02d}"], (x, y, right-x+1, bottom-y+1), 15, n, font)
+        outputs.append((src, name, im))
+    return outputs
+
+
+def build_g27(tsv, files):
+    base = "_Data/Boss/BossEffect/BossCommonEffect00_"
+    style = dict(fill_idx=15, outline=0, tracking=0)
+    outputs = draw_atlas(base + "00.NCBR", tsv, files, [
+        ("yes", (0, 200, 24, 12), style), ("no", (24, 200, 36, 12), style),
+        ("quit", (60, 200, 156, 12), style),
+    ])
+    for i in range(9):
+        src = base + f"01_{i:02d}.NCBR"
+        palette = parse_nclr(files.read(src[:-4] + "NCLR"))
+        style = dict(fill_idx=255, outline_idx=palette.index((132, 115, 255)),
+                     tracking=1, scale_x=1.25, scale_y=2)
+        outputs.extend(draw_atlas(src, tsv, files, [(f"{i:02d}", (0, 192, 128, 24), style)]))
+    return outputs
+
+
+def graphic_parts(src):
+    """Boss skill guides have a single NCGR header across two NitroFS files."""
+    if src.startswith("_Data/Boss/BossSubBg/") and src.endswith("_s0.NCGR"):
+        return src, src[:-6] + "1.NCGR"
+    return (src,)
+
+
+def encode_graphic(read, src, image):
+    parts = [(path, read(path)) for path in graphic_parts(src)]
+    data = b"".join(raw for _, raw in parts)
+    encoded = reencode_ncgr(data, image)
+    if len(encoded) != len(data):
+        raise ValueError(f"re-encode size mismatch for {src}")
+    pos = 0
+    for path, raw in parts:
+        yield path, encoded[pos:pos + len(raw)]
+        pos += len(raw)
+
+
+def battle_panel(files, stem, bank):
+    src = "_Data/Boss/" + stem + ".NCGR"
+    raw = b"".join(files.read(path) for path in graphic_parts(src))
+    info = parse_ncgr(raw)
+    palette = parse_nclr(files.read("_Data/Boss/SubHint/Interface_04_00_s.NCLR"))
+    im = indices_to_image(info["w"], info["h"], 8, False, info["pixels"],
+                          palette[bank * 256:(bank + 1) * 256])
+    return src, Path(src).stem + ".png", im
+
+
+def panel_text(im, rows, x, y, width, font, inks):
+    # White is reserved for letters inside each ribbon. Restore their
+    # background from the nearest non-letter pixel in the same column,
+    # retaining the portrait and the checkerboard between glyphs.
+    pixels = im.load()
+    height = 13 * len(rows)
+    for u in range(x, x + width):
+        paper = [v for v in range(y, y + height) if pixels[u, v] not in inks]
+        for v in range(y, y + height):
+            if pixels[u, v] in inks:
+                nearest = min(paper, key=lambda t: abs(t - v))
+                pixels[u, v] = pixels[u, nearest]
+    for i, line in enumerate(rows):
+        mask, w, h = text_mask(line, font, tracking=0)
+        if w > width or h > 12:
+            raise ValueError(f"battle panel overflow: {line!r} ({w}x{h})")
+        for dx, dy in mask:
+            pixels[x + dx, y + i * 13 + 1 + dy] = inks[0]
+
+
+def build_g28(tsv, files):
+    font = load_font()
+    outputs = []
+    for i in range(9):
+        panel = battle_panel(files, f"BossSubBg/Interface_04_03_{i:02d}_s0", 2)
+        starts = (41, 76, 111) if i in (2, 8) else (51, 101)
+        for letter, y in zip("abc", starts):
+            title, desc = tsv[f"{i:02d}{letter}"].split("|")
+            panel_text(panel[2], [title, desc], 59, y, 183, font, (226, 255))
+        outputs.append(panel)
+    return outputs
+
+
+def build_g29(tsv, files):
+    font = load_font()
+    outputs = []
+    for series, bosses in ((1, (*range(9), 10, 11, 16, 17)), (2, (0, 1, 10))):
+        for i in bosses:
+            key = f"{series:02d}_{i:02d}"
+            panel = battle_panel(files, f"SubHint/Interface_04_{key}_s", 1)
+            # These are two stacked 256x56 strips. The map places them
+            # side by side in the two 256px DS background screen blocks.
+            for side, y in (("a", 13), ("b", 69)):
+                rows = tsv[key + side].split("|")
+                if len(rows) > 3:
+                    raise ValueError(f"too many lines for {key}{side}")
+                panel_text(panel[2], rows + [""] * (3 - len(rows)), 58, y, 192, font, (255,))
+            outputs.append(panel)
+    return outputs
+
+
+def build_g30(tsv, files):
+    font = load_font()
+    outputs = []
+    for i in range(9):
+        panel = battle_panel(files, f"SubTag/Interface_04_05_{i:02d}_s", 0)
+        draw_word(panel[2], tsv[f"{i:02d}"], (2, 8, 80, 15),
+                  dict(background_idx=187, fill_idx=255, outline_idx=1,
+                       tracking=0, scale_y=1.25), font)
+        outputs.append(panel)
+    return outputs
+
+def build_g31(tsv, files):
+    base = "_Data/Bg/Talk/Event/Sub/TalkBg_10_"
+    font = load_font()
+    outputs = []
+    for n in (1, 2, 7, 8, 9, 10):
+        src = base + f"{n:02d}_s.NCGR"
+        if struct.unpack_from("<768H", files.read(src[:-4] + "NSCR"), 36) != tuple(range(768)):
+            raise ValueError(f"expected flat tutorial map: {src}")
+        entry = draw_atlas(src, tsv, files, [])[0]
+        im = entry[2]
+        if n == 1:
+            # Restore the shading of the page fold from the row above.
+            for y in range(27, 40):
+                im.paste(im.crop((74, 25, 182, 26)), (74, y))
+            for key, x, y, w, color in [("book", 74, 27, 108, 255), ("support", 20, 50, 84, 255),
+                                       ("cook", 20, 67, 96, 255), ("word", 43, 155, 56, 16),
+                                       ("dictionary", 184, 155, 56, 16)]:
+                if key != "book":
+                    im.paste(48, (x, y, x + w, y + 14))
+                mask, width, _ = text_mask(tsv[key], font, tracking=0)
+                if width > w:
+                    raise ValueError(f"book label too long: {key}")
+                for dx, dy in mask:
+                    im.putpixel((x + dx + ((w - width) // 2 if key == "book" else 1), y + 2 + dy), color)
+        elif n == 2:
+            # The English thought fragments float over the clean heart
+            # backdrop from the preceding screen, in this screen's palette.
+            clean = draw_atlas(base + "00_s.NCGR", tsv, files, [])[0][2]
+            old = parse_nclr(files.read(base + "00_s.NCLR"))
+            new = parse_nclr(files.read(src[:-4] + "NCLR"))
+            lut = [min(range(1, len(new)), key=lambda i: sum((u-v)**2 for u, v in zip(rgb, new[i])))
+                   for rgb in old]
+            im.paste(clean.point(lut))
+            for key, x, y, scale in (("thought", 9, 20, 2), ("me", 12, 72, 2),
+                                     ("fragment", 109, 94, 2), ("aside", 148, 145, 1)):
+                mask, w, h = text_mask(tsv[key], font, scale_x=scale, scale_y=scale)
+                if x + w + scale > im.width:
+                    raise ValueError(f"thought fragment too wide: {key}")
+                for ink, points in ((100, dilate(mask, scale)), (182, mask)):
+                    for dx, dy in points:
+                        im.putpixel((x + dx, y + dy), ink)
+        elif n == 7:
+            for key, x, y, w in (("switch", 4, 33, 110), ("target", 144, 24, 107),
+                                  ("servant", 5, 117, 87), ("reload", 50, 138, 79),
+                                  ("awake", 143, 144, 62), ("mp", 193, 123, 59)):
+                draw_word(im, tsv[key], (x, y, w, 16),
+                          dict(fill_idx=255, outline_idx=45, background_idx=76, tracking=0), font)
+        else:
+            # Keep the diagonal callouts clear of the HUD labels.
+            key, x, y, w, slope, color = {
+                8: ("slide", 36, 125, 77, 0.52, 5),
+                9: ("charge", 22, 83, 92, 0.26, 4),
+                10: ("lulu", 33, 62, 137, 0.216, 2),
+            }[n]
+            ribbon = Image.new("P", (w, 24))
+            draw_word(ribbon, tsv[key], (0, 0, w, 24),
+                      dict(background_idx=color, fill_idx=255, outline=0, tracking=0,
+                           scale_x=1.75, scale_y=1.75), font)
+            for dx in range(w):
+                top = y - 12 - round(dx * slope)
+                im.paste(ribbon.crop((dx, 0, dx + 1, 24)), (x + dx, top))
+        outputs.append(entry)
+    return outputs
+
+
+def build_g33(tsv, files):
+    base = "_Data/Scene/Object/ItemObj_"
+    small = compact_font()
+    small["!"] = ([(0, y) for y in (0, 1, 2, 4)], 1)
+    poster = draw_atlas(base + "01_05.NCBR", tsv, files, [])[0]
+    for y, text in zip((3, 29), tsv["poster"].split("|"), strict=True):
+        draw_word(poster[2], text, (98, y, 27, 7),
+                  dict(background_idx=255, fill_idx=69, outline=0), small)
+    school = draw_atlas(base + "02_07.NCBR", tsv, files, [])[0]
+    strip = Image.new("P", (66, 6))
+    draw_word(strip, tsv["school"], (0, 0, 66, 6),
+              dict(background_idx=255, fill_idx=2, outline=0), small)
+    school[2].paste(strip.transpose(Image.Transpose.ROTATE_90), (4, 43))
+    welcome = draw_atlas(base + "02_11.NCBR", tsv, files, [])[0]
+    banner = Image.new("P", (78, 27), 248)
+    for i, line in enumerate(tsv["welcome"].split("|")):
+        draw_word(banner, line, (0, (0, 8, 17)[i], 78, (8, 9, 10)[i]),
+                  dict(background_idx=248, fill_idx=58, tracking=0, outline=0), load_font())
+    welcome[2].paste(banner.transpose(Image.Transpose.ROTATE_90), (11, 4))
+    return [poster, school, welcome]
+
+
 def build_g32(tsv, files):
     regions = ((0, 0, 64, 32), (64, 0, 64, 32), (128, 0, 16, 32))
     src, atlas, im = linear_cell(files, "_Data/CharaBustUp/TalkChara_98_05", regions)
@@ -872,8 +1278,55 @@ def build_g32(tsv, files):
     return [pack_cell(src, atlas, im, regions)]
 
 
+ITEM_REGIONS = tuple((x, y, 64, 64) for y in (0, 64) for x in (0, 64))
+
+
+def build_g34(tsv, files):
+    font = compact_font()
+    font["Z"] = ([(0, 0), (1, 0), (2, 0), (2, 1), (1, 2), (0, 3), (0, 4), (1, 4), (2, 4)], 3)
+    font["8"] = ([(x, y) for x in range(3) for y in range(5) if x != 1 or y % 2 == 0], 3)
+    font["!"] = ([(0, y) for y in (0, 1, 2, 4)], 1)
+
+    def label(im, key, x, y, w, h, ink, paper, slope):
+        rows = tsv[key].split("|")
+        strip = Image.new("P", (w, h), paper)
+        for i, text in enumerate(rows):
+            draw_word(strip, text, (0, i * (h // len(rows)), w, h // len(rows)),
+                      dict(fill_idx=ink, background_idx=paper, outline=0), font)
+        for dx in range(w):
+            im.paste(strip.crop((dx, 0, dx + 1, h)), (x + dx, y + round(dx * slope)))
+
+    outputs = []
+    for i in (7, 10, 14, 15):
+        base = f"_Data/CharaBustUp/TalkChara_99_{i:02d}"
+        src, atlas, im = linear_cell(files, base, ITEM_REGIONS)
+        if i == 7:
+            # The Nuu logo is printed on both the cover and the spine.
+            cover = Image.new("P", (45, 20))
+            draw_word(cover, tsv["magazine"], (0, 0, 45, 20),
+                      dict(background_idx=182, fill_idx=49, outline_idx=255,
+                           scale_x=3, scale_y=3), font)
+            for y in range(20):
+                im.paste(cover.crop((0, y, 45, y+1)), (39 + y//2, 19+y))
+            ImageDraw.Draw(im).polygon([(18, 38), (29, 26), (45, 63), (33, 72)], fill=26)
+            for n, ch in enumerate(tsv["magazine"]):
+                mask, _, _ = text_mask(ch, font, scale_x=2, scale_y=1.6)
+                for points, ink in ((dilate(mask, 1), 255), (mask, 60)):
+                    for x, y in points:
+                        im.putpixel((23 + 4*n + x + y//3, 33 + 11*n + y - x//2), ink)
+        elif i == 10:
+            label(im, "book", 48, 22, 46, 18, 1, 255, 0.18)
+        elif i == 14:
+            label(im, "article", 56, 42, 48, 8, 80, 249, -0.21)
+        else:
+            label(im, "handbook", 22, 58, 37, 12, 4, 160, 0.1)
+        outputs.append(pack_cell(src, atlas, im, ITEM_REGIONS))
+    return outputs
+
+
 GROUPS = {
     "g1": {"title": "G1 Title menu", "build": build_g1},
+    "g2": {"title": "G2 Chapter title cards", "build": build_g2},
     "g3": {"title": "G3 Game Over buttons", "build": build_g3},
     "g4": {"title": "G4 Day and time", "build": build_g4},
     "g5": {"title": "G5 Map menu and clock", "build": build_g5},
@@ -887,13 +1340,24 @@ GROUPS = {
     "g14": {"title": "G14 Sweet confirmation and reset", "build": build_g14},
     "g15": {"title": "G15 Sweet room cards", "build": build_g15},
     "g16": {"title": "G16 Sweet visit and love counters", "build": build_g16},
+    "g17": {"title": "G17 Sweet ECG thought glyphs", "build": build_g17},
     "g18": {"title": "G18 Witch Check item header", "build": build_g18},
     "g19": {"title": "G19 Free Witch Check nameplates", "build": build_g19},
     "g20": {"title": "G20 Extra Episode header and portraits", "build": build_g20},
     "g21": {"title": "G21 Encyclopedia controls", "build": build_g21},
     "g22": {"title": "G22 Encyclopedia nameplates", "build": build_g22},
     "g23": {"title": "G23 Encyclopedia profiles", "build": build_g23},
+    "g24": {"title": "G24 Survival rankings and title list", "build": build_g24},
+    "g25": {"title": "G25 Battle VS banners and flash masks", "build": build_g25},
+    "g26": {"title": "G26 Battle results and titles", "build": build_g26},
+    "g27": {"title": "G27 Battle pause and partner names", "build": build_g27},
+    "g28": {"title": "G28 Skill guides", "build": build_g28},
+    "g29": {"title": "G29 Combat hints", "build": build_g29},
+    "g30": {"title": "G30 Partner tabs", "build": build_g30},
+    "g31": {"title": "G31 Sweet and battle tutorials", "build": build_g31},
     "g32": {"title": "G32 Academy sign", "build": build_g32},
+    "g33": {"title": "G33 Posters and banners", "build": build_g33},
+    "g34": {"title": "G34 Evidence close-ups", "build": build_g34},
 }
 
 
@@ -922,13 +1386,18 @@ def read_tsv(group: str) -> dict:
     return rows
 
 
-def apply_outputs(rom, fmap) -> int:
+def apply_outputs(rom, fmap, *, english_ecg=False) -> int:
     """Write every `gfx/out/<group>/manifest.tsv` PNG back into its NitroFS source file."""
     written = 0
     out_root = OUT_DIR
     if not out_root.is_dir():
         return 0
+    def read(path):
+        return bytes(rom.files[fmap[path]])
+
     for man in sorted(out_root.glob("*/manifest.tsv")):
+        if man.parent.name == "g17" and not english_ecg:
+            continue
         for ln, line in enumerate(man.read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
                 continue
@@ -941,10 +1410,10 @@ def apply_outputs(rom, fmap) -> int:
             png = man.parent / name
             if not png.is_file():
                 raise FileNotFoundError(f"{man}:{ln}: missing {png}")
-            orig = bytes(rom.files[fmap[src]])
-            new = reencode_ncgr(orig, Image.open(png))
-            rom.files[fmap[src]] = new
-            written += 1
+            with Image.open(png) as image:
+                for path, new in encode_graphic(read, src, image):
+                    rom.files[fmap[path]] = new
+                    written += 1
     return written
 
 
@@ -1005,10 +1474,10 @@ def cmd_check(groups):
                 print(f"{g}: FAIL {p.relative_to(ROOT)} is stale (re-run gfx.py build {g})")
                 errors += 1
                 continue
-            new_rom_bytes = reencode_ncgr(files.read(src), gen)
-            if len(new_rom_bytes) != len(files.read(src)):
-                print(f"{g}: FAIL re-encode size mismatch for {src}")
-                errors += 1
+            for path, encoded in encode_graphic(files.read, src, gen):
+                if len(encoded) != len(files.read(path)):
+                    print(f"{g}: FAIL re-encode size mismatch for {path}")
+                    errors += 1
         print(f"{g}: {'OK' if errors == 0 else 'problems'}")
     sys.exit(1 if errors else 0)
 

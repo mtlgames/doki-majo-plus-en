@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_025.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_025:00AF",
+   "offset": 175,
+   "length": 12,
+   "jp": "ひょうじょうがよめない…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=24 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

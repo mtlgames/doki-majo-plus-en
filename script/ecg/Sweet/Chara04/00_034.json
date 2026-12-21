@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_034.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_034:00AE",
+   "offset": 174,
+   "length": 14,
+   "jp": "かんようしょくぶつだけどな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=19 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_034:0161",
+   "offset": 353,
+   "length": 3,
+   "jp": "フッ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=38 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_034:02D1",
+   "offset": 721,
+   "length": 17,
+   "jp": "ゆーまってハナをもらってるのか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=67 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_034:02E5",
+   "offset": 741,
+   "length": 19,
+   "jp": "オレのゆーまにかってにプレゼントだと？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=68 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_034:0500",
+   "offset": 1280,
+   "length": 12,
+   "jp": "むいしきにもっちまった…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=134 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_034:05DE",
+   "offset": 1502,
+   "length": 6,
+   "jp": "じこけんお…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=150 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_034:0604",
+   "offset": 1540,
+   "length": 11,
+   "jp": "わかりきったことだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=156 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

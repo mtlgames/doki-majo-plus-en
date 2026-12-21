@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 68,
    "jp": "ビシッと執事服を着こなしている{br}パンダがテーブルの上で待機している。",
-   "en": "",
+   "en": "A panda in a sharp butler's outfit{br}stands at the ready on the table.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 82,
    "length": 62,
    "jp": "あの着こなし…。{br}オレの学ランとなにか{br}通ずるものを感じるな。",
-   "en": "",
+   "en": "The way he wears that suit...{br}Reminds me of the way I wear{br}my school uniform.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 22,
    "length": 68,
    "jp": "この本を取ったら崩れちまうよな…。{br}ちゃんと上から取ってかないと…。",
-   "en": "",
+   "en": "Take this book and the whole pile{br}will collapse... Better start{br}from the top...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
    "kind": "msg"
   }

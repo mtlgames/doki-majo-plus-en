@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_026.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_026:009F",
+   "offset": 159,
+   "length": 5,
+   "jp": "でかいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:00A7",
+   "offset": 167,
+   "length": 11,
+   "jp": "いろんなほんがあるな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=15 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:00E2",
+   "offset": 226,
+   "length": 9,
+   "jp": "おっ？ずかんがある",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=23 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:00EE",
+   "offset": 238,
+   "length": 11,
+   "jp": "しょうせつがおおいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=24 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:0100",
+   "offset": 256,
+   "length": 13,
+   "jp": "これはがいこくのほんか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=27 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:0110",
+   "offset": 272,
+   "length": 15,
+   "jp": "むずかしそうなほんがおおいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=28 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:0122",
+   "offset": 290,
+   "length": 14,
+   "jp": "あれ？これがっこうのほんだ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=29 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:0199",
+   "offset": 409,
+   "length": 11,
+   "jp": "いろんなほんがあるな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=42 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_026:02A5",
+   "offset": 677,
+   "length": 12,
+   "jp": "ねごこちはわるそうだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=70 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

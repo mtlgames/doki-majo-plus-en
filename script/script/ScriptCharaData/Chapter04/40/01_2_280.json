@@ -7,11 +7,11 @@
    "offset": 20,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 67,
    "length": 84,
    "jp": "よく見たらプレイしてるフリを{br}してただけかよ…。{br}もしかして、コインがなかったのか？",
-   "en": "",
+   "en": "Wait, it was only pretending{br}to play... Maybe it didn't{br}have any coins?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
    "kind": "msg"
   }

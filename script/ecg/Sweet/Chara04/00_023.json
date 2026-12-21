@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_023.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_023:00F6",
+   "offset": 246,
+   "length": 13,
+   "jp": "やべ…ボーっとしちまった…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=25 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_023:0106",
+   "offset": 262,
+   "length": 21,
+   "jp": "なんでオレはてんじょうなんかみてたんだよ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=26 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_023:0141",
+   "offset": 321,
+   "length": 20,
+   "jp": "オレはてんじょうフェチとかじゃないしな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=32 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_023:01A8",
+   "offset": 424,
+   "length": 5,
+   "jp": "ハァハァ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=43 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_023:0245",
+   "offset": 581,
+   "length": 11,
+   "jp": "ゆーまにはいえないな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=55 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_023:02CE",
+   "offset": 718,
+   "length": 5,
+   "jp": "ブキミだ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=69 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_023:03CF",
+   "offset": 975,
+   "length": 10,
+   "jp": "オレのきのせいか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=101 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_029.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_029:00A0",
+   "offset": 160,
+   "length": 6,
+   "jp": "めだつなぁ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=19 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_029:01BD",
+   "offset": 445,
+   "length": 9,
+   "jp": "こんなにあるのか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=51 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_029:02DF",
+   "offset": 735,
+   "length": 10,
+   "jp": "ゆーま…やさしいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=73 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_029:0479",
+   "offset": 1145,
+   "length": 17,
+   "jp": "そんなにイロイロはいってるのか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=124 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_025.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_025:00B5",
+   "offset": 181,
+   "length": 9,
+   "jp": "おちつくいろだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_025:0106",
+   "offset": 262,
+   "length": 16,
+   "jp": "ししょさんはアオがすきなのか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=20 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_025:023A",
+   "offset": 570,
+   "length": 6,
+   "jp": "ほめられた…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_025:0319",
+   "offset": 793,
+   "length": 15,
+   "jp": "オレはなにをかんがえてるんだ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=79 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_025:032B",
+   "offset": 811,
+   "length": 7,
+   "jp": "ありえないよな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=80 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_025:03E3",
+   "offset": 995,
+   "length": 4,
+   "jp": "いくぜ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=101 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

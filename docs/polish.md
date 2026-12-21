@@ -4,6 +4,151 @@ Deferred Minor findings (reviewer reports in work/review/) and flagged engine-wi
 The polish pass ticks each line `[x]` (fixed, or `waived: reason`) before release.
 Fixes go through `tools/batches.py fix` from the translator's output form.
 
+## Wave 10
+- [ ] G33/G34 - Check the shortened "Panda Academy" sign (omitted Seirei) and the adapted "UMA SIGHTED!" headline against their scenes. The tiny original headline is indistinct.
+- [ ] s:ScriptCharaData/Chapter05/43/01_3_026:044C - Make the clerk less sure about the pillow books.
+- [ ] s:ScriptCharaData/Chapter05/91/01_0_000:05C1 - Keep the nested Servant joke addressed to the player.
+- [ ] s:ScriptCharaData/Chapter06/00/01_0_000:06B0 - Make Maria's objection more vehement.
+- [ ] s:ScriptCharaData/Chapter06/00/01_0_000:0C35 - Clarify that Maho's class is joining theirs.
+- [ ] s:ScriptCharaData/Chapter06/00/01_0_000:19DD - Bring back Renge's splutter.
+- [ ] s:ScriptCharaData/Chapter06/00/03_1_000:104C - Smooth the contraction when ruling out Renge.
+- [ ] s:ScriptCharaData/Chapter06/00/03_1_000:10EB - Use a boys' swimsuit for the gag.
+- [ ] s:ScriptCharaData/Chapter06/00/04_1_000:05CF - Clarify that Merry is overcome with emotion.
+- [ ] s:ScriptCharaData/Chapter06/00/04_1_000:0FFA - Make Lulu's dismissal less formal.
+- [ ] s:ScriptCharaData/Chapter06/00/05_1_000:01EF - Bring back the pretty boy and magic wordplay.
+- [ ] s:ScriptCharaData/Chapter06/00/05_1_000:0445 - Explain that the private pool booking was an excuse.
+- [ ] s:ScriptCharaData/Chapter06/00/06_2_000:11D0 - Leave Merry's destination unstated.
+- [ ] s:ScriptCharaData/Chapter06/00/08_2_000:03C2 - Use an unfamiliar face without implying certainty.
+- [ ] s:ScriptCharaData/Chapter06/00/08_2_000:070C - Make the teasing question conversational.
+- [ ] s:ScriptCharaData/Chapter06/00/08_2_000:0ED8 - Make the growing-up metaphor idiomatic.
+- [ ] s:ScriptCharaData/Chapter06/00/09_2_000:01BD - Keep the implication he had the advantage.
+- [ ] s:ScriptCharaData/Chapter06/00/10_0_000:04DC - Avoid assuming a time span.
+- [ ] s:ScriptCharaData/Chapter06/00/10_0_000:0690 - Broaden fighting games to competitive games.
+- [ ] s:ScriptCharaData/Chapter06/00/12_0_000:0F07 - Temper Maho's endorsement.
+- [ ] s:ScriptCharaData/Chapter06/00/16_2_000:057C - Clarify the quince tree reference.
+- [ ] s:ScriptCharaData/Chapter06/00/16_2_000:073F - Smooth the wording about possibility.
+- [ ] s:ScriptCharaData/Chapter06/00/18_0_000:03F9 - Check the conscience idiom.
+- [ ] s:ScriptCharaData/Chapter06/00/21_3_000:0135 - Keep Maho in third person.
+- [ ] s:ScriptCharaData/Chapter06/00/21_3_000:0609 - Distinguish Merry from her double.
+- [ ] s:ScriptCharaData/Chapter06/00/21_3_000:1A27 - Set up Merry's Senpai comeback.
+- [ ] s:ScriptCharaData/Chapter06/00/21_3_000:1EC7 - Bring out the sarcasm in the Miko comparison.
+- [ ] s:ScriptCharaData/Chapter06/00/22_3_000:0145 - Restore the three repetitions of sincerity.
+- [ ] s:ScriptCharaData/Chapter06/00/22_3_000:01AD - Give Merry's admiration a drawl.
+- [ ] s:ScriptCharaData/Chapter06/01/01_2_000:049D - Keep the interrupted word recognizable.
+- [ ] s:ScriptCharaData/Chapter06/01/01_2_000:0753 - Point at Shino picking that specific potato.
+- [ ] s:ScriptCharaData/Chapter06/01/01_2_000:08A6 - Clarify that holding his nose might work.
+- [ ] s:ScriptCharaData/Chapter06/10/01_2_000:08AE - Use RPG terminology for several traits.
+- [ ] s:ScriptCharaData/Chapter06/10/01_2_000:0CC4 - Set up the double meaning in Lulu's echo.
+- [ ] s:ScriptCharaData/Chapter06/10/01_2_000:0D39 - Match the preceding double meaning.
+- [ ] s:ScriptCharaData/Chapter06/10/01_2_000:0D8B - Use a figure of speech about nobody surpassing Merry.
+- [ ] s:ScriptCharaData/Chapter06/10/01_2_000:0E02 - Make the reply take that figure literally.
+- [ ] s:ScriptCharaData/Chapter06/10/02_2_000:10DC - Leave the hand gesture unfinished.
+- [ ] s:ScriptCharaData/Chapter06/10/02_2_000:1365 - Express smugness.
+- [ ] s:ScriptCharaData/Chapter06/12/01_1_000:014E - Make it clear Ayame is delivering the food.
+- [ ] s:ScriptCharaData/Chapter06/12/01_1_000:07F9 - Keep the slip into a maid greeting.
+- [ ] s:ScriptCharaData/Chapter06/13/01_0_000:041A - Remove the unsupported paid implication.
+- [ ] s:ScriptCharaData/Chapter06/14/02_2_000:02EC - Preserve the interruption before Ayame switches to Akuji.
+
+## Wave 9
+- [ ] s:ScriptCharaData/Chapter05/00/11_3_000:0780 - Make Akuji sound curious, less like customer service.
+- [ ] s:ScriptCharaData/Chapter05/00/13_4_000:09AB - Stress how much Maho wanted to see that person.
+- [ ] s:ScriptCharaData/Chapter05/00/13_4_000:1BF7 - Show Maria ending the escort early.
+- [ ] s:ScriptCharaData/Chapter05/00/14_0_000:055C - Keep the full-night gaming punchline literal.
+- [ ] s:ScriptCharaData/Chapter05/00/14_0_000:0B5B - Preserve the hesitation before repeating Lulu's adjective.
+- [ ] s:ScriptCharaData/Chapter05/00/14_0_000:0BBE - Finish the thought about the power Eve used.
+- [ ] s:ScriptCharaData/Chapter05/00/15_3_000:0D68 - Restore Nishimura-kun in Eve's explanation.
+- [ ] s:ScriptCharaData/Chapter05/00/15_3_000:16B7 - Keep the connection to Maho being no ordinary girl.
+- [ ] s:ScriptCharaData/Chapter05/01/01_2_000:1A6E - Clarify how Merry represents a generation.
+- [ ] s:ScriptCharaData/Chapter05/02/01_3_000:08B5 - Use younger student without implying a school year.
+- [ ] s:ScriptCharaData/Chapter05/02/01_3_001:142B - Repeat Merry's drawn-out encouragement.
+- [ ] s:ScriptCharaData/Chapter05/02/01_3_002:1397 - Match the miko branch on Merry's drawn-out encouragement.
+- [ ] s:ScriptCharaData/Chapter05/03/01_2_000:04F7 - Restore Lulu's amused drawl.
+- [ ] s:ScriptCharaData/Chapter05/03/01_2_000:0B2B - Smooth Yuma's line about affection and trust.
+- [ ] s:ScriptCharaData/Chapter05/03/01_2_000:0F20 - Remove the voting metaphor from Eve's teasing.
+- [ ] s:ScriptCharaData/Chapter05/03/01_2_000:1664 - Keep the doctor's investigative scalpel metaphor.
+- [ ] s:ScriptCharaData/Chapter05/03/01_2_000:17E3 - Emphasize the skillful dodge.
+- [ ] s:ScriptCharaData/Chapter05/07/01_2_000:022E - Stress stopping abruptly.
+- [ ] s:ScriptCharaData/Chapter05/07/01_2_000:025D - Lowercase the continuation.
+- [ ] s:ScriptCharaData/Chapter05/07/01_2_000:034D - Match the teacher's reference to younger students.
+- [ ] s:ScriptCharaData/Chapter05/07/01_2_000:04B0 - Clarify that things will start making sense.
+- [ ] s:ScriptCharaData/Chapter05/08/01_2_000:0ECC - Set up the raw tomato as a meal.
+- [ ] s:ScriptCharaData/Chapter05/08/01_2_000:0F7F - Express disbelief about the meal.
+- [ ] s:ScriptCharaData/Chapter05/08/01_2_000:1443 - Preserve Kiara's quiet afterthought.
+- [ ] s:ScriptCharaData/Chapter05/09/01_2_000:067B - Keep Mike's mew in the baldness line.
+- [ ] s:ScriptCharaData/Chapter05/09/01_2_000:06E4 - Use Mike's third person.
+- [ ] s:ScriptCharaData/Chapter05/10/01_1_000:0484 - Simplify the comparison of the kelp and wrapper.
+- [ ] s:ScriptCharaData/Chapter05/12/01_2_000:07CE - Use a suspicious stare with a drawn-out ending.
+- [ ] s:ScriptCharaData/Chapter05/12/01_2_000:0AC8 - Restore Renge's victory drawl.
+- [ ] s:ScriptCharaData/Chapter05/13/01_1_000:04F3 - Restore Merry's wheedling delivery.
+- [ ] s:ScriptCharaData/Chapter05/14/01_1_000:06D1 - Make the plea sound desperate.
+- [ ] s:ScriptCharaData/Chapter05/15/01_2_000:03FB - Clarify possession of the money.
+- [ ] s:ScriptCharaData/Chapter05/16/01_1_000:0628 - Restore both of Shino's drawn-out endings.
+- [ ] s:ScriptCharaData/Chapter05/17/01_1_000:0735 - Keep the hyphen before -chin.
+- [ ] s:ScriptCharaData/Chapter05/18/01_3_000:0568 - Make Akuji's realization sound spontaneous.
+- [ ] s:ScriptCharaData/Chapter05/18/01_3_000:094C - Avoid implying permission in the rule about the tail.
+- [ ] s:ScriptCharaData/Chapter05/19/01_2_000:06F3 - Keep the interrupted adjective recognizable.
+- [ ] s:ScriptCharaData/Chapter05/20/01_1_000:01AC - Make Merry's acceptance sound flustered and polite.
+- [ ] s:ScriptCharaData/Chapter05/21/01_0_000:031A - Express bewilderment instead of forgetfulness.
+- [ ] s:ScriptCharaData/Chapter05/22/01_2_000:0476 - Mention tree climbing explicitly.
+- [ ] s:ScriptCharaData/Chapter05/23/01_0_000:0082 - Keep Akuji's dry reply concise.
+- [ ] s:ScriptCharaData/Chapter05/23/01_0_000:0778 - Base the RPG monster name on enoki mushrooms.
+- [ ] s:ScriptCharaData/Chapter05/24/01_1_000:069D - Explain that the flickering was programmed deliberately.
+- [ ] s:ScriptCharaData/Chapter05/24/01_1_000:0A0E - Clarify repeat manufacturing runs.
+- [ ] s:ScriptCharaData/Chapter05/24/01_1_000:0D7F - Explain that the character uses the background layer.
+- [ ] s:ScriptCharaData/Chapter05/25/01_0_000:066E - Restore Lufil's self-important tone.
+- [ ] s:ScriptCharaData/Chapter05/26/01_0_000:09A4 - Restore Maria's second stammer.
+- [ ] s:ScriptCharaData/Chapter05/29/01_1_000:052A - Use a more casual word for the schoolboy.
+- [ ] s:ScriptCharaData/Chapter05/29/01_1_000:05CB - Keep Yuma's register boyish.
+- [ ] s:ScriptCharaData/Chapter05/29/01_1_000:0616 - Match Akuji's register to Yuma's.
+- [ ] s:ScriptCharaData/Chapter05/29/01_1_000:0A21 - Smooth Lulu's commentary on the boys.
+
+## Wave 8
+- [ ] s:ScriptCharaData/Chapter04/08/01_0_000:05FA - Flag the questionable parts of the statement.
+- [ ] s:ScriptCharaData/Chapter04/08/01_0_000:0626 - Fix the dangling Neo Geo fan modifier.
+- [ ] s:ScriptCharaData/Chapter04/08/01_0_000:0944 - Smooth the fighting games introduction.
+- [ ] s:ScriptCharaData/Chapter04/08/01_0_000:13C7 - Use fighting game terminology for keeping an opponent at bay.
+- [ ] s:ScriptCharaData/Chapter04/09/01_2_000:03DE - Lengthen Merry's dinner invitation.
+- [ ] s:ScriptCharaData/Chapter04/10/01_1_000:0BD7 - Explicitly exclude both listeners.
+- [ ] s:ScriptCharaData/Chapter04/10/01_1_000:0F27 - Rephrase Ayame's request to hear her out.
+- [ ] s:ScriptCharaData/Chapter04/10/01_1_000:1776 - Smooth the formal thanks.
+- [ ] s:ScriptCharaData/Chapter04/11/01_1_000:0540 - Make the anticipation of bringing the prize home sound natural.
+- [ ] s:ScriptCharaData/Chapter04/13/03_0_000:0580 - Untangle the demon line.
+- [ ] s:ScriptCharaData/Chapter04/14/01_2_000:062E - Distinguish the tissue box cover from the box.
+- [ ] s:ScriptCharaData/Chapter04/16/01_0_000:0313 - Give Merry's exercise complaint a drawl.
+- [ ] s:ScriptCharaData/Chapter04/16/01_0_000:067F - Restore Merry's breathless excitement about cooking.
+- [ ] s:ScriptCharaData/Chapter04/19/01_2_000:07D2 - Make the hated schoolwork sound natural.
+- [ ] s:ScriptCharaData/Chapter04/19/01_2_000:0C0D - Attach the Oda family modifier to Renge.
+- [ ] s:ScriptCharaData/Chapter04/19/01_2_000:0F86 - Include Mother teaching her to make dashi omelets.
+- [ ] s:ScriptCharaData/Chapter04/19/01_2_000:15D1 - Explicitly blame video games.
+- [ ] s:ScriptCharaData/Chapter04/19/01_2_000:1791 - Draw out Renge's request.
+- [ ] s:ScriptCharaData/Chapter04/19/01_2_000:192A - Draw out Renge's delighted response.
+- [ ] s:ScriptCharaData/Chapter04/20/01_0_000:0027 - Smooth the surprise at waking early.
+- [ ] s:ScriptCharaData/Chapter04/22/01_1_000:0650 - Keep Kiara's hesitation between words.
+- [ ] s:ScriptCharaData/Chapter04/23/01_2_000:04F4 - Make the comment about Maho being young less stiff.
+- [ ] s:ScriptCharaData/Chapter04/23/01_2_000:08EC - Show surprise at Renge's academic ability.
+- [ ] s:ScriptCharaData/Chapter04/23/01_2_000:0939 - Match the previous branch on her academic ability.
+- [ ] s:ScriptCharaData/Chapter04/24/01_2_000:0BA5 - Make it clear this is the only quiet park.
+- [ ] s:ScriptCharaData/Chapter04/24/01_2_000:0FA6 - Keep the push playful and threatening.
+- [ ] s:ScriptCharaData/Chapter04/26/01_1_000:0141 - Keep the absurd length of the cheer squad name.
+- [ ] s:ScriptCharaData/Chapter04/26/01_1_000:0260 - Make Chiyo's scoop sound triumphant.
+- [ ] s:ScriptCharaData/Chapter04/26/01_1_000:0439 - Object to the assumption.
+- [ ] s:ScriptCharaData/Chapter04/27/01_1_000:0084 - Set up Akuji's literal comeback with sleepy language.
+- [ ] s:ScriptCharaData/Chapter04/29/01_3_000:00B8 - Restore Masaru's drawl.
+- [ ] s:ScriptCharaData/Chapter04/33/01_3_215:0098 - Cut the redundancy in the question about what was underneath.
+- [ ] s:ScriptCharaData/Chapter04/39/01_2_269:000A - Match the usual Reverse Panda notification.
+- [ ] s:ScriptCharaData/Chapter04/40/01_2_280:0014 - Match the usual Reverse Panda notification.
+- [ ] s:ScriptCharaData/Chapter04/40/01_2_000:08E6 - Repeat both drawn-out endings for Renge.
+- [ ] s:ScriptCharaData/Chapter04/43/01_3_022:0091 - Keep the shopkeeper's verbal tic.
+- [ ] s:ScriptCharaData/Chapter04/43/01_3_022:0175 - Restore both of the shopkeeper's verbal tics.
+- [ ] s:ScriptCharaData/Chapter04/43/01_3_026:044C - Keep the clerk unsure about the order.
+- [ ] s:ScriptCharaData/Chapter05/00/02_1_000:069D - Make the lunch break warning idiomatic.
+- [ ] s:ScriptCharaData/Chapter05/00/03_2_000:0365 - Make Maho's confession direct.
+- [ ] s:ScriptCharaData/Chapter05/00/03_2_000:0789 - Smooth Maho's possessive request.
+- [ ] s:ScriptCharaData/Chapter05/00/07_3_000:04A9 - Connect the line about Nishimura to what he should explain.
+- [ ] s:ScriptCharaData/Chapter05/00/09_2_000:082B - Show he had no chance to respond.
+- [ ] s:ScriptCharaData/Chapter05/00/10_3_000:00D6 - Clarify the romantic rivalry in the theft joke.
+- [ ] s:ScriptCharaData/Chapter05/00/10_3_000:0A56 - Make the complaint about shock treatment sound natural.
+
 ## Wave 7
 - [ ] s:ScriptCharaData/Chapter03/22/03_1_000:0545 - Keep the long flavor list as one ridiculous snack.
 - [ ] s:ScriptCharaData/Chapter03/23/01_2_000:0243 - Give the compliment directly.

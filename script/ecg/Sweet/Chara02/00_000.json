@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara02/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara02/00_000:00C5",
+   "offset": 197,
+   "length": 9,
+   "jp": "れんげーいるかー？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=50 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_000:00D5",
+   "offset": 213,
+   "length": 15,
+   "jp": "またゲームでもしてるんだろうな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara02/00_000:00EB",
+   "offset": 235,
+   "length": 15,
+   "jp": "れんげはげんきにしてるかな…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=56 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

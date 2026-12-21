@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_029.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_029:009A",
+   "offset": 154,
+   "length": 15,
+   "jp": "こんなオシャレにオレもなりたい",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=19 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_029:01F3",
+   "offset": 499,
+   "length": 23,
+   "jp": "ついてるのがあたりまえだったからわすれてたぜ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=49 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_029:027E",
+   "offset": 638,
+   "length": 8,
+   "jp": "スクープゲット！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=63 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_029:02E5",
+   "offset": 741,
+   "length": 12,
+   "jp": "ちょうかがくのチカラか？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=76 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

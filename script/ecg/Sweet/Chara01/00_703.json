@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_703.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_703:01AE",
+   "offset": 430,
+   "length": 10,
+   "jp": "さすがマリアさまだな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=40 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_703:0200",
+   "offset": 512,
+   "length": 14,
+   "jp": "なにって…アレしかないだろ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=49 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_703:024E",
+   "offset": 590,
+   "length": 16,
+   "jp": "どうどうとマリアにふれられる！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=57 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_703:0337",
+   "offset": 823,
+   "length": 11,
+   "jp": "マリアにはすなおだぜ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=76 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_703:0388",
+   "offset": 904,
+   "length": 17,
+   "jp": "それいがいになにがあるというんだ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=82 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_703:03F5",
+   "offset": 1013,
+   "length": 11,
+   "jp": "ヘンタイじょうとう！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=89 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -33,4 +33,5 @@ arm9_confirm_bubble	px	123	work/qa/shots/boxes/arm9_confirm_bubble.png	max_lines
 arm9_book_mode	px	114	work/qa/shots/boxes/arm9_book_mode.png	max_lines=1 max_bytes=63; Book MODE CHANGE pill x=26..140
 arm9_sweet_heroine	px	90	work/qa/shots/boxes/arm9_sweet_heroine.png	max_lines=1 max_bytes=24; FreeSweet reset heroine name prepended to prompt in 0x40B buf
 arm9_choice_hdr	px	90	work/qa/shots/boxes/arm9_choice_hdr.png	max_lines=1 max_bytes=31; Choice header ('Choices') in nameplate/backlog
+sweet_ecg	px	608	work/qa/shots/boxes/sweet_ecg.png	max_lines=1 max_bytes=38; Scrolling 16x16 objects, no line breaks, up to 38 cells in retail
 arm9_symbol	px	12	work/qa/shots/boxes/arm9_symbol.png	max_lines=1 max_bytes=4; Single digits 0-9, animated dot '.', clear star '*'

@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_702.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_702:1043",
+   "offset": 4163,
+   "length": 8,
+   "jp": "なごりおしいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=397 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_702:104E",
+   "offset": 4174,
+   "length": 12,
+   "jp": "もっといっしょにいたい…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=398 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_702:10ED",
+   "offset": 4333,
+   "length": 7,
+   "jp": "いっしょに！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=411 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_702:10F7",
+   "offset": 4343,
+   "length": 6,
+   "jp": "たのしみだ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=412 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_702:1172",
+   "offset": 4466,
+   "length": 10,
+   "jp": "あっというまだった…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=430 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_702:117F",
+   "offset": 4479,
+   "length": 13,
+   "jp": "もうすこしいっしょにいたい",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=431 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

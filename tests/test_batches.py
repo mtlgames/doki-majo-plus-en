@@ -14,7 +14,8 @@ import batches  # noqa: E402
 
 def test_needs_english_coverage():
     entries = [e for _, _, es in batches.docs() for e in es]
-    assert len(entries) == 71421
+    assert len(entries) == 71421 + 4702
+    assert sum(e["box"] == "sweet_ecg" for e in entries) == 4702
     queued = [e for e in entries if batches.needs_english(e)]
     # Everything except the 130 non-displayed gallery_title dev comments and already-ASCII JP.
     assert all(e.get("box") != "gallery_title" for e in queued)
@@ -25,6 +26,14 @@ def test_needs_english_coverage():
     assert batches.needs_english({"jp": "第%s話", "en": "", "box": "arm9_rodata"})
     assert not batches.needs_english({"jp": "BGM", "en": "", "box": "script_msg"})
     assert not batches.needs_english({"jp": "{br}", "en": "", "box": "script_msg"})
+
+
+def test_ecg_uses_cells_without_controls():
+    entry = {"box": "sweet_ecg"}
+    assert not batches.width_problems(entry, "W" * 38)
+    assert batches.width_problems(entry, "i" * 39)
+    assert batches.width_problems(entry, "Wait{br}what?")
+    assert batches.width("XX", entry) == 32
 
 
 def test_width_gate_matches_check_boxes_budgets():

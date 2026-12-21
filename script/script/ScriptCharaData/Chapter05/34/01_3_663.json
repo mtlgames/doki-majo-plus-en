@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 26,
    "jp": "逆パンダが傘を差している。",
-   "en": "",
+   "en": "A Reverse Panda's holding up{br}an umbrella.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 40,
    "length": 72,
    "jp": "ん？　この傘、お前のじゃないのかよ。{br}ちゃんと名前書いてあるじゃねぇか。",
-   "en": "",
+   "en": "Huh? This umbrella isn't yours.{br}Somebody's name's written right on it.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

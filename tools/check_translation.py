@@ -6,6 +6,7 @@ import sys
 
 from skill import SKILL
 import gfx
+import sweet_ecg
 
 
 def run(*args):
@@ -15,6 +16,8 @@ def run(*args):
 def main():
     # lint includes the same checks as check, plus missing translations.
     run("tools/batches.py", "lint")
+    if not sweet_ecg.replacements(Path("script")):
+        sys.exit("Complete all Sweet ECG phrases to enable the shared English font.")
     survey = Path("docs/re/graphics.md").read_text(encoding="utf8")
     required = {line.split("|")[1].strip().lower() for line in survey.splitlines()
                 if re.match(r"^\| G\d+ \|", line) and "**keep Japanese logo (D5)**" not in line}

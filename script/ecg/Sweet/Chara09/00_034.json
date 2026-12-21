@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/Sweet/Chara09/00_034.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara09/00_034:0079",
+   "offset": 121,
+   "length": 17,
+   "jp": "ひからねぇしょうめいはただのゴミだ",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:00DB",
+   "offset": 219,
+   "length": 5,
+   "jp": "かわいい…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=30 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:0397",
+   "offset": 919,
+   "length": 8,
+   "jp": "お…おまえは……",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=128 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:0461",
+   "offset": 1121,
+   "length": 13,
+   "jp": "おまえはどっちのみかただ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=138 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:04E2",
+   "offset": 1250,
+   "length": 16,
+   "jp": "ぃやぁってぇやぁるぜぇぇええ！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=150 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:0537",
+   "offset": 1335,
+   "length": 4,
+   "jp": "…あれ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=168 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:0632",
+   "offset": 1586,
+   "length": 8,
+   "jp": "オレはまけねぇ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=199 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara09/00_034:090C",
+   "offset": 2316,
+   "length": 2,
+   "jp": "はい",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=296 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

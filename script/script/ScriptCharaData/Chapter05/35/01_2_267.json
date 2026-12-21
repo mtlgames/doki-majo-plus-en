@@ -7,11 +7,11 @@
    "offset": 20,
    "length": 40,
    "jp": "と、とりあえず{br}戻しておけば大丈夫かな？",
-   "en": "",
+   "en": "M-maybe it'll be all right if I{br}just put it back?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 70,
    "length": 32,
    "jp": "　{br}{xoff:11}逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}{xoff:11}I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=7 wflag=0 speaker_id=255",
    "kind": "msg"
   }

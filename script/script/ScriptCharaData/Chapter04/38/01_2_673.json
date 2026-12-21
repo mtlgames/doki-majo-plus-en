@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 32,
    "jp": "逆パンダが装備中のサングラスだ。",
-   "en": "",
+   "en": "It's the pair of sunglasses the{br}Reverse Panda has equipped.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   }

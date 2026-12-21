@@ -1,0 +1,21 @@
+id	jp	en
+00a	天使剣　半物理属性の攻撃を撃ち返せる	Angel Sword|Reflects semi-physical attacks.
+00b	ルルアタック　目標に向かってルルが突撃	Lulu Attack|Lulu charges at the target.
+01a	マジックミサイル　目標に光弾を放つ	Magic Missile|Fires a light orb at the target.
+01b	サバ缶ドロップ　あとでちゃんとたべます	Canned Mackerel Drop|Don't worry, we'll eat it later.
+02a	マリアボム　爆発によりダメージを与える	Maria Bomb|The blast damages the target.
+02b	フラスコ赤液体　目標にダメージを与える	Flask of Red Liquid|Damages the target.
+02c	フラスコ黄液体　目標の動きを止める	Flask of Yellow Liquid|Stops the target in its tracks.
+03a	サイコリフレクター　物理以外の属性を吸収する	Psycho Reflector|Absorbs nonphysical attacks.
+03b	サイコボール　一定量吸収・自動で光弾を放つ	Psycho Ball|Fires when enough energy builds up.
+04a	式神　単発の炎を放つ	Shikigami|Fires a single burst of flame.
+04b	結界　あらゆる攻撃を無効化する	Barrier|Blocks all attacks.
+05a	格闘　半物理属性の攻撃を相殺する	Martial Arts|Cancels semi-physical attacks.
+05b	衝撃波　目標に衝撃波を放つ	Shock Wave|Sends a shock wave at the target.
+06a	メテオ　目標地点に隕石を落とす	Meteor|Drops a meteor on the chosen spot.
+06b	ドッペルゲンガー　目標地点に分身を設置	Doppelganger|Places a double at the chosen spot.
+07a	浄化　目標に光弾を放つ	Purification|Fires a light orb at the target.
+07b	天の裁き　目標地点に裁きの光を落とす	Heaven's Judgment|Rains light down on the chosen spot.
+08a	パージ　目標に光弾を放つ	Purge|Fires a light orb at the target.
+08b	デュランダル　これが本物の力	Durandal|Now THIS is real power.
+08c	ブレスドミスト　一定ダメージを無効化	Blessed Mist|Negates a set amount of damage.

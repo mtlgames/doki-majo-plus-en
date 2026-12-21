@@ -52,11 +52,50 @@ def test_registered_redraws_match_build_inputs():
                 assert saved.mode == "P"
                 assert saved.size == image.size
                 assert saved.tobytes() == image.tobytes()
-                orig = files.read(src)
-                encoded = gfx.reencode_ncgr(orig, saved)
-                assert len(encoded) == len(orig)
-                assert encoded != orig
+                for path, encoded in gfx.encode_graphic(files.read, src, saved):
+                    if path != src:
+                        assert path not in targets
+                        targets.add(path)
+                    orig = files.read(path)
+                    assert len(encoded) == len(orig)
+                    assert encoded != orig
         assert (directory / "manifest.tsv").read_text(encoding="utf8").splitlines() == expected
+
+
+def test_battle_intro_masks_match_the_two_halves():
+    files = _files()
+    outputs = gfx.build_g25(gfx.read_tsv("g25"), files)
+    assert len(outputs) == 54
+    for i in range(0, len(outputs), 3):
+        joined = Image.new("P", (256, 32))
+        for j, (src, _, im) in enumerate(outputs[i:i + 3]):
+            original = files.read(src)
+            encoded = gfx.reencode_ncgr(original, im)
+            info = gfx.parse_ncgr(original)
+            row = im.width * info["bpp"] // 8
+            lo = info["data_off"] + 192 * row
+            hi = lo + 32 * row
+            assert encoded[:lo] == original[:lo]
+            assert encoded[hi:] == original[hi:]
+            band = im.crop((0, 192, im.width, 224))
+            if j < 2:
+                joined.paste(band, (128 * j, 0))
+            else:
+                assert band.getbbox()
+                assert list(map(bool, joined.tobytes())) == list(map(bool, band.tobytes()))
+
+
+def test_skill_guide_split_inside_a_tile_roundtrips():
+    files = _files()
+    for i in range(9):
+        src = f"_Data/Boss/BossSubBg/Interface_04_03_{i:02d}_s0.NCGR"
+        paths = gfx.graphic_parts(src)
+        assert len(paths) == 2
+        raw = b"".join(files.read(path) for path in paths)
+        info = gfx.parse_ncgr(raw)
+        assert (len(files.read(src)) - info["data_off"]) % 64 == 48
+        image = gfx.indices_to_image(256, 192, 8, False, info["pixels"], [(0, 0, 0)] * 256)
+        assert list(gfx.encode_graphic(files.read, src, image)) == [(p, files.read(p)) for p in paths]
 
 
 def test_free_sweet_fits_both_title_button_states():

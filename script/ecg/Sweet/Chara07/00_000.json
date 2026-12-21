@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_000:00C1",
+   "offset": 193,
+   "length": 9,
+   "jp": "シショさんのへや…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=49 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_000:00D1",
+   "offset": 209,
+   "length": 11,
+   "jp": "へやがすごくキレイだ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=52 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_000:00E3",
+   "offset": 227,
+   "length": 8,
+   "jp": "ほんがおおいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=55 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_000:00F2",
+   "offset": 242,
+   "length": 8,
+   "jp": "ほんがおおいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=58 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

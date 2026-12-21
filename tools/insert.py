@@ -20,6 +20,7 @@ import extract  # noqa: E402
 import font_nftr  # noqa: E402
 import gfx  # noqa: E402
 import scriptfmt  # noqa: E402
+import sweet_ecg  # noqa: E402
 from tbl import Table  # noqa: E402
 
 SCRIPT_DIR = ROOT / "script"
@@ -168,7 +169,7 @@ def repack_script_file(path: str, orig_data: bytes, repl_by_off: dict[int, bytes
     """Repack a `_Data/Script/**/*.dat` file (regular or Trial PackScript)."""
     if not repl_by_off:
         return orig_data
-    spans = scriptfmt.parse_file(path, orig_data)
+    spans = scriptfmt.parse_file(path, orig_data, include_ecg=True)
     if not scriptfmt.is_pack(path):
         return _repack_stream(orig_data, 0, len(orig_data), repl_by_off, spans)
     scount = struct.unpack_from("<H", orig_data, 0)[0]
@@ -349,12 +350,13 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
             table_entries_written += len(repl)
 
     # 3. Patch 3,104 scripts
+    ecg = sweet_ecg.replacements(SCRIPT_DIR, marker=marker, qa_map=qa_map)
     scripts_written = 0
     script_entries_written = 0
     for jpath in sorted((SCRIPT_DIR / "script").rglob("*.json")):
         doc = json.loads(jpath.read_text(encoding="utf-8"))
         src = doc["source"]
-        repl = {}
+        repl = dict(ecg.get(src, {}))
         for e in doc["entries"]:
             b = encode_entry(e, en_tbl, marker=marker, qa_map=qa_map)
             if b is not None:
@@ -378,7 +380,7 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
     rom.arm9 = new_arm9
 
     # 5. Patch redrawn graphics (gfx/out/*/manifest.tsv)
-    gfx_written = gfx.apply_outputs(rom, fmap)
+    gfx_written = gfx.apply_outputs(rom, fmap, english_ecg=bool(ecg))
 
     return {
         "tables_written": tables_written,

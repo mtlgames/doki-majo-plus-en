@@ -200,6 +200,10 @@ local function trigger(sc)
   if sc.mem32 then
     for a, v in pairs(sc.mem32) do poke32(a, v) end
   end
+  if sc.proc == 7 and BOSS_ID ~= nil then
+    assert(BOSS_ID >= 0 and BOSS_ID <= 17 and BOSS_ID % 1 == 0, "invalid BOSS_ID")
+    poke(0x0217EE06, BOSS_ID)
+  end
   if SCENE == "adv_map" and TIME_SLOT ~= nil then
     assert(TIME_SLOT == 0 or TIME_SLOT == 1 or TIME_SLOT == 2 or TIME_SLOT == 3, "invalid TIME_SLOT")
     poke(0x0217EE01, TIME_SLOT)
@@ -212,6 +216,7 @@ local function trigger(sc)
     poke32(cur + 8, sc.proc)
   end
   if sc.route then queue_route_str(sc.route) end
+  if EXTRA_ROUTE then queue_route_str(EXTRA_ROUTE) end
   if SCENE == "adv_menu_data" and KIMO then
     queue_route_str("32 -;6 t167,50;39 -;6 t167,50;60 -")
   end

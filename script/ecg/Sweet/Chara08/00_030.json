@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara08/00_030.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara08/00_030:00C4",
+   "offset": 196,
+   "length": 21,
+   "jp": "ちいさいとかくちにだしたらおこられそうだな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=25 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_030:01BF",
+   "offset": 447,
+   "length": 5,
+   "jp": "カモーーン",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=54 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_030:02DA",
+   "offset": 730,
+   "length": 8,
+   "jp": "か…かわいすぎる",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=97 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_030:0527",
+   "offset": 1319,
+   "length": 16,
+   "jp": "そうじゃないかとはおもってたけど",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=180 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_030:0673",
+   "offset": 1651,
+   "length": 11,
+   "jp": "オレにいわせるきかよ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=227 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara08/00_030:0830",
+   "offset": 2096,
+   "length": 9,
+   "jp": "ついほんねがっ！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=278 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

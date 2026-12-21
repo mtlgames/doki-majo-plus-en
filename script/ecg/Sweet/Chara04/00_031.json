@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_031.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_031:0081",
+   "offset": 129,
+   "length": 13,
+   "jp": "へやのふんいきにあってるな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_031:00B2",
+   "offset": 178,
+   "length": 7,
+   "jp": "ゆーまのイス…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=20 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_031:00BC",
+   "offset": 188,
+   "length": 8,
+   "jp": "これにゆーまが…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=21 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_031:01BA",
+   "offset": 442,
+   "length": 17,
+   "jp": "オレのひざのほうがすわりやすいぞ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=43 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

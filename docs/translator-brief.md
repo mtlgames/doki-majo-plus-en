@@ -104,6 +104,14 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
     like Yuma. Preserve the mishearing when someone makes the connection.
 
 ## Consistency
+For sweet_ecg (b499 onward), translate Akuji's scrolling thoughts as plain printable ASCII, at most
+38 characters including spaces, without tokens or breaks. The kana are phonetic. For context look up
+the matching script/script/Sweet file and the dialogue around the same offset.
+Preserve interruptions, including a character scrambling to turn a confession into a comment about friendship.
+Leave a censored word ambiguous if the remaining kana allow more than one reading. Check repeated move names
+and branches together. Use "Flaming Thunder Hurricane Super Renge Barrage" for 炎のサンダーハリケーン超連撃り.
+For the Renge and Mike jokes, keep enough of the setup that the next speaker's misunderstanding still works.
+
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and
 report it as `NEW TERM`.
 

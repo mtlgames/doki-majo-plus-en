@@ -1,0 +1,84 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_512.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_512:01BA",
+   "offset": 442,
+   "length": 12,
+   "jp": "よし！あやめとデートだ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_512:029F",
+   "offset": 671,
+   "length": 16,
+   "jp": "よっしゃあ！！あやめとデートだ！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=77 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_512:03BD",
+   "offset": 957,
+   "length": 9,
+   "jp": "きりかえはえぇ！？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=112 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_512:048C",
+   "offset": 1164,
+   "length": 15,
+   "jp": "あやめといっしょにのんびりな！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=139 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_512:0543",
+   "offset": 1347,
+   "length": 13,
+   "jp": "ふうふのようにかいものを！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=166 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_512:0553",
+   "offset": 1363,
+   "length": 12,
+   "jp": "さ…さすがにいいすぎか？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=167 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

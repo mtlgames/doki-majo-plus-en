@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import ndspy.rom  # noqa: E402
 import scriptfmt  # noqa: E402
+import sweet_ecg  # noqa: E402
 from tbl import Table  # noqa: E402
 
 ROM_PATH = ROOT / "rom" / "Doki Majo Plus (Japan).nds"
@@ -610,6 +611,25 @@ def target_path_for_arm9():
     return SCRIPT_DIR / "arm9" / "rodata.json"
 
 
+def extract_ecg(rom, fmap):
+    # Separate files preserve the already-reviewed dialogue and batch IDs.
+    for path in sorted(fmap):
+        if not (path.startswith("_Data/Script/Sweet/") and path.endswith(".dat")):
+            continue
+        data = rom.files[fmap[path]]
+        entries = []
+        rel = path[len("_Data/Script/"):-4]
+        for sp in scriptfmt.parse_file(path, data, include_ecg=True):
+            if sp["kind"] != "sweet_ecg":
+                continue
+            off, ln = sp["offset"], sp["length"]
+            jp = sweet_ecg.decode(data[off:off + ln])
+            entries.append(_entry(f"s:{rel}:{off:04X}", off, ln, jp, "sweet_ecg", sweet_ecg.LIMIT,
+                                  speaker="アクジ", notes=f"cmd={sp['cmd']} ECG", kind="sweet_ecg"))
+        if entries:
+            yield SCRIPT_DIR / "ecg" / (rel + ".json"), doc_for_script(path, entries)
+
+
 def dump(force=False):
     rom, raw = load_rom()
     written_tbl = write_tables(force=force)
@@ -620,6 +640,8 @@ def dump(force=False):
     for path, entries in script_docs:
         jobs.append((target_path_for_script(path), doc_for_script(path, entries)))
     jobs.append((target_path_for_arm9(), doc_for_arm9(arm9_doc)))
+    ecg = list(extract_ecg(rom, walk_files(rom)))
+    jobs.extend(ecg)
     written = skipped = 0
     for target, doc in jobs:
         if target.exists() and not force:
@@ -629,6 +651,9 @@ def dump(force=False):
         target.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         written += 1
     n_entries = sum(len(e) for _, e in table_docs) + sum(len(e) for _, e in script_docs) + len(arm9_doc)
+    n_ecg = sum(len(doc["entries"]) for _, doc in ecg)
+    n_entries += n_ecg
+    print(f"ECG: {len(ecg)} files, {n_ecg} scrolling phrases")
     print(f"tables: {len(table_docs)} files, {sum(len(e) for _, e in table_docs)} strings "
           f"({readings} ASR readings kept JP)")
     print(f"scripts: {len(script_docs)} files, {sum(len(e) for _, e in script_docs)} strings")

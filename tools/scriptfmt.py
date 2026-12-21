@@ -84,7 +84,7 @@ def _parse_if_box(data, pos, end):
     return pos
 
 
-def parse_stream(data, pos, end, spans, sub_id=None):
+def parse_stream(data, pos, end, spans, sub_id=None, *, include_ecg=False):
     """Parse one regular script stream starting at `pos`; append text spans; return end offset."""
     _need(pos, 2, end, "command count")
     count = struct.unpack_from("<H", data, pos)[0]
@@ -187,6 +187,9 @@ def parse_stream(data, pos, end, spans, sub_id=None):
                 cnt = _u8(data, pos, end, "sweet voice count")
                 pos += 1
                 _need(pos, cnt, end, "sweet voice entries")
+                if include_ecg:
+                    spans.append({"offset": pos, "length": cnt, "kind": "sweet_ecg",
+                                  "cmd": idx, "sub_id": sub_id})
                 pos += cnt
         else:
             raise ValueError(f"unknown opcode 0x{op:02X} at {pos - 1:#x} (cmd {idx}/{count})")
@@ -199,7 +202,7 @@ def is_pack(path):
     return "/Trial/PackScript" in path.replace("\\", "/")
 
 
-def parse_file(path, data):
+def parse_file(path, data, *, include_ecg=False):
     """Parse a script NitroFS file; return its text spans in file-offset order."""
     spans = []
     if is_pack(path):
@@ -213,10 +216,10 @@ def parse_file(path, data):
             end = pos + slen
             if end > len(data):
                 raise ValueError(f"pack entry {si} overruns file ({end:#x} > {len(data):#x})")
-            parse_stream(data, pos, end, spans, sub_id=sid)
+            parse_stream(data, pos, end, spans, sub_id=sid, include_ecg=include_ecg)
             pos = end
         if pos != len(data):
             raise ValueError(f"pack ended at {pos:#x}, expected {len(data):#x}")
     else:
-        parse_stream(data, 0, len(data), spans)
+        parse_stream(data, 0, len(data), spans, include_ecg=include_ecg)
     return spans

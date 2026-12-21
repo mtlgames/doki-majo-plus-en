@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 34,
    "jp": "逆パンダがフェンスに掴まっている。",
-   "en": "",
+   "en": "A Reverse Panda's hanging on{br}to the fence.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 48,
    "length": 48,
    "jp": "そこから飛び降りて{br}爪で刺してきたりしないよな？",
-   "en": "",
+   "en": "You're not gonna leap off there{br}and skewer me with your claws,{br}are you?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

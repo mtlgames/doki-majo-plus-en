@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_021.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_021:0075",
+   "offset": 117,
+   "length": 12,
+   "jp": "さわるとザラザラするな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_021:00A3",
+   "offset": 163,
+   "length": 14,
+   "jp": "このザラザラがいいんだよな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=20 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_021:0198",
+   "offset": 408,
+   "length": 15,
+   "jp": "やべぇ…ちょうしにのりすぎた…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=41 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_021:0239",
+   "offset": 569,
+   "length": 23,
+   "jp": "たしかさわりすぎるとボロボロになるんだったよな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=57 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_021:0253",
+   "offset": 595,
+   "length": 17,
+   "jp": "あまりさわらないようにしないとな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=58 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_021:0359",
+   "offset": 857,
+   "length": 17,
+   "jp": "あまりさわらないようにしないとな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=79 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_021:03BF",
+   "offset": 959,
+   "length": 13,
+   "jp": "これ…もしかしてゆーまの…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=90 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

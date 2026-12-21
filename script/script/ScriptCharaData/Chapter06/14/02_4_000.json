@@ -7,11 +7,11 @@
    "offset": 31,
    "length": 56,
    "jp": "あっ…しまった…。{br}あやめのヤツと約束してたんだった…。",
-   "en": "",
+   "en": "Ah... Crap...{br}I was supposed to meet Ayame...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 94,
    "length": 24,
    "jp": "もう遅いよな…ははは…。",
-   "en": "",
+   "en": "Too late now, huh...? Ha ha ha...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=9 wflag=1 speaker_id=255",
    "kind": "msg"
   }

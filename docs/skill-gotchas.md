@@ -1,5 +1,9 @@
 # Skill Gotchas
 
+- `build.py --marker` uses the ordinary build path by default. Pass `--out build/dokimajo_marker.nds` to keep a separate smoke-tested build.
+- Split DS graphics can divide a tile. G28's second NCGR part starts with pixel data 48 bytes into an 8bpp tile. Join by byte offset before decoding and preserve both part lengths on export.
+- A kana sprite bank can hide visible script text from both OCR and Shift-JIS scans. Match a screen phrase to cell IDs and search the script operands. Sweet Mode uses opcode CC for those strings.
+
 - `references/platform-nds.md` A linear NCBR with width 8 and an NCER can store each object in row order separately. Check object dimensions before unpacking the strips. The Book profiles use 64x64 and 8x32 objects in the same cell.
 - `references/translation.md` Run pairs after the final translator check. If a draft changes while review runs, compare all IDs to the pairs hashes and review the delta. The fix command checks only the IDs being patched.
 

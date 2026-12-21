@@ -1,0 +1,5 @@
+id	jp	en
+upper	カタカナ	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+lower	ひらがな	abcdefghijklmnopqrstuvwxyz
+digits	数字	0123456789
+symbols	記号	!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~

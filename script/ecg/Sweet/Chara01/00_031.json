@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_031.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_031:006C",
+   "offset": 108,
+   "length": 19,
+   "jp": "マリアも…もうすこし…おしとやかなら…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=9 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_031:0082",
+   "offset": 130,
+   "length": 16,
+   "jp": "でもいまのままでもオレはイケる！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=10 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_031:00B4",
+   "offset": 180,
+   "length": 3,
+   "jp": "よし…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=16 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_031:00F5",
+   "offset": 245,
+   "length": 23,
+   "jp": "しょうめいにオモシロさをもとめているオレって…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=22 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

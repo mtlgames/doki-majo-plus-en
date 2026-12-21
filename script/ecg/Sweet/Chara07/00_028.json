@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_028.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_028:0077",
+   "offset": 119,
+   "length": 6,
+   "jp": "あかるいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_028:00C4",
+   "offset": 196,
+   "length": 14,
+   "jp": "めがぁ…めがああぁぁぁぁ！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=23 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_028:01C2",
+   "offset": 450,
+   "length": 9,
+   "jp": "さすがししょさん！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=45 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_028:0217",
+   "offset": 535,
+   "length": 18,
+   "jp": "ウチのもようがえもやってもらうかな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=51 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

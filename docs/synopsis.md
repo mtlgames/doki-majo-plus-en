@@ -37,7 +37,7 @@ titles 人抜き…), Free Battle, Trial/Witch Check, Star Radish (already Engli
 逆パンダ Reverse Panda and キモ Kimo counts. ねおぽけ NeoPoke is the game-shop mascot parody.
 
 ## Front matter, tables and systems
-scripts: arm9/*.json tables/*.json script/Sweet/**/*.json script/Trial/*.json script/ScriptCommonData/**/*.json
+scripts: arm9/*.json tables/*.json script/Sweet/**/*.json ecg/Sweet/**/*.json script/Trial/*.json script/ScriptCommonData/**/*.json
 
 ## Prologue (Chapter 00)
 scripts: script/Logue/Chapter00/*.json script/ScriptSceneData/Chapter00/**/*.json script/ScriptCharaData/Chapter00/**/*.json

@@ -202,6 +202,13 @@ def main() -> int:
 
                 if en_raw and grp in rules:
                     rule = rules[grp]
+                    if grp == "sweet_ecg":
+                        import sweet_ecg
+                        try:
+                            sweet_ecg.encode(en_raw)
+                        except ValueError as exc:
+                            en_errors.append(f"{e['id']}: {exc}")
+                        continue
                     raw_b = en_tbl.encode(en_raw)
                     if len(raw_b) > rule["max_bytes"]:
                         en_errors.append(f"{e['id']} ({grp}): {len(raw_b)}B > max_bytes {rule['max_bytes']}")

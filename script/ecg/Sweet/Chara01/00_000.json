@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_000:00BA",
+   "offset": 186,
+   "length": 20,
+   "jp": "マリアのいえにはいるのもひさしぶりだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=46 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_000:00D5",
+   "offset": 213,
+   "length": 22,
+   "jp": "オカルトばなしでぼうそうしなけりゃいいけど…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=49 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_000:00F2",
+   "offset": 242,
+   "length": 11,
+   "jp": "マリアのにおいがする…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=52 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

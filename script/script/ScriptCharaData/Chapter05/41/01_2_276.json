@@ -7,11 +7,11 @@
    "offset": 13,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 58,
    "length": 80,
    "jp": "逆パンダと一緒に働くメイド喫茶…、{br}これはなかなか需要がありそうな{br}気がするな。",
-   "en": "",
+   "en": "A Maid Cafe where you work alongside{br}a Reverse Panda... I bet there's{br}a real market for that.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
    "kind": "msg"
   }

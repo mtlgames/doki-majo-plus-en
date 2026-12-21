@@ -1,0 +1,58 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_030.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_030:0125",
+   "offset": 293,
+   "length": 15,
+   "jp": "ノゾキぼうしじゃなかったのか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=26 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_030:015D",
+   "offset": 349,
+   "length": 10,
+   "jp": "ノゾキもふせげるよな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=33 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_030:01CF",
+   "offset": 463,
+   "length": 8,
+   "jp": "なにもみえない…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=47 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_030:0257",
+   "offset": 599,
+   "length": 14,
+   "jp": "ガラスをはめこんでるのか…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=63 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

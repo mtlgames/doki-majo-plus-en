@@ -200,12 +200,21 @@ def _raw_lines(en, entry):
 
 def width(line, entry):
     """One (token-stripped) line's VWF pixel width for its box; falls back to chars with no box rule."""
+    if entry.get("box") == "sweet_ecg":
+        return 16 * len(line)
     return _cb_px(line, _font_widths()) if _cb_px and _group(entry) else len(line)
 
 
 def width_problems(entry, en):
     """Over the box's measured budget: pixel width per line, line count, encoded byte length and
     per-line bytes (script_msg) - the same four checks as tools/check_boxes.py."""
+    if entry.get("box") == "sweet_ecg":
+        import sweet_ecg
+        try:
+            sweet_ecg.encode(en)
+        except ValueError as exc:
+            return [str(exc)]
+        return []
     grp, rule = _group(entry), _box_rules().get(_group(entry) or "")
     if rule is None:
         if entry.get("box"):  # a real entry with no measured rule (non-displayed data): no fit gate

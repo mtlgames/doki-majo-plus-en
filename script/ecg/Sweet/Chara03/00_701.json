@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara03/00_701.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara03/00_701:0563",
+   "offset": 1379,
+   "length": 17,
+   "jp": "もっといっしょにいたいんだけどな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=144 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_701:0577",
+   "offset": 1399,
+   "length": 23,
+   "jp": "いちにちがよんじゅうはちじかんあればいいのに…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=145 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara03/00_701:0591",
+   "offset": 1425,
+   "length": 9,
+   "jp": "かえりたくねぇな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=146 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

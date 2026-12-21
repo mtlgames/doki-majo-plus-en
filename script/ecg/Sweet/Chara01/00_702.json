@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara01/00_702.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara01/00_702:0166",
+   "offset": 358,
+   "length": 16,
+   "jp": "かわいいっていみだったんだけど…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=36 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_702:0375",
+   "offset": 885,
+   "length": 7,
+   "jp": "マリアとたび…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=82 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_702:03DB",
+   "offset": 987,
+   "length": 12,
+   "jp": "う…さすがにひかれたか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=90 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_702:055B",
+   "offset": 1371,
+   "length": 10,
+   "jp": "ミステリーツアー…？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=123 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara01/00_702:0568",
+   "offset": 1384,
+   "length": 11,
+   "jp": "マリアのみずぎすがた…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=124 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

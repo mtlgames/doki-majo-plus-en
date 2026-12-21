@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara04/00_703.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara04/00_703:065A",
+   "offset": 1626,
+   "length": 8,
+   "jp": "なごりおしいな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=146 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_703:0665",
+   "offset": 1637,
+   "length": 12,
+   "jp": "もっといっしょにいたい…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=147 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_703:070C",
+   "offset": 1804,
+   "length": 7,
+   "jp": "たのしみだ！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=156 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_703:07BD",
+   "offset": 1981,
+   "length": 10,
+   "jp": "あっというまだった…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=179 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_703:07CA",
+   "offset": 1994,
+   "length": 13,
+   "jp": "もうすこしいっしょにいたい",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=180 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_703:0874",
+   "offset": 2164,
+   "length": 16,
+   "jp": "ゆーまにきらわれたくないからな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=191 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara04/00_703:0887",
+   "offset": 2183,
+   "length": 11,
+   "jp": "つぎはちゅういしよう…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=192 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

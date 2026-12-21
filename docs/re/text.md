@@ -56,6 +56,9 @@ Addresses are for `rom/Doki Majo Plus (Japan).nds` (SHA-1 in `rom.sha1`).
       - **`0xCA CScriptNovel`** (`0x0211744C`) — **588 entries**:
         - `u8 flag`, `u8 speaker_id`, **`u16 text_len`** + `text_len` bytes SJIS.
       - `0xCC CScriptSetSweetAkujiVoice` (`0x021204FC`): `u8 mode`; if `0`: `1B`, else `u8 cnt` + `cnt` bytes.
+        - Mode 1 displays scrolling thoughts using **NCER cell IDs**. For example `Sweet/Chara00/00_036.dat` at `038A` has `0C 22 27 0C 2D 1A 03 1F` for きっときのせいだ. Phase 6 found 4,702 phrases (4,041 distinct) in 218 files. The separate 722 ASR readings are unchanged.
+        - `tools/sweet_ecg.py` maps cells 0–82 from U+3041, 83–168 from U+30A1 with a hole at 146, and 169–173 to ー～！？…. The English font uses the first 95 populated cells in ASCII order. Use plain text without control codes and at most 38 characters (longest retail phrase, 16 px per sprite, scrolling).
+        - `tools/extract.py dump` stores these spans separately under `script/ecg/Sweet/` so existing dialogue files retain their IDs. Insertion combines both sets of edits against retail offsets. The English cells and scripts switch together when every phrase has English. Marker builds label unfinished phrases for testing. See G17 in `graphics.md`.
       - **`0xCF CScriptMsgEx`** (`0x02125664`) — **182 entries**:
         - Calls `CScriptMsg::Load` (`0x0205FBB4`) + `1B` extra flag.
   - **Blind-spot check (verified):** Scanning all concatenated non-text opcode arguments across all 3,104 scripts yields **0** Shift-JIS kana runs.

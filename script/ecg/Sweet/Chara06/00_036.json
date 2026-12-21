@@ -1,0 +1,97 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_036.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_036:007D",
+   "offset": 125,
+   "length": 8,
+   "jp": "なんかかわいいな",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=14 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_036:00B3",
+   "offset": 179,
+   "length": 17,
+   "jp": "なんだかココロがおちつくきがする…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=21 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_036:00E8",
+   "offset": 232,
+   "length": 16,
+   "jp": "これがいやしけいってやつなのか…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=27 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_036:0116",
+   "offset": 278,
+   "length": 8,
+   "jp": "キレイないろだ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=34 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_036:0262",
+   "offset": 610,
+   "length": 7,
+   "jp": "オレはナニを…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=71 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_036:02AB",
+   "offset": 683,
+   "length": 9,
+   "jp": "きをつけないとな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=91 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_036:0315",
+   "offset": 789,
+   "length": 8,
+   "jp": "キミがいるから！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=102 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

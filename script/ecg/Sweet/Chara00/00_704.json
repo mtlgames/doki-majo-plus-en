@@ -1,0 +1,19 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_704.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_704:060A",
+   "offset": 1546,
+   "length": 9,
+   "jp": "かえりたくねぇな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=149 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

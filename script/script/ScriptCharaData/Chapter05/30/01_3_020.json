@@ -7,11 +7,11 @@
    "offset": 31,
    "length": 10,
    "jp": "あっ……。",
-   "en": "",
+   "en": "Ah...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 48,
    "length": 30,
    "jp": "オ、オレは悪くないんだからな！",
-   "en": "",
+   "en": "I-it's not my fault, okay!?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
    "kind": "msg"
   }

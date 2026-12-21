@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 36,
    "jp": "逆パンダが配膳台で運ばれてきている。",
-   "en": "",
+   "en": "A Reverse Panda's being wheeled{br}in on a serving cart.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 50,
    "length": 56,
    "jp": "なんで無抵抗なんだよ…{br}メインディッシュにされちまうぞ？",
-   "en": "",
+   "en": "Why isn't it putting up a fight...?{br}It'll end up as the main course!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 18,
    "jp": "車が駐車してある。",
-   "en": "",
+   "en": "There's a car parked here.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 32,
    "length": 34,
    "jp": "中途半端な位置に駐車されてるな…。",
-   "en": "",
+   "en": "What an awkward parking job...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

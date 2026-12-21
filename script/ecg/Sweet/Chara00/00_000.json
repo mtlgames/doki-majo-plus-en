@@ -1,0 +1,45 @@
+{
+ "source": "_Data/Script/Sweet/Chara00/00_000.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara00/00_000:00C5",
+   "offset": 197,
+   "length": 8,
+   "jp": "まほーはいるぞー",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=50 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_000:00D4",
+   "offset": 212,
+   "length": 20,
+   "jp": "さぁてまほのヤツはなにをしてるのかなー？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=53 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara00/00_000:00EF",
+   "offset": 239,
+   "length": 10,
+   "jp": "まほのにおいがする…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=56 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

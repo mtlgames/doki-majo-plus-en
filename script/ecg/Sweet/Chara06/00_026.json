@@ -1,0 +1,110 @@
+{
+ "source": "_Data/Script/Sweet/Chara06/00_026.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara06/00_026:00D6",
+   "offset": 214,
+   "length": 18,
+   "jp": "みるなっていわれるとみたくなっちゃう",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=23 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:00EB",
+   "offset": 235,
+   "length": 11,
+   "jp": "なんのファイルなんだ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=24 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:0116",
+   "offset": 278,
+   "length": 20,
+   "jp": "イブせんせいのかくしごと…ハァ…ハァ……",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=30 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:01DB",
+   "offset": 475,
+   "length": 17,
+   "jp": "このおんなのこどこかでみたような…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=47 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:0337",
+   "offset": 823,
+   "length": 11,
+   "jp": "レイアウトがおかしい…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=87 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:0477",
+   "offset": 1143,
+   "length": 18,
+   "jp": "みるなっていわれるとみたくなっちゃう",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=124 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:048C",
+   "offset": 1164,
+   "length": 11,
+   "jp": "なんのファイルなんだ？",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=125 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara06/00_026:04D1",
+   "offset": 1233,
+   "length": 20,
+   "jp": "イブせんせいのかくしごと…ハァ…ハァ……",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=139 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 26,
    "jp": "逆パンダが磔にされている。",
-   "en": "",
+   "en": "A Reverse Panda's been strung up{br}on a cross.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 40,
    "length": 18,
    "jp": "なにかやったのか？",
-   "en": "",
+   "en": "Did it do something wrong?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

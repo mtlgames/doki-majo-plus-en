@@ -1,0 +1,71 @@
+{
+ "source": "_Data/Script/Sweet/Chara07/00_700.dat",
+ "format": "script",
+ "entries": [
+  {
+   "id": "s:Sweet/Chara07/00_700:033D",
+   "offset": 829,
+   "length": 13,
+   "jp": "ほんとう…かわいいよなぁ…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=81 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_700:0793",
+   "offset": 1939,
+   "length": 7,
+   "jp": "なごりおしい…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=188 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_700:0817",
+   "offset": 2071,
+   "length": 5,
+   "jp": "もちろん！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=196 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_700:081F",
+   "offset": 2079,
+   "length": 9,
+   "jp": "あたりまえだぜ！！",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=197 ECG",
+   "kind": "sweet_ecg"
+  },
+  {
+   "id": "s:Sweet/Chara07/00_700:08A4",
+   "offset": 2212,
+   "length": 20,
+   "jp": "ししょさん…たのしくなかったみたいだな…",
+   "en": "",
+   "max": 38,
+   "box": "sweet_ecg",
+   "speaker": "アクジ",
+   "status": "untranslated",
+   "notes": "cmd=217 ECG",
+   "kind": "sweet_ecg"
+  }
+ ]
+}
