@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 46,
    "jp": "簡易的なプールが{br}商店街に堂々と置かれている。",
-   "en": "",
+   "en": "Someone set up a makeshift pool{br}right in the middle of the{br}Shopping Street.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 60,
    "length": 48,
    "jp": "手を水につけてみると{br}ひんやりして気持ちがいい。",
-   "en": "",
+   "en": "I dip my hand in the water.{br}Feels nice and cool.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=0 speaker_id=255",
    "kind": "msg"
   }

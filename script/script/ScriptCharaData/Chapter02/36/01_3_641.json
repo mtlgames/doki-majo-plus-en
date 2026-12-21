@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 30,
    "jp": "逆パンダに装備されたコーンだ。",
-   "en": "",
+   "en": "It's the cone the Reverse Panda{br}has equipped.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 44,
    "length": 34,
    "jp": "この装備を外せば捕まえられるか…？",
-   "en": "",
+   "en": "Think I can catch it if I take{br}this piece of gear off...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

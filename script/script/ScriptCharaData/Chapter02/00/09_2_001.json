@@ -7,11 +7,11 @@
    "offset": 26,
    "length": 46,
    "jp": "ここでは{br}{c_p6}スターラディッシュ{c_def}が{br}入ります。",
-   "en": "",
+   "en": "{c_p6}Star Radish{c_def} goes here.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
    "kind": "msg"
   }

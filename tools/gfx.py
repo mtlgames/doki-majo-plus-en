@@ -559,6 +559,39 @@ def build_g9(tsv, files):
     ])
 
 
+def sprite_bank(files, stem, palette_stem=None):
+    src = stem + ".NCGR"
+    palette = parse_nclr(files.read((palette_stem or stem) + ".NCLR"))
+    info = parse_ncgr(files.read(src))
+    atlas = indices_to_image(info["w"], info["h"], info["bpp"], info["linear"], info["pixels"], palette)
+    return src, Bank(atlas, palette, files.read(stem + ".NCER"), bpp=info["bpp"])
+
+
+def search_bank(files, number):
+    # The action buttons share the nameplates' extended palette, using bank 1.
+    base = "_Data/Search/Interface_02_"
+    return sprite_bank(files, f"{base}{number:02d}_s", base + "00_s")
+
+
+def build_g11(tsv, files):
+    font = load_font()
+    names = ("akuji", "lulu", "maho", "maria", "renge", "ayame", "yuma", "merry", "eve", "noel")
+    actions = ("examine", "take", "log", "stroke")
+    outputs = []
+    for number, start, keys, box, paper, outline, ink in (
+        (0, 25, names, (2, 7, 77, 13), 201, 1, 255),
+        (3, 0, actions, (46, 9, 44, 13), 252, 241, 254),
+    ):
+        src, bank = search_bank(files, number)
+        style = dict(background_idx=paper, outline_idx=outline, fill_idx=ink, tracking=0)
+        for i, key in enumerate(keys, start):
+            im = bank.extract(i)
+            draw_word(im, tsv[key], box, style, font)
+            bank.insert(i, im)
+        outputs.append((src, Path(src).stem + ".png", bank.atlas))
+    return outputs
+
+
 def build_g12(tsv, files):
     src = "_Data/Talk/Interface_00_00_00_m.NCBR"
     style = dict(outline_idx=2, fill_idx=154, scale_y=1.5)
@@ -566,6 +599,37 @@ def build_g12(tsv, files):
         ("reverse_panda", (0, 147, 85, 14), dict(style, tracking=0)),
         ("data", (3, 183, 39, 15), dict(style, background_idx=34)),
     ])
+
+
+def dictionary_labels(bank, tsv, word, dictionary, box):
+    narrow = box[2] < 49
+    font = compact_font() if narrow else load_font()
+    style = dict(fill_idx=1, outline=0, scale_y=2 if narrow else 1, tracking=1 if narrow else 0)
+    for i, key in ((word, "word"), (dictionary, "dictionary")):
+        im = bank.extract(i)
+        text = tsv[key].upper() if narrow else tsv[key]
+        draw_word(im, text, box, style, font)
+        bank.insert(i, im)
+
+
+def build_g13(tsv, files):
+    base = "_Data/Talk/Interface_"
+    src, book = sprite_bank(files, base + "11_01_s")
+    im = book.extract(0)
+    draw_word(im, tsv["heartbeat"], (2, 5, 114, 13),
+              dict(background_idx=9, outline_idx=2, fill_idx=11, scale_y=1.25), load_font())
+    book.insert(0, im)
+    dictionary_labels(book, tsv, 14, 13, (0, 0, 44, 10))
+    battle_src, battle = sprite_bank(files, base + "13_02_00_s", base + "13_02_s")
+    im = battle.extract(0)
+    draw_word(im, tsv["battle"], (2, 7, 77, 13),
+              dict(background_idx=246, outline_idx=223, fill_idx=255, scale_y=1.25), load_font())
+    battle.insert(0, im)
+    # The live dictionary uses a second copy with wider labels in reverse order.
+    dic_src, dic = sprite_bank(files, "_Data/Sweet/DicImg/Interface_11_02_01_s")
+    dictionary_labels(dic, tsv, 12, 13, (0, 4, 50, 12))
+    return [(path, Path(path).stem + ".png", bank.atlas)
+            for path, bank in ((src, book), (battle_src, battle), (dic_src, dic))]
 
 
 GROUPS = {
@@ -577,7 +641,9 @@ GROUPS = {
     "g7": {"title": "G7 Collectible tabs", "build": build_g7},
     "g8": {"title": "G8 Map area names", "build": build_g8},
     "g9": {"title": "G9 Save and Load", "build": build_g9},
+    "g11": {"title": "G11 Search names and actions", "build": build_g11},
     "g12": {"title": "G12 Reverse Panda and Data", "build": build_g12},
+    "g13": {"title": "G13 Talk headers and dictionary selectors", "build": build_g13},
 }
 
 

@@ -7,11 +7,11 @@
    "offset": 21,
    "length": 32,
    "jp": "　{br}　　　　キモをつかまえた！！",
-   "en": "",
+   "en": " {br}          Caught a Kimo!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 73,
    "length": 58,
    "jp": "もしかして売り物にされてたのか？{br}さすがワルイ薬局だな…。",
-   "en": "",
+   "en": "Were they selling this thing?{br}That's Bad Medicine Pharmacy{br}for you...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
    "kind": "msg"
   }

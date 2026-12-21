@@ -7,11 +7,11 @@
    "offset": 17,
    "length": 44,
    "jp": "お？　今ならコイツを{br}ゲットできる気がする！",
-   "en": "",
+   "en": "Huh? I've got a feeling I can{br}nab this guy now!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=4 wflag=1 speaker_id=255",
    "kind": "msg"
   }

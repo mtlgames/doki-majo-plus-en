@@ -381,6 +381,34 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | スキンシップ | touchy-feely | | preserve the wordplay in Ch1 | |
 | 仮性善人 | quasi-good person | | | |
 | 月刊ヌゥー・魔法陣特集号 | Monthly Nuu: Magic Circles Special | | match the item caption | |
+| 巫女服 | miko outfit | | | |
+| ワルイ薬局 | Bad Medicine Pharmacy | | | |
+| ババババーガー | Ba-Ba-Ba-Burger | | | |
+| スウィーツ・アイランド | Sweets Island | | | |
+| ゲーム神拳 | Divine Fist of Gaming | | | |
+| ２５６連打 | 256-Hit Barrage | | | |
+| ゲームエンペラー | Game Emperor | | | |
+| 実地訓練 | field training | | | |
+| レコシート | Reco Sheet | | | |
+| ＰｅｅＰ | PeeP | | | |
+| サスケＶＳコマンダ | Sasuke vs. Commander | | | |
+| プラット | Platt | | provisional Star Radish spelling | |
+| ユリゼン | Urizen | | provisional Star Radish spelling | |
+| 千代ちよ | Chiyo Chiyo | | deliberately misspelled name | |
+| =ルルたち | Both Lulus | | speaker label for Lulu and her double | |
+| リトル悪 | Little Bad | | | |
+| ミクロ悪 | Micro Bad | | | |
+| 授業参観 | Parents' Day | | | |
+| =女性の声 | Woman's Voice | | speaker label | |
+| 琥珀貴婦人 | Lady Amber | | | |
+| 御手洗 | Mitarai | | family name | |
+| としゆき | Toshiyuki | | | |
+| ふたば | Futaba | | | |
+| 丸尾 | Maruo | | | |
+| とんち対決 | Battle of Wits | | | |
+| そもさん！！ | Riddle me this!! | | | |
+| 説破！！ | Objection!! | | | |
+| ドキュッチョ | punkwad | | | |
 
 ## Decisions from earlier batches
 - b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 54,
    "jp": "なんて書いてあるかわからない{br}おふれが設置されてある。",
-   "en": "",
+   "en": "There's a notice posted here.{br}I can't make out what it says.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 68,
    "length": 60,
    "jp": "なにが書かれてるかわからないけど、{br}少し興味がわいてくるな。",
-   "en": "",
+   "en": "No clue what it says, but it's{br}got me kinda curious.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

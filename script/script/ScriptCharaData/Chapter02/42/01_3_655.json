@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 20,
    "jp": "シェフが立っている。",
-   "en": "",
+   "en": "There's a chef standing there.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 34,
    "length": 26,
    "jp": "ん？　オレは呼んでないぞ？",
-   "en": "",
+   "en": "Huh? I didn't call for you.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

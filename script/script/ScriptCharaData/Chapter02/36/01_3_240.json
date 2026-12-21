@@ -7,11 +7,11 @@
    "offset": 29,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 79,
    "length": 46,
    "jp": "ずっとはさまってたから{br}若干細くなってるな…。",
-   "en": "",
+   "en": "Being wedged in there so long{br}slimmed it down a bit...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=11 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 78,
    "jp": "逆パンダの手から持ちきれずに{br}あふれたカプセルがいくつか{br}道路に転がっている。",
-   "en": "",
+   "en": "A few capsules are rolling around{br}in the street. The Reverse Panda{br}couldn't carry them all.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 92,
    "length": 70,
    "jp": "手からあふれるほど{br}カプセルを買ってやがる…。{br}カプセルマニアなのか？",
-   "en": "",
+   "en": "It bought more capsules than it{br}could hold... Some kinda capsule{br}freak or what?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

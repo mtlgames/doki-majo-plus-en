@@ -146,6 +146,51 @@ def test_area_banners_preserve_backdrops_and_cover_japanese():
             assert all(abs(i % 256 - 127.5) + abs(i // 256 - 90) // 2 < 81 for i in points)
 
 
+def test_search_and_talk_redraws_preserve_surrounding_art():
+    files = _files()
+    cases = [
+        (*gfx.search_bank(files, 0), dict.fromkeys(range(25, 35), (2, 7, 79, 20))),
+        (*gfx.search_bank(files, 3), dict.fromkeys(range(4), (46, 9, 90, 22))),
+        (*gfx.sprite_bank(files, "_Data/Talk/Interface_11_01_s"),
+         {0: (2, 5, 116, 18), 13: (0, 0, 44, 10), 14: (0, 0, 44, 10)}),
+        (*gfx.sprite_bank(files, "_Data/Talk/Interface_13_02_00_s", "_Data/Talk/Interface_13_02_s"),
+         {0: (2, 7, 79, 20)}),
+        (*gfx.sprite_bank(files, "_Data/Sweet/DicImg/Interface_11_02_01_s"),
+         dict.fromkeys((12, 13), (0, 4, 50, 16))),
+    ]
+    outputs = {src: im for group in ("g11", "g13")
+               for src, _, im in gfx.GROUPS[group]["build"](gfx.read_tsv(group), files)}
+    for src, bank, boxes in cases:
+        original = {i: bank.extract(i) for i in boxes}
+        bank.atlas = outputs.pop(src)
+        for i, box in boxes.items():
+            updated = bank.extract(i)
+            assert updated.tobytes() != original[i].tobytes()
+            updated.paste(original[i].crop(box), box)
+            bank.insert(i, updated)
+        raw = files.read(src)
+        assert gfx.reencode_ncgr(raw, bank.atlas) == raw
+    assert not outputs
+
+
+def test_search_extended_palette_and_mirrored_talk_icons():
+    files = _files()
+    _, actions = gfx.search_bank(files, 3)
+    # The action bank starts 256 colors into the common Search palette.
+    assert actions.extract(0).getpalette()[252 * 3:253 * 3] == [197, 247, 255]
+    assert actions.cells[1][1][0][2] == 66
+    _, book = gfx.sprite_bank(files, "_Data/Talk/Interface_11_01_s")
+    right = book.extract(11).transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+    assert right.tobytes() == book.extract(12).tobytes()
+    with pytest.raises(ValueError, match="shared"):
+        book.insert(12, right)
+    _, effects = gfx.sprite_bank(files, "_Data/Talk/Interface_13_02_01_s",
+                                 "_Data/Talk/Interface_13_02_s")
+    assert len(effects.cells) == 17
+    with pytest.raises(ValueError, match="empty cell"):
+        effects.extract(16)
+
+
 def test_g3_manifest_and_outputs_fit():
     files = _files()
     tsv = gfx.read_tsv("g3")

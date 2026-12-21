@@ -93,6 +93,9 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
     the following dialogue consistent. Don't add shouting.
   - Lulu calls the Angel Scanner the "Toy Angel S-Can" in the gold and silver prize joke.
     Keep "Angel Scan" for the actual readout. 金のエンゼ… cuts off "golden Ange...".
+  - When 心の声まではごまかせません recurs, reuse "You can sound calm all you like,{br}Servant, but you can't hide what{br}your inner voice is saying--!"
+  - For Renge's gaming boasts, keep Renge-don, Genta-tan and her "ni!" ending. The shopkeeper
+    in 43/01_3_022 punctuates the sales pitch with "yes?" and "no."
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and
