@@ -52,7 +52,7 @@
         "story_passed": ["01_front_matter_and_tables", "02_battle_practice_and_trials", "03_sweet_00", "04_sweet_01", "05_sweet_02", "06_sweet_03", "07_sweet_04", "08_sweet_05", "09_sweet_06", "10_sweet_07", "11_sweet_08", "12_sweet_09", "13_prologue_chapter_00", "14_chapter_1", "15_chapter_2", "16_chapter_3", "17_chapter_4", "18_chapter_5", "19_chapter_6", "20_chapter_7", "21_chapter_8", "22_chapter_9"],
         "review_agent": "codex",
         "d8_auth_verified": "2026-12-21 via translate-retro-game 32e70c9 and installed review_agent.py in local Orca",
-        "graphics_built": ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G11", "G12", "G13", "G14", "G15", "G16", "G17", "G18", "G19", "G20", "G21", "G22", "G23", "G24", "G25", "G26", "G27", "G28", "G29", "G30", "G31", "G32", "G33", "G34"],
+        "graphics_built": ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G11", "G12", "G13", "G14", "G15", "G16", "G17", "G18", "G19", "G20", "G21", "G22", "G23", "G24", "G25", "G26", "G27", "G28", "G29", "G30", "G31", "G32", "G33", "G34", "G35", "G36", "G37"],
         "graphics_partial": []
       },
       "passes": true

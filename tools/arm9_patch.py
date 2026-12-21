@@ -136,6 +136,16 @@ def patch_arm9(
         block3.append(0)
 
     # Apply code hooks (asserting exact original bytes before patching)
+    # First save-slot row, relative to r6. Allow Final Chapter, Day 99,
+    # After School and a clear star on the same line.
+    for addr, old, new, label in (
+        (0x020250B0, "0b0086e2", "070086e2", "chapter"),
+        (0x020250D4, "3b0086e2", "4b0086e2", "day"),
+        (0x020250F8, "771086e2", "6f1086e2", "time"),
+        (0x0202512C, "9c0086e2", "ae0086e2", "star"),
+    ):
+        _patch_at(arm9, orig_arm9, addr, old, bytes.fromhex(new), "save_slot_" + label)
+
     # 1. Dialogue typewriter 1-byte ASCII + pixel-width accumulator (0x02053FA0)
     #    Plus inline-icon +12px (0x02053EB8/0x02053EC4) and x1 scale in incremental draw (0x0205422C)
     #    and Novel wait-arrow X (0x02054558) since [sl+0x8CA/8CE/8D2] now hold exact pixel X!

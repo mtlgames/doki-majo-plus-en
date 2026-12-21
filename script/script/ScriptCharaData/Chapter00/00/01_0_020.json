@@ -137,7 +137,7 @@
    "offset": 617,
    "length": 92,
    "jp": "ふふふふ…！　この学園は{br}魔力に満ちた{c_p6}波動{c_def}があるのよ！{br}やっぱり、入学して正解だったわ。",
-   "en": "Fufufu...! This school is filled with{c_p6}waves{c_def}{br}of magic! I knew enrolling here was{br}the right call.",
+   "en": "Fufufu...! This school is filled with{br}{c_p6}waves{c_def} of magic! I knew enrolling here{br}was the right call.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

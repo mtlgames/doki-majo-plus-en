@@ -6,7 +6,7 @@ Static + boot-tour survey of all `2,588` `.NCGR`/`.NCBR` graphics assets across 
 - **Tiled BG (`NCGR` + `NSCR` + `NCLR`):** Standard Nitro `RGCN` (8×8 tiled 4bpp/8bpp) + `RCSN` tilemap + `RLCN` palette.
 - **Linear 2D Texture (`NCBR` + `NCLR` + optional `.dat` UV rect table):** Standard Nitro `RGCN` with linear flag (`flags & 1 != 0`), row-major pixels. Paired `.dat` files hold UV/sprite rectangle tables.
 - **1D OAM Sprite Sheet (`NCGR`/`NCBR` + `NCER` + `NANR` + `NCLR`):** Tiles arranged in 1D OAM sprite order; `.NCER` defines OAM cell layouts. Must be decoded/edited through `.NCER` cell reconstruction so words assemble properly.
-- **Split NCGR (`BossSubBg/Interface_04_03_00..08_s0.NCGR` + `_s1.NCGR`):** Verified — each 49,216-byte 256×192 8bpp NCGR is split raw down the middle into two 24,608-byte files (`_s0` has `RGCN` header + top half; `_s1` has bottom half + `CPOS` trailer). Concatenate `s0 + s1` to edit, then split back at 24,608 bytes.
+- **Split NCGR (G28)** combines two 24,608-byte chunks into a 256×192 8bpp image. The first contains the RGCN header and the second ends with the CPOS trailer. Split at the original byte boundary after editing.
 - **Per-decision D5 (`docs/decisions.md`):** Translate all UI/menus/banners/cards/tutorials; keep the main title logo (`どき魔女ぷらす`) in Japanese because no official English logo exists.
 
 ## Survey Table — Japanese Graphics Elements to Translate
@@ -53,7 +53,10 @@ Proof paths beginning with `wave6/` are relative to `work/qa/`. For the same cap
 | G31 | Tutorial Diagrams (Sweet & Boss Battle) | `_Data/Bg/Talk/Event/Sub/TalkBg_10_01..02_s.NCGR`, `TalkBg_10_07..10_s.NCGR` (+ `.NSCR`, `.NCLR`) | 6 | NCGR + NSCR | Sweet book/voice tutorial (`まほに言いたいこと`, `単語選択`, `辞書選択`, etc.) and Boss HUD tutorial (`キャラクター切り替え`, `ターゲットHPゲージ`, `スライド！`, `チャージ!!`, `ルルアターック！`) | **translate** | Offline in `wave10/g31.png`. |
 | G32 | Academy location plate | `_Data/CharaBustUp/TalkChara_98_05.NCBR` | 1 | Linear NCBR + NCER | 星嶺鷹守学園 | **translate** | `wave6/academy.png`, frame 2000 of the boot route. |
 | G33 | Scene Object Signs / Banners | `_Data/Scene/Object/ItemObj_01_05.NCBR`, `ItemObj_02_07.NCBR`, `ItemObj_02_11.NCBR` (+ `.NCLR`, `.dat`) | 3 | NCBR (linear) | パンダ部急募！, 星嶺パンダ学園 and 星嶺鷹守学園へようこそ！ | **translate** | Offline in `wave8/sign_en.png`. |
-| G34 | Evidence / Item Close-up Cards (Selective) | `_Data/CharaBustUp/TalkChara_99_00..21.NCBR` (+ `.NCER`, `.NCLR`) | 22 (subset has readable text) | NCBR + NCER | Redrew Nuu cover and spine (07), Princess Sakura book (10), UMA headline (14) and Yuma’s name (15). Card 21 says PHOTO. Remaining fine print is indistinct. | **review / selective translate** | Offline survey in `wave10/items.png` and `wave10/cards.png`, redraws in `wave10/cards_en.png`. |
+| G34 | Evidence / Item Close-up Cards (Selective) | `_Data/CharaBustUp/TalkChara_99_00..21.NCBR` (+ `.NCER`, `.NCLR`) | 22 (subset has readable text) | NCBR + NCER | Redrew Nuu cover and spine (07), Princess Sakura book (10), UMA headline (14) and Yuma’s name (15). Card 21 says PHOTO. Remaining fine print is indistinct. | **translate** | Offline survey in `wave10/items.png` and `wave10/cards.png`, redraws in `wave10/cards_en.png`. |
+| G35 | Witch Check confirmation | `_Data/WitchCheck/Select/Interface_13_02_m.NCBR` | 1 | NCBR + NCER | はい / いいえ | **translate** | Yes in cells 8/9/15, No in 10/11/16. Palettes 1/2/8, with the white flash reusing the normal objects. See `p6fix/buttons_en.png`. |
+| G36 | School gate and Paper Talismans | `_Data/Bg/Talk/Normal/Main/TalkBg_02_07_m0.NCBR`, `_Data/Scene/Object/EventObj_04_01a.NCBR`, `EventObj_04_02.NCBR` | 3 | Linear NCBR | 星嶺鷹守学園, 開運招福 and other inscriptions | **translate** | Seirei Takamori Academy and both charm palettes in `p6fix/art_en.png`. The Event background with the same stem is a different scene. The yellow strip has symbols, the rear tags have obscured fragments. |
+| G37 | Nurse's Office placeholder | `_Data/Bg/Field/Field01.NCGR` | 1 | NCGR + NSCR | 保健室 | **translate** | Redrawn even if unused. Field00 is E7 below. |
 
 ## Phase 6 graphics checks, waves 8–10
 
@@ -65,17 +68,16 @@ For `free_battle`, set `--var "EXTRA_ROUTE='460 -;8 l;60 -;8 start;100 -'"` and 
 
 ## Confirmed Already English or Keep-Japanese Elements
 
-| Category | NitroFS Path(s) | Count | Status | Notes |
-|---|---|---:|---|---|
-| Credits (Staff Roll) | `_Data/StaffRoll/StaffImage_00_00..16.NCBR`, `StaffImage_01_00..09.NCBR` | 27 | **already English** | Verified in static sheet: all 27 credit screens are in English (`PRODUCER`, `DIRECTION & GAME DESIGN`, `VOICE CAST`, `...and You!`, etc.). |
-| *Star Radish* Minigame | `_Data/Shooting/Main/BG/Interface_15_00_00_m.NCGR`, `Main/Interface_15_03_m.NCBR` | 2+ | **already English** | `STAR RADISH`, `PAUSE`, `GAME OVER`, `STAGE 1..3`, `WARNING`, `ALERT`, `RANKING` already English. Check `Sub/Interface_15_02_s.NCGR` in Phase 6/8. |
-| Boss Super-Move Cut-Ins | `_Data/Boss/BossExtra/BossExtra_00_02_00..08_m.NCBR` | 9 | **already English** | `AWAKE MAGIC OF MARIA`, `AWAKE MAGIC OF YUMA`, `AWAKE MAGIC OF NOEL`, etc. |
-| Boss Perfect / Revived & Trial Ratings | `_Data/Boss/BossDirect/Interface_04_00_m.NCBR`, `_Data/Trial/TrialEffect/TrialInterFace_00.NCBR` | 2 | **already English** | `PERFECT!!`, `BARELY REVIVED!!`, `GOOD`, `EXCELLENT`, `HEAVENLY`. |
-| Main Title Logo (`どき魔女ぷらす`) | `_Data/MainTitle/OBJData/MainTitle01_00.NCBR`, `_Data/Bg/Option/OptionBG_sub.NCGR`, `_Data/Bg/Talk/Normal/Sub/TalkBg_00_00_s.NCGR` | 3 | **keep Japanese (D5)** | No official English logo exists; per D5 keep the Japanese logo. |
-| Company Logos | `_Data/Logo/SnkLogoBg.NCGR`, `criware256x192sw.NCGR` | 2 | **already English** | SNK Playmore & CRIWARE logos. |
-| Possible Dev Placeholders | `_Data/Bg/Field/Field00.NCGR` (`3-A`), `Field01.NCGR` (`保健室`) | 2 | **guess: unused** | Verify unreferenced in Phase 6/8 before skipping. G8 includes the translated area placeholder. |
-| Decorative Environmental Art | `_Data/Scene/Object/EventObj_04_01a.NCBR`, `04_02.NCBR` (ofuda talismans); school gate plaque in `TalkBg_02_07_m0.NCBR` | 3 | **keep Japanese** | Background/prop atmosphere art (ofuda charms, carved gate plaque). |
+| # | Category | NitroFS Path(s) | Count | Status | Notes |
+|---|---|---|---:|---|---|
+| E1 | Credits (Staff Roll) | `_Data/StaffRoll/StaffImage_00_00..16.NCBR`, `StaffImage_01_00..09.NCBR` | 27 | **already English** | All 27 screens checked, including PRODUCER and VOICE CAST. |
+| E2 | Star Radish Minigame | `_Data/Shooting/Main/BG/Interface_15_00_00_m.NCGR`, `Main/Interface_15_03_m.NCBR`, `_Data/Shooting/Sub/Interface_15_02_s.NCGR` | 3 | **already English** | STAR RADISH, PAUSE, GAME OVER, STAGE 1..3, WARNING, ALERT, RANKING. Ten sub-screen cells show frames, arrows and BACK in `p6fix/shooting.png`. |
+| E3 | Boss Super-Move Cut-Ins | `_Data/Boss/BossExtra/BossExtra_00_02_00..08_m.NCBR` | 9 | **already English** | AWAKE MAGIC OF MARIA, YUMA, NOEL, etc. |
+| E4 | Boss Perfect / Revived & Trial Ratings | `_Data/Boss/BossDirect/Interface_04_00_m.NCBR`, `_Data/Trial/TrialEffect/TrialInterFace_00.NCBR` | 2 | **already English** | PERFECT!!, BARELY REVIVED!!, GOOD, EXCELLENT, HEAVENLY. |
+| L1 | Main Title Logo (`どき魔女ぷらす`) | `_Data/MainTitle/OBJData/MainTitle01_00.NCBR`, `_Data/Bg/Option/OptionBG_sub.NCGR`, `_Data/Bg/Talk/Normal/Sub/TalkBg_00_00_s.NCGR` | 3 | **keep Japanese logo (D5)** | No official English logo exists. |
+| E5 | Company Logos | `_Data/Logo/SnkLogoBg.NCGR`, `criware256x192sw.NCGR` | 2 | **already English** | SNK Playmore and CRIWARE. |
+| E6 | Gallery book | `_Data/Gallery/OBJData/Interface_12_02_s.NCGR` | 1 | **no text** | One reconstructed cell with an angel and book in `p6fix/Interface_12_02_s_0.png`. |
+| E7 | Classroom placeholder | `_Data/Bg/Field/Field00.NCGR` | 1 | **already English** | 3-A in `p6fix/Field00.NCGR.png`. |
 
 ## Remaining Survey Notes for Phase 5/8
 - `_Data/Bg/Talk/Event/Main/` (247 CGs) and `_Data/Bg/Talk/Normal/Main/` (77 backgrounds) were sampled rather than all 324 read by eye; run `ocr_jp.py` (with `rapidocr_onnxruntime` if installed) or inspect any CG/BG encountered during the Phase 5/8 marker & full scene tours and add any missed banner/sign here.
-- Similarly, `_Data/Gallery/OBJData/Interface_12_02_s.NCGR`, `_Data/Shooting/Sub/Interface_15_02_s.NCGR`, and `_Data/WitchCheck/Select/Interface_13_02_m.NCBR` are `.NCER`-packed sheets — reconstruct their `.NCER` cells in Phase 6 to confirm whether they hold Japanese labels.

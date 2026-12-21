@@ -35,7 +35,7 @@ ARM9_GROUPS = {
     "a:0217AB40": "arm9_yesno", "a:0217AB48": "arm9_yesno",
     # Save slot columns
     "a:0215F950": "arm9_save_slot_ch", "a:0215F958": "arm9_save_slot_ch",
-    "a:0215F960": "arm9_save_slot_ch", "a:0215F96C": "arm9_save_slot_ch",
+    "a:0215F960": "arm9_save_slot_day", "a:0215F96C": "arm9_save_slot_day",
     "a:0215F974": "arm9_save_slot_time", "a:0215F97C": "arm9_save_slot_time",
     "a:0215F984": "arm9_save_slot_time",
     "a:0215F924": "arm9_save_slot_full", "a:0215F93C": "arm9_save_slot_full",
@@ -150,7 +150,11 @@ def load_box_rules() -> dict[str, dict]:
     return rules
 
 
-def line_pixel_width(line: str, widths: dict[str, int]) -> int:
+def line_pixel_width(line: str, widths: dict[str, int], group=None) -> int:
+    # Slot day receives two digit strings (tens, units), chapter just one.
+    # Measure the expanded label. Encoded byte limits still use the format.
+    if group in ("arm9_save_slot_ch", "arm9_save_slot_day"):
+        line = line.replace("%s", "9")
     total = 0
     # Handle {icon0/1/2} (12px), {xoff:xx} ((signed(n-11))*6), {var:xxxx} (12px), skip color/spd
     pos = 0
@@ -217,7 +221,7 @@ def main() -> int:
                     if len(lines) > rule["max_lines"]:
                         en_errors.append(f"{e['id']} ({grp}): {len(lines)} lines > max_lines {rule['max_lines']}")
                     for li, ln in enumerate(lines, 1):
-                        w = line_pixel_width(ln, widths)
+                        w = line_pixel_width(ln, widths, grp)
                         if w > rule["px_max"]:
                             en_errors.append(f"{e['id']} ({grp}) L{li}: {w}px > {rule['px_max']}px")
                         if rule["line_bytes"] and len(en_tbl.encode(ln)) > rule["line_bytes"]:

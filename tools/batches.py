@@ -204,7 +204,7 @@ def width(line, entry):
     """One (token-stripped) line's VWF pixel width for its box; falls back to chars with no box rule."""
     if entry.get("box") == "sweet_ecg":
         return 16 * len(line)
-    return _cb_px(line, _font_widths()) if _cb_px and _group(entry) else len(line)
+    return _cb_px(line, _font_widths(), _group(entry)) if _cb_px and _group(entry) else len(line)
 
 
 def width_problems(entry, en):
@@ -236,7 +236,7 @@ def width_problems(entry, en):
         out.append(f"{total_b}B over the {rule['max_bytes']}B limit ({grp})")
     widths = _font_widths()
     for i, ln in enumerate(raw, 1):
-        w = _cb_px(ln, widths) if _cb_px else len(ln)
+        w = _cb_px(ln, widths, grp) if _cb_px else len(ln)
         if w > rule["px_max"]:
             out.append(f"line {i} {w}px over the {rule['px_max']}px limit ({grp})")
         if rule["line_bytes"] and tbl:

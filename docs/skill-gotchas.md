@@ -24,3 +24,6 @@
 - `references/translation.md` Preserve the first ASCII space after a draft's delimiter. It can encode a leading full-width blank before a line break and x-offset.
 - `references/translation.md` A character's thoughts and dialogue may be extracted separately. Interleave the two by offset for translation context, especially with phonetic kana.
 - `references/emulator-qa.md` Pass `--rom build/dokimajo_en.nds` to this project's `view_strings.py --ids`. Its default is the Japanese dump for the demo.
+- `references/graphics.md` In linear NCBR banks, decode each NCER object separately before joining a label. Witch Check's flash reuses normal pixels with an all-white palette. The selected state reverses the ink and outline indices.
+- `references/translation.md` Measure formatted save labels using the displayed digits. Each of the two day placeholders supplies just one digit. Keep the byte check on the original format string.
+- `scripts/qa_gate.py` The verdict cache remembers the first timestamp for identical TSV content. When a fresh review also says just “ok”, verify the reviewed snapshot against the manifest and include the report name and snapshot hash in the note column.

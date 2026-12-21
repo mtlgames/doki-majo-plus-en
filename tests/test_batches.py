@@ -12,6 +12,15 @@ sys.path.insert(0, str(ROOT / "tools"))
 import batches  # noqa: E402
 
 
+def test_save_slot_columns():
+    for key, text, px in (("F950", "Final Chapter", 65), ("F958", "Chapter %s", 48),
+                          ("F960", "Day %s%s", 33), ("F984", "After School", 61)):
+        entry = {"id": "a:0215" + key, "box": "arm9_rodata"}
+        assert batches.width(text, entry) == px
+        assert not batches.width_problems(entry, text)
+        assert batches.width_problems(entry, text + " Extra")
+
+
 def test_needs_english_coverage():
     entries = [e for _, _, es in batches.docs() for e in es]
     assert len(entries) == 71421 + 4702

@@ -351,19 +351,19 @@ def draw_word(im: Image.Image, text: str, box: tuple, style: dict, font: dict):
 
 # ---------------------------------------------------------------- group definitions
 
-def chapter_objects(data, cell):
-    """Read the linear 4bpp objects making up a title or its white flash."""
+def linear_objects(data, cell, count_expected, palette):
+    """Read 4bpp NCBR objects. Offsets are rows of the 8-pixel-wide atlas."""
     from gfx_oam import SIZES
     count, flags, offset, mapping = struct.unpack_from("<HHII", data, 24)
-    if data[:4] != b"RECN" or count != 4:
-        raise ValueError("expected four chapter cells")
+    if data[:4] != b"RECN" or count != count_expected:
+        raise ValueError("unexpected linear cell bank")
     stride = 16 if flags & 1 else 8
     table = 24 + offset
     n, _, rel = struct.unpack_from("<HHI", data, table + stride * cell)
     pos = table + stride * count + rel
     for a, b, c in struct.iter_unpack("<HHH", data[pos:pos + 6*n]):
-        if a & 0x2100 or b & 0x3000 or c >> 12 != cell % 2:
-            raise ValueError("unexpected chapter object mode")
+        if a & 0x2100 or b & 0x3000 or c >> 12 != palette:
+            raise ValueError("unexpected linear object mode")
         yield ((b + 256) % 512 - 256, (a + 128) % 256 - 128,
                *SIZES[a >> 14][b >> 14], ((c & 1023) << mapping) * 8)
 
@@ -400,8 +400,8 @@ def build_g2(tsv, files):
         for cell, text in ((0, heading), (2, tsv[f"{i:02d}"])):
             # The flash omits the extra non-letter sprites attached to
             # the first name card. Use only objects common to both cells.
-            objects = list(chapter_objects(data, cell + 1))
-            normal = list(chapter_objects(data, cell))
+            objects = list(linear_objects(data, cell + 1, 4, 1))
+            normal = list(linear_objects(data, cell, 4, 0))
             if objects != normal[:len(objects)]:
                 raise ValueError("chapter animation uses different graphics")
             width = -2 * min(obj[0] for obj in objects)
@@ -1324,6 +1324,128 @@ def build_g34(tsv, files):
     return outputs
 
 
+WITCH_STEM = "_Data/WitchCheck/Select/Interface_13_02_m"
+
+
+def witch_buttons(files, atlas, labels=None):
+    """Read all six confirmation cells, optionally replacing the four pixel runs."""
+    data = files.read(WITCH_STEM + ".NCER")
+    colors = parse_nclr(files.read(WITCH_STEM + ".NCLR"))
+    runs = {}
+    for cell, pal, key, width in ((8, 1, "yes", 32), (9, 2, "yes", 32),
+                                  (10, 1, "no", 48), (11, 2, "no", 48),
+                                  (15, 8, "yes", 32), (16, 8, "no", 48)):
+        objects = list(linear_objects(data, cell, 18, pal))
+        im = Image.new("P", (width, 16))
+        im.putpalette([v for rgb in colors[16*pal:16*pal+16] for v in rgb])
+        if pal == 8 and objects != runs[key]:
+            raise ValueError("white flash no longer shares the normal pixels")
+        if pal == 1:
+            runs[key] = objects
+        write = labels is not None and pal != 8
+        if write:
+            # The selected palette swaps the two endpoints of the gradient.
+            ink, edge = (15, 1) if pal == 1 else (1, 15)
+            draw_word(im, labels[key], (0, 0, width, 16),
+                      dict(fill_idx=ink, outline_idx=edge, bold=True, scale_y=1.5), load_font())
+        for x, y, w, h, offset in objects:
+            x += width // 2
+            if y != -8 or h != 16 or x < 0 or x + w > width:
+                raise ValueError("unexpected confirmation object bounds")
+            rect = (0, offset, 8, offset + w*h//8)
+            if write:
+                pixels = im.crop((x, 0, x+w, h)).tobytes()
+                atlas.paste(Image.frombytes("P", (8, w*h//8), pixels), rect)
+            else:
+                im.paste(Image.frombytes("P", (w, h), atlas.crop(rect).tobytes()), (x, 0))
+        yield cell, im
+
+
+def build_g35(tsv, files):
+    result = draw_atlas(WITCH_STEM + ".NCBR", {}, files, [])
+    list(witch_buttons(files, result[0][2], tsv))
+    return result
+
+
+def charm_labels(im, tsv):
+    # The two sheets quantize the same art with different palettes. Select
+    # the nearest original paper and ink colours separately for each copy.
+    palette = im.getpalette()
+
+    def color(rgb):
+        return min(range(1, 256), key=lambda i: sum(
+            (palette[i*3+j] - c)**2 for j, c in enumerate(rgb)))
+
+    def label(key, rect, paper, ink, vertical=False, slope=0, polygon=None):
+        bg, fg = color(paper), color(ink)
+        x0, y0, x1, y1 = rect
+        # Keep the irregular silhouette and transparent gaps of each paper.
+        mask = Image.new("1", im.size)
+        if polygon:
+            ImageDraw.Draw(mask).polygon(polygon, fill=1)
+        else:
+            mask.paste(1, rect)
+        # Trace the original cut edge with a muted keyline.
+        edge = color(tuple((2*p+i)//3 for p, i in zip(paper, ink)))
+        shape = {(x, y) for y in range(y0, y1) for x in range(x0, x1)
+                 if im.getpixel((x, y)) and mask.getpixel((x, y))}
+        for x, y in shape:
+            border = any(p not in shape for p in ((x-1,y), (x+1,y), (x,y-1), (x,y+1)))
+            im.putpixel((x, y), edge if border else bg)
+        pts, w, h = text_mask(tsv[key], compact_font(), scale_y=2)
+        for u, v in pts:
+            a, b = u - w//2, v - h//2 + round((u-w//2)*slope)
+            dx, dy = (-b, a) if vertical else (a, b)
+            p = ((x0+x1)//2 + dx, (y0+y1)//2 + dy)
+            if p not in shape:
+                raise ValueError(f"lettering outside {key} talisman")
+            im.putpixel(p, fg)
+
+    # Overlapping front tags of the bundle, followed by individual .dat UVs.
+    label("warts", (54, 50, 74, 98), (222,165,132), (107,58,33), True)
+    label("victory", (68, 24, 127, 59), (255,189,132), (173,41,33), slope=-0.36,
+          polygon=[(68,37), (116,24), (126,39), (78,58)])
+    label("road", (0,110,60,140), (189,222,222), (82,74,107))
+    label("shop", (60,110,124,136), (189,41,41), (247,222,74))
+    label("birth", (0,140,82,192), (132,58,66), (247,247,189), slope=-0.56)
+    label("luck", (0,192,26,254), (230,197,156), (165,58,25), True, 0.07)
+    label("paradise", (26,192,58,254), (82,66,99), (239,239,247), True, -0.21)
+    label("evil", (58,192,126,256), (255,230,173), (90,66,49), True, 0.73)
+
+
+def build_g36(tsv, files):
+    src = "_Data/Bg/Talk/Normal/Main/TalkBg_02_07_m0.NCBR"
+    info = parse_ncgr(files.read(src))
+    colors = parse_nclr(files.read(src[:-6] + ".NCLR"))
+    gate = indices_to_image(128, 256, 8, True, info["pixels"], colors)
+    # The game rotates the background clockwise. Read along the tall pillar.
+    gate.paste(1, (43, 59, 109, 74))
+    ImageDraw.Draw(gate).rectangle((44, 60, 107, 72), outline=15)
+    for y, line in zip((61, 67), tsv["school"].split("|"), strict=True):
+        draw_word(gate, line, (45, y, 61, 5),
+                  dict(fill_idx=255, background_idx=1, outline=0), compact_font())
+    results = [(src, Path(src).stem + ".png", gate)]
+    for suffix in ("01a", "02"):
+        obj = draw_atlas(f"_Data/Scene/Object/EventObj_04_{suffix}.NCBR", {}, files, [])[0]
+        charm_labels(obj[2], tsv)
+        results.append(obj)
+    return results
+
+
+def build_g37(tsv, files):
+    src = "_Data/Bg/Field/Field01.NCGR"
+    if files.read(src[:-4] + "NSCR")[36:] != struct.pack("<768H", *range(768)):
+        raise ValueError("unexpected field map")
+    result = draw_atlas(src, {}, files, [])
+    im = result[0][2]
+    im.paste(4, (16, 43, 240, 149))
+    im.paste(6, (18, 45, 238, 147))
+    for y, line in zip((49, 97), tsv["room"].split("|"), strict=True):
+        draw_word(im, line, (20, y, 216, 45), dict(
+            fill_idx=64, background_idx=6, scale_x=4, scale_y=4, outline=0), load_font())
+    return result
+
+
 GROUPS = {
     "g1": {"title": "G1 Title menu", "build": build_g1},
     "g2": {"title": "G2 Chapter title cards", "build": build_g2},
@@ -1358,6 +1480,9 @@ GROUPS = {
     "g32": {"title": "G32 Academy sign", "build": build_g32},
     "g33": {"title": "G33 Posters and banners", "build": build_g33},
     "g34": {"title": "G34 Evidence close-ups", "build": build_g34},
+    "g35": {"title": "G35 Witch Check confirmation", "build": build_g35},
+    "g36": {"title": "G36 Gate and paper talismans", "build": build_g36},
+    "g37": {"title": "G37 Nurse's Office field", "build": build_g37},
 }
 
 
