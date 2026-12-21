@@ -7,11 +7,11 @@
    "offset": 30,
    "length": 42,
    "jp": "あやめタッチイベント{br}（シーン）ですよー。",
-   "en": "",
+   "en": "Ayame Touch Event (scene),{br}here we are--",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
    "kind": "msg"
   }

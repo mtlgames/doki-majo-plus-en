@@ -553,7 +553,7 @@
    "offset": 2446,
    "length": 76,
    "jp": "そっと手で、開けて、{br}少しずつ入れていくの。{br}それが先生のいつものやり方よ。",
-   "en": "First I gently ease it open with my hand,{br}then I slip it in a little at a time. That's how{br}I always do it.",
+   "en": "First I ease it open with my hand,{br}then I slip in a little at a time.{br}That's how I always do it.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

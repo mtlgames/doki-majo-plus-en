@@ -46,7 +46,7 @@
    "offset": 212,
    "length": 64,
    "jp": "うふふ、わかったわ。{br}それじゃ、先生とベッドに{br}行きましょうか？",
-   "en": "Hehe... I see. Well then,{br}shall we go to bed together?",
+   "en": "Hehe... I see. Well then, shall we{br}head over to the bed together?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

@@ -7,11 +7,11 @@
    "offset": 1546,
    "length": 9,
    "jp": "かえりたくねぇな…",
-   "en": "",
+   "en": "Don't wanna go home...",
    "max": 38,
    "box": "sweet_ecg",
    "speaker": "アクジ",
-   "status": "untranslated",
+   "status": "done",
    "notes": "cmd=149 ECG",
    "kind": "sweet_ecg"
   }

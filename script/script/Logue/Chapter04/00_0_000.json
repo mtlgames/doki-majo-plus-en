@@ -111,7 +111,7 @@
    "offset": 664,
    "length": 86,
    "jp": "なんにしてもだ。{br}新しい情報がなければ、有能なオレでも{br}魔女探しは不可能ってわけだな。",
-   "en": "Anyway.{br}Without new info, even capable me{br}can't do any Witch hunting.",
+   "en": "Anyway, even a guy as good as me{br}can't hunt Witches without{br}something to go on.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

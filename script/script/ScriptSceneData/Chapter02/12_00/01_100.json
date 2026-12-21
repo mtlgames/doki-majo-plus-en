@@ -7,11 +7,11 @@
    "offset": 14,
    "length": 40,
    "jp": "　{br}ＮＥＯＧＥＯ起動音の演奏に成功した！",
-   "en": "",
+   "en": " {br}You played the Neo Geo startup jingle!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=0 speaker_id=255",
    "kind": "msg"
   }

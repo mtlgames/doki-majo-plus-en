@@ -28,6 +28,21 @@ def test_needs_english_coverage():
     assert not batches.needs_english({"jp": "{br}", "en": "", "box": "script_msg"})
 
 
+def test_translation_placeholder():
+    entry = {"jp": "そうだね", "en": "", "box": "script_msg"}
+    for text in ("undefined", "{c_p6}undefined{c_def}"):
+        assert "missing translation (literal undefined)" in batches.problems(entry, text, [])
+    assert not batches.problems(entry, "It's undefined.", [])
+
+
+def test_glossary_search_keeps_boundaries_and_joined_terms():
+    assert batches.has_term("赤井 / まほ", "赤井まほ")
+    assert not batches.has_term("タイミング", "ミン")
+    assert batches.has_term("タイミング、ミン", "ミン")
+    assert batches.has_term("前の行\n声", "=声")
+    assert not batches.has_term("声をかける", "=声")
+
+
 def test_ecg_uses_cells_without_controls():
     entry = {"box": "sweet_ecg"}
     assert not batches.width_problems(entry, "W" * 38)

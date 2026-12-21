@@ -423,7 +423,7 @@
    "offset": 2086,
    "length": 256,
    "jp": "　{br}　{br}{xoff:10}あいつは…必ず帰って来る。{br}{xoff:0B}なぜならば、まほは、赤井まほは偉大な{br}{xoff:0D}魔女の一人娘なんかじゃなくて{icon1}{icon0}{br}　　　　　　　　　　　　　　　　　　{br}{xoff:0E}この街で生まれ、きっと誰よりも{br}{xoff:12}この街を愛してくれた、{br}{xoff:0E}とびっきりの女の子なのだから…",
-   "en": " {br} {br}{xoff:10}She'll come back. I know it.{br}{xoff:0B}Because Maho... Maho Akai isn't{br}{xoff:0D}some great witch's only child{icon1}{icon0}{br} {br}{xoff:0E}She's an incredible girl who was{br}{xoff:12}born here and loved this town{br}{xoff:0E}more than anyone else ever did...",
+   "en": " {br} {br}{xoff:10}She'll come back. I know it.{br}{xoff:0B}Because Maho... Maho Akai is{br}{xoff:0D}more than a Great Witch's only child{icon1}{icon0}{br} {br}{xoff:0E}She's an incredible girl who was{br}{xoff:12}born here and loved this town{br}{xoff:0E}more than anyone else ever did...",
    "max": 65535,
    "box": "script_novel",
    "speaker": "",

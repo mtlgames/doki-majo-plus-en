@@ -20,3 +20,4 @@
 - `references/translation.md` Every level-two synopsis heading becomes a chapter file, even when it has no scripts. Use level three for background notes. Move obsolete generated files outside the manifest directory when reorganizing chapters.
 - `scripts/qa_gate.py verdict` treats "None." followed by explanatory prose in Critical or Important as a finding. Ask reviewers to write just "None." under empty headings and put their explanation in Assessment.
 - When checking dialogue attribution, replay both original header bytes. The nameplate uses the one-based `window_flag` unless a custom name overrides it. In this game, treating the second byte as the name index misidentified three speakers.
+- `references/translation.md` A missing value interpolated into an English TSV can become literal `undefined` and still fit the box. Reject the placeholder before merging and check the finished script.

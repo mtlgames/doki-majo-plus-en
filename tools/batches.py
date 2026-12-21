@@ -294,6 +294,10 @@ def has_term(jp, term):
     if term.startswith("="):
         return any(line.strip() == term[1:] for line in jp.splitlines())
     jp = jp.replace(" / ", "")
+    # A full pass checks tens of millions of absent terms. Only build the
+    # boundary search for terms that actually occur in this entry.
+    if term not in jp:
+        return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         # Two mixed-script compounds contain a different glossary term
@@ -338,6 +342,8 @@ def problems(entry, en, terms):
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
     plain = TOKEN.sub("", en)
+    if plain.strip() == "undefined" and TOKEN.sub("", jp).strip() != "undefined":
+        out.append("missing translation (literal undefined)")
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
     if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):

@@ -540,7 +540,7 @@
    "offset": 3399,
    "length": 70,
    "jp": "安心しろって。{br}前にルルが撮った証拠写真があるんだ。{br}…偶然だけどな。",
-   "en": "Don't worry. We've got that photo Lulu{br}took as evidence. ...By accident, mind you.",
+   "en": "Relax. We've got those photos Lulu took.{br}They turned out to be evidence...{br}By pure luck, mind you.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

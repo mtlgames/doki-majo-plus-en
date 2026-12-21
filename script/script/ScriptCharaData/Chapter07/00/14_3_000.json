@@ -501,7 +501,7 @@
    "offset": 2982,
    "length": 84,
    "jp": "司書さん{icon1}{icon2}ノエルさんが{br}アクジさんに助言をしたり、{br}資料探しを手伝ってくれたって。",
-   "en": "Librarian-san{icon1}{icon2} Noel-san gave{br}Akuji-san advice and helped him{br}look for reference materials.",
+   "en": "Librarian-san{icon1}{icon2} I mean, Noel-san...{br}She gave Akuji-san advice and{br}helped him look things up.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

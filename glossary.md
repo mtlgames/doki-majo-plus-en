@@ -283,7 +283,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 魔女チェック | Witch Check | | mode name | |
 | フリースイーツ | Free Sweet | | mode name | |
 | スターラディッシュ | Star Radish | | minigame name (already English in-game) | |
-| サバイバル | Survival | | Survival mode | |
+| サバイバル | Survival / war games | | Survival for the mode, war games for mock combat in Maria's New Year's story | |
+| サバイバルカルタ | Survival Karuta | | | |
 | 逆パンダ | Reverse Panda | | collectible creature | |
 | エクストラエピソード | Extra Episode | | mode name | |
 | ギャラリー | Gallery | | mode name | |
@@ -324,7 +325,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ストーカーセンパイ | Stalker Senpai | | nickname | |
 | メリィ | Merry | | spelling variant of メリー in dialogue | Mary |
 | スイーツコミュニケーション | Sweet Communication | | system name, provisional | |
-| オプション | Options | | settings menu | |
+| オプション | Options / optional | | Options for settings, optional for accessories | |
 | ネオジオ | Neo Geo | | trademark console name | |
 | ナニコン | Nanicon | | parody console name, provisional | |
 | 人気童 / ニンキドー | Ninkido | | Nanicon maker | |
@@ -545,7 +546,66 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ティンクル | Twinkle | | | |
 | ピュアちゃん | Pure-chan | | | |
 | 幼天使 | little Angel | | | |
+| 星学 | Seigaku | | Short form of Seirei Takamori Academy | |
+| 声玉 | Voice Ball | | | |
+| お面ランナー | Masked Runner | | | |
+| ふらいんぐちよちょっぷ | Flying Chiyo Chop | | | |
+| 真紅の魔女 | The Crimson Witch | | Graffiti novel | |
+| こーめー | Kongming | | | |
+| 超獣ＧＩＧＡ | Super Beast GIGA | | | |
+| ソナコ | Sonako | | | |
+| =白衣の男 | Man in White | | Nameplate | |
+| ハッサクダンス | Hassaku Dance | | | |
+| カリバーン | Caliburn | | | |
+| ねんどろぼっと | Nendrobot | | Full figure title uses lowercase in The Strongest man in the universe | |
+| ヤヌー | Yanoo | | Search verb is Dada'd | |
+| シャーマンの仮面 | Shaman's Mask | | | |
+| 時代劇サッカー | Samurai Soccer | | | |
+| キューティー３０分クッキング | Cutie's 30-Minute Cooking | | | |
+| ビスカス | Biscus | | | |
+| ふかひれマン | Shark Fin Man | | | |
+| かいせんドン | Seafoodon / Seafoodoooon | | Second form for the drawn-out scream | |
+| バミューダトライアングル | Bermuda Triangle | | | |
+| 新人潰し | Rookie Crusher | | | |
+| すのこちゃん | Sunoko-chan | | | |
+| スイーパーハンド | Sweeper Hand | | | |
+| あおいろのほん | The Blue Book | | | |
+| フラッシュパン | Flash Bun | | Flashbang pun | |
+| 虫ポロリ | Bug Drop | | | |
+| 無川次長 | Deputy Chief Mukawa | | Surname reading provisional | |
+| タイガーボウル | Tiger Bowl | | | |
+| 温泉紀行 | Hot Spring Tours | | | |
+| コミスパ | ComiSpa | | | |
+| フラワーショップＹＡＯＹＡ | Greengrocer's Flower Shop | | | |
+| 金髪アフロくん | Blond Afro-kun | | | |
+| ハヤオ | Hayao | | | |
+| 鎮守の杜 | sacred grove | | | |
+| 幸運の井戸 | wishing well | | | |
+| 学園の日々 | Academy Days | | | |
+| 永遠悪力新虎蹴 | Eternal Evil Power Neo Tiger Kick | | | |
+| き★ぐるみＴＲＩ | Cos*Tume TRI | | | |
+| 悪魔の証明 | Demon's Proof | | | |
+| アクジはん | Akuji-han | | Kansai dialect | |
+| 残留思念 | psychic imprint | | | |
+| ちょい悪ダンク | Slightly-Bad Dunk | | | |
+| 赤髪剣士の使命 | The Redheaded Swordsman's Mission | | | |
+| ぎんとうん | Silver Nimbus | | | |
+| 黄金破壊拳 | Golden Fist of Destruction | | | |
+| ウトソン | Wutson | | Colmes parody | |
+| 麻婆豆腐 | mapo tofu | | Maho's mishearing | |
+| アンチミステリー連合 | Anti-Mystery League | | | |
+| アンチミステリー部 | Anti-Mystery Club | | | |
+| アンミス部 | AMC | | Short form in the Japanese | |
+| アホマリア | Maria Ape | | Misheard surname | |
+| 壁マリア | Maria Kabe | | Kabe means wall | |
+| タンスでフィッシング | Fishing with Drawers | | | |
+| 斜め４５度チョップ | 45-Degree Chop | | | |
+| ノリコン | Noricon | | | |
+| 真説サムライスピリッツ | Shinsetsu Samurai Shodown | | | |
+| ニンコン | Ninja Combat | | Renge's abbreviation, expansion provisional | |
+| ねおじおくん | Neo Geo-kun | | Distinct from NeoPoke-kun | |
 
 ## Decisions from earlier batches
 - b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.
 - b033: ゆかがあってゆかったね！ becomes "A floor! I'm floored!" to preserve the pun.
+- b299-b318: 床萌えー。 and 地面萌えー。 use "This floor's so moe!" and "This ground's so moe!" Keep the matching sentence pattern. 絵馬 is a prayer plaque.

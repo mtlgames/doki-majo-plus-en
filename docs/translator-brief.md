@@ -113,6 +113,22 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
   - A hint or a choice can reveal too much. Keep the object of a visit or the owner of
     a power unstated until the Japanese makes it clear. Preserve a cut-off confession.
     In the watermelon joke, Chiyo hears "stock up" as "stalk".
+  - Repeated investigations use the reviewed wording in the merged script. A draft
+    in work/tl can predate important joke and term corrections. Keep "hot hues" in
+    the setup for "hot dudes", "steering whale" for the driver's misprint and
+    "Dada'd it on Yanoo" in the search result. Match a mistaken word to its correction.
+  - Maria's evidence is a talisman. The Star Charm is a different item. Seigaku
+    is short for Seirei Takamori Academy. Keep the first syllable when someone
+    nearly uses a given name and switches to a surname.
+  - In the Charge tutorial, hold the stylus in one spot. Write out microphone.
+    "Win 20 in a row to take a photo" means the player gets permission.
+  - When Maho speaks of herself as Maho, keep the third person through the whole
+    sentence. Extend her affectionate -san to the animals and Sparkler-san.
+    Give Eve's jokes a reading that fits the actual game being played. A white
+    Reversi piece is "a white one", and a shogi player can "make a move".
+  - Renge calls him A-tan even when the vowel is stretched. Use "ni!" or "niii..."
+    for her distinctive endings. Avoid tacking "it is" onto a complete sentence.
+    In the finishing move gag, keep the "-ri" that Akuji immediately objects to.
 
 ## Consistency
 For sweet_ecg (b499 onward), translate Akuji's scrolling thoughts as plain printable ASCII, at most
@@ -120,7 +136,7 @@ For sweet_ecg (b499 onward), translate Akuji's scrolling thoughts as plain print
 the matching script/script/Sweet file and the dialogue around the same offset.
 Preserve interruptions, including a character scrambling to turn a confession into a comment about friendship.
 Leave a censored word ambiguous if the remaining kana allow more than one reading. Check repeated move names
-and branches together. Use "Flaming Thunder Hurricane Super Renge Barrage" for 炎のサンダーハリケーン超連撃り.
+and branches together. Use "Flaming Thunder Hurricane Super Renge Barrage-ri" for 炎のサンダーハリケーン超連撃り.
 For the Renge and Mike jokes, keep enough of the setup that the next speaker's misunderstanding still works.
 
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and

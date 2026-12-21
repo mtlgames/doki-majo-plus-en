@@ -423,7 +423,7 @@
    "offset": 2883,
    "length": 104,
    "jp": "そして、なぜ魔法陣に違いができたか…{br}話は簡単だ。あの時、教室にいなかった{br}マリアは魔法陣を見ていない。",
-   "en": "Why the difference? Easy. Maria{br}wasn't in the classroom at the time.{br}She never saw the magic circle.",
+   "en": "Why the difference? Easy. Maria{br}wasn't in the classroom then.{br}She never saw it on my desk.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

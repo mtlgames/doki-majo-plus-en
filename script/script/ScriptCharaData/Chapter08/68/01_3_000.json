@@ -1502,7 +1502,7 @@
    "offset": 7910,
    "length": 68,
    "jp": "そうね、お互いさま。{br}今も、今までも。{br}…そして多分、これからもね。",
-   "en": "Yes, that makes two of us.{br}Always has, hasn't it?",
+   "en": "Yes, we're both stubborn. Always have{br}been... And probably always will be.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

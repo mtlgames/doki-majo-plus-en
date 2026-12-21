@@ -7,11 +7,11 @@
    "offset": 30,
    "length": 24,
    "jp": "屋上（シーン）ですよー。",
-   "en": "",
+   "en": "It's the Rooftop scene--!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
    "kind": "msg"
   }

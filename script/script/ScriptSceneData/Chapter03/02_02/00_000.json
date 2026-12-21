@@ -7,11 +7,11 @@
    "offset": 30,
    "length": 30,
    "jp": "体育倉庫前（シーン）ですよー。",
-   "en": "",
+   "en": "It's the scene outside Gym Storage--!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
    "kind": "msg"
   }
