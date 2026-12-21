@@ -7,11 +7,11 @@
    "offset": 13,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=2 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 58,
    "length": 76,
    "jp": "生活面だけ見るとこいつに{br}負けているような気がして{br}少しうつになりそうだ…。",
-   "en": "",
+   "en": "Just looking at how this guy lives, I kinda{br}feel like he's got me beat. That's{br}depressing...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=1 speaker_id=255",
    "kind": "msg"
   }

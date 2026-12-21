@@ -7,11 +7,11 @@
    "offset": 15,
    "length": 48,
    "jp": "オレのディフェンスを{br}抜こうなんて百年早いぜ！！",
-   "en": "",
+   "en": "You're a hundred years too early{br}to get past my defense!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

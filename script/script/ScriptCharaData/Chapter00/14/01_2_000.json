@@ -371,7 +371,7 @@
    "offset": 2161,
    "length": 106,
    "jp": "考えれば考えるほど{c_p6}どきどき{c_def}するのよ。{br}前にも言ったけど、西村も{c_p6}どきどき{c_def}する{br}ことを探したらいいわ。",
-   "en": "The more I think, the more my{br}{c_p6}heart races{c_def}! Like I said, Nishimura,{br}find what makes {c_p6}your heart race{c_def}, too.",
+   "en": "Just thinking about it makes my{br}{c_p6}heart pound{c_def}! Like I said, Nishimura,{br}find what makes {c_p6}your heart pound{c_def}!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

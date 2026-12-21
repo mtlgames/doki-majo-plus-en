@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 48,
    "jp": "教師の服を着ている逆パンダが{br}通学路を見ている。",
-   "en": "",
+   "en": "A Reverse Panda dressed as a teacher is{br}watching the School Route.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 62,
    "length": 54,
    "jp": "遅刻する生徒がいないか{br}ここから見張っているのだろう。",
-   "en": "",
+   "en": "Bet it's on the lookout for kids{br}coming in late.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=0 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 50,
    "jp": "壊れたメカ逆パンダの{br}コントローラーが落ちている。",
-   "en": "",
+   "en": "There's a broken Reverse Pandabot{br}controller on the ground.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   }

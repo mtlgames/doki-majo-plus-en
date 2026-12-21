@@ -480,6 +480,53 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | リプロデュース | Reproduce | | | |
 | モツ五郎さん | Motsugoro-san | | | |
 | うさぎのぴょこ吉 | Pyokokichi the Rabbit | | | |
+| 校医 | doctor | | Eve is the school doctor | nurse |
+| くれは様 | Kureha-sama | | | |
+| ハイパーネオジオ６４ | Hyper Neo Geo 64 | | | |
+| ゴッドスレイヤー | God Slayer | | Renge's game collection | |
+| グレートタンク | Great Tank | | | |
+| バツファイル | X-Mark Files | | Maria's X-Files parody | |
+| さき☆いか | Saki*Ika | | shrine manga parody | |
+| モチ・カガミ先生 | Mochi Kagami-sensei | | | |
+| ケック・オフ | Keck Off | | | |
+| ニャンピョンＰＥＴ | Nyampion PET | | | |
+| 星嶺パンダ守学園 | Seirei Pandamori Academy | | | |
+| ＰＡＮＤＡの挑戦２ | PANDA's Challenge 2 | | | |
+| メイフォーリア＝ウルト＝シンバリオン | Meiforia Ult Simbalion | | Mei-chan | |
+| 赤き獅子 | Crimson Lion | | | |
+| 天使ニーソ様 | Angel Knee-Socks-sama | | | |
+| メリー’（ダッシュ） | Merry Dash | | | |
+| 魔女っ子マミー | Little Witch Mammy | | | |
+| 怪音波発生器 | sonic screech generator | | | |
+| ちょい悪神拳 | Slightly-Bad Divine Fist | | | |
+| 熾天使 | Seraph | | | |
+| 聖印 | holy seal | | | |
+| アシッド爆弾 | Acid Bomb | | | |
+| 元祖！　炎の剣 | The Original! Sword of Flame | | | |
+| 魔王 | Demon King / Game Overlord | | Game Overlord for ゲー魔王 | |
+| 試練の門 | Gate of Trials | | | |
+| 導きの灯火 | Guiding Light | | | |
+| 臨界の間 | Threshold Chamber | | | |
+| ナニっ子小作戦 | Nani Kids' Little Mission | | | |
+| 江戸川子犬 | Koinu Edogawa | | | |
+| まほっち | Maho-tchi | | Merry's nickname for Maho | |
+| 真実の試練 | Trial of Truth | | | |
+| 真贋当て | Spot the Fake | | | |
+| 否認知世界 | Unknown World | | | |
+| カーミラ | Carmilla | | | |
+| 黒き者 | Dark One | | | |
+| 石像たん | Statue-tan | | | |
+| ３分間男 | Three-Minute Man | | | |
+| アメフラシ | sea hare | | | |
+| コロムズ | Colmes | | detective parody | |
+| メカ逆パンダ | Reverse Pandabot | | 89px, full name fits the nameplate | |
+| 風のフロシキ | Wind Cloth | | | |
+| 激突カードファイターズ | Card Fighters' Clash | | | |
+| ウルポテ | Ultra Potato | | | |
+| まーちゃん | Ma-chan | | | |
+| 怒号層圏 | Victory Road | | | |
+| シャキシャキさん | Crunchy-san | | soda ice pop | |
+| ア・ク・ジ・ョ・さ・ま | A-ku-jo-sa-ma | | Kiara's pun on wicked lady | |
 
 ## Decisions from earlier batches
 - b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.

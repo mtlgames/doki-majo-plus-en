@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 54,
    "jp": "逆パンダがワインを片手に{br}水色のガウンを羽織っている。",
-   "en": "",
+   "en": "A Reverse Panda in a light blue bathrobe,{br}glass of wine in hand.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 68,
    "length": 74,
    "jp": "こんなところに住んでるくせに{br}なんでこんなに裕福な生活を{br}送ってるんだ…。",
-   "en": "",
+   "en": "How come this guy lives in the lap of luxury{br}when he lives in a place like this...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

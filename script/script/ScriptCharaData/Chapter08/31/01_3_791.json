@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 34,
    "jp": "立ち入り禁止のテープが貼ってある。",
-   "en": "",
+   "en": "There's 'Do Not Enter' tape up.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 48,
    "length": 20,
    "jp": "これじゃ入れないな。",
-   "en": "",
+   "en": "Can't get in like this.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

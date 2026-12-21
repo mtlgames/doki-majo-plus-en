@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 64,
    "jp": "掲示板に貼られている{br}部員募集のポスターの紙を{br}じっと見ている。",
-   "en": "",
+   "en": "It's staring at a club recruitment{br}poster on the bulletin board.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 78,
    "length": 34,
    "jp": "そんなにこの部活が{br}気になるのか？",
-   "en": "",
+   "en": "That interested in this club, huh?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

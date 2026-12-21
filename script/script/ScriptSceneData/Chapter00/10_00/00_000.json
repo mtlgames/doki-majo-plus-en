@@ -7,11 +7,11 @@
    "offset": 30,
    "length": 36,
    "jp": "職員室の鍵置き場（シーン）ですよー。",
-   "en": "",
+   "en": "It's the Staff Room key rack{br}(scene)--!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
    "kind": "msg"
   }

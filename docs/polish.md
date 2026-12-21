@@ -263,11 +263,11 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] s:Logue/Chapter00/00_0_000:122E - "Cough" -> "Ahem" (Archangel register)
 - [ ] s:Logue/Chapter00/00_0_000:1908 - "Archangel among Archangels-sama" -> "Archangel-sama among Archangels" (also 1CE4)
 - [ ] s:Logue/Chapter00/00_0_000:19BF - restore dropped お前 contrast ("why are you acting so high and mighty")
-- [ ] s:Logue/Chapter00/00_0_000:25C2 - "Of whom?" too formal for Akuji -> "Supervisor of what? Who?"
-- [ ] s:Logue/Chapter00/00_0_000:29E0 - burglar line clashes with wide-open door; rephrase awkward-breaking-in
+- [x] s:Logue/Chapter00/00_0_000:25C2 - "Of whom?" too formal for Akuji -> "Supervisor of what? Who?" (Fixed in Chapter 00 story review.)
+- [x] s:Logue/Chapter00/00_0_000:29E0 - burglar line clashes with wide-open door; rephrase awkward-breaking-in (Fixed in Chapter 00 story review.)
 - [ ] s:Logue/Chapter00/00_0_000:2AB6 - "Look outtttt" stretches stop consonant
-- [ ] s:Logue/Chapter00/00_0_000:2EF2 - sudden humble keigo switch lost ("I'll do it, I humbly accept!")
-- [ ] s:Logue/Chapter00/00_0_000:3993 - ほんの少しだけ misattached; "just a handful living in this world"
+- [x] s:Logue/Chapter00/00_0_000:2EF2 - sudden humble keigo switch lost ("I'll do it, I humbly accept!") (Fixed in Chapter 00 story review.)
+- [x] s:Logue/Chapter00/00_0_000:3993 - ほんの少しだけ misattached; "just a handful living in this world" (Fixed in Chapter 00 story review.)
 - [ ] s:Logue/Chapter00/00_0_100:00F1 - "Where would that be?" too stiff for Akuji -> "Hm? Where?"
 - [ ] s:Logue/Chapter00/10_0_000:0235 - chant "Ruru-" disconnects from name Lulu -> "Lululila..."
 - [ ] s:Logue/Chapter00/10_0_000:0535 - "Is that so?" too formal for Akuji -> "Oh yeah?"
@@ -304,7 +304,7 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 
 ## Wave 2 (b017-b026)
 - [ ] G4 - The day banner draws digits before Day and shares PM with After School. Check animation spacing and consider reversing the day order in the engine.
-- [ ] s:ScriptCharaData/Chapter00/00/11_4_000:0EC9 - "By whom?" is formal for Akuji.
+- [x] s:ScriptCharaData/Chapter00/00/11_4_000:0EC9 - "By whom?" is formal for Akuji. (Fixed in Chapter 00 story review.)
 - [ ] s:ScriptCharaData/Chapter00/00/11_4_000:2291 - Restore Lulu's prim "you must not panic."
 - [ ] s:ScriptCharaData/Chapter00/00/12_3_000:01DB - Only Akuji will miss class. Use "I".
 - [ ] s:ScriptCharaData/Chapter00/00/13_3_000:002D - Vocalize panting.
@@ -312,7 +312,7 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] s:ScriptCharaData/Chapter00/00/13_3_000:0779 - Colour all of "heart pound".
 - [ ] s:ScriptCharaData/Chapter00/00/13_3_000:0EF9 - Blue hearts shatter.
 - [ ] s:ScriptCharaData/Chapter00/00/13_3_000:1314 - Check singular God against the setting.
-- [ ] s:ScriptCharaData/Chapter00/00/13_3_000:1440 - Preserve Akuji's sarcastic humility.
+- [x] s:ScriptCharaData/Chapter00/00/13_3_000:1440 - Preserve Akuji's sarcastic humility. (Fixed in Chapter 00 story review.)
 - [ ] s:ScriptCharaData/Chapter00/05/01_1_000:012C - Move the space outside the colour tag.
 - [ ] s:ScriptCharaData/Chapter00/05/02_0_000:0708 - Address Akuji directly.
 - [ ] s:ScriptCharaData/Chapter00/05/03_1_000:0370 - Check "chosen one" with 03D7.
@@ -331,7 +331,7 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0929 - Localize laugh and 0DF2 reaction.
 - [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0989 - Use a sliding door sound.
 - [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0C87 - Pause between whole words.
-- [ ] s:ScriptCharaData/Chapter00/16/01_0_000:0FCC - Capture the intrigue of "something outrageous".
+- [x] s:ScriptCharaData/Chapter00/16/01_0_000:0FCC - Capture the intrigue of "something outrageous". (Fixed in Chapter 00 story review.)
 - [ ] s:ScriptCharaData/Chapter00/17/01_1_000:0291 - Try "Nah, none of my business."
 - [ ] s:ScriptCharaData/Chapter00/17/01_1_000:0512 - Drop the opening "So".
 - [ ] s:ScriptCharaData/Chapter00/17/01_1_000:0840 - Use present tense for liking iced tea.
@@ -353,7 +353,7 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 
 ## Wave 3 (b027-b035)
 - [ ] s:ScriptCharaData/Chapter01/00/01_2_000:0278 - Clarify suspicion about witch business.
-- [ ] s:ScriptCharaData/Chapter00/91/01_0_000:0489 - Check whether Yuma is eligible for Sweet Communication. Use "partner" if so, also 0906 and 0A81.
+- [x] s:ScriptCharaData/Chapter00/91/01_0_000:0489 - Check whether Yuma is eligible for Sweet Communication. Use "partner" if so, also 0906 and 0A81. (Fixed in Chapter 00 story review.)
 - [ ] s:ScriptCharaData/Chapter01/00/03_1_005:00DB - Distinguish how her body works from her build.
 - [ ] s:ScriptCharaData/Chapter01/00/04_1_100:00D0 - Reserve "Paper Talisman" capitals for the named item.
 - [ ] s:ScriptCharaData/Chapter01/00/04_1_120:00FD - Check Lulu's reply against the preceding identification.
@@ -379,3 +379,301 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] s:ScriptCharaData/Chapter01/12/01_2_000:01C5 - Clarify arm movements.
 - [ ] s:ScriptCharaData/Chapter01/12/01_2_000:032F - Consider a spoken sigh.
 - [ ] s:ScriptCharaData/Chapter01/00/15_3_000:1265 - Differentiate Lulu, Maho and Chiyo's laughs across b033-b035.
+- [ ] `a:0215F958` - Numbered chapter - Missing space between the chapter label and number - `Chapter %s`
+- [ ] `a:0215F984` - After school - “After” leaves the time period unclear alongside AM and PM - “After School”
+- [ ] `t:CharaList:20D2` - Ayame's confident まかせろ pose - “Got This” breaks consistency with her other versions of the same pose - `School Swimsuit:Trust Me`
+- [ ] `t:CharaList:4035` - Kiara's extremely exasperated pose - “Very Fed Up” breaks the established expression naming convention - `Swimsuit:Very Exasperated`
+- [ ] `t:ItemCaption_03:000C` - Princess Sakura picture book - The title differs from the established title used for its Extra Episode callback - “Princess Sakura and the Eight Peaches”
+- [ ] `t:ItemCaption_03:00E0` - A stamp card puts someone well on the way to becoming a regular - “She's” introduces an unnecessary assumption about who is collecting stamps - “Well on the way to becoming a regular!”
+- [ ] `t:ItemCaption_06:0070` - Merry enthusiastically eating noodles without getting any broth on herself - “Ate heaps” emphasizes quantity and weakens the reason the spotless costume is suspicious - “She slurped down her kitsune udon with gusto, yet there's not a drop of broth on her.”
+- [ ] `t:SetExtraData:00AC` - Everyone becomes a little sister - “Everyone Turned Little Sister” is grammatically awkward - “Everyone's a Little Sister!”
+- [ ] `t:SetExtraData:00D6` - The seven mysteries return - Subject-verb disagreement - “The Seven Mysteries Return”
+- [ ] a:0215F93C - Distinguish completed-game data from a command to erase a save. Try "Cleared Save".
+- [ ] t:CharaList:051B - Lulu's interested acknowledgment sounds like laughter. Try "I See, I See".
+- [ ] t:ItemCaption_01:00A2 - Give Akuji's aside more bite with "...Who even buys this stuff?"
+
+## Batch reviews w11a, w11b, w11c, w12a
+
+- [ ] `s:ScriptCharaData/Chapter06/16/01_3_000:08CE` - 「それはぁ」「思ってるかぁですよぉ？」 - Merry's coy, drawn-out delivery becomes a brisk declaration. - “Whyyy, how you feel about Merry, Akuji-sama, of course!”
+- [ ] `s:ScriptCharaData/Chapter06/17/01_1_000:02EF` - 「無理なんて…」 - “I'm not pushing...” sounds physically literal without the reflexive pronoun. - “...But I'm not pushing myself...”
+- [ ] `s:ScriptCharaData/Chapter06/17/01_1_000:030B` - 「は、はいですぅ！」 - “Y-yes, sir!” adds a military flavor and loses Merry's characteristic ending. - “Y-yeees! Just you wait, Akuji-samaaa!!”
+- [ ] `s:ScriptCharaData/Chapter06/18/01_2_000:0031` - 「うにに」 - “Uni ni” differs from the more natural and subsequently used “Unini.” - “Unini, unini, unini!”
+- [ ] `s:ScriptCharaData/Chapter06/18/01_2_000:0323` - 「うにに？」 - Same inconsistent interjection spelling. - “Unini? That's common knowledge, A-tan! You'll fall behind the times, ni!”
+- [ ] `s:ScriptCharaData/Chapter06/18/01_2_000:092B` - 「ＡＳＯ（あっそう）」 - “Oh, so?” approximates the pun, but “Ah, so!” matches the title's sounds more closely. - “I still vividly recall the {c_p6}ASO ("Ah, so!") campaign{c_def} when it came out!”
+- [ ] `s:ScriptCharaData/Chapter06/18/01_2_000:0E82` - 「コンティニュー時のメッセージ」 - Capitalizing “Message” mid-sentence makes this explanatory aside look like a speaker label. - “(The message when you continue.)”
+- [ ] `s:ScriptCharaData/Chapter06/18/02_2_000:0FF0` - 「ジャンプの軌道が高くて便利」 - “Has a handy higher jump arc” is an awkward comparative and continuation. - “can jump higher than Athena, which comes in handy! She does slide a little, though.”
+- [ ] `s:ScriptCharaData/Chapter06/19/01_2_000:0303` - 「猿型宇宙人」 - “Like an ape-like alien” repeats “like” distractingly. - “Just as a simian alien goes blond and boosts his power level, the Neo Geo got a power-up!”
+- [ ] `s:ScriptCharaData/Chapter06/19/01_2_000:0A83` - 「大人の事情」 - “Grown-up business” misses some of the euphemistic implication of undisclosed industry considerations. - “That's industry politics for youuu...”
+- [ ] `s:ScriptCharaData/Chapter06/21/01_1_000:048B` - 「そういうレベルですらない」 - Akuji's understated jab is difficult to parse in English. - “......I think 'not very good' is putting it mildly...”
+- [ ] `s:ScriptCharaData/Chapter06/21/01_1_000:0A9B` - 「笛や尺八の一つや二つ」 - “A bamboo flute or two” reads like a literal count of instruments. - “Don't be so down. So what if you can't blow a note on a recorder or a bamboo flute?”
+- [ ] `s:ScriptCharaData/Chapter06/23/01_2_000:06B4` - 「時計塔前」 - “Clock Tower Front” is stilted and inconsistent with “In front of Gym Storage.” - “In front of the Clock Tower”
+- [ ] `s:ScriptCharaData/Chapter06/23/01_2_000:0DB2` - 「まほも鍵も元通りだ」 - “Maho and the key are back to normal” sounds unnatural when applied to the key. - “(Man, chewing someone out for their own good's tough... But Maho's herself again, and the key's back where it belongs.)”
+- [ ] `s:ScriptCharaData/Chapter06/24/01_2_000:01A6` - 「切なくなって来た」 - “That's kinda sad” distances Akuji from his own sudden pang of sadness. - “Man... Being here kinda hurts.”
+- [ ] `s:ScriptCharaData/Chapter06/25/01_2_000:0213` - 「世界の紅茶を知り尽くした」 - Specifying black tea makes Akuji's boast and the later domestic-production discussion more precise. - “Sure. I'm a slightly-bad guy who knows every black tea in the world inside out, after all.”
+- [ ] `s:ScriptCharaData/Chapter06/25/01_2_000:0B93` - 「なんでもないわよ？」 is a lightly evasive denial. “Why?” adds a separate question.
+- [ ] `s:ScriptCharaData/Chapter06/26/01_1_000:0C8E` - 「そんなにしちゃダメよ？」 cautions against doing something so intensely. “Don't do that” makes it an absolute prohibition and loses some ambiguity.
+- [ ] `s:ScriptCharaData/Chapter06/26/01_1_000:0DC8` - 「パ…」 sets up a mistaken word completion. Capitalizing “Pa...” prematurely hints at the proper noun in the payoff.
+- [ ] `s:ScriptCharaData/Chapter06/26/01_1_000:0F16` - 「緊張する」 means getting nervous or tense. “All worked up” leans toward excitement and changes Akuji's reaction slightly.
+- [ ] `s:ScriptCharaData/Chapter06/27/01_0_000:048B` - 「さき☆いか」 doubles as the ordinary Japanese word for shredded dried squid. “Saki*Ika” preserves the title's sound and visual parody but leaves the food joke inaccessible. Consider “Squid*Strips” if the title has no established English rendering elsewhere.
+- [ ] `s:ScriptCharaData/Chapter06/27/01_0_000:080C` - 「さき☆いか」「さきヲタ」 should follow whichever title treatment is adopted above. With the localized option, suggested EN: “The Shrine in {c_p6}Squid*Strips{c_def} is a holy site. Squid geeks... I mean, good, upstanding fans flock there in droves, mew.”
+- [ ] `s:ScriptCharaData/Chapter06/27/01_0_000:09A8` - 「知らないのではないでしょうか？」 is Maho's tentative, deferential speculation. The emphatic ending makes her sound unusually certain.
+- [ ] `s:ScriptCharaData/Chapter06/28/01_2_000:026A` - 「シモベぇえええぇぇぇ！！！！」 is an extended desperate scream. Restore its length alongside the already well-rendered opening cry.
+- [ ] `s:ScriptCharaData/Chapter06/29/01_2_000:02CB` - 「姉妹らしいところ」 refers to the resemblance between the sisters. “I can sure tell you two are sisters there” reads awkwardly.
+- [ ] `s:ScriptCharaData/Chapter06/29/01_2_000:067B` - 「やおおさ」 is explicitly a pronunciation joke. “Yaosa” obscures the boundary between *yao* and *osa*.
+- [ ] `s:ScriptCharaData/Chapter06/29/01_2_000:0717` - 「スーパーよりうまい！」 compares the produce with supermarket produce. “Tastes better than the supermarket!” accidentally compares food with the building.
+- [ ] `s:ScriptCharaData/Chapter06/29/01_2_000:165C` - 「間接……」 trails off before completing “indirect kiss.” “An indirect... you know?” may be too opaque for English readers.
+- [ ] `s:ScriptCharaData/Chapter06/36/01_3_729:005D` - 「ポチッと」 is Akuji's playful imitation of pressing the button. “Here goes” loses the little sound gag.
+- [ ] `s:ScriptCharaData/Chapter06/40/01_2_000:03E5` - 「まだまだ」 stresses how far Akuji still has to go. Restore that progression in Renge's assessment.
+- [ ] `s:ScriptCharaData/Chapter06/40/01_2_000:086E` - 「通りすがりのゲーム戦士」 deliberately contradicts having waited there all along. “This passing Game Warrior” is stiff and makes the joke less immediate.
+- [ ] `s:ScriptCharaData/Chapter06/43/01_3_020:0198` - 「お札」 follows the earlier ruling distinguishing the item name from its dialogue form.
+- [ ] `s:ScriptCharaData/Chapter06/91/01_0_000:05C1` - 「シモベのシモベ自身がマイクを使って」 explicitly has the Servant's own Servant speak into the microphone. The current possessive construction makes the tutorial harder to follow.
+- [ ] `s:ScriptCharaData/Chapter07/00/01_3_000:00C6` - 「生着替え」 means witnessing someone change in person. “Get changed live” sounds like a broadcast.
+- [ ] `s:ScriptCharaData/Chapter07/00/01_3_000:0120` - 「ルル様のベストスポットたる桜の園」 identifies the Garden of Cherry Blossoms as Lulu's favorite spot. “Favorite Garden of Cherry Blossoms” suggests several such gardens.
+- [ ] `s:ScriptCharaData/Chapter07/00/02_3_000:0876` - 「明るくなってないか？」 asks whether it has gotten brighter. “Or's it gotten” is an awkward contraction.
+- [ ] `s:ScriptCharaData/Chapter07/00/05_3_000:0E53` - 「ありませんよぉーだ」 has a childish, taunting finish that the English drops.
+- [ ] `s:ScriptCharaData/Chapter07/00/06_3_000:0B75` - 「まったく関係のなさそうな話だな」 is Akuji dismissing Renge's tangent. “That sounds completely irrelevant” feels overly academic for his muttered response.
+- [ ] `s:ScriptCharaData/Chapter07/00/06_3_001:0EDD` - 「引き裂かれたような跡」 describes evidence of something having ripped through the wall. “Tear marks” is ambiguous in writing.
+- [ ] `s:ScriptCharaData/Chapter07/00/09_3_000:02DC` - 「あら残念…ではないけれど」 retracts an expression of disappointment. The repeated “afraid” introduces an unrelated fear joke.
+- [ ] `s:ScriptCharaData/Chapter07/00/09_3_000:0B31` - 「世界中の迷宮」 plays on the game title 世界樹の迷宮. The literal “Labyrinths of the World” hides the reference, especially alongside the mock choice in the following quotation. Consider a recognizable parody title such as “Earthrian Odyssey.”
+- [ ] `s:ScriptCharaData/Chapter07/00/10_3_000:06D8` - 「今は使える魔法こそ多くはないけれど」 means she can currently use only a few spells. “She knows few spells yet” sounds stilted.
+- [ ] `s:ScriptCharaData/Chapter07/00/10_3_000:0906` - 「大魔女の一人娘」 specifies the Great Witch's only daughter. “Only child” makes a broader family claim than necessary.
+- [ ] `s:ScriptCommonData/Battle/00_000:0412` - 「司書さん」 is a title with an honorific. “The Librarian-san” sounds awkward with the article.
+- [ ] `s:ScriptCommonData/Battle/00_000:0936` - 「すばらしい道具ですよぉ…うへへへへへ～～。」 has a particularly drawn-out, gleeful delivery. The English laugh and ending could carry more of Lulu's distinctive voice.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_001:02BA` - 「なにか落ちてないですかねー」 expresses wondering whether anything has been dropped. “Surely someone dropped something” sounds more certain.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_001:04BC` - 「３５組」 identifies the lottery ticket's group. The English drops the group designation, leaving two unexplained numbers.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_003:00C8` - 「天丼」 is a tempura rice bowl. The sea-eeling adaptation supplies an English pun, but adding tempura would retain the original dish more closely.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_003:0210` - 「天丼ですよー。」 should repeat the adapted dish consistently.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_003:038F` - 「天丼はないからな…？」 repeats the same ceiling gag.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_005:00EE` - 「お菓子がなくなっていたらしいです」 reports that the sweets apparently disappeared. “Someone took the candy” turns hearsay into a definite accusation.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_006:00EE` - 「きしめんに…ネギを持った少女とロードローラーに乗った少女…？」 contains a recognizable named food reference alongside the other pop-culture references. “Flat noodles” obscures it, and capitalizing the common noun “Girl” twice reads unnaturally.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_007:0166` - 「ふりがなが振ってないですよー！」 specifically complains about missing pronunciation guides. “Reading aids” is vague.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_007:023A` - 「学力なんてかざりですっ！」 dismisses academic ability itself. “Good grades” shifts the joke away from her inability to read.
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_009:021F` - 「こんなに一杯どうするんだよ…」 does not identify the desk owner's gender.
+
+## Batch review w12c
+
+- [ ] s:ScriptSceneData/Chapter00/02_02/01_018:0142 and 02_03/00_012:0142 - Master the takeoff, then shift to the springboard.
+- [ ] s:ScriptSceneData/Chapter00/02_02/01_018:0369 and 02_03/00_012:0369 - Address Servant directly in Lulu's scolding.
+- [ ] s:ScriptSceneData/Chapter00/02_02/01_018:050D and 02_03/00_012:050D - Stretch "splennndid" for the sales pitch.
+- [ ] s:ScriptSceneData/Chapter00/02_02/01_023:029F, :02C0 and 02_03/00_017:029F, :02C0 - Try "crushing them" and "we're the ones getting crushed."
+- [ ] s:ScriptSceneData/Chapter00/02_03/00_002:00D0, :0124 - Keep Lulu's self-reference and address Servant directly.
+- [ ] s:ScriptSceneData/Chapter00/02_07/00_002:004B - Use "the footprints" so they don't seem to belong to the clouds.
+
+## Batch reviews w12b, w12d
+
+- [ ] `s:ScriptSceneData/Chapter00/00_03/00_001:00B9` - 「負けなのかよ…」 conveys incredulous exasperation. “I've lost...?” sounds genuinely bewildered.
+- [ ] `s:ScriptSceneData/Chapter00/00_03/00_006:001E` - 「掲示板にプリントが貼られている」 introduces the multiple notices immediately discussed afterward. The singular “a handout” makes that transition awkward.
+- [ ] `s:ScriptSceneData/Chapter00/00_03/00_006:016E` - 「感動超大作の続編」 echoes the poster verbatim. The quoted English changes the poster's wording and adds “smash.”
+- [ ] `s:ScriptSceneData/Chapter00/00_10/00_001:0211` - 「こんな床でもですねー」 loses Lulu's characteristic drawn-out preamble before her creepy laugh.
+- [ ] `s:ScriptSceneData/Chapter00/00_10/00_003:01CA` - 「１ミリの穴たりとも決して逃さない」 means even a one-millimeter hole wouldn't escape her notice. “A hole so much as a millimeter across” is awkward English.
+- [ ] `s:ScriptSceneData/Chapter00/00_10/00_005:02B1` - 「ブームを心待ちにしているバケツ」 specifically anticipates the promised bucket craze. “The next craze” weakens that callback.
+- [ ] `s:ScriptSceneData/Chapter00/00_10/00_005:0311` - Same bucket-craze callback.
+- [ ] `s:ScriptSceneData/Chapter00/00_10/00_008:01AB` - 「照明が更衣室を照らし出している」 reads awkwardly as “The lights are lighting up.”
+- [ ] `s:ScriptSceneData/Chapter00/00_10/00_008:0207` - Same redundant phrasing.
+- [ ] `s:ScriptSceneData/Chapter00/01_03/00_001:00E4` - 「多い日とかだと大変だしな…」 leaves the double meaning implicit until Akuji's defensive clarification. “Heavy flow days” gives it away immediately.
+- [ ] `s:ScriptSceneData/Chapter00/02_00/00_001:02E6` - 「このセクハラ天使が…」 is an irritated mutter. “You Miss Harassment Angel, you...” sounds almost affectionate.
+- [ ] `s:ScriptSceneData/Chapter00/02_00/00_001:034A` - Same irritated mutter.
+- [ ] `s:ScriptSceneData/Chapter00/02_00/00_003:034A` - 「どこをどう見ても盆栽ってレベルじゃねーよな…」 has an unidiomatic “No way you look at it” construction. Reuse the stronger translation at `02D8`.
+- [ ] `s:ScriptSceneData/Chapter00/02_02/00_004:01A8` - 「魔女っ子マミー」 is an anime title. “Mammy” carries distracting English connotations. The supplied glossary has no ruling for マミー, so the default romanization is preferable.
+- [ ] `s:ScriptSceneData/Chapter00/02_02/01_004:01A8` - Same anime title and spelling concern.
+- [ ] `s:ScriptSceneData/Chapter00/02_11/00_002:010B` - 「生身では」 means without equipment or assistance. “With my bare hands” narrows the meaning slightly. - “At least, not without some gear.”
+- [ ] `s:ScriptSceneData/Chapter00/02_11/00_002:016D` - Same 「生身では」 wording. - “At least, not without some gear.”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_005:01AA` - 「身をもって体験してみてくれ！！」 directly volunteers the plant as the test subject. Make that comic address explicit. - “You get to find out firsthand!!”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_006:00CB` - 「えっちな……！？」 trails off suggestively. “Porn” makes the identification more explicit than the Japanese. - “Wait, is this a dirty...!?”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_007:01C9` - 「入場して３分間しかスタミナが持たない」 establishes when his stamina starts running out. “Three minutes from entry” sounds mechanical for live commentary. - “He's got real skill, but true to his name, Three-Minute Man only lasts three minutes from the moment he walks in!”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_007:03C6` - 「『俺は技の２７号だ！』」 uses the glossary's single-quote convention. “Master of skill” is also rather stiff. - “And apparently his catchphrase is 'I'm Number 27, the master of technique!' I've no idea what that means!”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_007:0552` - 「レフェリーチェックが入ります！！」 uses the full referee title. The question should lead naturally into the stoppage. - “The referee's checking on him now!! Can he continue!?”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_007:05C5` - 「ダメなようです！！！」 announces that the fighter cannot continue. “Looks like he won't” sounds ominously like a medical prognosis after “Will he be all right?” - “Oooooohh!? Looks like he can't!!!”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_013:011D` - 「予想の範疇を超えていた」 echoes the calendar's 天気予想. Restore that verbal callback. - “Well, I couldn't have predicted THAT...”
+- [ ] `s:ScriptSceneData/Chapter00/05_00/00_013:0358` - 「なんの日だよ？」 asks what occasion the circled date marks. “What's that day?” sounds unnatural. - “What's so special about that day?”
+- [ ] `s:ScriptSceneData/Chapter00/10_00/01_001:00DA` - 「ネコちゃんをなでなでしてあげてください」 is a sweet request. “Give the kitty a nice pet” sounds awkward. - “That's enough about my ribbon, mister. Please give the kitty a nice little pat!”
+- [ ] `s:ScriptSceneData/Chapter00/10_00/01_005:0023` - Same 「なでなでしてあげてください」 construction. - “Mister, don't just look. Please give the kitty a little pat.”
+- [ ] `s:ScriptSceneData/Chapter01/00_00/00_005:0342` - 「ブラック希望」 means choosing the black-costumed member of the superhero team. “I'd wanna be Black” invites an unintended reading. - “I call dibs on the black suit!”
+- [ ] `s:Logue/Chapter00/00_0_000:1908`, `s:Logue/Chapter00/00_0_000:1CE4` - Lulu extravagantly praises her superior - “Archangel among Archangels-sama” attaches the honorific to the plural - “Archangel-sama, greatest of all{br}Archangels--!”
+- [ ] `s:Logue/Chapter00/00_0_000:2C2A` - Akuji wonders how Yamada still has a job - The unnatural question blunts the documentary gag - “...How's this guy still employed?”
+- [x] `s:Logue/Chapter00/00_0_000:3681` - Akuji suspects their supposed partnership is one-sided - “One-sidedly exploited” sounds excessively academic - “(Funny... being called Servant{br} makes me think I'm getting{br} the raw end of this deal...)” (Fixed in Chapter 00 story review.)
+- [ ] `s:ScriptSceneData/Chapter00/02_03/00_004:01A5` - Akuji examines the Gym Storage floor - The narration unexpectedly switches from first to second person - “The Gym Storage floor stretches{br}out before me.”
+- [x] `s:ScriptCharaData/Chapter00/00/03_2_000:02B0` - Akuji coins Lulu's recurring nickname - “My minds” distracts from its introduction - “(And that's when I came up with{br}the perfect name for her...{br}{c_p6}Old-Man Angel{c_def}.)” (Fixed in Chapter 00 story review.)
+- [x] `s:ScriptCharaData/Chapter00/00/11_4_000:1312` - Lulu dismisses Akuji's predicament with どんまい again - “Chin up” misses the earlier cleanup scene's wording - “Don't sweat it, Servant!” (Fixed in Chapter 00 story review.)
+- [ ] `s:ScriptCharaData/Chapter00/11/01_0_000:0384` - Lulu takes off with her familiar cry - The isolated transliteration breaks the recurring English catchphrase - “Up, up and away!!”
+- [x] `s:ScriptCharaData/Chapter00/11/05_1_000:08B0` - Maria explains why her small unofficial group needs to scheme for a room - “Small club” obscures the distinction she later insists upon - “Pretty much. A little group like{br}ours won't get a room without{br}a bit of scheming.” (Fixed in Chapter 00 story review.)
+- [ ] `s:Logue/Chapter00/10_0_000:01B9` - Lulu explains that Witch Judgment includes the contract and report - The inverted phrasing makes the ritual's endpoint unnecessarily difficult to follow - “Witch Judgment isn't complete{br}until the contract is sealed{br}and reported. Now then... Hiyah--!”
+
+## Batch reviews w13a, w13b, w13c
+
+- [ ] `s:ScriptCharaData/Chapter07/00/11_3_000:0341` - 「意外と大物」 suggests remarkable composure or nerve in this situation. "Tougher than she looks" is less precise.
+- [ ] `s:ScriptCharaData/Chapter07/00/11_3_000:09B9` - 「マジメにしゃべってる」 - "Talking seriously" sounds translated and undersells Akuji's mock astonishment.
+- [ ] `s:ScriptCharaData/Chapter07/00/11_3_000:11CB` - 「まだ戦うって決まったわけじゃない」 - "It's not like we'll have to fight for sure" is awkward.
+- [ ] `s:ScriptCharaData/Chapter07/00/11_3_000:1389` - 「民主主義の力を見せてやるですぅ」 - The mob/democracy correction works well, but Merry loses her characteristic drawn ending.
+- [ ] `s:ScriptCharaData/Chapter07/00/11_3_000:14FC` - 「家出なんてバカな真似」 - "This stupid running away from home business" is cumbersome for Akuji.
+- [ ] `s:ScriptCharaData/Chapter07/00/12_3_000:00DC` - 「思うんですがねぇ」 - Restore Lulu's trailing drawl.
+- [ ] `s:ScriptCharaData/Chapter07/00/12_3_000:0353` - 「腰がピンと反り返って頼もしくて」 - "Your back was stiff and proud" sounds unnatural in Eve's ostensibly innocent explanation.
+- [ ] `s:ScriptCharaData/Chapter07/00/12_3_001:0EF8` - 「いつでもマイペース」 means Renge always does things at her own pace. "Nothing ever gets you off your own little track" is an awkward idiom.
+- [ ] `s:ScriptCharaData/Chapter07/00/13_3_000:1066` - 「聖夜先生以上の実力者にボクたちの力を足したくらい」 - The imperative "take someone" leaves Yuma's comparison slightly unfinished.
+- [ ] `s:ScriptCharaData/Chapter07/00/14_3_000:0F08` - 「ボクも何度か見かけています」 - "Several times" attaches ambiguously to coming back instead of witnessing bans.
+- [ ] `s:ScriptCharaData/Chapter07/00/14_3_000:1008` - 「弱みを見せる行為というのでしょうか」 - "Some people see it as showing weakness" obscures the suggestion that Noel is revealing a vulnerable side.
+- [ ] `s:ScriptCharaData/Chapter07/00/14_3_000:16D2` - 「一言多い」 - "Go one word too far" reads like a literal calque.
+- [ ] `s:ScriptCharaData/Chapter07/12/01_3_000:0323` - 「最後の抵抗を開始する」 - "Launches a final stand" mixes English idioms.
+- [ ] `s:ScriptCharaData/Chapter07/13/01_3_000:008E` - 「そんな場合じゃないだろう？」 - "Now's hardly the time, is it?" sounds unusually genteel for Akuji.
+- [ ] `s:ScriptCharaData/Chapter07/14/01_3_000:0119` - 「なんで持ってるんだ？」 - Akuji asks why Maho has the can. “What's that doing here?” shifts the focus slightly. - “Hmm? Canned mackerel...? Why've you got that?”
+- [ ] `s:ScriptCharaData/Chapter07/14/01_3_000:059E` - 「おいしいです～！」 - Maho's delighted drawl disappears. - “Hee hee hee... It's sooo good!”
+- [ ] `s:ScriptCharaData/Chapter07/15/01_3_000:01A8` - 「それより」 - “More importantly” sounds stiff during Maria's indignant scolding. - “Anyway, quit imagining weird stuff just because I stepped away for a second!”
+- [ ] `s:ScriptCharaData/Chapter07/16/01_3_000:033D` - 「さっきだってそうだ」 - “Just like you did now” is awkward English. - “Just like you did a minute ago.”
+- [ ] `s:ScriptCharaData/Chapter07/17/01_3_000:00F1` - 「だから、なんなんだっつーの！」 - “I'm asking you WHAT!?” reads unnaturally. - “I said, what the hell do you want!?”
+- [ ] `s:ScriptCharaData/Chapter07/17/01_3_000:0338` - 「コーチン、コーチンコー…」 - The Japanese builds the suggestive sound through repetition. “Cochin cock” announces the joke immediately. A near-slip would improve the buildup. - “And second, Cochin chicken! Cochin, Cochin, cock-a... Ahem!”
+- [ ] `s:ScriptCharaData/Chapter07/19/01_3_000:004F` - 「元気がない感じなのですよー」 - “Low on spirits” is an awkward idiom. - “Servant, our Game Otaku witch seems rather down in the dumps--”
+- [ ] `s:ScriptCharaData/Chapter07/38/01_3_537:000F` - 「百年早いぜ！！」 - Literal “a hundred years too early” sounds translated. Match Akuji's earlier basketball taunt. - “Get past my defense!? Try again in a hundred years!!”
+- [ ] `s:ScriptCharaData/Chapter07/43/01_3_000:0158` - 「２４時間年中無休って…」 - “24/7” shortens the clerk's immediately preceding motto and loses the full incredulous echo. - “Open 24 hours a day, every day...?”
+- [ ] `s:ScriptCharaData/Chapter07/43/01_3_022:0262` - 「最新式の{icon1}{icon0}」 - The English completes the sales pitch before the interruption. The Japanese cuts off mid-description. - “Developed in the U.S. of A., this is the very latest in{icon1}{icon0}”
+- [ ] `s:ScriptCharaData/Chapter07/43/03_3_022:0262` - 「最新式の{icon1}{icon0}」 - Same lost interruption in the duplicate scene. - “Developed in the U.S. of A., this is the very latest in{icon1}{icon0}”
+- [ ] `s:ScriptCharaData/Chapter07/43/03_3_259:0014` - 「逆パンダをつかまえた！！」 - “Caught a Reverse Panda!!” differs from the otherwise consistent capture message. - “I caught a Reverse Panda!!”
+- [ ] `s:ScriptCharaData/Chapter07/44/01_3_022:00C7` - 「女子更衣室の窃盗常習犯」 - “Serial thief of the girls' changing room” awkwardly suggests stealing the room itself. - “Useless Angel Lulu, notorious for stealing from the girls' Changing Room...”
+- [ ] `s:ScriptCharaData/Chapter07/44/02_3_022:00C7` - 「女子更衣室の窃盗常習犯」 - Same awkward construction in the duplicate scene. - “Useless Angel Lulu, notorious for stealing from the girls' Changing Room...”
+- [ ] `s:ScriptCharaData/Chapter07/47/01_3_326:003E` - 「サーフィンの練習でもしてるのか？」 - “Practicing for surfing” is unnatural. - “Working on your balance? Or practicing your surfing?”
+- [ ] `s:ScriptCharaData/Chapter08/00/02_0_000:04DC` - 「れんげどん的には、あまりに見とれすぎて目がチカチカ」 - “As for Renge-don, I” awkwardly mixes self-reference styles. - “Uniii... Renge-don's been staring so long she's starting to see stars...”
+- [ ] `s:ScriptCharaData/Chapter08/00/02_0_000:0640` - 「安心して島の案内を始められそうだわ」 - “With an easy mind” is a calque. - “Hee hee... You're all so full of energy! What a relief. Now we can start our island tour.”
+- [ ] `s:ScriptCharaData/Chapter08/00/04_2_000:07CD` - 「慣れてるもの、見なくてもわかるわ」 - The abrupt “Practice!” loses Eve's relaxed, knowing delivery. - “I've done this often enough to tell without looking.”
+- [ ] `s:ScriptCharaData/Chapter08/00/04_2_000:098F` - 「なんでオレたちが」 asks why they were assigned serving duty. “Who made us” shifts the question to the person responsible. - “Still, how come we're stuck serving dinner? Nobody even asked us!”
+- [ ] `s:ScriptCharaData/Chapter08/00/04_2_000:0FE8` - 「あの程度で満足って」 expresses disbelief at how little food satisfied Yuma. “Full after that little...?” reads awkwardly. The Boy Who Cried Wolf joke works well. - “That's all it takes to fill you up...? That's the Boy Who Cried Wolf for ya. Guess we're just built different.”
+- [ ] `s:ScriptCharaData/Chapter08/00/07_2_000:0574` - 「本当に、暴力的なヤツだな」 is a blunt complaint. “You really are a violent one” sounds stilted for Akuji. Preserve the mirrored comeback in the following line. - “Ow, ow... Again? You're such a brute.”
+- [ ] `s:ScriptCharaData/Chapter08/00/07_2_000:05B0` - 「本当に…騒々しいヤツだな」 deliberately mirrors Akuji's complaint. “A noisy one” has the same unnatural construction. - “Look who's talking... Again? You're such... a loudmouth.”
+- [ ] `s:ScriptCharaData/Chapter08/00/07_2_000:07DE` - 「お父さんやお母さんや友達」 continues Maho's explanation of the people dear to her. The sudden switch to “my” and “I'd” interrupts her established third-person voice. - “Mom and Dad, Maho's friends... If any of them were in trouble, Maho would want to help.”
+- [ ] `s:ScriptCharaData/Chapter08/00/08_4_000:17CD` - 「ね、姉さんは黙ってて！」 is a flustered command. “Sis, please be quiet!” softens Noel's embarrassment and loses the second stammer. - “O-Oh, honestly! S-Sis, just keep quiet!”
+- [ ] `s:ScriptCharaData/Chapter08/00/08_4_000:1EE3` - 「それは、熾天使のノエルさんが…追い払ってくれたということ」 reframes Noel's apparent failure as a success. The English makes her rank a separate assertion, making Maho's encouraging deduction less natural. - “That's right! That means you drove that dangerous Demon-san away for us, Noel-san! Just what you'd expect of a Seraph!”
+- [ ] `s:ScriptCharaData/Chapter08/00/10_2_000:0DB9` - 「うわぁ…世界をまたにかけた大恋愛ですねぇ」 conveys Merry's dreamy admiration. “Waaah” can sound like crying, and the final drawl disappears. - “Wooow... Now thaaat's a grand romance, spanning two whole worlds!”
+- [ ] `s:ScriptCharaData/Chapter08/00/10_2_000:0FB5` - 「数万歳ではきかない」 means even tens of thousands of years would be insufficient. “Far more than a few tens of thousands of years” is cumbersome. - “The Demon King? He's ruled the Demon World since time immemorial. Tens of thousands of years wouldn't even come close.”
+- [ ] `s:ScriptCharaData/Chapter08/00/12_3_000:0EDB` - 「毎度のことながら、とんでもないオヤジ天使だな」 expresses familiar exasperation. “Same old Old-Man Angel” creates an awkward repetition. - “You're as shameless as ever, Old-Man Angel.”
+- [ ] `s:ScriptCharaData/Chapter08/00/12_3_000:1355` - 「ウソおっしゃい」 is a dismissive, relatively refined retort. The isolated “Liar.” sounds unusually childish for Noel. - “Oh, please. If this were about work, I might believe you...”
+- [ ] `s:ScriptCharaData/Chapter08/00/12_3_000:1562` - 「愚問なのですよ～」 has Renge's drawn-out explanatory delivery. The translation substitutes “ni” despite the source distinguishing that ending from her drawl. - “That's a silly questionnn! Turn on a handheld in a dark Cave and you stick out like a sore thumb!”
+- [ ] `s:ScriptCharaData/Chapter08/00/12_3_000:15CD` - 「することにしたのですよ～！」 repeats the explanatory drawl. Reserve “ni” for the actual 「ですに」 in the following entry so her endings retain their variation. - “So Renge-don decided to switch it off while tailing you and turn it back on when it got liiight!”
+- [ ] `s:ScriptCharaData/Chapter08/00/14_3_000:00A5` - 「囚われの魔法使いの少女」 describes a captive young magic user. “A captive Girl who uses Magic” reads like a mechanically inserted speaker label. - “So there's a Demon up top and a captive girl who can cast Magic, ni?”
+- [ ] `s:ScriptCharaData/Chapter08/00/14_3_000:02E5` - 「ボ、ボクにそんな趣味は…あ、ありません！！」 is Yuma's emphatic, embarrassed denial. “I-I don't have any such...” is unnecessarily stiff. - “I-I'm not into that sort of thing... I-I'm not!!”
+- [ ] `s:ScriptCharaData/Chapter08/00/15_3_000:0916` - 「協力を惜しむつもりなんてないわ」 is Eve's reassurance that she and the others will give their full support. “We'll spare no effort to help you all either” sounds translated. - “But that's right, Nishimura-kun. You can count on us to do everything we can to help, too.”
+- [ ] `s:Logue/Chapter00/00_0_000:0559` - Maria calls out Akuji's conveniently selective belief in God - “What convenient nonsense is that?” sounds stiff for their familiar bickering - “How convenient!{br}You don't even believe in God!”
+- [ ] `s:Logue/Chapter00/00_0_000:07CC` - Akuji asks why Maria is wasting time on him - “Really, it's okay to spend time on me?” softens his characteristic deflection - “What about your class duties...?{br}You really got time to babysit me?”
+- [ ] `s:Logue/Chapter00/00_0_000:1908`, `s:Logue/Chapter00/00_0_000:1CE4` - Lulu extravagantly praises her superior - “Archangels-sama” attaches the honorific to the plural and clashes with the established Archangel-sama address - “Archangel-sama herself, the greatest{br}of all Archangels--!”
+- [ ] `s:Logue/Chapter00/00_0_000:2B68` - Lulu narrates Yamada finally moving again - Stacking “seems” and “it would appear” slows the mock-documentary rhythm - “Oh? It's past noon, and at last{br}he appears to be on the move--.”
+- [ ] `s:Logue/Chapter00/00_0_000:2C2A` - Akuji wonders how Yamada keeps his job - “How don't they fire him” is an unnatural reaction - “...How's this guy still got a job?”
+- [ ] `s:Logue/Chapter00/00_0_100:0713` - Akuji repeats his objection to the ultimate good person demonstration - The extra wording weakens the direct callback to `s:Logue/Chapter00/00_0_000:2F3F` - “...Seriously, that's not even{br}a {c_p6}good person{c_def} anymore!”
+- [ ] `s:ScriptSceneData/Chapter00/00_00/00_001:04BC` - The fortune slip turns out to carry a lottery series and ticket number - Running the two numeric fields together obscures the visual setup for “Wrong kind of fortune!” - “{xoff:1A}Series 35{br}{xoff:17}054701”
+- [ ] `s:ScriptSceneData/Chapter00/02_00/00_003:034A` - Akuji repeats his bonsai objection - “No way you look at it” is malformed and differs from the identical earlier examination - “No matter how you look at it,{br}that's way beyond bonsai...”
+- [ ] `s:ScriptSceneData/Chapter00/02_02/01_007:008A` - Akuji doubts someone could squeeze through the small window - “No way anybody's squeezing through there” is overly absolute given the later child-sized escape deduction. The alternate version already handles this well - “At that size, squeezing through{br}here would be pushing it...”
+- [ ] `s:ScriptSceneData/Chapter00/02_03/00_004:01A5` - The Gym Storage floor stretches before Akuji - Second-person “before you” breaks the established perspective and differs from its duplicate - “The Gym Storage floor stretches out{br}before me.”
+- [ ] `s:ScriptCharaData/Chapter00/00/01_0_020:0269` - Maria excitedly confirms the school's magical waves - The missing space before the color code produces “withwaves” in her excited declaration - “Fufufu...! This school's filled with{br}{c_p6}waves{c_def} of magic! I knew enrolling{br}here was the right call!”
+- [ ] `s:ScriptCharaData/Chapter00/00/02_2_000:013E` - Akuji decides to let Lulu's resemblance boast pass - “Pointing that out” leaves the object of his reaction unclear - “(Yeah, I'm letting that one slide...)”
+- [ ] `s:ScriptCharaData/Chapter00/00/03_2_020:00E3` - Akuji realizes the woman resembles Maho - “Not the person herself” and “she looks this much alike” interrupt the deduction - “No, that's not her.{br}But if they look that much alike...”
+- [ ] `s:ScriptCharaData/Chapter00/00/03_2_020:062D` - Akuji obtains the photograph of Maho's mother - The article before the possessive makes the important evidence notification awkward - “Got {c_p6}Maho Akai's Mother's Photo{c_def}!”
+- [ ] `s:ScriptCharaData/Chapter00/00/05_2_006:0238`, `s:ScriptCharaData/Chapter00/00/05_2_100:0238` - Lulu delightedly declares that the strange disappearance strengthens their suspicions - “The witch suspicion is getting thicker” is distracting in both branches - “Who knows? But after that little{br}mystery, the case against our{br}Witch grows ever stronger--!”
+- [ ] `s:ScriptCharaData/Chapter00/00/09_2_000:0AD5` - The girl politely requests the inexpensive fish, addressing it affectionately as サンマさん - Dropping the playful honorific loses a small indication of her affection for animals - “I see... Then I'll take{br}one Mr. Saury, please!”
+- [ ] `s:ScriptCharaData/Chapter00/00/10_3_101:0263` - Akuji resents Lulu's needless airs - “Pointlessly haughty” sounds like an external character description - “Why's she gotta be so stuck-up...?{br}Whatever. Go out this window{br}and take a look around.”
+- [ ] `s:ScriptCharaData/Chapter00/11/01_0_000:0384` - Lulu launches herself after Maria - “Dyuwa, tuwa!!” loses her established departure cry used in multiple other scenes - “Up, up and away--!!”
+- [ ] `s:ScriptCharaData/Chapter00/16/01_0_000:03F7` - Lulu was certain her particular Servant would follow - “A servant” makes the tease generic - “Ehehehehe. I was waiting, I was--!{br}I knew my Servant would come{br}chasing after me.”
+- [ ] `s:ScriptCharaData/Chapter00/21/01_3_000:0032`, `s:ScriptCharaData/Chapter00/21/01_3_000:00AD` - Masaru returns with his characteristic あふ vocal tic - “Oof” changes the distinctive breathy sound established during his earlier encounter - “Ahff... Ahfuuu...” / “Ahff, Akuji-kun. I reckon fairies{br}prefer places like this, closer to{br}nature, to the inside of a building.”
+- [ ] `s:Logue/Chapter00/10_0_000:01B9` - Lulu insists Witch Judgment includes the contract and report - The inverted wording makes her authoritative correction difficult to follow - “Witch Judgment isn't complete{br}until the contract and report{br}are finished--! Now then... Hiyah!”
+- [ ] `s:Logue/Chapter00/10_0_000:2363` - Lulu calls living with a beast like Akuji even more dangerous - Capitalized “Man” looks like an unrelated speaker label and weakens the earlier beast accusation callback - “Oh my, how peculiar.{br}Surely living under the same roof{br}as a beast like you is far riskier--!”
+
+## Batch reviews w14a, w14b, w14c
+
+- [ ] `s:ScriptCharaData/Chapter08/00/16_3_100:0410` - 「まだなにも質問なんかしてない」 repeats the earlier protest translated with “we.” Keep the subject consistent. - “Look, I keep telling you... We haven't even asked you anything yet!”
+- [ ] `s:ScriptCharaData/Chapter08/00/16_3_100:12F3` - 「雑念ばかりのお前よりは」 compares Renge directly with Lulu. “Having your head full of dirty thoughts like you” is clumsy. - “Still beats you and that filthy mind of yours, doesn't it?”
+- [ ] `s:ScriptCharaData/Chapter08/00/16_3_100:14DF` - 「二代目ゲームチャンプなのですよ～」 loses Renge's drawn-out boast. - “Renge-don isn't a challenger. She's the rightful second-generation Game Champ--!”
+- [ ] `s:ScriptCharaData/Chapter08/00/18_3_000:00D9` - 「転送用の魔法陣」 reads awkwardly as “a magic circle for transfers.” - “This place... This entire tower is a transfer circle!”
+- [ ] `s:ScriptCharaData/Chapter08/00/18_3_000:091B` - 「安い挑発なんかに引っかかってんじゃねーよ！」 is a blunt teen rebuke. “Such cheap provocation” is unusually formal for Akuji. - “Tch! Don't fall for cheap bait like that, damn it!”
+- [ ] `s:ScriptCharaData/Chapter08/00/19_3_000:087D` - 「心の声を代弁した」 means giving voice to someone's private thoughts. “Speaking for Yuma-san's inner voice” is a calque. - “Besides, Lulu-sama merely gave voice to Yuma-san's innermost thoughts!”
+- [ ] `s:ScriptCharaData/Chapter08/02/01_3_000:0760` - 「さすがにそこまでは無理だと思うが」 expresses doubt that they could catch mackerel there. “Go quite that far” sounds like a question of distance. - “No, I rather doubt we'd catch those here...”
+- [ ] `s:ScriptCharaData/Chapter08/03/01_1_200:0519` - 「ひょっとして、この灯台に…」 continues the question of where Kiara is staying during the trip. “Live” implies permanent residence. - “Don't tell me you're staying in the Lighthouse... Nah, no way...”
+- [ ] `s:ScriptCharaData/Chapter08/03/01_1_202:020D` - 「は…やく……取って…よぅ！」 is a breathless, tearful plea. “Hurr... y...” breaks the word unnaturally. - “H-hurry... Get it off... pleeease!”
+- [ ] `s:ScriptCharaData/Chapter08/03/01_1_410:0E74` - 「なにを怒っているのか知らないが」 is Ayame's composed, formal speech. “I know not what angers you” slips into archaic English. - “I don't know what's angered you, but... I'll lend you my Kumataro. Well? Adorable, isn't he?”
+- [ ] `s:ScriptCharaData/Chapter08/06/01_3_000:08E9` - 「あたしはねぇ」 has a coy, drawn-out lead-in. “Well, I” followed by “I actually” produces an awkward repeated subject. - “Me? Hee hee... Well, you seeee{icon1}{icon0}”
+- [ ] `s:ScriptCharaData/Chapter08/06/01_3_000:0971` - 「暮らしたいぃ」 ends on an exaggeratedly cute drawl that helps distinguish the two illusions. - “My dream's to have a hundred plushies! I wanna fill my room with cute things and live buried in them all day looong!”
+- [ ] `s:ScriptCharaData/Chapter08/06/01_3_000:1318` - 「否定する本人よりもなお」 says they understand her better than she herself does, despite her denials. “Better than she'll admit herself!” is ambiguous and awkward. - “Better than she knows herself, for all her denials! How she loves, loves, LOVES cute, frilly, flouncy Western things...”
+- [ ] `s:ScriptCharaData/Chapter08/07/01_3_020:0062` - 「お前の言う通り、よかったよ」 echoes Yuma's remark. “Good, just like you said” sounds mechanical. - “Y-yeah. You're right, that was good. We're one step closer to rescuing Maho.”
+- [ ] `s:ScriptCharaData/Chapter08/08/02_3_000:0161` - 「まだまだなのですよ～」 loses Renge's playful drawn-out delivery. - “If you can't see that, you've got a looong way to go, A-tan! Time for some special training with Renge-don{icon1}{icon0}”
+- [ ] `s:ScriptCharaData/Chapter08/09/01_3_000:033F` - 「強いて言うな！」 snaps back directly at the preceding 「強いて言うなら」. “You don't have to!” sounds comparatively mild. - “Then don't put it into words! And saying it all cute doesn't change a damn thing!”
+- [ ] `s:ScriptCharaData/Chapter08/09/01_3_000:1319` - 「そんな軽い物」 means something so light. “And empty” adds an explicit insult to Renge's intelligence beyond the source's weight joke. - “Hmph! No need to rely on something so lightweight.”
+- [ ] `s:ScriptCharaData/Chapter08/09/01_3_000:15CC` - 「オカルトに関する知識だったら、誰にも負けるつもりはない」 is Maria's proud challenge. “When it comes to knowledge of the occult, I won't lose to anyone” reads like a calque. - “Nobody knows more about the occult than I do!”
+- [ ] `s:ScriptCharaData/Chapter08/10/01_1_000:0136` - 「ちがいますよ」 is a gentle correction. The abrupt “No!” sounds unusually sharp for Maho. - “Oh, no! Reverse Panda-san was trying to stick his head in the sand, so Maho thought he wanted to play.”
+- [ ] `s:ScriptCharaData/Chapter08/11/01_1_000:0663` - 「思い出…あんたと…ううん、アクジと私の…」 shifts from a keepsake to their shared memory. “A souvenir... Of you and...” is awkward and obscures that tender shift. - “Something to remember... You and... No, Akuji and me...”
+- [ ] `s:ScriptCharaData/Chapter08/11/01_1_000:0BB2` - 「せっかく遊びにきたってのに」 expresses frustration that they're wasting their chance to have fun. The final “too” has no clear referent. - “{icon1}{icon2}Wait, what're we doing...? We came all this way to have fun...”
+- [ ] `s:ScriptCharaData/Chapter08/12/01_1_000:00DE` - 「最高得点を出したのですー」 emphasizes achieving the top score with Renge's characteristic drawl. - “I finally got the top score in Nige Ronpaaa!”
+- [ ] `s:ScriptCharaData/Chapter08/12/01_1_000:0188` - 「キレイなのですー」「ですにぃ」 has two conspicuous drawn endings. The short “It is!” loses much of Renge's delighted delivery. - “It sure iiis! Just like the sea in Bermuda Triangle, niii!”
+- [ ] `s:ScriptCharaData/Chapter08/12/01_1_000:057E` - 「うみゅう」 is rendered “Umyuu” at 047F but “Umyu” here despite identical spelling. - “Umyuu. But I'm scared I'll drown, ni...”
+- [ ] `s:ScriptCharaData/Chapter08/12/01_1_000:05B1` - 「手取り足取り」 means teaching someone very closely and thoroughly. “Walk you through it, hand in hand” is an awkward combination of idioms. - “You'll be fine. I'll give you some hands-on lessons.”
+- [ ] `s:ScriptCharaData/Chapter08/14/01_1_000:06A7` - 「あ、青いのだって…」 trails off before identifying the blue swimsuit. “And the blue one, too...” implies that it is also a bikini. Preserve the unfinished observation. - “...! Th-those are...! The red one's a bikini... A-and look at the blue one...”
+- [ ] `s:ScriptCharaData/Chapter08/14/01_1_000:109D` - 「いえ…」 politely deflects Akuji's thanks. Literal “No...” sounds like a contradiction. - “It's nothing... I'm just... so glad you're safe, Nishimura-san...”
+- [ ] `s:ScriptCharaData/Chapter08/16/01_1_000:0287` - 「初めてにしては」 is translated with the unhyphenated noun “first timer.” - “Hee hee, you're good for a first-timer. Don't get too stiff now, all right?”
+- [ ] `s:ScriptCharaData/Chapter08/17/01_1_000:09ED` - 「間違っても、怒らないで欲しい」 emphatically asks her not to get angry. “If I'm wrong” makes the request conditional. - “H-hey, I'm probably way off here, but promise you won't get mad, Librarian-san... Could it be...”
+- [ ] `s:ScriptCharaData/Chapter08/17/01_1_000:1142` - 「私がつかまれる位置」「め、命令よ！」 reveals her fear through the need to grab him and a second stammer. The English smooths out both details. - “Y-you... Stay close enough for me to grab you at all times. That's... an o-order!”
+- [ ] `s:ScriptCharaData/Chapter08/18/01_3_000:0127` - 「喜んでくれるかなって思いますし…」 continues Maho's hesitant explanation, but the switch to “I” interrupts her established third-person voice. - “Maho thought everyone might like a side dish made from something unique to this island...”
+- [ ] `s:ScriptCharaData/Chapter08/18/01_3_000:0208` - 「食材探しをしようと思うんです。はい、がんばります！」 again switches Maho into generic first-person speech between third-person lines. - “For now, Maho's going to look around the island for ingredients. Yes, Maho will do her best!”
+- [ ] `s:ScriptCharaData/Chapter08/18/01_3_000:0896` - 「次に行くぞ、まほ」 “Next stop, Maho!” sounds as though Maho is the destination.
+- [ ] `s:ScriptCharaData/Chapter08/19/01_3_000:05C6` - 「後悔するアルヨー！！！」 The clerk's drawn-out parting sales pitch loses its distinctive delivery.
+- [ ] `s:ScriptCharaData/Chapter08/19/02_3_000:0486` - 「キミにそう言ってもらえるなら…」 Ayame is touched that Akuji specifically approves. “Well, if you say so...” can sound dismissive.
+- [ ] `s:ScriptCharaData/Chapter08/20/01_3_000:06B8` - 「うーーっ」 “Grrrr” suggests anger while Kiara is frightened and clinging to Akuji.
+- [ ] `s:ScriptCharaData/Chapter08/20/01_3_000:08DB` - 「今のは例えばの話だって」 “I said 'say.'” is awkward spoken English.
+- [ ] `s:ScriptCharaData/Chapter08/20/01_3_000:0938` - 「なにより苦手」 The translation drops the emphasis that Kiara hates these creatures more than anything.
+- [ ] `s:ScriptCharaData/Chapter08/20/01_3_000:1331` - 「悪いことをしてしまったようなのですにぃ～」 “Done Kiara-tan a bad turn” sounds unusually stiff for Renge's sheepish realization.
+- [ ] `s:ScriptCharaData/Chapter08/34/01_3_000:01EB` - 「獲物にされてるんじゃ…」 “Isn't she... prey?” reads literally and misses an opportunity for Akuji's dry comic aside.
+- [ ] `s:ScriptCharaData/Chapter08/53/01_3_026:044C` - 「そういえば…仕入れた気がするネ」 “Come to think of it, I think” is unnecessarily repetitive.
+- [ ] `s:ScriptCharaData/Chapter08/61/01_3_000:014B` - 「そんなことより」 “More importantly” sounds formal for Akuji's nervous change of subject.
+- [ ] `s:ScriptCharaData/Chapter08/62/01_3_000:0B1F` - 「そうでもないよ、でも！」 “Not really. But!” is an awkward standalone choice.
+- [ ] `s:ScriptCharaData/Chapter08/62/01_3_000:0DB8` - 「これからもよろしくってこと！」 “Counting on you from now on, too” reads like a direct calque.
+- [ ] `s:ScriptCharaData/Chapter08/62/01_3_000:0F75` - 「確実に一歩以上前進している」 一歩以上 means at least one step. “More than one step” slightly overstates Maria's assessment of their relationship.
+- [ ] `s:ScriptCharaData/Chapter08/62/01_3_000:1071` - 「当然わかってるわよね」 “You get that, of course, right” is cumbersome for Maria's pointed challenge.
+- [ ] `s:ScriptCharaData/Chapter08/63/01_3_000:09EC` - 「夢のメーカー対決がここに実現！」 “The dream clash between two game makers come true!” reads awkwardly as promotional copy.
+
+## Additional notes from the prologue review
+
+- [ ] `s:ScriptCharaData/Chapter00/00/10_3_101:0733` - Akuji demands confirmation that someone could escape unseen - “Can you get out or not?” briefly suggests he's questioning Lulu's demonstrated ability to fit through the window. The restored vomiting wordplay works - “Well!? Could someone get out{br}unseen or not? Spit it out already!”
+- [ ] `s:ScriptCharaData/Chapter00/00/11_4_000:0527` - Akuji identifies the window as the only plausible escape route - “Maho Akai or I couldn't fit through” makes the deduction slightly awkward to read - “The only possible exit is that{br}little window. Neither Maho Akai{br}nor I could fit through it.”
+- [ ] `s:ScriptCharaData/Chapter00/19/01_2_000:0B81` - Akuji gently tells the girl she needn't apologize to him - “Won't get you anywhere” sounds slightly harsher than his friendly reassurance during the family conversation - “Haha, you don't have to apologize{br}to me, you know?”
+
+## Batch reviews w15a, w15b, w15c
+
+- [ ] `s:ScriptCharaData/Chapter08/63/01_3_000:15D3` - 「れんげどんも負けんのですよ～！！」 is Renge's drawn-out competitive challenge. “Won't lose either” sounds awkward after “Bring it on!” - “Uninini! Bring it on! Renge-don's not going dooown!!”
+- [ ] `s:ScriptCharaData/Chapter08/64/01_3_000:04E1`, `s:ScriptCharaData/Chapter08/64/01_3_000:04F7`, `s:ScriptCharaData/Chapter08/64/01_3_000:050C`, `s:ScriptCharaData/Chapter08/64/01_3_000:052A` - The progressively longer silences build the awkwardness before Ayame asks whether she's boring company. Four identical ellipses flatten that escalation. - Use progressively longer groups such as “...”, “... ...”, “... ... ...”, “... ... ... ...”.
+- [ ] `s:ScriptCharaData/Chapter08/64/01_3_000:09A3` - 「そのままのキミでいてくれるだけで…」 is a tender reassurance. “Just for you to stay the way you are” is stiff English. - “Yes... That's enough. As long as you keep being yourself...”
+- [ ] `s:ScriptCharaData/Chapter08/65/01_3_000:0A73` - 「普通の人間」 emphasizes Akuji's ordinary human limitations alongside Yuma's supernatural abilities. “Regular guy” weakens that distinction. - “I'm only human, so there's not a whole lot I can do.”
+- [ ] `s:ScriptCharaData/Chapter08/65/01_3_000:0D18` - 「歳相応に、肩の力を抜いて」 encourages Yuma to relax and allow himself to depend on others. “Acting your age” can sound like a reprimand. - “Just being a kid for once, relaxing and leaning on somebody.”
+- [ ] `s:ScriptCharaData/Chapter08/67/01_3_000:0432` - 「ずっと…ずっと待っていられた」 carries a wistful repetition. “All this long, long time” sounds translated. - “After all, I've waited this long... such a very long time.”
+- [ ] `s:ScriptCharaData/Chapter08/68/01_3_000:07BD` - 「一緒に登った二人」 explicitly makes climbing together the condition of the superstition. Restore “together” for clarity. - “Eve-sensei mentioned some old superstition about it strengthening the bond between two people who climb it together...”
+- [ ] `s:ScriptCharaData/Chapter08/69/01_3_000:07C0` - 「…悪かったな」 is defensive, mock-offended Akuji. “Sorry about that” sounds genuinely apologetic. - “...Well, excuse me! You're the one who said it, Kanan-san, remember?”
+- [ ] `s:ScriptCharaData/Chapter08/69/01_3_000:0A20` - 「放っておけないくらい」 expresses caring too much to leave Kiara to fend for herself. “Can't leave her alone” can suggest pestering her. - “Honestly, I care too much to just leave her on her own.”
+- [ ] `s:ScriptCharaData/Chapter08/69/01_3_000:0B22` - 「最近やっとわかったんだ」 means he only recently came to understand this. “It finally hit me lately” is unnatural. - “It only just hit me. That's all part of what makes her who she is.”
+- [ ] `s:ScriptCharaData/Chapter08/69/01_3_000:0DE1` - 「この無礼者！」 is a complete, emphatic rebuke. “You rude little...!” leaves the insult unfinished and loses Kiara's imperious delivery. - “...Shut up. You insolent fool!”
+- [ ] `s:ScriptCharaData/Chapter08/69/01_3_000:1A63` - 「色々と話を聞かせてもらおう」 Akuji wants to hear all sorts of things from her - “Planning on getting you to tell me” is cumbersome - “See, I was hoping you'd tell me all about yourself today, Kanan-san.”
+- [ ] `s:ScriptCharaData/Chapter08/70/01_3_000:00AB` - 「エロとワイ談」 lewd behavior and dirty stories - “Filthy jokes and dirty talk” makes both halves verbal - “All I remember about her is pervy antics and dirty jokes...”
+- [ ] `s:ScriptCharaData/Chapter08/70/01_3_000:07DC` - 「珍しく天使らしいこと言うじゃねーか」 Akuji's surprised compliment - “Pretty Angel-like thing to say” is stiff - “Huh. You actually sound like an Angel for once.”
+- [ ] `s:ScriptCharaData/Chapter08/70/01_3_000:0CC2` - 「無理して言ったオレが一番恥ずかしい」 Akuji is embarrassed about forcing the joke - “I'm the one who forced it out” is an awkward expression here - “I know it was bad. I'm the idiot who forced that joke, and I'm dying of embarrassment here...”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_001:04F5` - 「みんな、元気にしてた？」 asking how everyone has been - “Have you all been good?” shifts the question toward behavior - “How've you all been? I brought you something nice today.”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_001:0762` - 「アク…ジ…さ…」 interrupted Akuji-san - Retain the honorific hyphen even through the broken delivery - “I... I'm sorry... Aku...ji-sa...”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_001:09C9` - 「そのままの…まほでいいんだ」 reassurance that Maho needn't change - “I want you” adds a stronger implication of desire - “...You're fine... just the way you are, Maho.”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_002:057F` - 「そんな不可思議な力なんかでどうにかなっちまうような関係じゃない」 their relationship is beyond such supernatural interference - “Something some mysterious power can do anything about” is tangled - “Some mysterious power's not gonna change what we've got.”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_003:073A` - 「いっしょに、どこまでも歩いていきたい」 Renge's quiet confession through the walking metaphor - “Keep walking together, wherever we go” is slightly redundant - “...A-tan... I wanna walk beside you... no matter how far we go...”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_004:05EC` - 「一番…か……くて…キレイ」 the fireworks drown out fragments of Akuji's compliment - “You're... cut...” reads as the wrong adjective - “I... said... you're... cu...ter... and more... beautiful... than any fire...work...!”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_005:04DE` - 「西村…さ…ん」 Yuma's tearful Nishimura-san - Retain the honorific hyphen - “...Nishimura-sa...n...”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_006:08C2` - 「目線も近くなってぇ」 Merry is closer to Akuji's eye level - “My eyes are closer to yours” sounds spatially awkward - “I've gotten tallerrr, and now we're almost at eye level, Akuji-sama! I'm twice as happyyy!”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_007:0589` - 「見習いが、許可なく力を使うのは大問題」 unauthorized use of powers is a serious offense for a trainee - The English construction sounds impersonal for Eve's worried inner voice - “(Though I could get in serious trouble for using my powers without permission as a trainee...)”
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_009:0877` - 「はぁ」 audible sigh - Missing the established sound-effect formatting - `...*Sigh.*`
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_010:05B1` - 「契約とか押し売りならお断りで」 Akuji is refusing door-to-door solicitation - “Selling contracts” sounds unnatural. Keep “contract” explicit for Kiara's callback - `Sorry, but if you want me to sign a contract or buy something, I'll pas{icon1}{icon2}...Huh?`
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_011:0738` - 「シモベよ、起きるのですよ。」 - “Servant, wake up” is unusually bare for Lulu's imperious, prim delivery. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_012:0501` - 「これからもよろしくな。まほ…。」 - “Here's to more good times together” sounds like a toast and weakens the tenderness of Akuji reaffirming her chosen name. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_012:0826` - 「偉大な魔女の一人娘」 - “Only child” loses the specific daughter relationship and can imply there are no sons either. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_013:06A7` - 「繋がれた腕二本分だけ前を走る」 - “Just two linked arms ahead of me” is an awkward rendering of the affectionate image of Maria running ahead while holding his hand. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_014:014A` - 「それにしてはなにやら元気がないようですが」 - “For all that, you seem low on energy” sounds stiff for Renge's playful concern. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_014:033C` - 「ならば、やっぱり遊ぶのですよ～！」 - The drawled enthusiasm disappears from Renge's comic return to exactly the same solution. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_016:0AF6` - 「どっちが上か、なんてありません。」 - “There's no more or less” reads like a literal translation. Yuma is laughing at their attempt to turn mutual trust into a competition. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_016:0DD6` - 「強い感情が湧き上がって来た」 - “A feeling welled up” drops the explicit intensity of Akuji's emotional response. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_018:0140` - 「ダ・メ・よ。」 - Eve's deliberately separated syllables carry a teasing, teacherly refusal. The plain “No can do” misses the delivery. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_018:01F0` - 「前向きな意思を育てる力を、大切にしたい」 - “Treasure that power we have to nurture a hopeful outlook” is abstract and cumbersome for Eve's gentle explanation. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_018:0824` - 「毎日みっちりシゴかれた」 - “Put me through a real pounding” is unidiomatic and makes the innocent training interpretation less convincing. The double meaning needs to work both ways for Yuma's reaction. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_019:032D` - 「私を意識して集中出来なかった」 - “Too aware of me to concentrate?” sounds translated. The Librarian is privately delighted that her proximity flustered him. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_019:04BA` - 「年頃の男の子」 - “A boy of a certain age” sounds oddly euphemistic in English, where “of a certain age” usually suggests someone considerably older. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_019:0CD7` - 「悪い予感は必ず当たる。」 - “My bad feelings always come true” is an awkward calque at the ending's emotional payoff. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_020:0BB6` - 「くださいですわ～！」 - “Darling” adds an affectionate address while Akuji is protesting. His involuntary switch to exaggerated feminine politeness already carries the joke. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_021:0024`, `s:ScriptCharaData/Chapter08/99/00_0_023:0023` - 「魔女探し」「魔女」 - “Witch hunt” and “Witches” introduce inconsistent capitalization into narration that elsewhere consistently uses lowercase for these common nouns. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_021:0106`, `s:ScriptCharaData/Chapter08/99/00_0_023:0105` - 「どちらもあのときのまま。」 - “But they're all the same” can suggest everyone is alike. The point is that neither group has changed since those days. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_021:068C` - 「つっこむのも疲れてきたぞ。」 - “Playing straight man” is missing the idiomatic article. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_021:0E3E` - 「ア・ク・ジ・セ・ン・パ・イ♪」 - The final affectionate name and honorific lose their connecting hyphen. -
+- [ ] `s:ScriptCharaData/Chapter08/99/00_0_022:0684` - 「真剣に好きだと伝える日」 - “Tell her in earnest” sounds unusually formal for Akuji's internal voice. -
+- [ ] `s:ScriptCharaData/Chapter09/00/00_0_000:02DF` - 「大変です～！きてください～！」 - Both of Maho's drawn-out, polite cries become short commands. -

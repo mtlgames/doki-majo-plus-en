@@ -7,11 +7,11 @@
    "offset": 30,
    "length": 30,
    "jp": "３－Ａ教室（シーン）ですよー。",
-   "en": "",
+   "en": "Classroom 3-A (scene), here we are--",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=2 speaker_id=255",
    "kind": "msg"
   }

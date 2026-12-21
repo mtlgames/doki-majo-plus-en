@@ -7,11 +7,11 @@
    "offset": 13,
    "length": 24,
    "jp": "邪魔だからよけておくか。",
-   "en": "",
+   "en": "It's in the way. Guess I'll move it.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=2 wflag=1 speaker_id=255",
    "kind": "msg"
   }

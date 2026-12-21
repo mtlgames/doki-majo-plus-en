@@ -72,7 +72,7 @@
    "offset": 353,
    "length": 94,
    "jp": "学園七不思議の準候補ってところね。{br}…でも、急にそんなことを{br}聞いてくるなんて、何かあったの？",
-   "en": "She's a sort of semi-candidate for the{br}Seven Mysteries of the Academy. ...But why{br}ask her all of a sudden? Something up?",
+   "en": "She's practically a candidate for the{br}Seven Mysteries of the Academy.{br}But why ask about her now? What's up?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

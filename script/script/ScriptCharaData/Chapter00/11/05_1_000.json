@@ -410,7 +410,7 @@
    "offset": 2224,
    "length": 90,
    "jp": "まぁね。部員の少ない同好会じゃ{br}小細工でもやらなくちゃ、{br}部室なんて手に入れられないもの。",
-   "en": "Pretty much. A small club like{br}ours can't get a room without a{br}little scheming.",
+   "en": "Pretty much. A little hobby group{br}like ours won't get a room without{br}a little scheming.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

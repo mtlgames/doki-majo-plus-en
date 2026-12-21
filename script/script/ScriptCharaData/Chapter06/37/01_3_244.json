@@ -7,11 +7,11 @@
    "offset": 26,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=6 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 80,
    "length": 48,
    "jp": "こんなところに潜んでいて、{br}一体なにしてたんだ？",
-   "en": "",
+   "en": "What the heck was it doing hiding in there?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=12 wflag=1 speaker_id=255",
    "kind": "msg"
   }

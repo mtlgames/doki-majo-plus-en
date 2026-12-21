@@ -371,7 +371,7 @@
    "offset": 1990,
    "length": 90,
    "jp": "あら、でもそれは炭水化物の{br}取りすぎじゃないかしら。{br}保健医としてはオススメ出来ないわね。",
-   "en": "Oh my, isn't that a bit much{br}in the way of carbs? As your school{br}nurse, I can't recommend it.",
+   "en": "Oh my, isn't that a bit much{br}in the way of carbs? As your school{br}doctor, I can't recommend it.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

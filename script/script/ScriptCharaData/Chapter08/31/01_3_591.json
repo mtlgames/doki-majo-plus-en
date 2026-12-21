@@ -7,11 +7,11 @@
    "offset": 10,
    "length": 30,
    "jp": "って、警官じゃなかったのかよ！",
-   "en": "",
+   "en": "Wait, that wasn't a cop!?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=1 wflag=1 speaker_id=255",
    "kind": "msg"
   }

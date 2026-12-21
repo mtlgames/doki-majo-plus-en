@@ -7,11 +7,11 @@
    "offset": 18,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=4 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 63,
    "length": 48,
    "jp": "噴水を背に日向ぼっこか。{br}なかなか渋い趣味だぜ。",
-   "en": "",
+   "en": "Basking in the sun, back to the{br}Fountain... You've got classy taste.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=7 wflag=1 speaker_id=255",
    "kind": "msg"
   }

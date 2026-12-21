@@ -202,7 +202,7 @@
    "offset": 1172,
    "length": 96,
    "jp": "（でも、同じ場所で、同じ行動か。{br}　いや、それだけじゃないんだ。{br}　あの子は、あいつと同じ……）",
-   "en": "(But the same place, the same{br} actions. No, there's more.{br} That girl is the same as her......)",
+   "en": "(Same place, same thing...{br} But there's more to it.{br} That girl had the exact same...)",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

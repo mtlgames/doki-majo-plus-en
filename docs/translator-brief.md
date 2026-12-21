@@ -102,6 +102,17 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
     lectures. Nanicon comes from "NAtion's Number One NInki CONsole".
   - In the library, repeat Bookseller-san until the Librarian corrects Akuji. UMA sounds
     like Yuma. Preserve the mishearing when someone makes the connection.
+  - Merry's sweet voice stretches vowels. Keep the sudden switch to and from her rough
+    temper, even when she's explaining something. Chiyo draws out words when teasing.
+  - Eve is the school doctor. Use Gym Storage and Costume consistently. Write out
+    health and physical education. A menu cursor points to a specific option even in a gag.
+  - Use "middle-school power fantasy" for Renge's チューニ設定 and Genta's callback.
+    Akuji mangles Mike's Toki Majo Uncovered as Toki Mojo and then What's-it-Mojo.
+  - The girl in the kitten scenes addresses Akuji as "mister". Maho loves to "cheer
+    people on". Reuse that wording when Akuji promises to cheer her on in return.
+  - A hint or a choice can reveal too much. Keep the object of a visit or the owner of
+    a power unstated until the Japanese makes it clear. Preserve a cut-off confession.
+    In the watermelon joke, Chiyo hears "stock up" as "stalk".
 
 ## Consistency
 For sweet_ecg (b499 onward), translate Akuji's scrolling thoughts as plain printable ASCII, at most

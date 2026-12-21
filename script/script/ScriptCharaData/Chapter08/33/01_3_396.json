@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 40,
    "jp": "逆パンダが{br}ヤシの木にしがみついている。",
-   "en": "",
+   "en": "A Reverse Panda's clinging to a palm tree.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 54,
    "length": 32,
    "jp": "まさか、下りられなくなったのか？",
-   "en": "",
+   "en": "Don't tell me it can't get down?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

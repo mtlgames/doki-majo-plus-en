@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 22,
    "jp": "殺パンダ事件の現場だ。",
-   "en": "",
+   "en": "It's the scene of the panda murder.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 36,
    "length": 30,
    "jp": "犯人ちゃんと見つかるかなぁ…。",
-   "en": "",
+   "en": "Wonder if they'll catch the killer...",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

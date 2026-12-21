@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 32,
    "jp": "逆パンダが洞窟の中を覗いている。",
-   "en": "",
+   "en": "A Reverse Panda's peering into the Cave.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 46,
    "length": 26,
    "jp": "一体、なにを覗いてるんだ？",
-   "en": "",
+   "en": "What the heck's it looking at?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 44,
    "jp": "何かのゲームの看板を持った{br}黒い生物がいる。",
-   "en": "",
+   "en": "There's a black critter holding a sign for{br}some game.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 58,
    "length": 64,
    "jp": "ゲームの宣伝してるみたいだけど、{br}バイトとしてで手伝ってるのか？",
-   "en": "",
+   "en": "Looks like it's promoting a game. Is this a{br}part-time gig?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

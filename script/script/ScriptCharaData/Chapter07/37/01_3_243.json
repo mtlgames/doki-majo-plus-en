@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 52,
    "jp": "プールにぷかぷか浮いてて{br}なんか気持ちよさそうだな。",
-   "en": "",
+   "en": "Looks pretty nice, just bobbing{br}around in the pool like that.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 72,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
    "kind": "msg"
   }

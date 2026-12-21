@@ -124,7 +124,7 @@
    "offset": 791,
    "length": 94,
    "jp": "校医の仕事ってレベルじゃねぇだろ。{br}いくらイブ先生だからって、{br}さすがにそこまではやらねぇよ。",
-   "en": "That's beyond a school nurse's{br}job. Even for Eve-sensei,{br}she wouldn't go that far.",
+   "en": "That's beyond a school doctor's{br}job. Even for Eve-sensei,{br}she wouldn't go that far.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",

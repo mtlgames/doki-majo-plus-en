@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 30,
    "jp": "逆パンダがカニに運ばれている。",
-   "en": "",
+   "en": "A Reverse Panda's being{br}carried off by a crab.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 44,
    "length": 28,
    "jp": "しかたねぇな、助けてやるか。",
-   "en": "",
+   "en": "Oh well, better help it out.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

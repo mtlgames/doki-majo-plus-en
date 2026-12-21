@@ -7,11 +7,11 @@
    "offset": 47,
    "length": 32,
    "jp": "　{br}　　　　キモをつかまえた！！",
-   "en": "",
+   "en": " {br}          Caught a Kimo!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=11 wflag=0 speaker_id=255",
    "kind": "msg"
   }

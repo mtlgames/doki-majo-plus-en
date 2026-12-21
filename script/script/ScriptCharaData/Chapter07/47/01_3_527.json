@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 64,
    "jp": "パンダ部急募！{br}と、書かれたポスターが{br}でかでかと貼られている。",
-   "en": "",
+   "en": "A huge poster reads{br}'Panda Club Needs You Now!'",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 78,
    "length": 96,
    "jp": "パンダ部って…なにする部活か{br}わからないけど、あやめが入部したら{br}きっと大喜びしそうな部活だな。",
-   "en": "",
+   "en": "Panda Club, huh... No clue what{br}they do, but I bet Ayame would{br}be thrilled to join.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }
