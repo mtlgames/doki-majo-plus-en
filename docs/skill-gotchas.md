@@ -9,3 +9,4 @@
 - `references/platform-nds.md` 8bpp backgrounds can use extended palettes. Read the high nibble of NSCR entries to choose a 256-color bank. The save previews use banks 1 through 14.
 - `references/graphics.md` For rectcover use the same BGR555 rounding on both images. The static survey and gfx.py disagree by one RGB level on many palette entries.
 - `references/platform-nds.md` NCER tile offsets after the mapping shift count 32-byte units. Divide by two for 8bpp. Extended OBJ palettes select 256 colors per bank. Empty animation cells retain their index.
+- `references/translation.md` Orca sets `SSH_CONNECTION=127.0.0.1 0 127.0.0.1 0` on local Windows consoles. With this marker, `agy login --status` reports signed out despite a valid keyring session. The local skill's `scripts/review_agent.py` omits only this exact marker for the `agy` child when `TERM_PROGRAM=Orca`. Regression test in `scripts/tests/test_review_agent.py`. Recheck after skill updates.

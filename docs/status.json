@@ -46,6 +46,7 @@
         "merged": ["b001-b056", "b485-b498"],
         "english_entries": 9585,
         "next_batch": "b057",
+        "d8_auth_verified": "2026-12-21 via review_agent.py in local Orca",
         "d8_review_pending": ["b036-b056"],
         "graphics_built": ["G1", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G11", "G12", "G13"],
         "graphics_partial": ["G17 dictionary selectors"]
