@@ -51,7 +51,7 @@ Always **cold boot** after patching; older savestates carry the original code, f
 Needs Python 3.12+ (`pip install ndspy capstone keystone-engine pillow`) and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/doki-majo-plus-en
+git clone https://github.com/mtlgames/doki-majo-plus-en
 cd doki-majo-plus-en
 # copy your dump to: rom/Doki Majo Plus (Japan).nds
 #   (268,435,456 bytes, SHA-1 3c7a6c3ea2b63adce9bab80a38669b705f1e240b; see rom.sha1)
