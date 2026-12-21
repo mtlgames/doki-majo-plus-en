@@ -360,10 +360,10 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
-    have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
+    want = [t.lower() for t in TOKEN.findall(jp) if not free(t)]  # [color 0f] == [color 0F]
+    have = [t.lower() for t in TOKEN.findall(en) if not free(t)]
     if want != have:
-        out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
+        out.append(f"control codes differ: JP {want} EN {have}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")

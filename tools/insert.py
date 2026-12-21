@@ -137,7 +137,9 @@ def encode_entry(entry: dict, en_tbl: Table, *, marker: bool, qa_map: dict[str, 
 
 # ---------------------------------------------------------------- script repacking
 
-def _repack_stream(data: bytes, start: int, end: int, repl_by_off: dict[int, bytes], spans: list[dict]) -> bytes:
+def _repack_stream(
+    data: bytes, start: int, end: int, repl_by_off: dict[int, bytes], spans: list[dict], used: set[int]
+) -> bytes:
     """Rebuild one regular script stream [start..end) replacing spans whose offset is in repl_by_off."""
     out = bytearray()
     cur = start
@@ -148,6 +150,8 @@ def _repack_stream(data: bytes, start: int, end: int, repl_by_off: dict[int, byt
             continue
         if off not in repl_by_off:
             continue
+        assert off not in used, f"duplicate script span replacement @ {off:#x}"
+        used.add(off)
         new_b = repl_by_off[off]
         if sp["kind"] == "novel":
             assert len(new_b) <= 0xFFFF, f"novel span @ {off:#x} exceeds u16: {len(new_b)}"
@@ -165,32 +169,50 @@ def _repack_stream(data: bytes, start: int, end: int, repl_by_off: dict[int, byt
     return bytes(out)
 
 
+def _repack_script_checked(path: str, orig_data: bytes, repl_by_off: dict[int, bytes]) -> tuple[bytes, int]:
+    """Repack a `_Data/Script/**/*.dat` file and return (bytes, actual_replacements)."""
+    if not repl_by_off:
+        return orig_data, 0
+    spans = scriptfmt.parse_file(path, orig_data, include_ecg=True)
+    used: set[int] = set()
+    if not scriptfmt.is_pack(path):
+        rebuilt = _repack_stream(orig_data, 0, len(orig_data), repl_by_off, spans, used)
+    else:
+        scount = struct.unpack_from("<H", orig_data, 0)[0]
+        out = bytearray(struct.pack("<H", scount))
+        pos = 2
+        for _ in range(scount):
+            slen, sid = struct.unpack_from("<HH", orig_data, pos)
+            sub_start = pos + 4
+            sub_end = sub_start + slen
+            new_sub = _repack_stream(orig_data, sub_start, sub_end, repl_by_off, spans, used)
+            assert len(new_sub) <= 0xFFFF, f"{path} sub {sid} exceeds u16: {len(new_sub)}"
+            out.extend(struct.pack("<HH", len(new_sub), sid))
+            out.extend(new_sub)
+            pos = sub_end
+        assert pos == len(orig_data)
+        rebuilt = bytes(out)
+    unapplied = set(repl_by_off) - used
+    assert not unapplied, f"{path}: unapplied script replacement offsets: {sorted(hex(x) for x in unapplied)}"
+    return rebuilt, len(used)
+
+
 def repack_script_file(path: str, orig_data: bytes, repl_by_off: dict[int, bytes]) -> bytes:
     """Repack a `_Data/Script/**/*.dat` file (regular or Trial PackScript)."""
-    if not repl_by_off:
-        return orig_data
-    spans = scriptfmt.parse_file(path, orig_data, include_ecg=True)
-    if not scriptfmt.is_pack(path):
-        return _repack_stream(orig_data, 0, len(orig_data), repl_by_off, spans)
-    scount = struct.unpack_from("<H", orig_data, 0)[0]
-    out = bytearray(struct.pack("<H", scount))
-    pos = 2
-    for _ in range(scount):
-        slen, sid = struct.unpack_from("<HH", orig_data, pos)
-        sub_start = pos + 4
-        sub_end = sub_start + slen
-        new_sub = _repack_stream(orig_data, sub_start, sub_end, repl_by_off, spans)
-        assert len(new_sub) <= 0xFFFF, f"{path} sub {sid} exceeds u16: {len(new_sub)}"
-        out.extend(struct.pack("<HH", len(new_sub), sid))
-        out.extend(new_sub)
-        pos = sub_end
-    assert pos == len(orig_data)
-    return bytes(out)
+    return _repack_script_checked(path, orig_data, repl_by_off)[0]
 
 
 # ---------------------------------------------------------------- table repacking
 
-def _repack_u8_meta(data: bytes, repl: dict[int, bytes], pre_meta: int, post_meta: int) -> bytes:
+def _take_repl(data: bytes, off: int, ln: int, repl: dict[int, bytes], used: set[int]) -> bytes:
+    if off in repl:
+        assert off not in used, f"duplicate table entry replacement @ {off:#x}"
+        used.add(off)
+        return repl[off]
+    return data[off:off + ln]
+
+
+def _repack_u8_meta(data: bytes, repl: dict[int, bytes], pre_meta: int, post_meta: int, used: set[int]) -> bytes:
     n = data[0]
     pos = 1
     out = bytearray([n])
@@ -201,7 +223,7 @@ def _repack_u8_meta(data: bytes, repl: dict[int, bytes], pre_meta: int, post_met
         ln = data[pos]
         pos += 1
         off = pos
-        raw = repl.get(off, data[off:off + ln])
+        raw = _take_repl(data, off, ln, repl, used)
         assert len(raw) <= 0xFF, f"table entry @ {off:#x} exceeds u8: {len(raw)}"
         out.append(len(raw))
         out.extend(raw)
@@ -213,10 +235,11 @@ def _repack_u8_meta(data: bytes, repl: dict[int, bytes], pre_meta: int, post_met
     return bytes(out)
 
 
-def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
-    """Repack any of the 40 non-script `.dat` tables in NitroFS."""
+def _repack_table_checked(path: str, data: bytes, repl: dict[int, bytes]) -> tuple[bytes, int]:
+    """Repack any of the 40 non-script `.dat` tables in NitroFS and return (bytes, actual_replacements)."""
     if not repl:
-        return data
+        return data, 0
+    used: set[int] = set()
     if path.startswith("_Data/AdvMove/MenuData/MenuCaption_"):
         n = data[0]
         pos = 1
@@ -225,13 +248,13 @@ def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
             ln = struct.unpack_from("<H", data, pos)[0]
             pos += 2
             off = pos
-            raw = repl.get(off, data[off:off + ln])
+            raw = _take_repl(data, off, ln, repl, used)
             out.extend(struct.pack("<H", len(raw)))
             out.extend(raw)
             pos += ln
         assert pos == len(data)
-        return bytes(out)
-    if path.startswith("_Data/ItemData/Data/ItemCaption_"):
+        rebuilt = bytes(out)
+    elif path.startswith("_Data/ItemData/Data/ItemCaption_"):
         n = struct.unpack_from("<I", data, 0)[0]
         pos = 4
         out = bytearray(struct.pack("<I", n))
@@ -239,25 +262,25 @@ def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
             iid, ln = struct.unpack_from("<II", data, pos)
             pos += 8
             off = pos
-            raw = repl.get(off, data[off:off + ln])
+            raw = _take_repl(data, off, ln, repl, used)
             out.extend(struct.pack("<II", iid, len(raw)))
             out.extend(raw)
             pos += ln
         assert pos == len(data)
-        return bytes(out)
-    if path == "_Data/Book/ListData/BGList.dat":
-        return _repack_u8_meta(data, repl, 0, 3)
-    if path == "_Data/ExtraMode/SetExtraData.dat":
-        return _repack_u8_meta(data, repl, 0, 9)
-    if path == "_Data/Gallery/SetGalleryData.dat":
-        return _repack_u8_meta(data, repl, 17, 0)
-    if path == "_Data/Talk/CharaName.dat":
-        return _repack_u8_meta(data, repl, 0, 6)
-    if path == "_Data/Talk/FreeBattleData/SetData/FreeBattleMember.dat":
-        return _repack_u8_meta(data, repl, 0, 0)
-    if path.startswith("_Data/Sweet/ASRWordData/DicData/DicData"):
-        return _repack_u8_meta(data, repl, 0, 0)
-    if path == "_Data/Book/ListData/CharaList.dat":
+        rebuilt = bytes(out)
+    elif path == "_Data/Book/ListData/BGList.dat":
+        rebuilt = _repack_u8_meta(data, repl, 0, 3, used)
+    elif path == "_Data/ExtraMode/SetExtraData.dat":
+        rebuilt = _repack_u8_meta(data, repl, 0, 9, used)
+    elif path == "_Data/Gallery/SetGalleryData.dat":
+        rebuilt = _repack_u8_meta(data, repl, 17, 0, used)
+    elif path == "_Data/Talk/CharaName.dat":
+        rebuilt = _repack_u8_meta(data, repl, 0, 6, used)
+    elif path == "_Data/Talk/FreeBattleData/SetData/FreeBattleMember.dat":
+        rebuilt = _repack_u8_meta(data, repl, 0, 0, used)
+    elif path.startswith("_Data/Sweet/ASRWordData/DicData/DicData"):
+        rebuilt = _repack_u8_meta(data, repl, 0, 0, used)
+    elif path == "_Data/Book/ListData/CharaList.dat":
         n = data[0]
         pos = 1
         out = bytearray([n])
@@ -265,7 +288,7 @@ def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
             ln = data[p]
             p += 1
             off = p
-            raw = repl.get(off, data[off:off + ln])
+            raw = _take_repl(data, off, ln, repl, used)
             assert len(raw) <= 0xFF
             out.append(len(raw))
             out.extend(raw)
@@ -281,32 +304,32 @@ def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
             for _ in range(nv):
                 pos = copy_str_meta(pos)
         assert pos == len(data)
-        return bytes(out)
-    if path == "_Data/Talk/SweetSelect/SweetSelect.dat":
+        rebuilt = bytes(out)
+    elif path == "_Data/Talk/SweetSelect/SweetSelect.dat":
         n = data[0]
         pos = 1
         out = bytearray([n])
         for _ in range(n):
             out.extend(data[pos:pos + 14]); pos += 14
             ln = data[pos]; pos += 1
-            raw = repl.get(pos, data[pos:pos + ln])
+            raw = _take_repl(data, pos, ln, repl, used)
             assert len(raw) <= 0xFF
             out.append(len(raw)); out.extend(raw); pos += ln
             mc = data[pos]; pos += 1; out.append(mc)
             for _ in range(mc):
                 ml = data[pos]; pos += 1
-                mraw = repl.get(pos, data[pos:pos + ml])
+                mraw = _take_repl(data, pos, ml, repl, used)
                 assert len(mraw) <= 0xFF
                 out.append(len(mraw)); out.extend(mraw); pos += ml
         assert pos == len(data)
-        return bytes(out)
-    if path.startswith("_Data/Sweet/ASRWordData/WordData/WordData"):
+        rebuilt = bytes(out)
+    elif path.startswith("_Data/Sweet/ASRWordData/WordData/WordData"):
         n = data[0]
         pos = 1
         out = bytearray([n])
         for _ in range(n):
             ln = data[pos]; pos += 1
-            raw = repl.get(pos, data[pos:pos + ln])
+            raw = _take_repl(data, pos, ln, repl, used)
             assert len(raw) <= 0xFF
             out.append(len(raw)); out.extend(raw); pos += ln
             out.extend(data[pos:pos + 2]); pos += 2
@@ -316,8 +339,17 @@ def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
                 out.append(rl); out.extend(data[pos:pos + rl]); pos += rl
             out.extend(data[pos:pos + 3]); pos += 3
         assert pos == len(data)
-        return bytes(out)
-    raise ValueError(f"unsupported table format: {path}")
+        rebuilt = bytes(out)
+    else:
+        raise ValueError(f"unsupported table format: {path}")
+    unapplied = set(repl) - used
+    assert not unapplied, f"{path}: unapplied table replacement offsets: {sorted(hex(x) for x in unapplied)}"
+    return rebuilt, len(used)
+
+
+def repack_table_file(path: str, data: bytes, repl: dict[int, bytes]) -> bytes:
+    """Repack any of the 40 non-script `.dat` tables in NitroFS."""
+    return _repack_table_checked(path, data, repl)[0]
 
 
 # ---------------------------------------------------------------- full ROM patch
@@ -335,6 +367,7 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
     # 2. Patch 40 non-script tables
     tables_written = 0
     table_entries_written = 0
+    table_counts: dict[str, int] = {}
     for jpath in sorted((SCRIPT_DIR / "tables").glob("*.json")):
         doc = json.loads(jpath.read_text(encoding="utf-8"))
         src = doc["source"]
@@ -345,14 +378,18 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
                 repl[e["offset"]] = b
         if repl:
             fid = fmap[src]
-            rom.files[fid] = repack_table_file(src, rom.files[fid], repl)
+            rebuilt, applied = _repack_table_checked(src, rom.files[fid], repl)
+            assert applied == len(repl), f"{src}: applied {applied} != requested {len(repl)}"
+            rom.files[fid] = rebuilt
             tables_written += 1
-            table_entries_written += len(repl)
+            table_entries_written += applied
+            table_counts[src] = applied
 
     # 3. Patch 3,104 scripts
     ecg = sweet_ecg.replacements(SCRIPT_DIR, marker=marker, qa_map=qa_map)
     scripts_written = 0
     script_entries_written = 0
+    script_counts: dict[str, int] = {}
     for jpath in sorted((SCRIPT_DIR / "script").rglob("*.json")):
         doc = json.loads(jpath.read_text(encoding="utf-8"))
         src = doc["source"]
@@ -363,9 +400,12 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
                 repl[e["offset"]] = b
         if repl:
             fid = fmap[src]
-            rom.files[fid] = repack_script_file(src, rom.files[fid], repl)
+            rebuilt, applied = _repack_script_checked(src, rom.files[fid], repl)
+            assert applied == len(repl), f"{src}: applied {applied} != requested {len(repl)}"
+            rom.files[fid] = rebuilt
             scripts_written += 1
-            script_entries_written += len(repl)
+            script_entries_written += applied
+            script_counts[src] = applied
 
     # 4. Patch ARM9 (Autoload Block #3 + hooks + relocated .rodata strings)
     arm9_doc = json.loads((SCRIPT_DIR / "arm9" / "rodata.json").read_text(encoding="utf-8"))
@@ -385,8 +425,10 @@ def patch_rom(rom, *, marker: bool = False, qa_map: dict[str, str] | None = None
     return {
         "tables_written": tables_written,
         "table_entries": table_entries_written,
+        "table_counts": table_counts,
         "scripts_written": scripts_written,
         "script_entries": script_entries_written,
+        "script_counts": script_counts,
         "arm9_relocated": len(reloc),
         "arm9_meta": arm9_meta,
         "gfx_written": gfx_written,

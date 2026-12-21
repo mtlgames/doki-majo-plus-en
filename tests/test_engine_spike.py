@@ -65,6 +65,13 @@ def test_arm9_hooks_and_autoload_block3(rom_env):
     assert new_ptr == meta["repointed"][0x0215F078]
     off_in_arm9 = arm9_patch.ORIG_AL_TABLE_OFF + (new_ptr - arm9_patch.BLOCK3_RAM)
     assert new_arm9[off_in_arm9:off_in_arm9 + 4] == b"Yes\x00"
+    assert meta["block3_len"] <= arm9_patch.MAX_BLOCK3_LEN
+    assert meta["remaining_heap"] >= arm9_patch.MIN_MAIN_HEAP
+
+    # Oversized Block #3 must fail before exhausting the main RAM heap
+    oversized = [(0x0215F078, [0x02021920], b"A" * arm9_patch.MAX_BLOCK3_LEN)]
+    with pytest.raises(ValueError, match="Autoload Block #3"):
+        arm9_patch.patch_arm9(orig_arm9, oversized)
 
 
 def test_repack_all_tables_and_sample_scripts_identity(rom_env):

@@ -29,6 +29,13 @@ ORIG_ARM9_LEN = 0x17C238
 ORIG_AL_TABLE_OFF = 0x17C220
 MODULE_PARAMS_OFF = 0x0BA0
 ARENA_LO_LIT_OFF = 0x006030
+ARENA_HI_LIT_OFF = 0x005F84
+ARENA_HI_MAIN = 0x023E0000
+# Original main arena is 0x0220E2A0..0x023E0000 (0x1D1D60 B ≈ 1.82 MiB), handed whole to
+# NNS_FndCreateExpHeap at 0x0207B3AC for FS tables, audio streams, and runtime scene assets.
+# Cap Block #3 at 64 KiB so at least 1.75 MiB (>= 96.5% of the original heap) remains free.
+MIN_MAIN_HEAP = 0x1C0000
+MAX_BLOCK3_LEN = 0x10000
 
 
 def _arm_b(src: int, dst: int, link: bool = False) -> bytes:
@@ -102,6 +109,7 @@ def patch_arm9(
     assert (al_start, al_end, bss_end) == (0x0217C220, 0x0217C238, BLOCK3_RAM), \
         f"unexpected moduleParams: {al_start:#x} {al_end:#x} {bss_end:#x}"
     assert struct.unpack_from("<I", orig_arm9, ARENA_LO_LIT_OFF)[0] == BLOCK3_RAM
+    assert struct.unpack_from("<I", orig_arm9, ARENA_HI_LIT_OFF)[0] == ARENA_HI_MAIN
 
     hooks_blob, syms = assemble_hooks()
     required_syms = [
@@ -141,9 +149,16 @@ def patch_arm9(
             writes.append((ref_off, cur_bytes, new_ptr_bytes, f"reloc_{orig_addr:08x}"))
         repointed[orig_addr] = new_addr
 
-    # 32-byte align Block #3 for ARM9 cache line flushes
+    # 32-byte align Block #3 for ARM9 cache line flushes and enforce main-RAM arena cap
     while len(block3) % 32:
         block3.append(0)
+    new_arena_lo = BLOCK3_RAM + len(block3)
+    remaining_heap = ARENA_HI_MAIN - new_arena_lo
+    if len(block3) > MAX_BLOCK3_LEN or remaining_heap < MIN_MAIN_HEAP:
+        raise ValueError(
+            f"Autoload Block #3 ({len(block3):#x}B) exceeds safe limit {MAX_BLOCK3_LEN:#x}B "
+            f"(arena {new_arena_lo:#010x}..{ARENA_HI_MAIN:#010x}, remaining heap {remaining_heap:#x}B < {MIN_MAIN_HEAP:#x}B)"
+        )
 
     # Apply code hooks (asserting exact original bytes before patching)
     # First save-slot row, relative to r6. Allow Final Chapter, Day 99,
@@ -232,7 +247,6 @@ def patch_arm9(
     writes.append((MODULE_PARAMS_OFF, orig_arm9[MODULE_PARAMS_OFF:MODULE_PARAMS_OFF + 8], new_mp, "module_params_autoload"))
     arm9[MODULE_PARAMS_OFF:MODULE_PARAMS_OFF + 8] = new_mp
     # Bump OS_GetInitArenaLo(OS_ARENA_MAIN) literal past Block #3
-    new_arena_lo = BLOCK3_RAM + len(block3)
     new_arena_bytes = struct.pack("<I", new_arena_lo)
     writes.append((ARENA_LO_LIT_OFF, orig_arm9[ARENA_LO_LIT_OFF:ARENA_LO_LIT_OFF + 4], new_arena_bytes, "arena_lo_lit"))
     arm9[ARENA_LO_LIT_OFF:ARENA_LO_LIT_OFF + 4] = new_arena_bytes
@@ -242,6 +256,7 @@ def patch_arm9(
         "block3_ram": BLOCK3_RAM,
         "block3_len": len(block3),
         "new_arena_lo": new_arena_lo,
+        "remaining_heap": remaining_heap,
         "repointed": repointed,
         "syms": syms,
         "writes": writes,

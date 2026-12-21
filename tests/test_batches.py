@@ -94,10 +94,49 @@ def test_control_codes_and_honorifics():
     assert any("control codes differ" in p for p in probs)  # {icon1} dropped
     assert any("honorific" in p for p in probs)  # 様 after a glossary name needs -sama
     assert batches.problems(entry, "Oh, Maho-sama!{icon1}", terms) == []
+    # Required control codes must preserve exact order as well as count (glossary.md).
+    icon_entry = {"jp": "カメラ{icon1}{icon0}{icon0}", "en": "", "box": "script_msg"}
+    assert batches.problems(icon_entry, "A camera{icon1}{icon0}{icon0}", []) == []
+    reordered = batches.problems(icon_entry, "A camera{icon0}{icon0}{icon1}", [])
+    assert any("control codes differ" in p for p in reordered)
     entry2 = {"jp": "彼の番号{var:0115}", "en": "", "box": "script_msg"}
     assert any("ordinal" in p for p in batches.problems(entry2, "His number is {var:0115}th.", terms))
     assert batches.problems(entry2, "His number is No. {var:0115}.", terms) == []
     assert batches.problems({"jp": "お客様", "box": "script_msg"}, "Customers", terms) == []
+
+
+def test_check_runner_runs_lint_without_work_tl(tmp_path, monkeypatch):
+    """tools/check.py must run batches.py lint and propagate failure even when work/tl is absent."""
+    import check
+    import pytest
+
+    tools_dir = tmp_path / "tools"
+    tools_dir.mkdir()
+    log = tmp_path / "ran.txt"
+    (tools_dir / "batches.py").write_text(
+        "import os, pathlib, sys\n"
+        f"pathlib.Path({str(log)!r}).write_text(' '.join(sys.argv[1:]), encoding='utf-8')\n"
+        "sys.exit(int(os.environ['STUB_LINT_RC']))\n",
+        encoding="utf-8",
+    )
+    (tools_dir / "check_boxes.py").write_text("import sys; sys.exit(0)\n", encoding="utf-8")
+    (tools_dir / "romdiff.py").write_text("import sys; sys.exit(0)\n", encoding="utf-8")
+
+    monkeypatch.setattr(check, "ROOT", tmp_path)
+    assert not (tmp_path / "work" / "tl").exists()
+
+    monkeypatch.setenv("STUB_LINT_RC", "1")
+    with pytest.raises(SystemExit) as exc:
+        check.main()
+    assert exc.value.code == 1
+    assert log.read_text(encoding="utf-8") == "lint"
+
+    log.unlink()
+    monkeypatch.setenv("STUB_LINT_RC", "0")
+    with pytest.raises(SystemExit) as exc:
+        check.main()
+    assert exc.value.code == 0
+    assert log.read_text(encoding="utf-8") == "lint"
 
 
 def test_whole_entry_glossary_keys(tmp_path, monkeypatch):
