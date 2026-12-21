@@ -520,7 +520,7 @@ def compact_font():
         "B": (6, 5, 6, 5, 6), "K": (5, 5, 6, 5, 5), "U": (5, 5, 5, 5, 7),
         "V": (5, 5, 5, 5, 2), "W": (17, 17, 21, 27, 17), "Y": (5, 5, 2, 2, 2),
     }
-    clock = {" ": ([], 1)}
+    clock = {" ": ([], 1), "'": ([(0, 0), (0, 1)], 1)}
     for c, bits in rows.items():
         width = max(bits).bit_length()
         clock[c] = ([(x, y) for y, row in enumerate(bits) for x in range(width)
@@ -960,9 +960,15 @@ def rank_badge(im, label, box, fill, outline, font):
     x, y, width, height = box
     lines = label.split("|")
     step = height // len(lines)
+    compact = None
     for i, line in enumerate(lines):
-        draw_word(im, line, (x, y + i * step, width, step),
-                  dict(fill_idx=fill, outline_idx=outline, tracking=0), font)
+        if text_mask(line, font, tracking=0)[1] + 2 <= width:
+            draw_word(im, line, (x, y + i * step, width, step),
+                      dict(fill_idx=fill, outline_idx=outline, tracking=0), font)
+        else:
+            compact = compact or compact_font()
+            draw_word(im, line.upper(), (x, y + i * step, width, step),
+                      dict(fill_idx=fill, outline_idx=outline, tracking=1, scale_y=2), compact)
 
 
 def title_list(files, text, font):
@@ -1013,14 +1019,18 @@ def build_g24(tsv, files):
     outputs.append((src, Path(src).stem + ".png", bank.atlas))
 
     src, bank = sprite_bank(files, "_Data/SurvivalRank/Sub/Interface_07_01_01_s", base)
+    narrow = compact_font()
     for i in range(25):
         im = bank.extract(i)
         im.paste(0, (0, 0, *im.size))
         # NCER origins are (-44,-8), except the two-line badge (-36,-13).
         # Center on the origin even where the blank outer tiles were omitted.
         label = tsv[f"{i:02d}"]
+        cap = 74 if im.width == 80 else min(im.width, 80)
         width = text_mask(label, font, tracking=0)[1] + 2
-        if width > min(im.width, 80):
+        if width > cap:
+            width = text_mask(label.upper(), narrow, tracking=1, scale_y=2)[1] + 2
+        if width > cap:
             raise ValueError(f"Survival badge too wide: {label}")
         cx, cy = (36, 13) if i == 3 else (44, 8)
         x = max(0, min(cx - width // 2, im.width - width))
@@ -1225,9 +1235,14 @@ def build_g31(tsv, files):
                     for dx, dy in points:
                         im.putpixel((x + dx, y + dy), ink)
         elif n == 7:
+            # Widen the Awakening Gauge pill symmetrically over the open ground
+            # (x=133..219, y=142..161) while keeping Reload (<=130) and Lulu's wing (>=217 at y>=159) untouched.
+            insets = (8, 5, 3, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 3, 5, 8)
+            for dy, inset in enumerate(insets):
+                im.paste(76, (133 + inset, 142 + dy, 220 - inset, 143 + dy))
             for key, x, y, w in (("switch", 4, 33, 110), ("target", 144, 24, 107),
                                   ("servant", 5, 117, 87), ("reload", 50, 138, 79),
-                                  ("awake", 143, 144, 62), ("mp", 193, 123, 59)):
+                                  ("awake", 135, 144, 84), ("mp", 193, 123, 59)):
                 draw_word(im, tsv[key], (x, y, w, 16),
                           dict(fill_idx=255, outline_idx=45, background_idx=76, tracking=0), font)
         else:

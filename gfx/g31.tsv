@@ -9,11 +9,11 @@ me	オレか？	Me?
 fragment	なにかブ	Something...
 aside	オレのししんで	My own...
 switch	キャラクター切り替え	Switch Characters
-target	ターゲットHPゲージ	Target HP
-servant	シモベHPゲージ	Servant HP
-reload	リロードゲージ	Reload
-awake	覚醒ゲージ	Awakening
-mp	MPゲージ	MP
+target	ターゲットHPゲージ	Target HP Gauge
+servant	シモベHPゲージ	Servant HP Gauge
+reload	リロードゲージ	Reload Gauge
+awake	覚醒ゲージ	Awakening Gauge
+mp	MPゲージ	MP Gauge
 slide	スライド！	Slide!
 charge	チャージ！！	Charge!!
 lulu	ルルアターック！	Lulu Attack!

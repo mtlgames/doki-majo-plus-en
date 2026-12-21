@@ -8,7 +8,7 @@ beats from the extracted script as batches land, and never invent a reveal.
 
 ### Premise (from the prologue script)
 Akuji Nishimura (西村アクジ), a blunt high-school boy, is picked by the angel Lulu (天使ルル, addressed
-ルル様) to help find a witch hiding among the girls of his school (星嶺蘭守学園). The prologue ends with a
+ルル様) to help find a witch hiding among the girls of his school (星嶺鷹守学園). The prologue ends with a
 contract ritual binding him to the hunt; Lulu calls him her シモベ (servant). Life chapters alternate with
 Witch Checks (魔女チェック, evidence trials), Sweet conversations (the スイーツコミュニケーション mode:
 talk to a heroine by picking dictionary words), and boss battles against witch manifestations. Nine

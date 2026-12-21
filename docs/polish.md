@@ -2010,3 +2010,4 @@ Fixes go through `tools/batches.py fix` from the translator's output form.
 - [ ] `t:WordData00:01BC` - Akuji's enthusiastic date invitation - The additional “yeah” sounds forced and differs from the identical invitation for the other nine partners - `Let's go on a date!`
 - [ ] `t:WordData07:004F` - Akuji calls the Librarian hysterical - “Hysteria” reads like a medical condition and weakens the direct provocation - `Drama Queen!`
 - [ ] `t:WordData07:0076` - Akuji needles the Librarian about her unfriendly manner - “Unfriendly” sounds like a personality label among direct forms of address - `Sourpuss!`
+- [ ] `s:ScriptCharaData/Chapter02/21/01_2_000:02DC` - Phase 6 review minor #1: restore Nishimura-kun for 西村くん (between 024B and 0341) and add standalone 西村 to glossary.md - `Nishimura-kun, I hear you talk to{br}yourself when no one's around{br}or get mad out of nowhere.`

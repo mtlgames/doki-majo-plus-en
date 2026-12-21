@@ -476,7 +476,6 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サバ缶ドロップ | Canned Mackerel Drop | | partner skill | |
 | サイコリフレクター | Psycho Reflector | | partner skill | |
 | サイコボール | Psycho Ball | | partner skill | |
-| 覚醒ゲージ | Awakening Gauge | | tutorial diagram says Awakening | |
 | パンダ部 | Panda Club | | recruitment poster | |
 | リプロデュース | Reproduce | | | |
 | モツ五郎さん | Motsugoro-san | | | |
