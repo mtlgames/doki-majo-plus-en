@@ -215,6 +215,111 @@ hook_init_dots_sb:
     cmp     r8, #0
     ldmfd   sp!, {r0, pc}
 
+; ---------------------------------------------------------------------------
+; 5. VWF line centering for {xoff:XX} (1B 1F 1B <n>) in Novel & Dialogue modes
+;    Entered via `b hook_xoff_center` at 0x020542F0 inside TagProcessor (0x020542A4).
+;    On entry: r4 = CMsgWindow*, r5 = TagParam* ([r5+0x14]=cursor X),
+;              r1 = ptr to <n> byte inside line buffer, r0 = signed byte n.
+;    When at line start ([r5+0x14] <= 24) and n > 0x0B (a centering indent),
+;    measures the exact VWF pixel width of the line text at r1+1 (stopping at
+;    NUL, {br}, or another {xoff}) and centers it around x=128. Otherwise falls
+;    back to the original (n - 11) * 6 shift. Returns via original epilogue
+;    `ldmfd sp!, {r3, r4, r5, pc}` (matching 0x02054328).
+; ---------------------------------------------------------------------------
+hook_xoff_center:
+    stmfd   sp!, {r1-r3, r6-r9, r12, lr}
+    ldr     r6, [r5, #0x14]         ; current cursor X
+    cmp     r6, #24
+    bgt     @@xoff_orig
+    cmp     r0, #0x0B
+    ble     @@xoff_orig
+
+    ; Measure VWF pixel width of line starting at r7 = r1 + 1.
+    ; In Novel incremental mode ([r4 + 0x8D9] == 0), line_buf only holds the 1-2 chars
+    ; typed on this tick; once NUL is reached, continue measuring the rest of the line
+    ; directly from src_buf at r4 + 4 + [r4 + 0x668] until NUL / {br} / {xoff}.
+    add     r7, r1, #1
+    mov     r8, #0                  ; total pixel width
+    ldrb    r2, [r4, #0x8D9]
+    cmp     r2, #0
+    moveq   r12, #1                 ; r12 = 1 if we may continue into src_buf once at NUL
+    movne   r12, #0
+@@xoff_loop:
+    ldrb    r3, [r7]
+    cmp     r3, #0
+    bne     @@xoff_not_nul
+    cmp     r12, #0
+    beq     @@xoff_done
+    mov     r12, #0
+    ldr     r2, [r4, #0x668]
+    add     r7, r4, #4
+    add     r7, r7, r2
+    b       @@xoff_loop
+@@xoff_not_nul:
+    cmp     r3, #0x1B
+    bne     @@xoff_char
+    ldrb    r2, [r7, #1]
+    cmp     r2, #0x01               ; {br} -> end of line
+    beq     @@xoff_done
+    cmp     r2, #0x1F               ; another {xoff} -> stop measuring
+    beq     @@xoff_done
+    cmp     r2, #0x14               ; {spd:XX} -> 4 bytes, 0 px
+    addeq   r7, r7, #4
+    beq     @@xoff_loop
+    sub     r9, r2, #0x15
+    cmp     r9, #2                  ; {icon0..2} -> 2 bytes, 12 px
+    addls   r8, r8, #12
+    add     r7, r7, #2              ; color codes & icons are 2 bytes
+    b       @@xoff_loop
+
+@@xoff_char:
+    ; Check Shift-JIS 2-byte lead: 0x81..0x9F or 0xE0..0xFC
+    mov     r9, #0
+    sub     r2, r3, #0x81
+    cmp     r2, #(0x9F - 0x81)
+    movls   r9, #1
+    sub     r2, r3, #0xE0
+    cmp     r2, #(0xFC - 0xE0)
+    movls   r9, #1
+    cmp     r9, #0
+    beq     @@xoff_ascii
+    ldrb    r2, [r7, #1]
+    orr     r0, r2, r3, lsl #8
+    bl      hook_glyph_advance
+    add     r8, r8, r0
+    add     r7, r7, #2
+    b       @@xoff_loop
+
+@@xoff_ascii:
+    mov     r0, r3
+    bl      hook_glyph_advance
+    add     r8, r8, r0
+    add     r7, r7, #1
+    b       @@xoff_loop
+
+@@xoff_done:
+    rsb     r0, r8, #256            ; 256 - total_w
+    mov     r0, r0, asr #1          ; target_x = (256 - total_w) / 2
+    subs    r0, r0, r6              ; delta = target_x - cur_x
+    movlt   r0, #0                  ; never shift left past line start
+    b       @@xoff_apply
+
+@@xoff_orig:
+    sub     r0, r0, #0x0B
+    mov     r1, #6
+    mul     r0, r1, r0              ; (n - 11) * 6
+
+@@xoff_apply:
+    ldr     r2, [r4, #0x688]
+    add     r2, r2, r0
+    str     r2, [r4, #0x688]
+    add     r6, r6, r0
+    str     r6, [r5, #0x14]
+    mov     r1, #0
+    str     r1, [r4, #0x684]
+    ldmfd   sp!, {r1-r3, r6-r9, r12, lr}
+    ldmfd   sp!, {r3, r4, r5, pc}
+
 .pool
 .align 32
 HOOK_END:

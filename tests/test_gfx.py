@@ -121,10 +121,21 @@ def test_day_banner_time_slots_are_distinct():
         x0, y0, x1, y1 = cells[start:start + 4]
         return im.crop((x0, y0, x1 + 1, y1 + 1))
 
-    assert not glyph(20).getbbox()  # 午, shared by both
+    # ARM9 dayinfo_ampm_order pairs cell 21 ('A') / cell 24 ('P') with shared cell 20 ('M')
+    # to center AM/PM on the original 午前/午後 midpoint.
+    assert glyph(20).getbbox()  # shared 'M'
     assert glyph(21).getbbox() and glyph(24).getbbox()
-    assert glyph(21).tobytes() != glyph(24).tobytes()  # 前 vs 後
-    assert glyph(22).getbbox() and glyph(23).getbbox()  # 放課
+    assert glyph(21).tobytes() != glyph(24).tobytes()  # 'A' vs 'P'
+    assert glyph(22).getbbox() and glyph(23).getbbox()  # 'After' + 'School'
+    assert glyph(25).getbbox() and not glyph(26).getbbox()  # 'Day' (slot 2), blank slot 3
+
+
+def test_text_mask_fractional_scale_preserves_right_edge():
+    font = gfx.load_font()
+    mask, w, h = gfx.text_mask("Ayame Mido", font, tracking=1, scale_x=1.25, scale_y=2)
+    # Rightmost column of 'o' must remain a closed vertical stroke, not open like 'c'.
+    right_col_ys = sorted(y for x, y in mask if x == w - 1)
+    assert len(right_col_ys) >= 6, f"right stroke of 'o' clipped: {right_col_ys}"
 
 
 def test_map_label_rectangles_leave_wings_intact():

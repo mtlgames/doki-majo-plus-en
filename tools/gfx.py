@@ -278,9 +278,9 @@ def text_mask(text: str, font: dict, tracking: int = 1, scale_x: float = 1.0, sc
     out_h = max(1, round(src_h * scale_y))
     mask = set()
     for oy in range(out_h):
-        sy = miny + min(src_h - 1, int(oy / scale_y))
+        sy = miny + (oy * src_h) // out_h
         for ox in range(out_w):
-            sx = minx + min(src_w - 1, int(ox / scale_x))
+            sx = minx + (ox * src_w) // out_w
             if (sx, sy) in pset:
                 mask.add((ox, oy))
     if bold:
@@ -476,21 +476,76 @@ def build_g1(tsv, files):
     return draw_atlas(src, tsv, files, labels)
 
 
+def narrow_font(base_font: dict) -> dict:
+    """Create a 1px-narrower mixed-case variant of `base_font` without dropping stems."""
+    out = {}
+    for ch, (pts, adv) in base_font.items():
+        if ch == " ":
+            out[ch] = ([], 2)
+            continue
+        if not pts:
+            out[ch] = ([], max(1, adv - 1))
+            continue
+        minx = min(x for x, _ in pts)
+        maxx = max(x for x, _ in pts)
+        gw = maxx - minx + 1
+        if gw == 1 and adv > 2:
+            out[ch] = ([(x - minx, y) for x, y in pts], 2)
+        elif gw >= 5:
+            drop = minx + gw // 2
+            npts = []
+            for x, y in pts:
+                if x < drop:
+                    npts.append((x, y))
+                elif x > drop:
+                    npts.append((x - 1, y))
+                elif (x - 1, y) not in pts and (x + 1, y) not in pts:
+                    npts.append((x - 1, y))
+            out[ch] = (list(set(npts)), max(2, adv - 1))
+        elif ch in ("r", "t", "c", "n", "h"):
+            drop = minx + 3 if ch == "r" else minx + 2
+            npts = []
+            for x, y in pts:
+                if x < drop:
+                    npts.append((x, y))
+                elif x > drop:
+                    npts.append((x - 1, y))
+                elif (x - 1, y) not in pts and (x + 1, y) not in pts:
+                    npts.append((x - 1, y))
+            out[ch] = (list(set(npts)), max(2, adv - 1))
+        else:
+            out[ch] = (pts, adv)
+    return out
+
+
 def build_g4(tsv, files):
     src = "_Data/AdvMove/DayInfo/Interface_00_04_m.NCBR"
-    # 午前 and 午後 share 午. Put the clock labels on 前 and 後 instead.
-    # 放課後 also draws 後, so PM doubles as a badge after After School.
+    # ARM9 dayinfo_ampm_order swaps Slot 4/5 to [21, 20] (AM) and [24, 20] (PM) so
+    # A (cell 21) / P (cell 24) draw at x=172 and shared M (cell 20) draws at x=199,
+    # centering AM/PM on the original 午前/午後 midpoint (185.5). ARM9 dayinfo_day_x
+    # moves Slot 2 from x=94 to x=107 to center Day on the original 日目 midpoint.
     after, school = tsv["after_school"].split(" ", 1)
+    am_a, am_m = tsv["am"][0], tsv["am"][1:]
+    pm_p = tsv["pm"][0]
     style = dict(outline_idx=1, fill_idx=11, scale_y=2, gradient_idx=[3, 5, 7, 9, 10, 11])
-    labels = [
-        ("am", (216, 128, 32, 32), dict(style, scale_x=1.25)),
-        ("pm", (184, 192, 32, 32), dict(style, scale_x=1.25)),
-        ("after", (184, 160, 28, 32), dict(style, tracking=0)),
-        ("school", (216, 160, 32, 32), dict(style, tracking=0)),
-        ("day_suffix", (221, 192, 27, 32), style),
+    clear = [
+        (184, 128, 32, 32), (216, 128, 32, 32),
+        (184, 160, 32, 32), (216, 160, 32, 32),
+        (184, 192, 32, 32), (216, 192, 32, 32),
+        (184, 224, 32, 32),
     ]
-    clear = [(184, 128, 32, 32), (184, 160, 32, 32), (216, 192, 32, 32), (184, 224, 32, 32)]
-    return draw_atlas(src, dict(tsv, after=after, school=school), files, labels, clear)
+    labels = [
+        ("am_a", (234, 128, 12, 32), dict(style, scale_x=1.25)),
+        ("pm_p", (202, 192, 12, 32), dict(style, scale_x=1.25)),
+        ("am_m", (184, 128, 13, 32), dict(style, scale_x=1.25)),
+        ("day_suffix", (216, 192, 32, 32), style),
+    ]
+    outputs = draw_atlas(src, dict(tsv, am_a=am_a, pm_p=pm_p, am_m=am_m), files, labels, clear)
+    im = outputs[0][2]
+    nfont = narrow_font(load_font())
+    draw_word(im, after, (186, 160, 26, 32), dict(style, tracking=0), nfont)
+    draw_word(im, school, (219, 160, 29, 32), dict(style, tracking=0), nfont)
+    return outputs
 
 
 def build_g5(tsv, files):
@@ -862,9 +917,29 @@ def build_g21(tsv, files):
     font = load_font()
     if files.read(base + "00_s.NSCR")[36:] != struct.pack("<768H", *range(768)):
         raise ValueError("unexpected Book tilemap")
-    bg = draw_atlas(base + "00_s.NCGR", tsv, files, [
-        ("touch", (162, 67, 88, 41), dict(background_idx=196, outline=0, fill_idx=255, scale_y=1.5)),
-    ])
+    bg_src = base + "00_s.NCGR"
+    bg = draw_atlas(bg_src, {}, files, [])
+    bg_im = bg[0][2]
+    pal = parse_nclr(files.read(base + "00_s.NCLR"))
+    # Erase the Japanese white-outlined pink text + splash inside (162, 67, 88, 41) back to the
+    # underlying gingham checkerboard (sampled 48px below, matching the 32px checkerboard period)
+    # while keeping the dark envelope/shadow pixels along the top edge intact.
+    px = bg_im.load()
+    for y in range(67, 108):
+        for x in range(162, 250):
+            r, g, b = pal[px[x, y]]
+            if b >= 170 or (r >= 240 and g >= 240 and b >= 240):
+                sy = y + 48 if y + 48 < 192 else y - 32
+                px[x, y] = px[x, sy]
+    overlay = Image.new("P", (88, 41))
+    draw_word(overlay, tsv["touch"], (0, 0, 88, 41),
+              dict(outline_idx=255, fill_idx=199, scale_y=1.5), font)
+    opx = overlay.load()
+    for dy in range(41):
+        for dx in range(88):
+            v = opx[dx, dy]
+            if v:
+                px[162 + dx, 67 + dy] = v
     src, bank = sprite_bank(files, base + "01_s")
     im = bank.extract(0)
     title, noun = tsv["title"].rsplit(" ", 1)
@@ -908,29 +983,52 @@ PROFILE_REGIONS = [(x, y + dy, w, h) for y in (0, 64, 128) for x, dy, w, h in (
     (0, 0, 64, 64), (64, 0, 64, 64), (128, 0, 8, 32), (128, 32, 8, 32))]
 
 
+def _balanced_profile_wrap(value, font, max_w):
+    words = value.split()
+    if not words:
+        return [""]
+    n = len(words)
+    dp = [(0, 0, n)] * (n + 1)
+    for i in range(n - 1, -1, -1):
+        best = None
+        for j in range(i + 1, n + 1):
+            line = " ".join(words[i:j])
+            w = text_mask(line, font, tracking=0)[1]
+            if w > max_w and j > i + 1:
+                break
+            nl, nc, _ = dp[j]
+            slack = max(0, max_w - w)
+            orphan = 400 if (j == n and j - i == 1 and i > 0 and w < max_w * 0.5) else 0
+            cand = (nl + 1, nc + slack * slack + orphan, j)
+            if best is None or cand < best:
+                best = cand
+        dp[i] = best
+    out = []
+    i = 0
+    while i < n:
+        j = dp[i][2]
+        out.append(" ".join(words[i:j]))
+        i = j
+    return out
+
+
 def draw_profile(im, rows):
     font = load_font()
     font[" "] = ([], 2)
     im.paste(15, (5, 21, 128, 178))
     y = 22
     for label, value in rows:
-        lines = [""]
-        for word in value.split():
-            line = (lines[-1] + " " + word).strip()
-            if text_mask(line, font, tracking=0)[1] > 81:
-                lines.append(word)
-            else:
-                lines[-1] = line
+        lines = _balanced_profile_wrap(value, font, 83)
         if y + len(lines)*13 > 178:
             raise ValueError(f"profile overflow at {value}")
-        for x, width, text in [(6, 38, label)] + [(46, 81, line) for line in lines]:
+        for x, width, text in [(6, 36, label)] + [(44, 83, line) for line in lines]:
             if text:
                 mask, w, h = text_mask(text, font, tracking=0)
                 if w > width or h > 11:
                     raise ValueError(f"profile field too large: {text}")
                 for u, v in mask:
                     im.putpixel((x + u, y + v + (12-h)//2), 1)
-            if x == 46:
+            if x == 44:
                 y += 13
         im.paste(2, (6, y-1, 127, y))
 
@@ -960,15 +1058,24 @@ def rank_badge(im, label, box, fill, outline, font):
     x, y, width, height = box
     lines = label.split("|")
     step = height // len(lines)
+    tight = dict(font)
+    tight[" "] = ([], 2)
+    nfont = narrow_font(font)
     compact = None
     for i, line in enumerate(lines):
         if text_mask(line, font, tracking=0)[1] + 2 <= width:
             draw_word(im, line, (x, y + i * step, width, step),
                       dict(fill_idx=fill, outline_idx=outline, tracking=0), font)
+        elif text_mask(line, tight, tracking=0)[1] + 2 <= width:
+            draw_word(im, line, (x, y + i * step, width, step),
+                      dict(fill_idx=fill, outline_idx=outline, tracking=0), tight)
+        elif text_mask(line, nfont, tracking=0)[1] + 2 <= width:
+            draw_word(im, line, (x, y + i * step, width, step),
+                      dict(fill_idx=fill, outline_idx=outline, tracking=0), nfont)
         else:
             compact = compact or compact_font()
             draw_word(im, line.upper(), (x, y + i * step, width, step),
-                      dict(fill_idx=fill, outline_idx=outline, tracking=1, scale_y=2), compact)
+                      dict(fill_idx=fill, outline_idx=outline, tracking=1, scale_y=1.5), compact)
 
 
 def title_list(files, text, font):
@@ -1019,6 +1126,9 @@ def build_g24(tsv, files):
     outputs.append((src, Path(src).stem + ".png", bank.atlas))
 
     src, bank = sprite_bank(files, "_Data/SurvivalRank/Sub/Interface_07_01_01_s", base)
+    tight = dict(font)
+    tight[" "] = ([], 2)
+    nfont = narrow_font(font)
     narrow = compact_font()
     for i in range(25):
         im = bank.extract(i)
@@ -1026,15 +1136,22 @@ def build_g24(tsv, files):
         # NCER origins are (-44,-8), except the two-line badge (-36,-13).
         # Center on the origin even where the blank outer tiles were omitted.
         label = tsv[f"{i:02d}"]
-        cap = 74 if im.width == 80 else min(im.width, 80)
-        width = text_mask(label, font, tracking=0)[1] + 2
+        lines = label.split("|")
+        cap = min(im.width, 80)
+        width = max(text_mask(ln, font, tracking=0)[1] for ln in lines) + 2
         if width > cap:
-            width = text_mask(label.upper(), narrow, tracking=1, scale_y=2)[1] + 2
+            width = max(text_mask(ln, tight, tracking=0)[1] for ln in lines) + 2
+        if width > cap:
+            width = max(text_mask(ln, nfont, tracking=0)[1] for ln in lines) + 2
+        if width > cap:
+            width = max(text_mask(ln.upper(), narrow, tracking=1, scale_y=1.5)[1] for ln in lines) + 2
         if width > cap:
             raise ValueError(f"Survival badge too wide: {label}")
         cx, cy = (36, 13) if i == 3 else (44, 8)
+        height = 24 if len(lines) > 1 else 16
         x = max(0, min(cx - width // 2, im.width - width))
-        rank_badge(im, label, (x, cy - 8, width, 16), 255, 162, font)
+        y = max(0, min(cy - height // 2, im.height - height))
+        rank_badge(im, label, (x, y, width, height), 255, 162, font)
         bank.insert(i, im)
     outputs.append((src, Path(src).stem + ".png", bank.atlas))
     return outputs

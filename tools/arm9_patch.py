@@ -117,6 +117,7 @@ def patch_arm9(
         "hook_half_pixel_width",
         "hook_sl_from_r0_r2",
         "hook_init_dots_sb",
+        "hook_xoff_center",
         "hook_end",
     ]
     for s in required_syms:
@@ -238,6 +239,80 @@ def patch_arm9(
                struct.pack("<I", 0xE3A00077), "fb_list_shadow_x")
     patch_hook(0x02085430, "7d00a0e3",
                struct.pack("<I", 0xE3A00076), "fb_list_text_x")
+
+    # 7. Speaker nameplate pixel-width centering (custom @ 0x0205F538, CharaName.dat @ 0x0205F584)
+    #    Replaces Shift-JIS (strlen * 12) >> 2 with hook_half_pixel_width around nameplate center x=0x44.
+    patch_hook(
+        0x0205F538,
+        "41ccfeeb0c10a0e3900101e02101a0e1",
+        _arm_b(0x0205F538, syms["hook_half_pixel_width"], link=True) + NOP * 3,
+        "nameplate_custom_center",
+    )
+    patch_hook(
+        0x0205F584,
+        "0c00a0e3",
+        struct.pack("<I", 0xE5940000),  # ldr r0, [r4] (chara name string ptr)
+        "nameplate_tbl_ptr",
+    )
+    patch_hook(
+        0x0205F58C,
+        "0430d4e5",
+        _arm_b(0x0205F58C, syms["hook_half_pixel_width"], link=True),
+        "nameplate_tbl_center",
+    )
+    patch_hook(
+        0x0205F598,
+        "830060e12001a0e1",
+        NOP * 2,
+        "nameplate_tbl_nop",
+    )
+
+    # 8. Center Free Sweet Reset Yes/No pills (0x02153884..0x02153888, 0x021538AC..0x021538B0)
+    #    and Save/Load confirm/done prompts using NNS_G2D_HORIZONTALORIGIN_CENTER (0x211 = r + 0x210).
+    patch_hook(
+        0x02153884,
+        "826f80e23e00a0e3",
+        struct.pack("<2I", 0xE2806F84, 0xE3A0004A),  # add r6, r0, #0x210; mov r0, #0x4A
+        "sweet_reset_yes_center",
+    )
+    patch_hook(
+        0x021538AC,
+        "826f80e2a400a0e3",
+        struct.pack("<2I", 0xE2806F84, 0xE3A000B6),  # add r6, r0, #0x210; mov r0, #0xB6
+        "sweet_reset_no_center",
+    )
+    for addr, old_hex, label in (
+        (0x020231A8, "82cf83e22c00a0e3", "save_prompt1_center"),
+        (0x02023320, "82cf83e22c00a0e3", "load_prompt_center"),
+        (0x0202340C, "82cf83e24400a0e3", "load_done_center"),
+        (0x020235C0, "82cf83e22c00a0e3", "save_prompt2_center"),
+        (0x020236AC, "82cf83e24400a0e3", "save_done_center"),
+    ):
+        patch_hook(
+            addr,
+            old_hex,
+            struct.pack("<2I", 0xE283CF84, 0xE3A00080),  # add ip, r3, #0x210; mov r0, #0x80
+            label,
+        )
+
+    # 9. Center Extra Mode Lulu speech bubble text (0x02069834, 0x02069874, 0x020698A0) around x=0xA2 (162)
+    patch_hook(0x02069834, "5d0089e2", struct.pack("<I", 0xE28900A1), "extra_bubble_outline_x")
+    patch_hook(0x02069874, "5e00a0e3", struct.pack("<I", 0xE3A000A2), "extra_bubble_fill_x")
+    patch_hook(0x020698A0, "09020000", struct.pack("<I", 0x00000211), "extra_bubble_center_flag")
+
+    # 10. DayInfo banners:
+    #     - 0x0202B754: keep is_after_school=0 so After School draws 2 sprites ("After" + "School") and skips slot 3.
+    #     - 0x0215ACF4: move Slot 2 ("Day") X from 94 -> 107 (exact center of JP 日目 = (94+121)/2).
+    #     - 0x0215ACE0: swap AM/PM cell order [20,21,0, 20,24,0] -> [21,20,0, 24,20,0] so A/P draw in Slot 4
+    #       and shared M draws in Slot 5, centering AM/PM on the JP 午前/午後 midpoint (185.5).
+    patch_hook(0x0202B754, "0100a003", struct.pack("<I", 0xE3A00000), "dayinfo_after_school_2cell")
+    patch_hook(0x0215ACF4, "5e000000", struct.pack("<I", 107), "dayinfo_day_x")
+    patch_hook(0x0215ACE0, "141500141800", bytes.fromhex("151400181400"), "dayinfo_ampm_order")
+
+    # 11. VWF centering for {xoff:XX} lines in Novel & Dialogue modes (0x020542F0 -> hook_xoff_center)
+    patch_hook(0x020542F0, "0b0040e2",
+               _arm_b(0x020542F0, syms["hook_xoff_center"], link=False),
+               "xoff_vwf_center")
 
     # Append Block #3 payload, then the updated 3-entry autoload table
     new_table_off = ORIG_AL_TABLE_OFF + len(block3)

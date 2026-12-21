@@ -13,13 +13,37 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 
+import check_boxes  # noqa: E402
 import check_rom  # noqa: E402
 import insert  # noqa: E402
+import json  # noqa: E402
 import ndsrom  # noqa: E402
 import ndspy.rom  # noqa: E402
 
 ORIG = ROOT / "rom" / "Doki Majo Plus (Japan).nds"
 OUT = ROOT / "build" / "dokimajo_en.nds"
+
+
+def write_build_metadata(out_dir: Path) -> None:
+    """Emit build/strings.tsv (id<TAB>hex_id for textcover.py) and build/text.tsv (for qa_gate.py --export)."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    strings_lines = ["# id\thex_id\n"]
+    text_lines = ["id\tgroup\tjp\ten\n"]
+    idx = 0
+    for jpath in sorted((ROOT / "script").rglob("*.json")):
+        doc = json.loads(jpath.read_text(encoding="utf-8"))
+        for e in doc["entries"]:
+            grp = check_boxes.classify_group(e)
+            if grp is None:
+                continue
+            idx += 1
+            eid = e["id"]
+            strings_lines.append(f"{eid}\t{idx:06X}\n")
+            jp = e.get("jp", "").replace("\t", " ").replace("\r", "").replace("\n", "\\n")
+            en = e.get("en", "").replace("\t", " ").replace("\r", "").replace("\n", "\\n")
+            text_lines.append(f"{eid}\t{grp}\t{jp}\t{en}\n")
+    (out_dir / "strings.tsv").write_text("".join(strings_lines), encoding="utf-8", newline="\n")
+    (out_dir / "text.tsv").write_text("".join(text_lines), encoding="utf-8", newline="\n")
 
 
 def parse_qa(items: list[str]) -> dict[str, str]:
@@ -57,6 +81,8 @@ def main(argv=None):
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_bytes(data)
+    if not args.identity and not args.marker and not args.qa:
+        write_build_metadata(out_path.parent)
     rel = out_path.relative_to(ROOT) if out_path.is_relative_to(ROOT) else out_path
     print(f"wrote {rel} ({len(data)} bytes)")
 
