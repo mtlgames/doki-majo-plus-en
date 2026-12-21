@@ -105,7 +105,7 @@ def test_whole_entry_glossary_keys(tmp_path, monkeypatch):
 
 
 def test_embedded_terms_do_not_hide_standalone_occurrences():
-    for short, compound in (("キモ", "キモ悪"), ("メイドさん", "あやメイドさん")):
+    for short, compound in (("キモ", "キモ悪"), ("キモ", "キモい"), ("メイドさん", "あやメイドさん")):
         assert not batches.has_term(compound, short)
         assert batches.has_term(compound + "、" + short, short)
         assert batches.has_term(compound, compound)

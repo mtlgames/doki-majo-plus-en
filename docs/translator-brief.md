@@ -127,7 +127,8 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
     Give Eve's jokes a reading that fits the actual game being played. A white
     Reversi piece is "a white one", and a shogi player can "make a move".
   - Renge calls him A-tan even when the vowel is stretched. Use "ni!" or "niii..."
-    for her distinctive endings. Avoid tacking "it is" onto a complete sentence.
+  for her distinctive に endings. Plain のですー and のですよー draw out a word
+  in English without adding "ni". Avoid tacking "it is" onto a complete sentence.
     In the finishing move gag, keep the "-ri" that Akuji immediately objects to.
 
 ## Consistency

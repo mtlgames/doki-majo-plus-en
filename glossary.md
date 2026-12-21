@@ -196,8 +196,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 女王様 | My Queen | | address form | |
 | きあらたん | Kiara-tan | | cutesy address form | |
 | ルルたん | Lulu-tan | | cutesy address form | |
-| 巫女さん | Miko-san | | address form | |
-| メイドさん | Maid-san | | address form | |
+| 巫女さん | Miko-san / miko | | Miko-san in direct address, a miko when describing her occupation or outfit | |
+| メイドさん | Maid-san / maid | | Maid-san in direct address, a maid when describing her occupation or outfit | |
 | 本屋さん | Bookseller-san | | address form for the Librarian | |
 | あやめいど | Ayame Maid | | role pun word (Sweet dictionary); distinct from あやメイド Maid Ayame | |
 | ミルキー天使 | Milky Angel | | role name | |
@@ -609,3 +609,5 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - b027-b035: ちよ is Chiyo. Use Paper Talisman for the お札 item, and "talisman" in dialogue. Keep the item name distinct from other charms.
 - b033: ゆかがあってゆかったね！ becomes "A floor! I'm floored!" to preserve the pun.
 - b299-b318: 床萌えー。 and 地面萌えー。 use "This floor's so moe!" and "This ground's so moe!" Keep the matching sentence pattern. 絵馬 is a prayer plaque.
+- Sweet 03 and 04 use Tiam (てぃあむ), Choco (ちょこ), Kumataro (くま太郎), Shirokumanosuke (白熊ノ介), Rabi (ラビ) and Mukkun (ムックン). Only use Choco for the name. The cards are hanafuda, with Moon over Pampas Grass for 芒に月.
+- In Sweet 05, distinguish Merry's Maiden's Notebook (乙女ノート) from her Maiden's Diary (乙女日記).

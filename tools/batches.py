@@ -300,9 +300,9 @@ def has_term(jp, term):
         return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
-        # Two mixed-script compounds contain a different glossary term
-        # across a kana boundary. Check any other occurrences as usual.
-        if term == "キモ" and jp.startswith("悪", b):
+        # Mixed-script words can contain an unrelated glossary term.
+        # In particular, キモい is an adjective, not the collectible.
+        if term == "キモ" and jp.startswith(("悪", "い"), b):
             continue
         if term == "メイドさん" and a >= 2 and jp[a-2:a] == "あや":
             continue

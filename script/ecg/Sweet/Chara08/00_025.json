@@ -7,11 +7,11 @@
    "offset": 175,
    "length": 12,
    "jp": "ひょうじょうがよめない…",
-   "en": "",
+   "en": "Can't read her face...",
    "max": 38,
    "box": "sweet_ecg",
    "speaker": "アクジ",
-   "status": "untranslated",
+   "status": "done",
    "notes": "cmd=24 ECG",
    "kind": "sweet_ecg"
   }

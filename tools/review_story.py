@@ -71,6 +71,8 @@ def main():
         sys.exit(f"Review failed. See {log}")
     if read(files[args.chapter]) != chapter:
         sys.exit("Chapter changed during review. Regenerate and review before filing a verdict.")
+    # Save exactly what this reviewer saw, even if a later init rewrites the chapter.
+    report.with_suffix(".txt").write_text(chapter, encoding="utf8", newline="\n")
     print(report, lines[-1])
 
 
