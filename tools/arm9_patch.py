@@ -71,13 +71,19 @@ def assemble_hooks() -> tuple[bytes, dict[str, int]]:
         return blob, syms
 
 
-def _patch_at(arm9: bytearray, orig: bytes, addr: int, expected_hex: str, new_bytes: bytes, label: str):
+def _patch_at(arm9: bytearray, orig: bytes, addr: int, expected_hex: str, new_bytes: bytes, label: str, writes: list):
     off = addr - BASE
     exp = bytes.fromhex(expected_hex)
     assert len(exp) == len(new_bytes), f"{label}: length mismatch {len(exp)} != {len(new_bytes)}"
     actual = orig[off:off + len(exp)]
     assert actual == exp, f"{label} @ {addr:#010x}: expected {expected_hex}, got {actual.hex()}"
     arm9[off:off + len(new_bytes)] = new_bytes
+    writes.append((off, actual, new_bytes, label))
+
+
+def format_writes(writes: list[tuple[int, bytes, bytes, str]]) -> str:
+    """Format ARM9 write log lines for `tools/romdiff.py --writes`."""
+    return "".join(f"{off:X} {orig.hex()} {new.hex()} {label}\n" for off, orig, new, label in writes)
 
 
 def patch_arm9(
@@ -115,6 +121,7 @@ def patch_arm9(
         block3.append(0)
 
     arm9 = bytearray(orig_arm9[:ORIG_AL_TABLE_OFF])  # strip old 2-entry table; re-append 3-entry table at end
+    writes = []
     repointed = {}
     for orig_addr, refs, payload in relocated_strings:
         assert b"\x00" not in payload, f"embedded NUL in relocated string for {orig_addr:#010x}"
@@ -123,12 +130,15 @@ def patch_arm9(
         block3.append(0)
         while len(block3) % 4:
             block3.append(0)
+        new_ptr_bytes = struct.pack("<I", new_addr)
         for ref_addr in refs:
             ref_off = ref_addr - BASE
-            cur_val = struct.unpack_from("<I", orig_arm9, ref_off)[0]
+            cur_bytes = orig_arm9[ref_off:ref_off + 4]
+            cur_val = struct.unpack_from("<I", cur_bytes, 0)[0]
             assert cur_val == orig_addr, \
                 f"ref {ref_addr:#010x} expected {orig_addr:#010x}, got {cur_val:#010x}"
-            struct.pack_into("<I", arm9, ref_off, new_addr)
+            arm9[ref_off:ref_off + 4] = new_ptr_bytes
+            writes.append((ref_off, cur_bytes, new_ptr_bytes, f"reloc_{orig_addr:08x}"))
         repointed[orig_addr] = new_addr
 
     # 32-byte align Block #3 for ARM9 cache line flushes
@@ -138,28 +148,33 @@ def patch_arm9(
     # Apply code hooks (asserting exact original bytes before patching)
     # First save-slot row, relative to r6. Allow Final Chapter, Day 99,
     # After School and a clear star on the same line.
+    hook_spans = []
+    def patch_hook(addr, old_hex, new_bytes, label):
+        _patch_at(arm9, orig_arm9, addr, old_hex, new_bytes, label, writes)
+        hook_spans.append((label, addr, addr + len(new_bytes)))
+
     for addr, old, new, label in (
         (0x020250B0, "0b0086e2", "070086e2", "chapter"),
         (0x020250D4, "3b0086e2", "4b0086e2", "day"),
         (0x020250F8, "771086e2", "6f1086e2", "time"),
         (0x0202512C, "9c0086e2", "ae0086e2", "star"),
     ):
-        _patch_at(arm9, orig_arm9, addr, old, bytes.fromhex(new), "save_slot_" + label)
+        patch_hook(addr, old, bytes.fromhex(new), "save_slot_" + label)
 
     # 1. Dialogue typewriter 1-byte ASCII + pixel-width accumulator (0x02053FA0)
     #    Plus inline-icon +12px (0x02053EB8/0x02053EC4) and x1 scale in incremental draw (0x0205422C)
     #    and Novel wait-arrow X (0x02054558) since [sl+0x8CA/8CE/8D2] now hold exact pixel X!
-    _patch_at(arm9, orig_arm9, 0x02053FA0, "c728dae5",
-              _arm_b(0x02053FA0, syms["hook_typewriter_char"], link=False),
-              "typewriter")
-    _patch_at(arm9, orig_arm9, 0x02053EB8, "010081e2",
-              struct.pack("<I", 0xE281000C), "icon_px_d2")  # add r0, r1, #12
-    _patch_at(arm9, orig_arm9, 0x02053EC4, "010080e2",
-              struct.pack("<I", 0xE280000C), "icon_px_ce")  # add r0, r0, #12
-    _patch_at(arm9, orig_arm9, 0x0205422C, "0c00a0e3",
-              struct.pack("<I", 0xE3A00001), "novel_incr_x_scale")  # mov r0, #1
-    _patch_at(arm9, orig_arm9, 0x02054558, "0c00a0e3",
-              struct.pack("<I", 0xE3A00001), "novel_cursor_x_scale")  # mov r0, #1
+    patch_hook(0x02053FA0, "c728dae5",
+               _arm_b(0x02053FA0, syms["hook_typewriter_char"], link=False),
+               "typewriter")
+    patch_hook(0x02053EB8, "010081e2",
+               struct.pack("<I", 0xE281000C), "icon_px_d2")  # add r0, r1, #12
+    patch_hook(0x02053EC4, "010080e2",
+               struct.pack("<I", 0xE280000C), "icon_px_ce")  # add r0, r0, #12
+    patch_hook(0x0205422C, "0c00a0e3",
+               struct.pack("<I", 0xE3A00001), "novel_incr_x_scale")  # mov r0, #1
+    patch_hook(0x02054558, "0c00a0e3",
+               struct.pack("<I", 0xE3A00001), "novel_cursor_x_scale")  # mov r0, #1
 
     # 3. Centered popup box half-width (0x02027E30..0x02027E38, 0x02027E44)
     #    add r0, r4, #0x2c; bl hook_half_pixel_width; mov r1, r0
@@ -168,8 +183,8 @@ def patch_arm9(
         + _arm_b(0x02027E34, syms["hook_half_pixel_width"], link=True)
         + struct.pack("<I", 0xE1A01000)  # mov r1, r0
     )
-    _patch_at(arm9, orig_arm9, 0x02027E30, "6c1094e50c00a0e3910002e0", popup_patch, "popup_center_1")
-    _patch_at(arm9, orig_arm9, 0x02027E44, "2211a0e1", NOP, "popup_center_2")
+    patch_hook(0x02027E30, "6c1094e50c00a0e3910002e0", popup_patch, "popup_center_1")
+    patch_hook(0x02027E44, "2211a0e1", NOP, "popup_center_2")
 
     # 4. Free Sweet reset prompt half-width + animated dot step (0x02153828..0x02153834, 0x0215393C)
     sweet_patch = (
@@ -178,44 +193,49 @@ def patch_arm9(
         + struct.pack("<I", 0xE1A05000)  # mov r5, r0
         + NOP
     )
-    _patch_at(arm9, orig_arm9, 0x02153828, "a50f85e0c010a0e10600a0e3910005e0",
-              sweet_patch, "sweet_reset_center")
-    _patch_at(arm9, orig_arm9, 0x0215393C, "0ca08ae2",
-              struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "sweet_reset_dots_step")
+    patch_hook(0x02153828, "a50f85e0c010a0e10600a0e3910005e0",
+               sweet_patch, "sweet_reset_center")
+    patch_hook(0x0215393C, "0ca08ae2",
+               struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "sweet_reset_dots_step")
 
     # 5. Load / Save / Backup-Init animated dots X & step
-    _patch_at(arm9, orig_arm9, 0x0202338C, "92a0a0e3",
-              _arm_b(0x0202338C, syms["hook_sl_from_r0_r2"], link=True), "load_dots_x")
-    _patch_at(arm9, orig_arm9, 0x020233D8, "0ca08ae2",
-              struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "load_dots_step")
-    _patch_at(arm9, orig_arm9, 0x0202362C, "92a0a0e3",
-              _arm_b(0x0202362C, syms["hook_sl_from_r0_r2"], link=True), "save_dots_x")
-    _patch_at(arm9, orig_arm9, 0x02023678, "0ca08ae2",
-              struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "save_dots_step")
-    _patch_at(arm9, orig_arm9, 0x020284BC, "ce90a0e3",
-              _arm_b(0x020284BC, syms["hook_init_dots_sb"], link=True), "init_dots_x")
-    _patch_at(arm9, orig_arm9, 0x02028500, "0c9089e2",
-              struct.pack("<I", 0xE2899000 | (dot_step & 0xFF)), "init_dots_step")
+    patch_hook(0x0202338C, "92a0a0e3",
+               _arm_b(0x0202338C, syms["hook_sl_from_r0_r2"], link=True), "load_dots_x")
+    patch_hook(0x020233D8, "0ca08ae2",
+               struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "load_dots_step")
+    patch_hook(0x0202362C, "92a0a0e3",
+               _arm_b(0x0202362C, syms["hook_sl_from_r0_r2"], link=True), "save_dots_x")
+    patch_hook(0x02023678, "0ca08ae2",
+               struct.pack("<I", 0xE28AA000 | (dot_step & 0xFF)), "save_dots_step")
+    patch_hook(0x020284BC, "ce90a0e3",
+               _arm_b(0x020284BC, syms["hook_init_dots_sb"], link=True), "init_dots_x")
+    patch_hook(0x02028500, "0c9089e2",
+               struct.pack("<I", 0xE2899000 | (dot_step & 0xFF)), "init_dots_step")
 
     # 6. FreeBattleMember list left margin (x=125 -> 118, shadow x=126 -> 119) for +7px width (90px total)
-    _patch_at(arm9, orig_arm9, 0x02085414, "7e00a0e3",
-              struct.pack("<I", 0xE3A00077), "fb_list_shadow_x")
-    _patch_at(arm9, orig_arm9, 0x02085430, "7d00a0e3",
-              struct.pack("<I", 0xE3A00076), "fb_list_text_x")
+    patch_hook(0x02085414, "7e00a0e3",
+               struct.pack("<I", 0xE3A00077), "fb_list_shadow_x")
+    patch_hook(0x02085430, "7d00a0e3",
+               struct.pack("<I", 0xE3A00076), "fb_list_text_x")
 
     # Append Block #3 payload, then the updated 3-entry autoload table
     new_table_off = ORIG_AL_TABLE_OFF + len(block3)
     orig_entries = orig_arm9[ORIG_AL_TABLE_OFF:ORIG_AL_TABLE_OFF + 24]
     entry3 = struct.pack("<3I", BLOCK3_RAM, len(block3), 0)
-    arm9.extend(block3)
-    arm9.extend(orig_entries)
-    arm9.extend(entry3)
+    tail = bytes(block3) + orig_entries + entry3
+    arm9.extend(tail)
+    orig_tail = orig_arm9[ORIG_AL_TABLE_OFF:].ljust(len(tail), b"\xff")
+    writes.append((ORIG_AL_TABLE_OFF, orig_tail, tail, "autoload_block3_and_table"))
 
     # Update moduleParams autoload_list_start/end (keep bss_end = BLOCK3_RAM!)
-    struct.pack_into("<2I", arm9, MODULE_PARAMS_OFF, BASE + new_table_off, BASE + new_table_off + 36)
+    new_mp = struct.pack("<2I", BASE + new_table_off, BASE + new_table_off + 36)
+    writes.append((MODULE_PARAMS_OFF, orig_arm9[MODULE_PARAMS_OFF:MODULE_PARAMS_OFF + 8], new_mp, "module_params_autoload"))
+    arm9[MODULE_PARAMS_OFF:MODULE_PARAMS_OFF + 8] = new_mp
     # Bump OS_GetInitArenaLo(OS_ARENA_MAIN) literal past Block #3
     new_arena_lo = BLOCK3_RAM + len(block3)
-    struct.pack_into("<I", arm9, ARENA_LO_LIT_OFF, new_arena_lo)
+    new_arena_bytes = struct.pack("<I", new_arena_lo)
+    writes.append((ARENA_LO_LIT_OFF, orig_arm9[ARENA_LO_LIT_OFF:ARENA_LO_LIT_OFF + 4], new_arena_bytes, "arena_lo_lit"))
+    arm9[ARENA_LO_LIT_OFF:ARENA_LO_LIT_OFF + 4] = new_arena_bytes
 
     meta = {
         "hooks_len": len(hooks_blob),
@@ -224,5 +244,7 @@ def patch_arm9(
         "new_arena_lo": new_arena_lo,
         "repointed": repointed,
         "syms": syms,
+        "writes": writes,
+        "hook_spans": hook_spans,
     }
     return bytes(arm9), meta

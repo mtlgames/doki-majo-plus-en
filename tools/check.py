@@ -17,7 +17,9 @@ def main():
     if tests.is_dir() and any(tests.glob("test_*.py")):
         rc |= run(["-m", "pytest", "-q", str(tests)])
     if (ROOT / "work" / "tl").is_dir():
-        rc |= run([str(ROOT / "tools" / "batches.py"), "check"])
+        rc |= run([str(ROOT / "tools" / "batches.py"), "lint"])
+    rc |= run([str(ROOT / "tools" / "check_boxes.py")])
+    rc |= run([str(ROOT / "tools" / "romdiff.py"), "--selftest"])
     sys.exit(1 if rc else 0)
 
 
