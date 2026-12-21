@@ -133,6 +133,8 @@ def patch_arm9(
     repointed = {}
     for orig_addr, refs, payload in relocated_strings:
         assert b"\x00" not in payload, f"embedded NUL in relocated string for {orig_addr:#010x}"
+        if 0x02162B7C <= orig_addr <= 0x02162BA0:
+            assert len(payload) == 1, f"var digit {orig_addr:#010x} must be 1-byte ASCII, got {payload!r}"
         new_addr = BLOCK3_RAM + len(block3)
         block3.extend(payload)
         block3.append(0)
@@ -190,6 +192,10 @@ def patch_arm9(
                struct.pack("<I", 0xE3A00001), "novel_incr_x_scale")  # mov r0, #1
     patch_hook(0x02054558, "0c00a0e3",
                struct.pack("<I", 0xE3A00001), "novel_cursor_x_scale")  # mov r0, #1
+    # 2. {var:XXXX} decimal expansion at 0x02054594: relocated digits 0x02162B7C..0x02162BA0 are
+    #    1-byte ASCII, so copy & advance by the exact digit/byte count (r0) instead of r0 << 1.
+    patch_hook(0x02054654, "8060a0e1",
+               struct.pack("<I", 0xE1A06000), "var_expand_byte_len")  # mov r6, r0
 
     # 3. Centered popup box half-width (0x02027E30..0x02027E38, 0x02027E44)
     #    add r0, r4, #0x2c; bl hook_half_pixel_width; mov r1, r0

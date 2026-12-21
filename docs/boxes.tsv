@@ -3,11 +3,11 @@
 # All boxes use proportional VWF (fonts/en_vwf_widths.tsv); wrap=px defers width lint to tools/check_boxes.py.
 # line_max = measured max pixels per line from zoomed cold-boot shots (work/qa/shots/boxes/).
 # Note: SetGalleryData.dat (130 entries) is verified non-displayed developer CG comments in CProcGallery (0x020BB090, 0x28B buffer) and excluded from visual box groups.
-script_msg	px	216	work/qa/shots/boxes/script_msg.png	max_lines=3 max_bytes=255 line_bytes=55; dialogue box x=19..235 (ruler measured)
+script_msg	px	216	work/qa/shots/boxes/script_msg.png	max_lines=3 max_bytes=255 line_bytes=55; dialogue box x=19..235 (56B line buffer incl. 2B {br} + NUL: 53B before {br}, 55B last)
 script_name	px	90	work/qa/shots/boxes/script_name.png	max_lines=1 max_bytes=31; custom nameplate centered x=23..113 + Backlog 0x20B buffer
 speaker_name	px	90	work/qa/shots/boxes/speaker_name.png	max_lines=1 max_bytes=31; CharaName.dat nameplate x=23..113 + Backlog 0x20B buffer
 script_choice	px	180	work/qa/shots/boxes/script_choice.png	max_lines=1 max_bytes=255; choice pill x=38..218 (concat buffer 0x230B across choices)
-script_novel	px	216	work/qa/shots/boxes/script_novel.png	max_lines=10 max_bytes=559; full-screen novel x=20..236 (CMsgWindow 0x230B buffer)
+script_novel	px	216	work/qa/shots/boxes/script_novel.png	max_lines=10 max_bytes=559 line_bytes=55; full-screen novel x=20..236 (CMsgWindow 0x230B buffer, 10x56B line buffers: 53B before {br}, 55B last)
 menu_caption	px	1024	work/qa/shots/boxes/menu_caption.png	max_lines=1 max_bytes=512; AdvMove bottom scrolling marquee ticker y=178
 item_caption	px	186	work/qa/shots/boxes/item_caption.png	max_lines=4 max_bytes=512; Item menu bottom strip x=14..200 before BACK; uses {nl} + 1B01/02 colors
 book_bg_name	px	120	work/qa/shots/boxes/book_bg_name.png	max_lines=1 max_bytes=255; Book SCENE pill x=18..144
@@ -32,7 +32,7 @@ arm9_gallery_bubble	px	200	work/qa/shots/boxes/arm9_gallery_bubble.png	max_lines
 arm9_fb_bubble	px	186	work/qa/shots/boxes/arm9_fb_bubble.png	max_lines=1 max_bytes=127; FreeBattle/FreeSweet bottom speech bubble x=18..204
 arm9_confirm_bubble	px	123	work/qa/shots/boxes/arm9_confirm_bubble.png	max_lines=1 max_bytes=63; FreeBattle/FreeSweet white confirm speech bubble x=117..240
 arm9_book_mode	px	114	work/qa/shots/boxes/arm9_book_mode.png	max_lines=1 max_bytes=63; Book MODE CHANGE pill x=26..140
-arm9_sweet_heroine	px	90	work/qa/shots/boxes/arm9_sweet_heroine.png	max_lines=1 max_bytes=24; FreeSweet reset heroine name prepended to prompt in 0x40B buf
+arm9_sweet_heroine	px	90	work/qa/shots/boxes/arm9_sweet_heroine.png	max_lines=1 max_bytes=15; FreeSweet reset heroine name in 16B buf [r4+0x32..0x41] (15B + NUL), joined with a:0217AB18 in 0x40B buf
 arm9_choice_hdr	px	90	work/qa/shots/boxes/arm9_choice_hdr.png	max_lines=1 max_bytes=31; Choice header ('Choices') in nameplate/backlog
 sweet_ecg	px	608	work/qa/shots/boxes/sweet_ecg.png	max_lines=1 max_bytes=38; Scrolling 16x16 objects, no line breaks, up to 38 cells in retail
 arm9_symbol	px	12	work/qa/shots/boxes/arm9_symbol.png	max_lines=1 max_bytes=4; Single digits 0-9, animated dot '.', clear star '*'

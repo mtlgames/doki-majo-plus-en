@@ -802,3 +802,175 @@ def test_verification_catches_tampering(built_env):
     mut_rom2[a9_off + a9_sz] ^= 1
     with pytest.raises(AssertionError, match="ARM9 post-data changed"):
         verify_system_regions(orig_bytes, bytes(mut_rom2), orig_rom, built_rom)
+
+
+# ---------------------------------------------------------------- Unicorn ARM9 runtime verification
+
+def _make_arm9_uc(built_arm9: bytes):
+    """Map rebuilt ARM9 + crt0 autoload blocks (ITCM, DTCM, Block #3) into a Unicorn ARM emulator."""
+    import faulthandler
+    from unicorn import UC_ARCH_ARM, UC_MODE_ARM, Uc
+    from unicorn.arm_const import UC_ARM_REG_SP
+
+    uc = Uc(UC_ARCH_ARM, UC_MODE_ARM)
+    fh_on = faulthandler.is_enabled()
+    if fh_on:
+        faulthandler.disable()
+    try:
+        uc.mem_map(0x01FF8000, 0x8000)      # ITCM (32 KiB)
+        uc.mem_map(0x02000000, 0x400000)    # Main RAM (4 MiB)
+        uc.mem_map(0x027E0000, 0x4000)      # DTCM (16 KiB)
+    finally:
+        if fh_on:
+            faulthandler.enable()
+
+    al_start, al_end, al_data, _, _ = struct.unpack_from("<5I", built_arm9, arm9_patch.MODULE_PARAMS_OFF)
+    static_end = al_data - arm9_patch.BASE
+    uc.mem_write(arm9_patch.BASE, built_arm9[:static_end])
+
+    # Replay crt0 do_autoload for all 3 autoload blocks (ITCM, DTCM, resident Block #3 at 0x0220E2A0).
+    src_off = al_data - arm9_patch.BASE
+    for tbl_addr in range(al_start, al_end, 12):
+        dst, size, bss_sz = struct.unpack_from("<3I", built_arm9, tbl_addr - arm9_patch.BASE)
+        uc.mem_write(dst, built_arm9[src_off:src_off + size])
+        if bss_sz:
+            uc.mem_write(dst + size, b"\x00" * bss_sz)
+        src_off += size
+
+    uc.reg_write(UC_ARM_REG_SP, 0x023E8000)
+    return uc
+
+
+def _run_typewriter(uc, encoded: bytes, msg_win: int = 0x023C0000) -> list[bytes]:
+    """Run rebuilt ARM9 CMsgWindow typewriter (0x02053CFC + hook_typewriter_char) to completion."""
+    from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_R0, UC_ARM_REG_SP
+
+    sentinel = 0x023F0000
+    uc.mem_write(msg_win, b"\x00" * 0x900)
+    uc.mem_write(msg_win + 4, encoded + b"\x00")
+    uc.mem_write(msg_win + 0x65C, struct.pack("<I", len(encoded)))  # total_len
+    uc.mem_write(msg_win + 0x668, struct.pack("<I", 0))             # src_pos
+    uc.mem_write(msg_win + 0x8C7, bytes([1, 0]))                    # line_count=1, line_buf_pos=0
+
+    for _ in range(len(encoded) + 16):
+        src_pos = struct.unpack("<I", uc.mem_read(msg_win + 0x668, 4))[0]
+        if src_pos >= len(encoded):
+            break
+        uc.reg_write(UC_ARM_REG_SP, 0x023E8000)
+        uc.reg_write(UC_ARM_REG_R0, msg_win)
+        uc.reg_write(UC_ARM_REG_LR, sentinel)
+        uc.emu_start(0x02053CFC, sentinel, count=20000)
+
+    assert struct.unpack("<I", uc.mem_read(msg_win + 0x668, 4))[0] == len(encoded)
+    line_cnt = uc.mem_read(msg_win + 0x8C7, 1)[0]
+    bufs = []
+    for i in range(line_cnt):
+        buf = bytes(uc.mem_read(msg_win + 0x697 + i * 0x38, 0x38))
+        bufs.append(buf)
+    return bufs
+
+
+def test_arm9_var_expand_chapter2_tune_runtime(built_env):
+    """Execute rebuilt ARM9 0x02054594 + 0x02012644 + 0x02053CFC on the shipped Chapter 2 tune line."""
+    from unicorn import UC_HOOK_CODE
+    from unicorn.arm_const import (
+        UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_R1,
+        UC_ARM_REG_R2, UC_ARM_REG_R3, UC_ARM_REG_SP,
+    )
+
+    built_arm9 = bytes(built_env.built_rom.arm9)
+    fmap = extract.walk_files(built_env.built_rom)
+    sc_path = "_Data/Script/ScriptCharaData/Chapter02/00/08_3_035.dat"
+    sc_data = bytes(built_env.built_rom.files[fmap[sc_path]])
+    spans = scriptfmt.parse_file(sc_path, sc_data)
+    tune_sp = next(sp for sp in spans if sp["kind"] == "msg" and sp["cmd"] == 16)
+    tune_bytes = sc_data[tune_sp["offset"]:tune_sp["offset"] + tune_sp["length"]]
+
+    en_tbl = Table.load(ROOT / "tbl" / "en.tbl")
+    assert tune_bytes == en_tbl.encode(
+        "{var:0115}, {var:0116}, {var:0117}, {var:0118},{br}{var:0119}, {var:011A}, {var:011B}, {var:011C}."
+    )
+
+    uc = _make_arm9_uc(built_arm9)
+    var_vals: dict[int, int] = {}
+
+    def on_get_var(emu, addr, size, user_data):
+        vid = emu.reg_read(UC_ARM_REG_R0) & 0xFFFF
+        emu.reg_write(UC_ARM_REG_R0, var_vals[vid])
+        emu.reg_write(UC_ARM_REG_PC, emu.reg_read(UC_ARM_REG_LR))
+
+    uc.hook_add(UC_HOOK_CODE, on_get_var, begin=0x0206C528, end=0x0206C528)
+    sentinel = 0x023F0000
+    src_addr, dst_addr = 0x023B0000, 0x023B0400
+
+    cases = [
+        [1, 2, 3, 4, 5, 6, 7, 8],
+        [11, 12, 13, 14, 15, 16, 17, 18],
+        [0, 9, 10, 99, 100, 1234, 99999, 7],
+    ]
+    for vals in cases:
+        var_vals.clear()
+        for idx, v in enumerate(vals):
+            var_vals[0x15 + idx] = v
+        uc.mem_write(src_addr, tune_bytes + b"\x00")
+        uc.mem_write(dst_addr, b"\xAA" * 0x230)
+        uc.reg_write(UC_ARM_REG_SP, 0x023E8000)
+        uc.reg_write(UC_ARM_REG_R0, 0x023C0000)
+        uc.reg_write(UC_ARM_REG_R1, src_addr)
+        uc.reg_write(UC_ARM_REG_R2, dst_addr)
+        uc.reg_write(UC_ARM_REG_R3, len(tune_bytes))
+        uc.reg_write(UC_ARM_REG_LR, sentinel)
+        uc.emu_start(0x02054594, sentinel, count=50000)
+
+        want = (
+            f"{vals[0]}, {vals[1]}, {vals[2]}, {vals[3]},".encode("ascii")
+            + b"\x1b\x01"
+            + f"{vals[4]}, {vals[5]}, {vals[6]}, {vals[7]}.".encode("ascii")
+        )
+        got = bytes(uc.mem_read(dst_addr, len(want) + 1))
+        assert got == want + b"\x00", f"expanded mismatch for {vals}: got={got!r}, want={want + b'\\x00'!r}"
+
+        # Game's strlen at 0x02012644 must return the full message length (no embedded NUL truncation).
+        uc.reg_write(UC_ARM_REG_SP, 0x023E8000)
+        uc.reg_write(UC_ARM_REG_R0, dst_addr)
+        uc.reg_write(UC_ARM_REG_LR, sentinel)
+        uc.emu_start(0x02012644, sentinel, count=5000)
+        assert uc.reg_read(UC_ARM_REG_R0) == len(want)
+
+        # Feed expanded bytes through the rebuilt typewriter and assert all 8 numbers + punctuation + {br} arrive.
+        bufs = _run_typewriter(uc, want)
+        assert len(bufs) == 2
+        line0 = bufs[0].split(b"\x00", 1)[0]
+        line1 = bufs[1].split(b"\x00", 1)[0]
+        assert line0 == f"{vals[0]}, {vals[1]}, {vals[2]}, {vals[3]},".encode("ascii") + b"\x1b\x01"
+        assert line1 == f"{vals[4]}, {vals[5]}, {vals[6]}, {vals[7]}.".encode("ascii")
+
+
+def test_arm9_typewriter_line_buffer_boundaries_runtime(built_env):
+    """Verify rebuilt typewriter 0x02053CFC preserves trailing NUL on Chapter 8 and max-boundary lines."""
+    built_arm9 = bytes(built_env.built_rom.arm9)
+    fmap = extract.walk_files(built_env.built_rom)
+    uc = _make_arm9_uc(built_arm9)
+
+    # 1. Shipped Chapter 8 line s:ScriptCharaData/Chapter08/99/00_0_004:05EC
+    ch8_path = "_Data/Script/ScriptCharaData/Chapter08/99/00_0_004.dat"
+    ch8_data = bytes(built_env.built_rom.files[fmap[ch8_path]])
+    ch8_sp = next(sp for sp in scriptfmt.parse_file(ch8_path, ch8_data) if sp["kind"] == "msg" and sp["cmd"] == 105)
+    ch8_bytes = ch8_data[ch8_sp["offset"]:ch8_sp["offset"] + ch8_sp["length"]]
+    bufs = _run_typewriter(uc, ch8_bytes)
+    assert len(bufs) == 2
+    assert bufs[0][0x37] == 0 and bufs[1][0x37] == 0
+    assert bufs[0].split(b"\x00", 1)[0] == b"I... said... you're... cut... and more...\x1b\x01"
+    assert bufs[1].split(b"\x00", 1)[0] == b"beautiful... than any fire... work...!"
+
+    # 2. Exact maximum stored boundary: 53B + 2B {br} = 55B in buffer 0, 55B in buffer 1 (both NUL-terminated at +0x37)
+    max_msg = (b"a" * 53) + b"\x1b\x01" + (b"b" * 55)
+    bufs = _run_typewriter(uc, max_msg)
+    assert len(bufs) == 2
+    assert bufs[0] == (b"a" * 53) + b"\x1b\x01\x00"
+    assert bufs[1] == (b"b" * 55) + b"\x00"
+
+    # 3. Novel max single-line boundary: 55 lowercase 'i' chars all stored cleanly with trailing NUL
+    bufs = _run_typewriter(uc, b"i" * 55)
+    assert len(bufs) == 1
+    assert bufs[0] == (b"i" * 55) + b"\x00"

@@ -169,3 +169,81 @@ def test_refresh_terms_keeps_drafts_untouched(tmp_path, monkeypatch):
     terms = (tmp_path / "build/terms_b027.txt").read_text(encoding="utf8")
     assert "天使の書\tAngel's Book\n" in terms
     assert draft.read_bytes() == b"id\tDraft\n"
+
+
+def test_typewriter_line_byte_boundaries_dialogue_and_novel():
+    """CMsgWindow line buffers are 56B (55B + NUL), and ARM9 copies 2B {br} into the preceding buffer."""
+    import check_boxes
+
+    en_tbl = batches._en_table()
+    rules = check_boxes.load_box_rules()
+    widths = check_boxes.load_widths()
+
+    for box in ("script_msg", "script_novel"):
+        entry = {"id": f"test:{box}", "jp": "テスト", "en": "", "box": box}
+        # 53B before {br} + 2B {br} = 55B stored (fits), followed by 55B last line (fits; 'i' is 3px -> 165px <= 216px)
+        ok_text = ("i" * 53) + "{br}" + ("i" * 55)
+        assert batches.width_problems(entry, ok_text) == []
+        assert check_boxes.check_entry_fit(entry, ok_text, rules, widths, en_tbl) == []
+
+        # 54B before {br} + 2B {br} = 56B stored -> wipes trailing NUL (must fail)
+        bad_before_br = ("i" * 54) + "{br}ok"
+        assert any("line limit" in p for p in batches.width_problems(entry, bad_before_br))
+        assert any("line limit" in p for p in check_boxes.check_entry_fit(entry, bad_before_br, rules, widths, en_tbl))
+
+        # 56B on last line -> overflows 55B buffer (must fail in both dialogue and novel)
+        bad_last = "i" * 56
+        assert any("line limit" in p for p in batches.width_problems(entry, bad_last))
+        assert any("line limit" in p for p in check_boxes.check_entry_fit(entry, bad_last, rules, widths, en_tbl))
+
+
+def test_joined_prompt_budgets():
+    """Runtime-joined ARM9 prompts (Free Sweet reset, Free Battle/Sweet confirm) enforce pixel & byte limits."""
+    reset_entry = {"id": "a:0217AB18", "jp": "との歩みをやり直しますか？", "en": "", "box": "arm9_rodata"}
+    assert batches.width_problems(reset_entry, " -- restart your path?") == []
+    # Previous 145px suffix pushes 5 heroines over 200px (Merry Watabiki -> 220px)
+    over = batches.width_problems(reset_entry, " -- restart your shared path?")
+    assert len(over) == 5 and all("sweet_reset" in p and "200px" in p for p in over)
+
+    # Free Sweet reset heroine name buffer is 16 bytes (15B + NUL at 0x021527F4..0x02152808)
+    heroine = {"id": "a:0217A924", "jp": "綿引メリー", "en": "", "box": "arm9_rodata"}
+    assert batches.width_problems(heroine, "Merry Watabiki") == []
+    assert batches.width_problems(heroine, "i" * 15) == []
+    assert any("15B" in p for p in batches.width_problems(heroine, "i" * 16))
+
+    # Free Battle confirm (%s into "Against %s+:" max 123px)
+    fb_member = {"id": "t:FreeBattleMember:0000", "jp": "相手", "en": "", "box": "free_battle_member"}
+    assert batches.width_problems(fb_member, "Merry Watabiki") == []
+    assert any("fb_confirm" in p for p in batches.width_problems(fb_member, "Merry Watabiki!"))
+
+    # Free Sweet confirm (%s into "Visit %s:" max 123px)
+    room = {"id": "t:SweetSelect:0164", "jp": "イブ先生の家", "en": "", "box": "sweet_room_name"}
+    assert batches.width_problems(room, "Eve-sensei's House") == []
+    assert any("sweet_confirm" in p for p in batches.width_problems(room, "Eve-sensei's House!!"))
+
+
+def test_control_token_restrictions_and_embedded_terminators():
+    """Reject {end}, {cr}, and box-invalid line controls while preserving item_caption colour switches."""
+    import check_boxes
+
+    en_tbl = batches._en_table()
+    rules = check_boxes.load_box_rules()
+    widths = check_boxes.load_widths()
+
+    dlg = {"id": "s:test:0000", "jp": "テスト", "en": "", "box": "script_msg"}
+    for bad in ("Hi{end} there.", "Hi{cr} there.", "Hi{br}No{br}Yes{nl}More."):
+        assert batches.problems(dlg, bad, []), f"batches.problems should reject {bad!r}"
+        assert check_boxes.check_entry_fit(dlg, bad, rules, widths, en_tbl), f"check_boxes should reject {bad!r}"
+
+    # item_caption keeps {br} (1B 01 colour switch), {c_def} (1B 02), and {nl} (newline), but rejects {end}/{cr}
+    item = {"id": "t:ItemCaption_00:0000", "jp": "アイテム", "en": "", "box": "item_caption"}
+    assert batches.problems(item, "{br}Title{c_def}{nl}Body line.", []) == []
+    assert check_boxes.check_entry_fit(item, "{br}Title{c_def}{nl}Body line.", rules, widths, en_tbl) == []
+    assert batches.problems(item, "Title{end}Body", [])
+    assert batches.problems(item, "Title{cr}Body", [])
+
+    # arm9_dialog_bar allows {nl} only, never {br} or {end}
+    bar = {"id": "a:0215F438", "jp": "エラー", "en": "", "box": "arm9_rodata"}
+    assert batches.problems(bar, "Line one.{nl}Line two.", []) == []
+    assert batches.problems(bar, "Line one.{br}Line two.", [])
+    assert batches.problems(bar, "Line one.{end}Line two.", [])

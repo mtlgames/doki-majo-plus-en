@@ -1512,7 +1512,7 @@
    "offset": 1551128,
    "length": 26,
    "jp": "との歩みをやり直しますか？",
-   "en": " -- restart your shared path?",
+   "en": " -- restart your path?",
    "max": 26,
    "box": "arm9_rodata",
    "speaker": "",

@@ -44,8 +44,8 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: Doki Majo Plus text format (script/*.json, {tokens}, VWF pixel boxes) ----
-TOKEN = re.compile(r"\{[^{}]*\}")  # {br} {nl} {c_*} {icon0/1/2} {spd:XX} {xoff:XX} {var:XXXX}: must survive translation (except FREE)
-FREE = {"{br}", "{nl}", "{end}", "{cr}", "{c_def}", "{c_p1}", "{c_p3}", "{c_p6}", "{spd:"}  # layout/colour/speed codes placed freely; one ending in ":" frees every argument
+TOKEN = re.compile(r"\{[^{}]*\}")  # {br} {nl} {c_*} {icon0/1/2} {spd:XX} {xoff:XX} {var:XXXX}: must survive translation (except box-free controls)
+FREE = {"{br}", "{nl}", "{c_def}", "{c_p1}", "{c_p3}", "{c_p6}", "{spd:"}  # legacy fallback only; free(token, entry) restricts by box (never {end}/{cr})
 VARIABLE = r"\{var:[0-9A-Fa-f]{4}\}"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "様": "-sama", "先生": "-sensei"}  # D1: honorifics kept, hyphenated
@@ -116,10 +116,25 @@ def write_doc(path, doc):
 # ARM9 .rodata entry -> group map. Reuse it so the batch gate and the width gate never drift.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
-    from check_boxes import classify_group as _cb_classify, load_box_rules as _cb_rules, load_widths as _cb_widths, line_pixel_width as _cb_px
+    from check_boxes import (
+        JOINED_TRIGGER_BOXES as _cb_joined_boxes,
+        JOINED_TRIGGER_IDS as _cb_joined_ids,
+        check_entry_fit as _cb_entry_fit,
+        check_joined_prompts as _cb_joined_prompts,
+        classify_group as _cb_classify,
+        control_token_problems as _cb_ctrl_problems,
+        is_free_token as _cb_is_free,
+        line_pixel_width as _cb_px,
+        load_box_rules as _cb_rules,
+        load_widths as _cb_widths,
+        split_lines_for_box as _cb_split_lines,
+    )
     from tbl import Table as _Tbl
 except Exception:  # pragma: no cover - check_boxes/tbl sit beside this file in tools/
     _cb_classify = _cb_rules = _cb_widths = _cb_px = _Tbl = None
+    _cb_is_free = _cb_ctrl_problems = _cb_split_lines = _cb_entry_fit = _cb_joined_prompts = None
+    _cb_joined_ids = set()
+    _cb_joined_boxes = set()
 _BOX_CACHE = {}
 
 
@@ -195,9 +210,29 @@ def lines(en, entry=None):
 
 def _raw_lines(en, entry):
     """Lines split exactly as tools/check_boxes.py splits them for its EN fit check."""
+    if _cb_split_lines:
+        return _cb_split_lines(en, entry.get("box"), _group(entry))[0]
     if entry.get("box") == "item_caption":
         return en.split("{nl}")
     return en.split("{br}" if "{br}" in en else "{nl}")
+
+
+def _joined_peers():
+    """Cached shipped entries needed for joined-prompt checks when validating a single entry."""
+    if "joined_peers" not in _BOX_CACHE:
+        by_id, by_box = {}, {}
+        repo_script = Path(__file__).resolve().parents[1] / "script"
+        for p in (repo_script / "arm9" / "rodata.json",
+                  repo_script / "tables" / "FreeBattleMember.json",
+                  repo_script / "tables" / "SweetSelect.json"):
+            if p.is_file():
+                doc = json.loads(p.read_text(encoding="utf-8"))
+                for e in doc.get("entries", []):
+                    if e.get("en"):
+                        by_id[e["id"]] = e["en"]
+                        by_box.setdefault(e["box"], []).append((e["id"], e["en"]))
+        _BOX_CACHE["joined_peers"] = (by_id, by_box)
+    return _BOX_CACHE["joined_peers"]
 
 
 def width(line, entry):
@@ -208,8 +243,9 @@ def width(line, entry):
 
 
 def width_problems(entry, en):
-    """Over the box's measured budget: pixel width per line, line count, encoded byte length and
-    per-line bytes (script_msg) - the same four checks as tools/check_boxes.py."""
+    """Over the box's measured budget: pixel width per line, line count, encoded byte length,
+    stored per-line bytes (script_msg & script_novel, incl. 2B {br}), and joined runtime prompts -
+    sharing tools/check_boxes.py so the two gates never drift."""
     if entry.get("box") == "sweet_ecg":
         import sweet_ecg
         try:
@@ -223,30 +259,31 @@ def width_problems(entry, en):
             return []
         shown = lines(en, entry)  # box-less fixture entries: the generic max is a character budget
         return [f"over the {entry['max']} limit"] if entry.get("max") and shown and max(width(l, entry) for l in shown) > entry["max"] else []
-    out = []
-    raw = _raw_lines(en, entry)
-    if len(raw) > rule["max_lines"]:
-        out.append(f"{len(raw)} lines over the {rule['max_lines']} line limit ({grp})")
     tbl = _en_table()
-    try:
-        total_b = len(tbl.encode(en)) if tbl else 0
-    except Exception:  # unencodable text is flagged by problems(); byte budgets cannot be measured
-        total_b = None
-    if total_b is not None and total_b > rule["max_bytes"]:
-        out.append(f"{total_b}B over the {rule['max_bytes']}B limit ({grp})")
-    widths = _font_widths()
-    for i, ln in enumerate(raw, 1):
-        w = _cb_px(ln, widths, grp) if _cb_px else len(ln)
-        if w > rule["px_max"]:
-            out.append(f"line {i} {w}px over the {rule['px_max']}px limit ({grp})")
-        if rule["line_bytes"] and tbl:
-            try:
-                lb = len(tbl.encode(ln))
-            except Exception:
-                lb = 0
-            if lb > rule["line_bytes"]:
-                out.append(f"line {i} {lb}B over the {rule['line_bytes']}B line limit ({grp})")
-    return out
+    if _cb_entry_fit and tbl:
+        out = [e for e in _cb_entry_fit(entry, en, _box_rules(), _font_widths(), tbl)
+               if not e.startswith(("embedded terminator", "unsupported control", "disallowed control"))]
+        eid = entry.get("id")
+        if _cb_joined_prompts and (eid in _cb_joined_ids or entry.get("box") in _cb_joined_boxes):
+            base_id, base_box = _joined_peers()
+            by_id = dict(base_id)
+            by_box = {k: list(v) for k, v in base_box.items()}
+            if eid:
+                by_id[eid] = en
+                box = entry.get("box")
+                if box in _cb_joined_boxes:
+                    items = [(k, v) for k, v in by_box.get(box, []) if k != eid]
+                    items.append((eid, en))
+                    by_box[box] = items
+            tag = eid or entry.get("box")
+            for err in _cb_joined_prompts(by_id, by_box, _box_rules(), _font_widths(), tbl):
+                if tag and (tag in err or (eid == "a:0217AB18" and "sweet_reset" in err)
+                            or (eid in ("a:02167E40", "a:02167E68", "a:02167E70") and "fb_" in err)
+                            or (eid == "a:0217A0D4" and "sweet_confirm" in err)
+                            or (eid in ("a:0215F958", "a:0215F960") and "save_slot" in err)):
+                    out.append(err)
+        return out
+    return []
 
 
 def story(synopsis):
@@ -360,8 +397,10 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = [t.lower() for t in TOKEN.findall(jp) if not free(t)]  # [color 0f] == [color 0F]
-    have = [t.lower() for t in TOKEN.findall(en) if not free(t)]
+    if _cb_ctrl_problems:
+        out.extend(_cb_ctrl_problems(en, entry.get("box"), _group(entry)))
+    want = [t.lower() for t in TOKEN.findall(jp) if not free(t, entry)]  # [color 0f] == [color 0F]
+    have = [t.lower() for t in TOKEN.findall(en) if not free(t, entry)]
     if want != have:
         out.append(f"control codes differ: JP {want} EN {have}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
@@ -370,7 +409,7 @@ def problems(entry, en, terms):
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
-    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0], entry) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
@@ -393,8 +432,12 @@ def problems(entry, en, terms):
     return out + width_problems(entry, en) + stub(en, jp)
 
 
-def free(token):
-    return token == NEWLINE or token in FREE or token in PADS or any(f.endswith(":") and token.startswith(f) for f in FREE)
+def free(token, entry=None):
+    if token in PADS:
+        return True
+    if _cb_is_free is not None:
+        return _cb_is_free(token, entry.get("box") if entry else None, _group(entry) if entry else None)
+    return token == NEWLINE or token in FREE or any(f.endswith(":") and token.startswith(f) for f in FREE)
 
 
 def stub(en, jp=""):
