@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 48,
    "jp": "こいつはあさっての方向を見て{br}なにを見てるんだ？",
-   "en": "",
+   "en": "What's this guy looking at?{br}He's facing the wrong way.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 68,
    "length": 34,
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}      I caught a Reverse Panda!!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=5 wflag=0 speaker_id=255",
    "kind": "msg"
   }

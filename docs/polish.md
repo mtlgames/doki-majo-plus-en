@@ -4,6 +4,80 @@ Deferred Minor findings (reviewer reports in work/review/) and flagged engine-wi
 The polish pass ticks each line `[x]` (fixed, or `waived: reason`) before release.
 Fixes go through `tools/batches.py fix` from the translator's output form.
 
+## Wave 7
+- [ ] s:ScriptCharaData/Chapter03/22/03_1_000:0545 - Keep the long flavor list as one ridiculous snack.
+- [ ] s:ScriptCharaData/Chapter03/23/01_2_000:0243 - Give the compliment directly.
+- [ ] s:ScriptCharaData/Chapter03/23/01_2_000:08DD - Personify the green onion.
+- [ ] s:ScriptCharaData/Chapter03/24/01_0_000:0294 - Keep the laborious translation of both halves of Peach Boy.
+- [ ] s:ScriptCharaData/Chapter03/24/01_0_000:0F9B - Clarify how long Momotaro has outclassed the Old Man.
+- [ ] s:ScriptCharaData/Chapter03/26/01_2_000:0636 - Preserve Kiara's distinction between listening and an audience.
+- [ ] s:ScriptCharaData/Chapter03/26/03_2_000:093C - Sharpen affectionate disbelief.
+- [ ] s:ScriptCharaData/Chapter03/40/01_2_000:064D - Check the added "ni" against the following line.
+- [ ] s:ScriptCharaData/Chapter03/91/01_0_000:097C - Repeat Lulu's excited conjunction.
+- [ ] s:ScriptCharaData/Chapter04/00/02_3_000:0B6E - Avoid implying long acquaintance on first meeting.
+- [ ] s:ScriptCharaData/Chapter04/00/03_3_000:070E - Consider "pretty well known" for the UMA rumor.
+- [ ] s:ScriptCharaData/Chapter04/00/04_3_000:0C55 - Match the sounds in Ayame's interrupted compliment.
+- [ ] s:ScriptCharaData/Chapter04/00/05_0_000:04C1 - Clarify the pair's reconciliation.
+- [ ] s:ScriptCharaData/Chapter04/00/07_3_000:00D3 - Check when the sighting took place.
+- [ ] s:ScriptCharaData/Chapter04/00/07_3_000:0600 - Keep the hyphen on -kun after a pause.
+- [ ] s:ScriptCharaData/Chapter04/00/08_3_000:0688 - Preserve Merry's tentative -sama.
+- [ ] s:ScriptCharaData/Chapter04/00/08_3_000:07D1 - Make Akuji's switch to politeness clearer.
+- [ ] s:ScriptCharaData/Chapter04/00/08_3_000:0AEC - Keep the hyphen on -tan after a pause.
+- [ ] s:ScriptCharaData/Chapter04/00/09_1_000:03CA - Preserve the expedition title for member one.
+- [ ] s:ScriptCharaData/Chapter04/00/12_2_000:122C - Keep Maho referring to herself by name throughout.
+- [ ] s:ScriptCharaData/Chapter04/00/13_0_000:0283 - Keep Lulu-sama in the third person.
+- [ ] s:ScriptCharaData/Chapter04/00/13_0_000:0F39 - Check the joke about the second generation.
+- [ ] s:ScriptCharaData/Chapter04/00/14_1_000:0BDA - Lengthen Akuji's exasperated protest.
+- [ ] s:ScriptCharaData/Chapter04/00/15_2_020:0127 - Emphasize how deserted the place is.
+- [ ] s:ScriptCharaData/Chapter04/00/15_2_020:01DD - Clarify the payment demanded.
+- [ ] s:ScriptCharaData/Chapter04/00/15_2_030:0806 - Make the exception for the last creature explicit.
+- [ ] s:ScriptCharaData/Chapter04/00/17_2_020:0022 - Preserve the trailing recognition.
+- [ ] s:ScriptCharaData/Chapter04/00/20_3_000:0645 - Highlight the presumptuousness.
+- [ ] s:ScriptCharaData/Chapter04/00/20_3_000:07A6 - Make the greeting polite throughout.
+- [ ] s:ScriptCharaData/Chapter04/00/20_3_000:152E - Stumble over the compliment in excitement.
+- [ ] s:ScriptCharaData/Chapter04/00/21_3_000:0686 - Clarify the judgment and contract sequence.
+- [ ] s:ScriptCharaData/Chapter04/00/21_3_000:0AE7 - Check the harassment insult against the response.
+- [ ] s:ScriptCharaData/Chapter04/00/21_3_000:0B3B - Echo the insult in Lulu's denial.
+
+## Wave 6 and the follow-up on Wave 5
+- [ ] s:ScriptCharaData/Chapter02/43/01_3_022:0175 - Ask what it takes to make the sale, without implying extras.
+- [ ] s:ScriptCharaData/Chapter02/24/01_2_000:1DD4 - Stretch the shout of realization.
+- [ ] s:ScriptCharaData/Chapter03/00/02_3_000:0606 - Streamline the rooftop rumor.
+- [ ] s:ScriptCharaData/Chapter03/00/02_3_000:0942 - Name the replacement battery.
+- [ ] s:ScriptCharaData/Chapter03/00/02_3_000:0D19 - Consider "a junior angel".
+- [ ] s:ScriptCharaData/Chapter03/00/03_3_000:0068 - Clarify that Ayame is happy too.
+- [ ] s:ScriptCharaData/Chapter03/00/06_4_000:0720 - Emphasize overexertion.
+- [ ] s:ScriptCharaData/Chapter03/00/07_3_000:0141 - Smooth the reluctant request.
+- [ ] s:ScriptCharaData/Chapter03/00/07_3_100:1F90 - Suggest compliance instead of quiet.
+- [ ] s:ScriptCharaData/Chapter03/04/01_2_000:03CC - Stretch the service greeting.
+- [ ] s:ScriptCharaData/Chapter03/04/01_2_000:0CDB - Streamline the comment about duty.
+- [ ] s:ScriptCharaData/Chapter03/04/01_2_000:0E15 - Clarify the cafe ban on customer photography.
+- [ ] s:ScriptCharaData/Chapter03/04/01_2_000:0F08 - Restore the good-deed proverb.
+- [ ] s:ScriptCharaData/Chapter03/04/03_2_000:07D9 - Convey Ayame correcting herself.
+- [ ] s:ScriptCharaData/Chapter03/04/03_2_121:01A0 - Say Ayame looks tense.
+- [ ] s:ScriptCharaData/Chapter03/04/03_2_121:04FA - Clarify Akuji's promise to keep the photo private.
+- [ ] s:ScriptCharaData/Chapter03/10/01_1_000:0106 - Check whether both of Yamori's shows air late.
+- [ ] s:ScriptCharaData/Chapter03/11/01_1_000:002D - Address Nishimura-kun directly.
+- [ ] s:ScriptCharaData/Chapter03/12/01_1_000:0A1B - Use watery eyes.
+- [ ] s:ScriptCharaData/Chapter03/13/02_0_000:035C - Preserve the terrible walkie-talkie reception.
+- [ ] s:ScriptCharaData/Chapter03/14/01_0_000:0113 - Smooth the Great Witch boast.
+- [ ] s:ScriptCharaData/Chapter03/14/01_0_000:0527 - Match the earlier Great Witch boast.
+- [ ] s:ScriptCharaData/Chapter03/15/01_1_000:0BCE - Soften the phrasing about saying it to her face.
+- [ ] s:ScriptCharaData/Chapter03/16/01_2_000:0631 - Strengthen Lulu's haughty protest.
+- [ ] s:ScriptCharaData/Chapter03/16/01_2_000:0DB2 - Many companies made consoles.
+- [ ] s:ScriptCharaData/Chapter03/16/01_2_000:1413 - Stretch Renge's digression.
+- [ ] s:ScriptCharaData/Chapter03/16/01_2_000:16C4 - Credit the Nanicon for helping the industry grow.
+- [ ] s:ScriptCharaData/Chapter03/16/02_2_000:0AEE - Make the challenge rougher.
+- [ ] s:ScriptCharaData/Chapter03/16/02_2_000:1AC2 - Sharpen Akuji's sarcasm.
+- [ ] s:ScriptCharaData/Chapter03/17/01_0_000:0066 - The champion suffered all three knockdowns.
+- [ ] s:ScriptCharaData/Chapter03/17/01_0_000:0633 - Use eight types of armor.
+- [ ] s:ScriptCharaData/Chapter03/18/01_0_000:0479 - Emphasize how common these men are.
+- [ ] s:ScriptCharaData/Chapter03/18/01_0_000:05FA - Smooth Lulu's comparison with an ordinary company.
+- [ ] s:ScriptCharaData/Chapter03/18/01_0_000:0A7A - Clarify the holdover from the original game.
+- [ ] s:ScriptCharaData/Chapter03/19/01_0_000:0269 - Specify an English-Japanese dictionary.
+- [ ] s:ScriptCharaData/Chapter03/20/03_2_000:012A - Make Kiara sound condescending.
+- [ ] s:ScriptCharaData/Chapter03/22/01_1_000:02B6 - Give Akuji's refusal a mock-formal tone.
+
 ## Engine widening (Phase 7 candidates; stopgaps shipped meanwhile)
 - [ ] a:0215F950 - "Finale" stopgap: widen save-slot chapter column (52px) to restore "Final Chapter"
 - [ ] a:0215F958 - "Chapter%s" stopgap (53px with space): same widening restores "Chapter %s"

@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 58,
    "jp": "逆パンダがロープにしがみついて{br}空中をブラブラとしている。",
-   "en": "",
+   "en": "A Reverse Panda is clinging to a{br}rope, swinging back and forth{br}in midair.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 72,
    "length": 58,
    "jp": "てか、このロープはいったい{br}どこからつるされてるんだよ…。",
-   "en": "",
+   "en": "Just what the heck is that rope{br}hanging from, anyway...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

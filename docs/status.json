@@ -41,14 +41,15 @@
     {
       "phase": 6,
       "name": "Translate",
-      "check": "python -X utf8 tools/batches.py check",
+      "check": "python -X utf8 tools/check_translation.py",
       "progress": {
-        "merged": ["b001-b056", "b485-b498"],
-        "english_entries": 9585,
-        "next_batch": "b057",
+        "merged": ["b001-b083", "b485-b498"],
+        "english_entries": 13088,
+        "next_batch": "b084",
+        "untranslated": 58202,
+        "review_agent": "codex",
         "d8_auth_verified": "2026-12-21 via translate-retro-game 32e70c9 and installed review_agent.py in local Orca",
-        "d8_review_pending": ["b036-b056"],
-        "graphics_built": ["G1", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G11", "G12", "G13"],
+        "graphics_built": ["G1", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G11", "G12", "G13", "G14", "G15", "G16", "G18", "G19", "G20", "G21", "G22", "G23", "G32"],
         "graphics_partial": ["G17 dictionary selectors"]
       },
       "passes": false

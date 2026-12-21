@@ -632,6 +632,246 @@ def build_g13(tsv, files):
             for path, bank in ((src, book), (battle_src, battle), (dic_src, dic))]
 
 
+def build_g14(tsv, files):
+    src = "_Data/Talk/SweetSelect/Interface_10_00_m.NCBR"
+    labels = []
+    for y, ink, edge in ((80, 1, 15), (96, 15, 1)):
+        style = dict(fill_idx=ink, outline_idx=edge, scale_y=1.25)
+        labels.extend([("yes", (152, y, 28, 14), style), ("no", (184, y, 41, 14), style)])
+    outputs = draw_atlas(src, tsv, files, labels)
+    # Keep the X icon on the left and the capsule's round right end.
+    draw_word(outputs[0][2], tsv["reset"].upper(), (174, 240, 46, 13),
+              dict(background_idx=11, fill_idx=15, outline=0, scale_y=2), compact_font())
+    return outputs
+
+
+def build_g15(tsv, files):
+    font = load_font()
+    outputs = []
+    rooms = ("maho", "maria", "renge", "ayame", "yuma", "eve", "merry", "librarian", "kiara", "lulu")
+    edges = (204, 49, 197, 1, 1, 70, 73, 98, 233, 52)
+    for i, (key, edge) in enumerate(zip(rooms, edges)):
+        base = f"_Data/Talk/SweetSelect/Interface_10_{i:02d}_s."
+        # All ten NSCRs address the atlas once, in scan order.
+        if files.read(base + "NSCR")[36:] != struct.pack("<768H", *range(768)):
+            raise ValueError(f"unexpected tilemap for {key}")
+        output, = draw_atlas(base + "NCGR", {}, files, [])
+        im = output[2]
+        # The original lettering is baked into the background. Cover its
+        # halo too, using each character's own outline colour as the ribbon.
+        left = 22 if key == "lulu" else 60
+        box = (left, 146, 246 - left, 34)
+        style = dict(background_idx=edge, fill_idx=255, outline=0, tracking=1,
+                     bold=True, scale_x=1.25, scale_y=2)
+        draw_word(im, tsv[key], box, style, font)
+        for y in (148, 177):
+            im.paste(255, (left + 2, y, 244, y + 1))
+        outputs.append(output)
+    return outputs
+
+
+def build_g16(tsv, files):
+    src, bank = sprite_bank(files, "_Data/FreeSweetSelect/Interface_17_00_s")
+    for i, key in enumerate(("visits", "love")):
+        im = bank.extract(i)
+        draw_word(im, tsv[key], (0, 0, 78, 21),
+                  dict(fill_idx=255, outline_idx=202, outline=2, scale_x=2, scale_y=2), load_font())
+        bank.insert(i, im)
+    # Visits already gives the unit, so the trailing Japanese counter 回
+    # becomes transparent. The three digit sprites remain untouched.
+    im = bank.extract(13)
+    im.paste(0, (0, 0, *im.size))
+    bank.insert(13, im)
+    return [(src, Path(src).stem + ".png", bank.atlas)]
+
+
+def build_g18(tsv, files):
+    return draw_atlas("_Data/Trial/TrialItem/Interface_01_00_m.NCBR", tsv, files, [
+        ("items", (42, 6, 56, 16), dict(background_idx=109, outline_idx=13,
+                                        fill_idx=144, scale_x=1.5, scale_y=1.5)),
+    ])
+
+
+def build_g19(tsv, files):
+    base = "_Data/FreeTrial/OBJData/Interface_14_"
+    src, bank = sprite_bank(files, base + "03_s", base + "01_s")
+    font = load_font()
+    names = ("maho", "maria", "renge", "ayame", "yuma", "eve", "merry", "noel", "kiara")
+    for i, key in enumerate(names):
+        im = bank.extract(i)
+        draw_word(im, tsv[key], (1, 6, 79, 15),
+                  dict(background_idx=252, outline_idx=240, fill_idx=255, tracking=0, scale_y=1.25), font)
+        bank.insert(i, im)
+    return [(src, Path(src).stem + ".png", bank.atlas)]
+
+
+def build_g20(tsv, files):
+    font = load_font()
+    base = "_Data/ExtraMode/OBJData/Interface_09_02_"
+    keys = ("header", "maho", "maria", "renge", "ayame", "yuma", "eve", "merry", "noel", "kiara")
+    edges = (241, 211, 93, 168, 3, 2, 113, 150, 158, 228)
+    outputs = []
+    for i, (key, edge) in enumerate(zip(keys, edges)):
+        src, bank = sprite_bank(files, base + f"{i:02d}_s", base + "00_s")
+        im = bank.extract(0)
+        if i == 0:
+            draw_word(im, tsv[key], (2, 6, 125, 15),
+                      dict(background_idx=253, outline_idx=edge, fill_idx=255, scale_x=1.5, scale_y=1.25), font)
+        else:
+            # The portraits use the header palette, including a different
+            # white index on Kiara's card. Preserve the corner ornaments.
+            draw_word(im, tsv[key], (16, 74, 89, 21),
+                      dict(background_idx=edge, fill_idx=254 if key == "kiara" else 255,
+                           outline=0, tracking=0, scale_y=1.5), font)
+        bank.insert(0, im)
+        outputs.append((src, Path(src).stem + ".png", bank.atlas))
+    return outputs
+
+
+def linear_cell(files, stem, regions, bpp=8):
+    """Read the first cell of an NCBR, one linear rectangle per object."""
+    from gfx_oam import cells
+    src = stem + ".NCBR"
+    info = parse_ncgr(files.read(src))
+    first, *rest = cells(files.read(stem + ".NCER"), bpp)
+    if not info["linear"] or info["bpp"] != bpp or info["w"] != 8:
+        raise ValueError(f"unexpected label texture {src}")
+    # Assert that each strip owns a contiguous, unshared run of pixels.
+    tiles = []
+    for x, y, width, height in regions:
+        for dy in range(y, y + height, 8):
+            for dx in range(x, x + width, 8):
+                tiles.append((dx, dy, len(tiles), 0))
+    if first != (0, tiles) or any(t < len(tiles) for _, row in rest for _, _, t, _ in row):
+        raise ValueError(f"unexpected label layout {src}")
+    atlas = draw_atlas(src, {}, files, [])[0][2]
+    im = Image.new("P", (max(x+w for x,y,w,h in regions), max(y+h for x,y,w,h in regions)))
+    im.putpalette(atlas.getpalette())
+    cursor = 0
+    for x, y, w, h in regions:
+        end = cursor + w*h//8
+        pixels = atlas.crop((0, cursor, 8, end)).tobytes()
+        im.paste(Image.frombytes("P", (w, h), pixels), (x, y))
+        cursor = end
+    return src, atlas, im
+
+
+def pack_cell(src, atlas, im, regions):
+    cursor = 0
+    for x, y, w, h in regions:
+        raw = im.crop((x, y, x + w, y + h)).tobytes()
+        atlas.paste(Image.frombytes("P", (8, w*h//8), raw), (0, cursor))
+        cursor += w*h//8
+    return src, Path(src).stem + ".png", atlas
+
+
+def build_g21(tsv, files):
+    base = "_Data/Book/Sub/Interface_16_"
+    font = load_font()
+    if files.read(base + "00_s.NSCR")[36:] != struct.pack("<768H", *range(768)):
+        raise ValueError("unexpected Book tilemap")
+    bg = draw_atlas(base + "00_s.NCGR", tsv, files, [
+        ("touch", (162, 67, 88, 41), dict(background_idx=196, outline=0, fill_idx=255, scale_y=1.5)),
+    ])
+    src, bank = sprite_bank(files, base + "01_s")
+    im = bank.extract(0)
+    title, noun = tsv["title"].rsplit(" ", 1)
+    for y, line in ((2, title), (14, noun)):
+        draw_word(im, line, (0, y, 80, 12), dict(background_idx=13, fill_idx=3, outline=0), font)
+    bank.insert(0, im)
+    for i, key, box in ((17, "touch", (0, 0, 80, 40)), (18, "exit", (4, 0, 248, 16)),
+                        (19, "yes", (9, 4, 54, 16)), (20, "no", (9, 4, 54, 16))):
+        im = bank.extract(i)
+        style = (dict(outline_idx=14, fill_idx=3, scale_y=1.5) if i == 17 else
+                 dict(background_idx=11, fill_idx=15, outline=0, scale_y=1.25))
+        draw_word(im, tsv[key], box, style, font)
+        bank.insert(i, im)
+    return bg + [(src, Path(src).stem + ".png", bank.atlas)]
+
+
+BOOK_ORDER = ("akuji", "lulu", "maho", "maria", "renge", "ayame", "yuma", "merry", "eve",
+              "noel", "kiara", "chiyo", "yukari", "erika", "omina", "minami", "clerk",
+              "teacher", "shino", "genta", "masaru", "kuro")
+
+
+def build_g22(tsv, files):
+    regions = ((0, 0, 64, 32), (64, 0, 32, 32), (96, 0, 16, 32))
+    font = load_font()
+    # Keep the full surname even on Omina's plate.
+    font[" "] = ([], 2)
+    outputs = []
+    for i, key in enumerate(BOOK_ORDER):
+        stem = f"_Data/Book/Main/Interface_16_01_{i:02d}_m"
+        src, atlas, im = linear_cell(files, stem, regions)
+        # Each portrait has its own palette. Match the ribbon's ink by RGB.
+        ink = im.palette.colors[(0, 132, 255)]
+        paper = im.getpixel((0, 10))
+        style = dict(background_idx=paper, outline=0, fill_idx=ink, tracking=0, scale_y=1.25)
+        draw_word(im, tsv[key], (0, 6, 81, 15), style, font)
+        outputs.append(pack_cell(src, atlas, im, regions))
+    return outputs
+
+
+PROFILE_REGIONS = [(x, y + dy, w, h) for y in (0, 64, 128) for x, dy, w, h in (
+    (0, 0, 64, 64), (64, 0, 64, 64), (128, 0, 8, 32), (128, 32, 8, 32))]
+
+
+def draw_profile(im, rows):
+    font = load_font()
+    font[" "] = ([], 2)
+    im.paste(15, (5, 21, 128, 178))
+    y = 22
+    for label, value in rows:
+        lines = [""]
+        for word in value.split():
+            line = (lines[-1] + " " + word).strip()
+            if text_mask(line, font, tracking=0)[1] > 81:
+                lines.append(word)
+            else:
+                lines[-1] = line
+        if y + len(lines)*13 > 178:
+            raise ValueError(f"profile overflow at {value}")
+        for x, width, text in [(6, 38, label)] + [(46, 81, line) for line in lines]:
+            if text:
+                mask, w, h = text_mask(text, font, tracking=0)
+                if w > width or h > 11:
+                    raise ValueError(f"profile field too large: {text}")
+                for u, v in mask:
+                    im.putpixel((x + u, y + v + (12-h)//2), 1)
+            if x == 46:
+                y += 13
+        im.paste(2, (6, y-1, 127, y))
+
+
+def build_g23(tsv, files):
+    names = read_tsv("g22")
+    outputs = []
+    jobs = {"eve", "noel", "kiara", "teacher", "shino", "genta"}
+    for i, key in enumerate(BOOK_ORDER):
+        stem = f"_Data/Book/Main/Interface_16_02_{i:02d}_m"
+        src, atlas, im = linear_cell(files, stem, PROFILE_REGIONS, 4)
+        fields = ["born", "height", "weight", "blood", "job" if key in jobs else "club", "likes", "hates"]
+        if key == "lulu":
+            fields[3:5] = ["hobby", "skill"]
+        rows = [(tsv["name"], names[key])]
+        if key == "kuro":
+            # The original is a single placeholder line.
+            rows = [("", tsv[key])]
+        else:
+            rows.extend((tsv[field], value) for field, value in zip(fields, tsv[key].split("|"), strict=True))
+        draw_profile(im, rows)
+        outputs.append(pack_cell(src, atlas, im, PROFILE_REGIONS))
+    return outputs
+
+
+def build_g32(tsv, files):
+    regions = ((0, 0, 64, 32), (64, 0, 64, 32), (128, 0, 16, 32))
+    src, atlas, im = linear_cell(files, "_Data/CharaBustUp/TalkChara_98_05", regions)
+    draw_word(im, tsv["academy"], (8, 5, 128, 20),
+              dict(background_idx=64, fill_idx=255, outline=0, tracking=0, scale_y=1.5), load_font())
+    return [pack_cell(src, atlas, im, regions)]
+
+
 GROUPS = {
     "g1": {"title": "G1 Title menu", "build": build_g1},
     "g3": {"title": "G3 Game Over buttons", "build": build_g3},
@@ -644,6 +884,16 @@ GROUPS = {
     "g11": {"title": "G11 Search names and actions", "build": build_g11},
     "g12": {"title": "G12 Reverse Panda and Data", "build": build_g12},
     "g13": {"title": "G13 Talk headers and dictionary selectors", "build": build_g13},
+    "g14": {"title": "G14 Sweet confirmation and reset", "build": build_g14},
+    "g15": {"title": "G15 Sweet room cards", "build": build_g15},
+    "g16": {"title": "G16 Sweet visit and love counters", "build": build_g16},
+    "g18": {"title": "G18 Witch Check item header", "build": build_g18},
+    "g19": {"title": "G19 Free Witch Check nameplates", "build": build_g19},
+    "g20": {"title": "G20 Extra Episode header and portraits", "build": build_g20},
+    "g21": {"title": "G21 Encyclopedia controls", "build": build_g21},
+    "g22": {"title": "G22 Encyclopedia nameplates", "build": build_g22},
+    "g23": {"title": "G23 Encyclopedia profiles", "build": build_g23},
+    "g32": {"title": "G32 Academy sign", "build": build_g32},
 }
 
 

@@ -191,6 +191,47 @@ def test_search_extended_palette_and_mirrored_talk_icons():
         effects.extract(16)
 
 
+def test_sweet_labels_preserve_the_heart_and_digits():
+    files = _files()
+    src, bank = gfx.sprite_bank(files, "_Data/FreeSweetSelect/Interface_17_00_s")
+    original = [bank.extract(i).tobytes() for i in range(14)]
+    target, _, bank.atlas = gfx.build_g16(gfx.read_tsv("g16"), files)[0]
+    assert target == src
+    assert any(original[13])
+    assert bank.extract(13).getbbox() is None
+    assert [bank.extract(i).tobytes() for i in range(2, 13)] == original[2:13]
+    assert all(bank.extract(i).tobytes() != original[i] for i in (0, 1))
+
+
+def test_book_profiles_roundtrip_and_retain_frame():
+    files = _files()
+    outputs = gfx.build_g23(gfx.read_tsv("g23"), files)
+    assert len(outputs) == len(gfx.BOOK_ORDER) == 22
+    for src, _, edited in outputs:
+        _, original, card = gfx.linear_cell(files, src[:-5], gfx.PROFILE_REGIONS, 4)
+        before = original.tobytes()
+        gfx.pack_cell(src, original, card, gfx.PROFILE_REGIONS)
+        assert original.tobytes() == before
+        assert edited.tobytes() != before
+        # Decode the actual serialized output to check the header and edges.
+        fid = files.fmap[src]
+        files.rom.files[fid] = gfx.reencode_ncgr(files.read(src), edited)
+        _, _, after = gfx.linear_cell(files, src[:-5], gfx.PROFILE_REGIONS, 4)
+        after.paste(card.crop((5, 21, 128, 178)), (5, 21))
+        assert after.tobytes() == card.tobytes()
+
+
+def test_book_nameplates_preserve_portrait_pixels():
+    files = _files()
+    outputs = gfx.build_g22(gfx.read_tsv("g22"), files)
+    assert len(outputs) == 22
+    for src, _, edited in outputs:
+        before = gfx.parse_ncgr(files.read(src))["pixels"]
+        end = 112 * 32
+        assert before[:end] != edited.tobytes()[:end]
+        assert before[end:] == edited.tobytes()[end:]
+
+
 def test_g3_manifest_and_outputs_fit():
     files = _files()
     tsv = gfx.read_tsv("g3")

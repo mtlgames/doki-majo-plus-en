@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 48,
    "jp": "たこに乗っている逆パンダが{br}遠くを見渡している。",
-   "en": "",
+   "en": "A Reverse Panda is riding a kite,{br}gazing into the distance.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 62,
    "length": 26,
    "jp": "いったいなにを見てるんだ？",
-   "en": "",
+   "en": "What's it looking at, anyway?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

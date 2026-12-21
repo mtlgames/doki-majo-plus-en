@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 46,
    "jp": "寂しそうなようすで{br}座っている逆パンダがいる。",
-   "en": "",
+   "en": "A Reverse Panda is sitting here{br}looking lonely.",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=0 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 60,
    "length": 28,
    "jp": "仲間とケンカでもしたのか…？",
-   "en": "",
+   "en": "Did you fight with your pals...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=3 wflag=1 speaker_id=255",
    "kind": "msg"
   }

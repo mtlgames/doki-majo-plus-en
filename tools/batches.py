@@ -287,6 +287,12 @@ def has_term(jp, term):
     jp = jp.replace(" / ", "")
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
+        # Two mixed-script compounds contain a different glossary term
+        # across a kana boundary. Check any other occurrences as usual.
+        if term == "キモ" and jp.startswith("悪", b):
+            continue
+        if term == "メイドさん" and a >= 2 and jp[a-2:a] == "あや":
+            continue
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
             return True
     return False

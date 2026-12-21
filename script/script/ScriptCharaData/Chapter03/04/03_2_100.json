@@ -7,11 +7,11 @@
    "offset": 33,
    "length": 28,
    "jp": "さぁ、ザックリといくがいい！",
-   "en": "",
+   "en": "Go on, give it a good stab!",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=7 wflag=6 speaker_id=255",
    "kind": "msg"
   },
@@ -20,11 +20,11 @@
    "offset": 68,
    "length": 32,
    "jp": "（…ザックリいっていいのかよ…）",
-   "en": "",
+   "en": "(...Are we really supposed to{br}stab it...?)",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=10 wflag=1 speaker_id=255",
    "kind": "msg"
   }

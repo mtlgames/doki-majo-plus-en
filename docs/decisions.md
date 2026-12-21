@@ -14,3 +14,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-20 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-12-20 | Existing saves / savestates | user's saves, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-20 | Review agent for independent reviews | this agent, another | antigravity:gemini-4-neon-high (set by the run harness; wins over any other setting). |
+| D9 | 2026-12-21 | Review agent for this run | Antigravity, Codex | The harness specifies Codex and overrides D8. Keep the existing Codex reviews of b036–b056. Future runs follow their harness setting. |

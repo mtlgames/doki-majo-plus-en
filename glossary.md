@@ -135,6 +135,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | れんげの心 | Renge's Heart | | inner-voice nameplate | |
 | あやめ巫女 | Miko Ayame | | role nameplate | |
 | あやメイド | Maid Ayame | | role pun nameplate | |
+| あやメイドさん | Maid Ayame-san | | address using the role pun | |
 | あぶら | Abura | | addressed as Abura-san | |
 | ？？？ | ??? | | unknown speaker | |
 | =声 | Voice | | The = prefix matches a whole entry only. Translate 声をかける as talk to someone or say hi. | |
@@ -168,7 +169,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | イヌ | Dog | | fairy-tale retainer | |
 | カラス | Crow | | | |
 | ナマケモノ | Sloth | | | |
-| 花 | Flower | | speaker label | |
+| =花 | Flower | | speaker label | |
 | 男 | Man | | speaker label | |
 | 客 | Customer / visitor | | Customer for the speaker label, visitor when calling on someone | |
 | 客さん | visitor / customer | | Common noun in お客さん, not a personal name | |
@@ -206,6 +207,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ごっど姉貴 | Big Sis God | | | |
 | れんげどん | Renge-don | | Renge's self-reference | |
 | あーたん | A-tan | | cutesy address | |
+| ルーたん | Lu-tan | | shortened Lulu-tan | |
+| ねおぽけたん | NeoPoke-tan | | cutesy address | |
 | 御堂さん | Mido-san | | address form | |
 | 聖夜先生 | Seiya-sensei | | address form | |
 | 店長 | Store Manager | | | |
@@ -290,6 +293,30 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | セーブ | Save | | | |
 | ロード | Load | | | |
 | キモ | Kimo | | collectible creature | Gizmo |
+| キモ悪 | Slightly Creepy | | Lulu combines Slightly Bad and Creepy-Cute | |
+| キモカワ | Creepy-Cute | | setup for Slightly Creepy | |
+| ピーチボーイ | Peach Boy | | Momotaro parody | |
+| バード・ＭＴ＝ライト | Bird M.T. Light | | | |
+| キビ・ボール | Kibi Balls | | | |
+| ピーチ戦士 | Peach Warriors | | | |
+| 鬼が島 | Ogre Island | | | |
+| モモハウス | Momo House | | | |
+| かぐや姫 | Princess Kaguya | | | |
+| はまぐり姫 | Princess Clam | | | |
+| はまぐり姫父 | Clam's Father | | | |
+| 桃彦 | Momohiko | | | |
+| 帝都スポーツ | Teito Sports | | | |
+| ＵＭＡ探索隊 | UMA Research Team | | | |
+| 報　連相 | Spi Nach | | spinach pun | |
+| ゆーまの生徒手帳 | Yuma's Student Handbook | | | |
+| 使い古しの包帯 | Used Bandage | | | |
+| フライングヒューマノイド | Flying Humanoid | | | |
+| 天使ポイント | Angel Points | | | |
+| ネオポケ | Neo Geo Pocket / NeoPoke | | console / mascot | |
+| ネオジオポケット | Neo Geo Pocket | | | |
+| メリィたん | Merry-tan | | | |
+| れんげちん | Renge-chin | | | |
+| セクハラ天使 | Miss Harassment Angel | | | |
 | シモベ | Servant | | Lulu's word for Akuji/minions; keep consistent | Slave |
 | ゲーオタ | Game Otaku | | Renge's word for a game nerd | |
 | オニーサン | Big Brother | | colloquial 兄さん address | |
@@ -300,6 +327,21 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | オプション | Options | | settings menu | |
 | ネオジオ | Neo Geo | | trademark console name | |
 | ナニコン | Nanicon | | parody console name, provisional | |
+| 人気童 / ニンキドー | Ninkido | | Nanicon maker | |
+| ウルトラポテト | Ultra Potato | | retro game shop | |
+| ナンバーワン・ニンキコンピュータ | NAtion's Number One NInki CONsole | | capitalized syllables explain Nanicon | |
+| ナニコンヒッキー | Nanicon Hickey | | parody manga | |
+| ボロボロコミック | Tattered Comics | | parody magazine | |
+| デビオス | Devios | | parody game | |
+| ネギアッシュ | Negiash | | parody game | |
+| がちゃ麻呂 | Gachamaro | | parody name | |
+| ア○○ン教授 | Professor A**in | | censored name | |
+| 飛び出せ！　逆パンダ | Pop-Up Reverse Panda | | game title | |
+| サクラ姫と８つの桃 | Princess Sakura and the Eight Peaches / Princess Sakura, 8 Peaches | | compact form on Extra Episode list | |
+| あやめの趣味？ | Ayame's Hobby? | | title | |
+| ハイドンリドン２ | Hydon Lydon 2 | | provisional parody title | |
+| キャニー | Canny | | provisional name | |
+| 燃えスタ | MoeSta | | provisional baseball game parody | |
 | サイコソルジャー | Psycho Soldier | | SNK game title | |
 | メタルスラッグ | Metal Slug | | SNK game title | |
 | うに | Uni | | Sweet dictionary entry; sea-urchin vs name unresolved (UNSURE) | |
@@ -323,13 +365,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | エンゼ | Enze / golden Ange... | | Enze is angel currency. Use the alternative only for the interrupted line below. | |
 | 金のエンゼ… | golden Ange... | | Lulu cuts off "golden Angel" before correcting herself to 100% | |
 | 巫女 | Miko | | | |
+| 御堂神社 | Mido Shrine | | Ayame's shrine | |
+| 式神 | shikigami | | | |
+| 巫力 | Miko power / miko's spiritual power | | narrative variant in Chapter 3 | |
 | ゲーム戦士 | Game Warrior | | | |
 | ナニメダル | Nani Medal | | | |
 | ゴールデンカセット | Golden Cartridge | | | |
 | ポソ | Poso | | parody console name | |
 | オッドセイ | Oddsey | | parody console name (Odyssey) | |
 | マタリ | Matari | | parody console name | |
-| インツリビゾョン | Intrivision | | parody console name | |
+| インツリビゾョン / インツリビゾン | Intrivision | | parody console name | |
 | バングミ5 | Bangumi 5 | | parody console name | |
 | カートリッジ・ビジョン | Cartridge Vision | | parody console name | |
 | アストロ・ウォー | Astro War | | parody game title | |

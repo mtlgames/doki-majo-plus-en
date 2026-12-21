@@ -358,11 +358,11 @@
    "offset": 2151,
    "length": 46,
    "jp": "最終的に魔女だって証明すれば{br}いいんだろうが！",
-   "en": "",
+   "en": "All I gotta do is prove she's a Witch{br}in the end, right!?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=206 wflag=1 speaker_id=255",
    "kind": "msg"
   }

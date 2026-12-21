@@ -96,6 +96,12 @@ filler words before dropping meaning. If a line cannot fit without loss, fit as 
   - When 心の声まではごまかせません recurs, reuse "You can sound calm all you like,{br}Servant, but you can't hide what{br}your inner voice is saying--!"
   - For Renge's gaming boasts, keep Renge-don, Genta-tan and her "ni!" ending. The shopkeeper
     in 43/01_3_022 punctuates the sales pitch with "yes?" and "no."
+  - Chiyo talks about herself by name. Keep that voice across message boundaries.
+    When a nickname is used like a name, omit the article ("spying on Miko-san").
+  - Write out Chapter, cartridge and microphone. Keep the full titles in Renge's manga
+    lectures. Nanicon comes from "NAtion's Number One NInki CONsole".
+  - In the library, repeat Bookseller-san until the Librarian corrects Akuji. UMA sounds
+    like Yuma. Preserve the mishearing when someone makes the connection.
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and

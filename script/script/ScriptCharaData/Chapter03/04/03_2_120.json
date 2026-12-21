@@ -7,11 +7,11 @@
    "offset": 7,
    "length": 68,
    "jp": "（逆パンダもこんなことになるなんて{br}　夢にも思わなかっただろうな…）",
-   "en": "",
+   "en": "(Bet the Reverse Panda never{br}dreamed it'd end up like this...)",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=0 wflag=1 speaker_id=255",
    "kind": "msg"
   }

@@ -80,6 +80,13 @@ def test_whole_entry_glossary_keys(tmp_path, monkeypatch):
     assert "声\tVoice\n" in (tmp_path / "build/terms_labels.txt").read_text(encoding="utf8")
 
 
+def test_embedded_terms_do_not_hide_standalone_occurrences():
+    for short, compound in (("キモ", "キモ悪"), ("メイドさん", "あやメイドさん")):
+        assert not batches.has_term(compound, short)
+        assert batches.has_term(compound + "、" + short, short)
+        assert batches.has_term(compound, compound)
+
+
 def test_refresh_terms_keeps_drafts_untouched(tmp_path, monkeypatch):
     monkeypatch.setattr(batches, "ROOT", tmp_path)
     monkeypatch.setattr(batches, "TL", tmp_path)

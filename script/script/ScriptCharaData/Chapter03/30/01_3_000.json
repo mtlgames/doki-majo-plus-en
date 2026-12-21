@@ -7,11 +7,11 @@
    "offset": 251,
    "length": 82,
    "jp": "おいおい、れんげのヤツ…{br}ゲームを出しっぱなしじゃないか。{br}ったく、仕方ないな…。",
-   "en": "",
+   "en": "Hey, Renge left her games{br}lying around! Man, what am I{br}gonna do with her...?",
    "max": 255,
    "box": "script_msg",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "sub=None cmd=64 wflag=1 speaker_id=255",
    "kind": "msg"
   }
